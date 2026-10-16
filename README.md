@@ -1,2 +1,182 @@
-# canada-business-ai-adoption-capstone
-DAMO 699 capstone project on AI adoption across Canadian regions and industries.
+# Predictive Analytics of AI Adoption Across Canadian Business Segments
+
+**DAMO-699-2 Capstone Project | Group 3 | Master of Data Analytics**  
+**University of Niagara Falls**
+
+## Project overview
+
+This project examines how reported artificial intelligence use differs across Canadian provinces and territories, industries, and years. It also evaluates whether earlier aggregate information can predict adoption in a later comparable survey cycle more accurately than simple benchmarks.
+
+The main outcome is the **percentage of businesses or organizations reporting AI use to produce goods or deliver services during the previous 12 months**, as published by Statistics Canada. This measure is distinct from plans to use AI in the following 12 months.
+
+The project aims to support provincial policymakers and economic development organizations in prioritizing readiness assessments, training assessments, and further investigation. Industry associations and workforce organizations are secondary audiences. Low adoption alone does not establish a need for intervention.
+
+## Research question and objectives
+
+**Research question:** To what extent do prior AI use, industry, and province or territory account for variation in subsequent aggregate adoption rates, and how accurately can they predict a later comparable cycle?
+
+The project has four objectives:
+
+1. Describe adoption gaps and changes across comparable regional industry segments.
+2. Audit data coverage, published quality, denominators, and predictor availability.
+3. Compare simple benchmarks with parsimonious predictive models.
+4. Examine separate conditional profiles of barriers and planned changes, and translate supported findings into decision guidance.
+
+## Scope and unit of analysis
+
+| Item | Definition |
+| --- | --- |
+| Unit of analysis | Province or territory × industry × year |
+| Geography | 13 Canadian provinces and territories |
+| Industries | 16 CSBC industry categories |
+| Study years | 2024, 2025, and 2026 |
+| Primary outcome | Q2 reported AI use during the previous 12 months |
+| Development transition | 2024 information → Q2 2025 adoption |
+| Temporal test transition | 2025 information → Q2 2026 adoption |
+
+The proposed panel contains **624 candidate segment-year keys**. This is a structural count, not the final modeling sample. Usable observations differ by analysis because of missing values, suppression, quality restrictions, and temporal eligibility.
+
+These observations are published aggregate estimates. They are not individual businesses or survey respondents. Canada-wide totals and marginal categories such as business size, age, and urban/rural location are not treated as additional independent regional industry observations.
+
+## Project status
+
+The following status is recorded in the project proposal and should be updated as reviewed work is added to this repository.
+
+| Component | Status documented in the proposal |
+| --- | --- |
+| Source audit and preliminary feasibility work | Completed at the proposal stage |
+| Preliminary development comparisons | Completed; distinct from final capstone results |
+| Core predictive architecture | Finalized: prior Q2 use, region, and industry |
+| Regression challenger | Linear regression, frozen for temporal evaluation |
+| Primary predictive benchmark | Persistence: predict the previous adoption rate |
+| Final EDA, interpretation, and dashboard | Proposed work |
+| 2026 temporal performance evaluation | Unscored at the proposal stage |
+
+The 2026 regional industry outcomes were loaded for export and availability/quality audits, and published national summaries were known. According to the proposal, 2026 target relationships, prediction errors, and performance were not used to choose features, models, parameters, or thresholds. The test is therefore described as **unscored**, rather than entirely unseen.
+
+Final temporal results and recommendations will be documented after evaluation. Improved prediction is not assumed.
+
+## Data sources
+
+The proposal documents an audit of 17 Statistics Canada tables. The four AI survey families come from the **Canadian Survey on Business Conditions (CSBC)**. Business counts and economic indicators have separate definitions and analytical roles.
+
+| Data family | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- |
+| Actual AI use, Q2 | [33-10-0825-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501) | [33-10-1004-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401) | [33-10-1167-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701) |
+| Planned AI use, Q3 | [33-10-0878-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087801) | [33-10-1045-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104501) | [33-10-1207-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120701) |
+| Reasons for not planning AI use, Q3 | [33-10-0879-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087901) | [33-10-1046-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104601) | [33-10-1208-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120801) |
+| Changes planned when using AI, Q3 | [33-10-0881-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310088101) | [33-10-1048-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104801) | [33-10-1210-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310121001) |
+| Canadian Business Counts, with employees, June | [33-10-0761-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310076101) | [33-10-1014-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310101401) | [33-10-1174-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310117401) |
+
+Additional contextual sources:
+
+- [GDP at basic prices by industry, provinces and territories — 36-10-0711-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071101)
+- [Labour productivity and related measures by province, territory, and industry — 36-10-0713-01](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071301)
+
+Download dates, file versions, source metadata, and release decisions should accompany the analytical datasets. Published tables can be revised, so reproducing the study requires the documented data versions.
+
+## Data preparation and quality
+
+The preparation workflow will preserve source definitions and support reproducible analysis:
+
+- Harmonize region, industry, year, response categories, and units.
+- Preserve published quality flags and distinguish missing or suppressed values from valid zeros.
+- Use quality categories **A–D** for the primary analysis, with **E** included in sensitivity analysis.
+- Report candidate and usable observations separately for each analytical dataset.
+- Keep actual use, planned use, barriers, and planned changes in separate datasets with their appropriate denominators.
+- Avoid a blanket complete-case join across every source and avoid constructing unsupported intersections from marginal categories.
+- Check publication dates and revisions against the prediction cutoff; document why each variable is eligible or excluded.
+
+Reasons for not planning AI use describe only that conditional population. Planned changes describe intentions among businesses planning AI use, not completed organizational changes. Employee-establishment counts are not CSBC respondent counts or survey weights.
+
+## Analytical approach
+
+### Exploratory analysis and aggregate associations
+
+Compare adoption distributions, percentage-point gaps, and within-segment changes. Where appropriate, regression contrasts will describe aggregate associations. Interpret results alongside coverage, quality, influential observations, residuals, collinearity, and regional dependence.
+
+Unweighted segment averages will not replace official national estimates. Published quality bands do not provide the exact variances and covariance needed for unrestricted survey inference; unsupported significance claims or invented precision weights will be avoided.
+
+### Conditional profiles
+
+Analyze barriers and planned changes separately. Candidate barrier features include cost, skills, knowledge, and privacy/security; candidate change features include training, equipment, cloud services, and workflows.
+
+Clustering will be retained only where coverage, interpretation, and stability justify it. Checks include scaling, cluster sizes, candidate cluster counts, Silhouette criteria, initialization stability, and sensitivity to E-quality estimates. Unsupported segmentation will be reported as such. Resulting profiles describe aggregate conditional estimates, not confirmed types of individual businesses.
+
+### Predictive modeling
+
+The core architecture uses **prior Q2 adoption, region, and industry**. Persistence is the primary benchmark; the training mean provides an additional reference. Linear and Ridge regression were compared during preliminary development; **Linear regression is the frozen regression challenger specified for the final temporal evaluation**.
+
+Prior planned use and business counts were tested for incremental value and remain exploratory or contextual after insufficient gains in the proposal-stage comparisons. GDP and productivity remain descriptive context because their publication timing and revised vintages fail the historical availability checks. Conditional Q3 reasons and planned changes are excluded from prediction.
+
+### Validation and temporal evaluation
+
+- Use **leave-one-region-out** development validation to assess regional transfer.
+- Keep preprocessing and any parameter tuning inside training folds.
+- Fix features, model settings, and decision criteria before scoring the 2026 temporal test.
+- Evaluate the frozen model and benchmarks once on that test without changing them in response to test performance.
+- Report MAE, RMSE, meaningful R², benchmark gains, regional errors, residual patterns, and training/validation gaps.
+- Assess sensitivity to E-quality estimates and territories.
+
+A small numerical gain does not automatically establish practical usefulness. The proposal's feasibility rule is not an externally preregistered or stakeholder-approved tolerance. Decision usefulness and acceptable error require review with the intended users. Failure to improve meaningfully on persistence is a valid finding.
+
+## Planned repository structure
+
+This is the intended organization; directories will be added as the corresponding work is reviewed.
+
+```text
+data/
+  raw/          Original source files or a documented retrieval manifest
+  processed/    Separate analytical datasets with quality flags
+notebooks/      Exploration and documented analytical work
+src/            Reusable preparation and analysis scripts
+docs/           Data dictionary, source inventory, and decision log
+outputs/        Generated tables, figures, and evaluation summaries
+dashboard/      Dashboard files and supporting documentation
+reports/        Report, poster, and presentation materials
+```
+
+Document which datasets are stored in Git and how any externally stored files are retrieved. Keep generated caches and local environments out of version control through `.gitignore`.
+
+## Reproducibility and execution
+
+The reproducibility package will document raw-file hashes, source versions, preparation rules, dependencies, model configurations, seeds, and the sequence used to generate outputs.
+
+Installation and execution commands will be added alongside the validated scripts and pinned dependencies. The intended sequence is: retrieve documented source versions → prepare and audit datasets → run descriptive and conditional analyses → reproduce development comparisons → run the frozen temporal evaluation → generate final outputs.
+
+## Team workflow and instructor guidance
+
+Work is organized in shared stages: align the plan, prepare data, explore and review methods, validate and evaluate, then communicate results. Tasks are assigned within each stage, with a preparer, reviewer, deadline, and recorded next step.
+
+Instructor checkpoints will guide scope and feasibility, methodological choices before temporal evaluation, interpretation, and the near-final report. Additional guidance can be requested whenever the evidence requires a change of direction.
+
+Suggested contribution workflow for team agreement: use descriptive branches, explain changes in pull requests, and obtain another member's review before merging substantial changes into `main`. Everyone contributes to analysis, documentation, and review.
+
+## Expected deliverables
+
+- Audited analytical datasets, data dictionary, and reproducible scripts.
+- Adoption-gap summaries and visualizations.
+- Transparent benchmark and model comparisons.
+- Conditional barrier and planned-change profiles where supported.
+- A decision-support dashboard.
+- A final report, poster, and professional presentation.
+
+## Interpretation and ethical considerations
+
+The study supports bounded conclusions about aggregate differences and predictive usefulness. Repeated segments, survey uncertainty, quality selection, differing populations, only two annual transitions, and one temporal test limit generalization and long-term forecasting.
+
+Recommendations may prioritize further investigation or readiness assessments. They do not establish that an intervention will succeed. The project will attribute Statistics Canada data, document applicable source terms, preserve suppression, and follow relevant institutional requirements. No businesses will be identified and suppressed cells will not be reconstructed.
+
+## Team and academic context
+
+- Carlos Villarreal
+- Fernando Vera
+- Angelyza Antonio
+- Luana Mergener
+
+**Supervisor:** Bilal Eltoufaili  
+**Course:** DAMO-699-2 Capstone Project  
+**Program:** Master of Data Analytics  
+**Institution:** University of Niagara Falls
+
+The project proposal provides the methodological baseline. This README should be updated as reviewed datasets, execution instructions, and final results become available.
