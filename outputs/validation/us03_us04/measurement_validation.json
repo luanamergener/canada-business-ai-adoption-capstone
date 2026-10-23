@@ -1,0 +1,21 @@
+{
+  "metadata_tables": 17,
+  "dictionary_rows": 98,
+  "duplicate_dataset_variable_rows": 0,
+  "raw_outcome_data_loaded_by_measurement_builder": false,
+  "shared_schema_reconciled": false,
+  "period_methodology_urls": {
+    "2024Q2": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1538792",
+    "2025Q2": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926",
+    "2026Q2": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1584178",
+    "2024Q3": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1541992",
+    "2025Q3": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1574468",
+    "2026Q3": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1586194"
+  },
+  "unresolved": [
+    "Original retrieval timestamps",
+    "Fernando's published final column mapping",
+    "Full invariance is not established by relevant-module comparison",
+    "Nonsurvey historical release/vintage proof and productivity base-year remain unverified"
+  ]
+}

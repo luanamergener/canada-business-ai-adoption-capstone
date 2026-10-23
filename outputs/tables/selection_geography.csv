@@ -1,0 +1,27 @@
+target_year,GEO,candidate_pairs,retained_pairs,numeric_pairs,excluded_pairs,retained_percent,excluded_percent
+2025,Alberta,16,15,16,1,93.75,6.25
+2025,British Columbia,16,14,16,2,87.5,12.5
+2025,Manitoba,16,13,16,3,81.25,18.75
+2025,New Brunswick,16,11,16,5,68.75,31.25
+2025,Newfoundland and Labrador,16,12,16,4,75.0,25.0
+2025,Northwest Territories,16,10,11,6,62.5,37.5
+2025,Nova Scotia,16,9,16,7,56.25,43.75
+2025,Nunavut,16,10,12,6,62.5,37.5
+2025,Ontario,16,15,16,1,93.75,6.25
+2025,Prince Edward Island,16,9,14,7,56.25,43.75
+2025,Quebec,16,13,16,3,81.25,18.75
+2025,Saskatchewan,16,14,16,2,87.5,12.5
+2025,Yukon,16,11,12,5,68.75,31.25
+2026,Alberta,16,14,16,2,87.5,12.5
+2026,British Columbia,16,13,16,3,81.25,18.75
+2026,Manitoba,16,12,16,4,75.0,25.0
+2026,New Brunswick,16,12,16,4,75.0,25.0
+2026,Newfoundland and Labrador,16,11,16,5,68.75,31.25
+2026,Northwest Territories,16,10,10,6,62.5,37.5
+2026,Nova Scotia,16,10,16,6,62.5,37.5
+2026,Nunavut,16,9,11,7,56.25,43.75
+2026,Ontario,16,13,16,3,81.25,18.75
+2026,Prince Edward Island,16,9,15,7,56.25,43.75
+2026,Quebec,16,12,16,4,75.0,25.0
+2026,Saskatchewan,16,14,16,2,87.5,12.5
+2026,Yukon,16,7,8,9,43.75,56.25

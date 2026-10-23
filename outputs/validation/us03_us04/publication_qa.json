@@ -1,0 +1,318 @@
+{
+  "checked_at_local": "2026-10-22T21:53:25.606150-04:00",
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "base_main_commit": "41e79c9b3cb93e398655982e5044161c192821f2",
+  "branch": "codex/us03-us04-review",
+  "state": "Provisional; awaiting publication approval and independent team review",
+  "proposed_files": 40,
+  "existing_team_files_preserved": [
+    ".gitignore",
+    "README.md",
+    "docs/.gitkeep",
+    "docs/US-05_source_provenance_literature_evidence.md",
+    "docs/US-06_ethics_checklist.md",
+    "docs/US-06_stakeholder_decision_framework_v1.md",
+    "docs/source_register.csv"
+  ],
+  "destination_collisions": [],
+  "pipeline_commands": [
+    {
+      "command": "python src/build_notebook.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/selection_workflow.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/measurement_workflow.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/execute_notebook_inprocess.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/test_integration_contract.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/reconcile_handoff.py --self-test",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/reconcile_handoff.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python src/validate_deliverables.py",
+      "exit_code": 0
+    }
+  ],
+  "notebook_cells": 9,
+  "notebook_errors": 0,
+  "synthetic_integration_tests": 9,
+  "synthetic_reconciliation_checks": 10,
+  "source_fingerprints_unchanged": 145,
+  "dictionary_entries": 98,
+  "catalogue_entries": 17,
+  "r3_identical_analytical_outputs": [
+    "outputs/tables/selection_counts.csv",
+    "outputs/tables/selection_exclusive.csv",
+    "outputs/tables/selection_geography.csv",
+    "outputs/tables/selection_industry.csv",
+    "outputs/tables/selection_observed.csv",
+    "outputs/tables/selection_pairs.csv",
+    "outputs/tables/selection_quality.csv",
+    "outputs/tables/selection_reasons.csv",
+    "outputs/figures/geographic_selection.png",
+    "outputs/figures/industry_selection.png"
+  ],
+  "r3_svg_drawing_content_unchanged": [
+    "outputs/figures/geographic_selection.svg",
+    "outputs/figures/industry_selection.svg"
+  ],
+  "heldout_access_control": "Explicit metadata-only projections for temporal and mixed-year files; no numerical outcome columns loaded",
+  "read_operations": [
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/predictive_development_2024_2025.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_actual",
+        "lag_actual",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "operation": "explicit usecols projection"
+    },
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/predictive_temporal_test_2025_2026.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "operation": "explicit usecols projection"
+    },
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/master_segment_year_panel.csv",
+      "columns": [
+        "Year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "actual_quality",
+        "planned_quality"
+      ],
+      "operation": "explicit usecols projection"
+    }
+  ],
+  "raw_datasets_included": false,
+  "source_archive_required_externally": true,
+  "recognized_secret_pattern_matches": [],
+  "machine_specific_path_matches": [],
+  "language_review": "English code comments, docstrings and owned documentation; identifiers and official source titles preserved",
+  "spanish_prose_scan_matches": [],
+  "reference_availability_checks": [
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21?wbdisable=true",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21?wbdisable=true",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26",
+      "status": 200,
+      "resolved_url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310076101",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310076101",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087801",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087801",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087901",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087901",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310088101",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310088101",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310101401",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310101401",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104501",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104501",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104601",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104601",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104801",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104801",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310117401",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310117401",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120701",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120701",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120801",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120801",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310121001",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310121001",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071101",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071101",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071301",
+      "status": 200,
+      "resolved_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071301",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1538792",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1538792",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1541992",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1541992",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1574468",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1574468",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1584178",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1584178",
+      "method": "HEAD; response body not read"
+    },
+    {
+      "url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1586194",
+      "status": 200,
+      "resolved_url": "https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1586194",
+      "method": "HEAD; response body not read"
+    }
+  ],
+  "reference_check_limit": "HEAD only, no response bodies read; HTTP availability does not certify complete questionnaire invariance or historical release dates",
+  "numeric_audit": "Private later-week report audit rerun: 20 cells passed; report and auditor deliberately excluded from this US-03/04 PR",
+  "real_fernando_reconciliation": "pending_real_handoff",
+  "independent_approval": false,
+  "models_trained_tuned_or_scored": false,
+  "push_performed": false,
+  "pull_request_opened": false,
+  "taiga_modified": false,
+  "limitations": [
+    "External original archive needed for full reproduction; historical retrieval/vintage evidence incomplete",
+    "Temporal numeric availability is inherited metadata, not recomputed from held-out outcomes",
+    "Notebook executed in fresh IPython; conventional socket-backed Jupyter startup remains unverified",
+    "Fernando US-01/US-02 reconciliation, Angelyza independent review and Luana visual alignment pending"
+  ]
+}

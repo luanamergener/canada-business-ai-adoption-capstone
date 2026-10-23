@@ -1,0 +1,7 @@
+target_year,selection_category,pairs
+2025,Excluded: nonnumeric,15
+2025,Excluded: numeric E,37
+2025,Retained A-D,156
+2026,Excluded: nonnumeric,20
+2026,Excluded: numeric E,42
+2026,Retained A-D,146

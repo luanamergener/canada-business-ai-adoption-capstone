@@ -1,0 +1,7 @@
+{
+  "status": "pending_real_handoff",
+  "real_handoff_processed": false,
+  "required": "Versioned coverage/core metadata-only exports and manifest; see README",
+  "inputs_adopted": false,
+  "independent_approval": false
+}
