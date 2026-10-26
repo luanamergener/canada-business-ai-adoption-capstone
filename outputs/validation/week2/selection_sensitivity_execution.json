@@ -1,0 +1,17 @@
+{
+  "notebook": "notebooks/selection_sensitivity.ipynb",
+  "code_cells_executed": 4,
+  "errors": 0,
+  "execution_method": "Fresh-process sequential IPython; socket-backed Jupyter kernel not tested in this run",
+  "executed_at_utc": "2026-10-26T19:51:49.549440+00:00",
+  "python": "3.12.7",
+  "packages": {
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.2",
+    "IPython": "8.27.0",
+    "nbformat": "5.10.4"
+  },
+  "code_sha256": "b7f3097ba895bb216ecdb4b6386069af4aedf86f6eddf2f6fb747b0a393617b4",
+  "workflow_sha256": "1c02185bb174b0df0a0805fc67ac031eb54d8eca373ce81e68e7f29ab17c5ff9"
+}

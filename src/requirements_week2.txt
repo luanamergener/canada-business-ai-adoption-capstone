@@ -1,0 +1,3 @@
+# Reuse the validated Week 1 runtime; Pillow verifies saved PNG files.
+-r requirements_us03_us04.txt
+Pillow==10.4.0

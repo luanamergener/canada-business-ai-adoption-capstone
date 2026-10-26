@@ -1,0 +1,17 @@
+NAICS,source_label,display_label
+11,"Agriculture, forestry, fishing and hunting","Agriculture, forestry, fishing & hunting [11]"
+21,"Mining, quarrying, and oil and gas extraction","Mining, quarrying & oil/gas extraction [21]"
+23,Construction,Construction [23]
+31-33,Manufacturing,Manufacturing [31–33]
+41,Wholesale trade,Wholesale trade [41]
+44-45,Retail trade,Retail trade [44–45]
+48-49,Transportation and warehousing,Transportation & warehousing [48–49]
+51,Information and cultural industries,Information & cultural industries [51]
+52,Finance and insurance,Finance & insurance [52]
+53,Real estate and rental and leasing,"Real estate, rental & leasing [53]"
+54,"Professional, scientific and technical services","Professional, scientific & technical services [54]"
+56,"Administrative and support, waste management and remediation services",Administrative/support & waste management [56]
+62,Health care and social assistance,Health care & social assistance [62]
+71,"Arts, entertainment and recreation","Arts, entertainment & recreation [71]"
+72,Accommodation and food services,Accommodation & food services [72]
+81,Other services (except public administration),"Other services, except public administration [81]"

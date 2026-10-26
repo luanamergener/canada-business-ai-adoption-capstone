@@ -1,0 +1,38 @@
+{
+  "verified_on": "2026-10-26",
+  "commit": "8d6ca252799ccb57125ce8924ecc12a1538bec8c",
+  "pr": 6,
+  "safe_artifacts": [
+    "outputs/core/transition_eligibility.csv",
+    "outputs/core/model_package/development.csv"
+  ],
+  "development_candidates": 208,
+  "missing_keys": 0,
+  "extra_keys": 0,
+  "quality_flag_disagreements": 0,
+  "scenarios": {
+    "A-C": {
+      "retained": 132,
+      "membership_disagreements": 0
+    },
+    "A-D": {
+      "retained": 156,
+      "membership_disagreements": 0
+    },
+    "A-E": {
+      "retained": 193,
+      "membership_disagreements": 0
+    }
+  },
+  "primary_development_values_compared": 156,
+  "predictor_value_disagreements": 0,
+  "outcome_value_disagreements": 0,
+  "restricted_outcomes_accessed": false,
+  "independent_acceptance": false,
+  "remaining": [
+    "Peer review",
+    "Operational isolation",
+    "Historical reproduction settings",
+    "Source authenticity/retrieval-vintage limits"
+  ]
+}

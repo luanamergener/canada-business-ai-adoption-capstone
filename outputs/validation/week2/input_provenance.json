@@ -1,0 +1,39 @@
+{
+  "parsed_inputs": [
+    {
+      "path": "data_cleaned/predictive_development_2024_2025.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_actual",
+        "lag_actual",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "sha256": "aa45e26e4bdf5262cbc1f938787758e48eb680312878f28d5259872265bb532b"
+    },
+    {
+      "path": "data_raw/33100825_MetaData.csv",
+      "operation": "industry label metadata only",
+      "sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4"
+    },
+    {
+      "path": "data_raw/33101004_MetaData.csv",
+      "operation": "industry label metadata only",
+      "sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf"
+    }
+  ],
+  "provisional": true,
+  "models_fitted": false,
+  "held_out_files_parsed": false,
+  "unit": "unweighted GEO x NAICS domain",
+  "temporal_scope": [
+    2024,
+    2025
+  ]
+}

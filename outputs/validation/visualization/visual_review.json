@@ -1,0 +1,22 @@
+{
+  "all_six_inspected": true,
+  "method": "Direct PNG inspection; corrected report footer/legend overlap and coverage count spacing. SVG uses the same drawing.",
+  "report_width_inches": 6.5,
+  "final_team_template_check": "Pending",
+  "formal_accessibility_test": false,
+  "independent_review": false,
+  "image_sha256": {
+    "industry_eda_report.png": "5bea0268c9d581fd89ac3ba6ed93911c2023ff52d9754602e5922695ab20da79",
+    "industry_eda_report.svg": "1b152a569615c86996cdf2b306fd5b2f0f5fb57c65cd85e3c6fb12a0626a9b86",
+    "industry_eda_presentation.png": "25a1b3a22e8d78e1d58880a47c807e09bb620c12b58542d72d53bb4ece63fdf6",
+    "industry_eda_presentation.svg": "845669685608aa649d08b6fcd60ad7a1fe4d8d25997e61fa38741eb29d5d61dc",
+    "selection_sensitivity_report.png": "b20689c15d4741a250de043979f2fde106d79005a4e6f8f820d8c77606e7d75d",
+    "selection_sensitivity_report.svg": "35f682cd0bf6ea592a6db069457d29c158d25d6641b6e34d4e27f9209fce66a2",
+    "selection_sensitivity_presentation.png": "a7d169b240134e6a03764fbd792b87e869000999cafaa86e4d93e9afd9c11684",
+    "selection_sensitivity_presentation.svg": "2b081461e602079a9f3d136e38c134651334de69df0030d8cb3b73478e954a74",
+    "geographic_selection_report.png": "de6580e2774462aea21172581456814878dd42577c933bcac66a34885f3f42a6",
+    "geographic_selection_report.svg": "7881be59555e937e21539d5c8942127ba9306290e42ed7f345e380f628320663",
+    "industry_selection_report.png": "45f41be343da8083238dcd0ce61478d8f11caaaffe99de1c8db977a6c1069871",
+    "industry_selection_report.svg": "762273af698fde5f8ce076ad0cb9aec1b669989d4ca530c76019b85927b2c163"
+  }
+}
