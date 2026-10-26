@@ -21,7 +21,7 @@ Basis: six-sprint work plan (W1-07, W2-07, W3-07, W4-07, W4-08, W5-08, W6-07; Se
 | Candidate / retained / excluded | Candidate = structural universe; retained = meets the stated rule; excluded = does not. | "Missing" for a retained-rule exclusion |
 | Q2 survey cycle | Reported AI use during the previous 12 months, collected in Q2. | "Calendar-year adoption" |
 | Planned use, reasons, planned changes | Q3 intentions; reasons apply only to businesses not planning AI use; planned changes only to businesses planning use and are intentions. | Presenting conditional percentages as shares of all businesses |
-| F | "Too unreliable to publish" (standard error ≥ 15). | "Suppressed" |
+| F | Too unreliable to be published (standard error ≥ 15); Statistics Canada suppresses these estimates for quality reasons (Statistics Canada, n.d.). | Conflating F with confidentiality suppression (x) |
 | x | Confidentiality suppression. None occurs in the current Q2 scope. | Using "x" and "F" interchangeably |
 | Percentage-point difference | Difference between two rates. | "Percent change" for a difference in rates |
 
@@ -170,3 +170,5 @@ Figure and table numbers are assigned in the final report and reused in the dash
 ## References
 
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
+
+Statistics Canada. (n.d.). *Surveys and statistical programs: Canadian Survey on Business Conditions (CSBC)*. https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5318
