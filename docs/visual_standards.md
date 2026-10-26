@@ -43,14 +43,15 @@ Quality letters are standard-error bands on the percentage scale (W1-04 measurem
 
 | Flag | Interpretation | Standard-error band | Project treatment |
 |---|---|---|---|
-| A | Excellent | 0 to < 2.5 | Primary |
-| B | Very good | 2.5 to < 5 | Primary |
-| C | Good | 5 to < 7.5 | Primary |
-| D | Acceptable | 7.5 to < 10 | Primary |
+| A | Excellent | 0 to < 2.5 | Primary and sensitivity |
+| B | Very good | 2.5 to < 5 | Primary and sensitivity |
+| C | Good | 5 to < 7.5 | Primary and sensitivity |
+| D | Acceptable | 7.5 to < 10 | Primary and sensitivity |
 | E | Use with caution | 10 to < 15 | Sensitivity only |
 | F | Too unreliable to publish | ≥ 15 | No estimate; not reconstructed |
 | x | Confidentiality suppression | — | Not reconstructed |
 | `..` | Unavailable for reference period | — | Reason preserved |
+| `...` | Not applicable | — | Preserved separately |
 
 Bands are not coefficients of variation or exact variances and must not be presented as such.
 
@@ -64,7 +65,7 @@ Adopted from W1-03 (`src/selection_workflow.py`): retained `#23688a`, excluded `
 
 **Colour is never the only carrier of meaning.** Every colour-encoded category is also identified by a direct text label, cell label, value label, position or pattern. A legend alone is insufficient where categories must be matched by colour.
 
-Accessibility check of the adopted palettes (Machado et al. simulation, CIELAB distance; WCAG 2.1 contrast):
+Accessibility check of the adopted palettes: colour-vision deficiency simulated with the model of Machado et al. (2009) and compared by CIELAB distance; contrast ratios computed as defined in WCAG 2.1 (World Wide Web Consortium [W3C], 2018):
 
 - Quality palette: the weakest pair is A–D vs F under deuteranopia (ΔE ≈ 7.3), followed by A–D vs `..` (≈ 7.8). Classes remain identifiable because W1-01 prints the class label in every cell. Unlabelled use of these fills is therefore not permitted.
 - Text `#172a3a` on every quality fill: contrast ≥ 8.2:1.
@@ -80,9 +81,9 @@ Every figure and table carries, in its caption or note: measure · survey cycle 
 Report figures follow APA 7 layout: figure number in bold above the figure; title one line below the number, in italic title case; image; notes below the image, included only as needed. Figures are numbered in the order in which they are first mentioned in the text. The *Note.*/*Source:* convention already used in W1-03 is consistent with this layout.
 
 > **Figure N**
-> *Coverage of Q2 Actual-Use Estimates by Province/Territory and Industry, 2024–2026*
+> *Coverage and Quality Class of Q2 Actual-Use Estimates by Province/Territory and Industry, 2024–2026*
 > [image]
-> *Note.* Measure: reported AI use in the previous 12 months (Q2). Denominator: 208 candidate segments per survey year. Cell labels show quality and availability class, not adoption rates. Published zeros are retained. Source: Statistics Canada, Tables 33-10-0825-01, 33-10-1004-01 and 33-10-1167-01 (Statistics Canada, 2024e, 2025g, 2026g).
+> *Note.* Measure: quality and availability class of each published estimate of reported AI use in the previous 12 months (Q2, 2024–2026); each estimate refers to the in-scope employer-establishment population of its segment. Denominator: 208 candidate segments per survey year; n = 624 in total. Classes: A–D primary and sensitivity; E sensitivity only; F too unreliable to be published; `..` unavailable. Cell labels show the class, not adoption rates. Published zeros are retained. Source: Statistics Canada, Tables 33-10-0825-01, 33-10-1004-01 and 33-10-1167-01 (Statistics Canada, 2024e, 2025g, 2026g).
 
 In report versions, sources appear in the figure note, with full references in the reference list following the W1-05 source register (APA 7). Standalone versions (dashboard, slides) cite table IDs on the image. Outputs built on inputs not yet reviewed are labelled *provisional*, as in W1-03.
 
@@ -171,4 +172,14 @@ Figure and table numbers are assigned in the final report and reused in the dash
 
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
 
+Machado, G. M., Oliveira, M. M., & Fernandes, L. A. F. (2009). A physiologically-based model for simulation of color vision deficiency. *IEEE Transactions on Visualization and Computer Graphics, 15*(6), 1291–1298. https://doi.org/10.1109/TVCG.2009.113
+
 Statistics Canada. (n.d.). *Surveys and statistical programs: Canadian Survey on Business Conditions (CSBC)*. https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5318
+
+Statistics Canada. (2024e). *Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2024* (Table 33-10-0825-01) [Data table]. https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501
+
+Statistics Canada. (2025g). *Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2025* (Table 33-10-1004-01) [Data table]. https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401
+
+Statistics Canada. (2026g). *Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026* (Table 33-10-1167-01) [Data table]. https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701
+
+World Wide Web Consortium. (2018). *Web content accessibility guidelines (WCAG) 2.1*. https://www.w3.org/TR/2018/REC-WCAG21-20180605/
