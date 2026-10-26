@@ -1,0 +1,31 @@
+survey_year,quality_flag,interpretation,se_band,project_treatment,segment_year_keys,denominator,percent
+2024,A,Excellent,0 to <2.5,Primary and sensitivity,118,208,56.7
+2024,B,Very good,2.5 to <5,Primary and sensitivity,34,208,16.3
+2024,C,Good,5 to <7.5,Primary and sensitivity,29,208,13.9
+2024,D,Acceptable,7.5 to <10,Primary and sensitivity,13,208,6.3
+2024,E,Use with caution,10 to <15,Sensitivity only,7,208,3.4
+2024,F,Too unreliable to publish,>=15,No estimate; not reconstructed,5,208,2.4
+2024,..,Unavailable for reference period,-,Reason preserved,2,208,1.0
+2024,x,Confidentiality suppression,-,Not reconstructed,0,208,0.0
+2024,...,Not applicable,-,Preserved separately,0,208,0.0
+2024,X,Source row absent,-,Not invented,0,208,0.0
+2025,A,Excellent,0 to <2.5,Primary and sensitivity,86,208,41.3
+2025,B,Very good,2.5 to <5,Primary and sensitivity,35,208,16.8
+2025,C,Good,5 to <7.5,Primary and sensitivity,25,208,12.0
+2025,D,Acceptable,7.5 to <10,Primary and sensitivity,21,208,10.1
+2025,E,Use with caution,10 to <15,Sensitivity only,32,208,15.4
+2025,F,Too unreliable to publish,>=15,No estimate; not reconstructed,7,208,3.4
+2025,..,Unavailable for reference period,-,Reason preserved,2,208,1.0
+2025,x,Confidentiality suppression,-,Not reconstructed,0,208,0.0
+2025,...,Not applicable,-,Preserved separately,0,208,0.0
+2025,X,Source row absent,-,Not invented,0,208,0.0
+2026,A,Excellent,0 to <2.5,Primary and sensitivity,38,208,18.3
+2026,B,Very good,2.5 to <5,Primary and sensitivity,40,208,19.2
+2026,C,Good,5 to <7.5,Primary and sensitivity,45,208,21.6
+2026,D,Acceptable,7.5 to <10,Primary and sensitivity,43,208,20.7
+2026,E,Use with caution,10 to <15,Sensitivity only,26,208,12.5
+2026,F,Too unreliable to publish,>=15,No estimate; not reconstructed,16,208,7.7
+2026,..,Unavailable for reference period,-,Reason preserved,0,208,0.0
+2026,x,Confidentiality suppression,-,Not reconstructed,0,208,0.0
+2026,...,Not applicable,-,Preserved separately,0,208,0.0
+2026,X,Source row absent,-,Not invented,0,208,0.0
