@@ -180,3 +180,11 @@ Recommendations may prioritize further investigation or readiness assessments. T
 **Institution:** University of Niagara Falls
 
 The project proposal provides the methodological baseline. This README should be updated as reviewed datasets, execution instructions, and final results become available.
+
+## W1-01: Q2 segment coverage
+
+The Q2 2024-2026 coverage implementation, classification rules, source snapshot requirements, CSV data dictionary, and execution/test commands are documented in [W1-01 coverage methodology](docs/W1-01_coverage_methodology.md). Supply the original external data directory through `--source-root`; no personal paths or raw files are embedded in the repository.
+
+The script in `src/coverage_matrix.py` generates `outputs/coverage/coverage_matrix.csv`, a categorical SVG heatmap, reconciliation checks, and a provenance manifest. The companion notebook is `notebooks/W1-01_coverage_matrix.ipynb`. Retention describes single-year coverage, not predictive temporal-transition eligibility. See [validation evidence](docs/W1-01_validation.md) for the executed checks and limitations.
+
+Approved source bytes are independently pinned in [the approved input manifest](config/W1-01_approved_inputs.json), separate from generated run provenance. The pipeline checks the three Q2 CSVs, their metadata, and the local inventory before processing; updating an external inventory cannot approve a changed estimate.

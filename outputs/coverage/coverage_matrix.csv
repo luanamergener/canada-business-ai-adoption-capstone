@@ -1,0 +1,625 @@
+geography_code,geography,industry_code,industry,survey_year,survey_cycle,measure_id,source_table,source_coordinate,source_dguid,source_row_present,source_quality_flag,coverage_class,numeric_available,published_value_percent,retained_primary_single_year,retained_sensitivity_single_year,exclusion_reason,predictive_transition_eligibility
+10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,2.2.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,2.3.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,2.4.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,2.5.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,2.6.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,2.7.1,2021A000210,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,2.8.1,2021A000210,True,A,quality_A_D,True,2.4,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,2.9.1,2021A000210,True,B,quality_A_D,True,10.1,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,2.10.1,2021A000210,True,C,quality_A_D,True,14.4,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,2.11.1,2021A000210,True,C,quality_A_D,True,8.9,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,2.12.1,2021A000210,True,D,quality_A_D,True,13.4,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,2.13.1,2021A000210,True,A,quality_A_D,True,0.3,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,2.14.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,2.15.1,2021A000210,True,C,quality_A_D,True,8.5,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,2.16.1,2021A000210,True,A,quality_A_D,True,2.4,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,2.17.1,2021A000210,True,A,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,3.2.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,3.3.1,2021A000211,True,..,unavailable,False,,False,False,not_available,not_assessed_W1_02
+11,Prince Edward Island,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,3.4.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,3.5.1,2021A000211,True,B,quality_A_D,True,2.9,True,True,,not_assessed_W1_02
+11,Prince Edward Island,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,3.6.1,2021A000211,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+11,Prince Edward Island,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,3.7.1,2021A000211,True,B,quality_A_D,True,3.4,True,True,,not_assessed_W1_02
+11,Prince Edward Island,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,3.8.1,2021A000211,True,A,quality_A_D,True,0.5,True,True,,not_assessed_W1_02
+11,Prince Edward Island,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,3.9.1,2021A000211,True,C,quality_A_D,True,15.1,True,True,,not_assessed_W1_02
+11,Prince Edward Island,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,3.10.1,2021A000211,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+11,Prince Edward Island,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,3.11.1,2021A000211,True,A,quality_A_D,True,3.1,True,True,,not_assessed_W1_02
+11,Prince Edward Island,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,3.12.1,2021A000211,True,C,quality_A_D,True,16.5,True,True,,not_assessed_W1_02
+11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,3.13.1,2021A000211,True,E,quality_E,True,14.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,3.14.1,2021A000211,True,B,quality_A_D,True,6.2,True,True,,not_assessed_W1_02
+11,Prince Edward Island,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,3.15.1,2021A000211,True,E,quality_E,True,16.2,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,3.16.1,2021A000211,True,A,quality_A_D,True,2.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,3.17.1,2021A000211,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,4.2.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,4.3.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,4.4.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,4.5.1,2021A000212,True,B,quality_A_D,True,3.6,True,True,,not_assessed_W1_02
+12,Nova Scotia,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,4.6.1,2021A000212,True,B,quality_A_D,True,6.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,4.7.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,4.8.1,2021A000212,True,E,quality_E,True,17.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,4.9.1,2021A000212,True,C,quality_A_D,True,17.8,True,True,,not_assessed_W1_02
+12,Nova Scotia,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,4.10.1,2021A000212,True,D,quality_A_D,True,20.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,4.11.1,2021A000212,True,D,quality_A_D,True,12.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,4.12.1,2021A000212,True,C,quality_A_D,True,20.2,True,True,,not_assessed_W1_02
+12,Nova Scotia,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,4.13.1,2021A000212,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+12,Nova Scotia,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,4.14.1,2021A000212,True,C,quality_A_D,True,8.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,4.15.1,2021A000212,True,A,quality_A_D,True,3.4,True,True,,not_assessed_W1_02
+12,Nova Scotia,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,4.16.1,2021A000212,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,4.17.1,2021A000212,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,5.2.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,5.3.1,2021A000213,True,E,quality_E,True,13.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,5.4.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,5.5.1,2021A000213,True,A,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+13,New Brunswick,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,5.6.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,5.7.1,2021A000213,True,A,quality_A_D,True,2.3,True,True,,not_assessed_W1_02
+13,New Brunswick,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,5.8.1,2021A000213,True,A,quality_A_D,True,1.3,True,True,,not_assessed_W1_02
+13,New Brunswick,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,5.9.1,2021A000213,True,D,quality_A_D,True,46.6,True,True,,not_assessed_W1_02
+13,New Brunswick,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,5.10.1,2021A000213,True,A,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+13,New Brunswick,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,5.11.1,2021A000213,True,B,quality_A_D,True,6.4,True,True,,not_assessed_W1_02
+13,New Brunswick,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,5.12.1,2021A000213,True,D,quality_A_D,True,24.0,True,True,,not_assessed_W1_02
+13,New Brunswick,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,5.13.1,2021A000213,True,A,quality_A_D,True,1.0,True,True,,not_assessed_W1_02
+13,New Brunswick,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,5.14.1,2021A000213,True,B,quality_A_D,True,3.6,True,True,,not_assessed_W1_02
+13,New Brunswick,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,5.15.1,2021A000213,True,E,quality_E,True,30.2,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,5.16.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,5.17.1,2021A000213,True,B,quality_A_D,True,6.0,True,True,,not_assessed_W1_02
+24,Quebec,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,6.2.1,2021A000224,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+24,Quebec,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,6.3.1,2021A000224,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+24,Quebec,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,6.4.1,2021A000224,True,A,quality_A_D,True,2.2,True,True,,not_assessed_W1_02
+24,Quebec,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,6.5.1,2021A000224,True,C,quality_A_D,True,11.2,True,True,,not_assessed_W1_02
+24,Quebec,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,6.6.1,2021A000224,True,C,quality_A_D,True,13.7,True,True,,not_assessed_W1_02
+24,Quebec,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,6.7.1,2021A000224,True,B,quality_A_D,True,11.7,True,True,,not_assessed_W1_02
+24,Quebec,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,6.8.1,2021A000224,True,A,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+24,Quebec,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,6.9.1,2021A000224,True,D,quality_A_D,True,20.2,True,True,,not_assessed_W1_02
+24,Quebec,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,6.10.1,2021A000224,True,B,quality_A_D,True,10.5,True,True,,not_assessed_W1_02
+24,Quebec,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,6.11.1,2021A000224,True,D,quality_A_D,True,20.9,True,True,,not_assessed_W1_02
+24,Quebec,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,6.12.1,2021A000224,True,D,quality_A_D,True,26.9,True,True,,not_assessed_W1_02
+24,Quebec,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,6.13.1,2021A000224,True,C,quality_A_D,True,2.2,True,True,,not_assessed_W1_02
+24,Quebec,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,6.14.1,2021A000224,True,A,quality_A_D,True,3.5,True,True,,not_assessed_W1_02
+24,Quebec,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,6.15.1,2021A000224,True,B,quality_A_D,True,9.4,True,True,,not_assessed_W1_02
+24,Quebec,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,6.16.1,2021A000224,True,A,quality_A_D,True,1.0,True,True,,not_assessed_W1_02
+24,Quebec,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,6.17.1,2021A000224,True,B,quality_A_D,True,9.0,True,True,,not_assessed_W1_02
+35,Ontario,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,7.2.1,2021A000235,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+35,Ontario,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,7.3.1,2021A000235,True,B,quality_A_D,True,3.6,True,True,,not_assessed_W1_02
+35,Ontario,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,7.4.1,2021A000235,True,A,quality_A_D,True,2.3,True,True,,not_assessed_W1_02
+35,Ontario,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,7.5.1,2021A000235,True,A,quality_A_D,True,0.8,True,True,,not_assessed_W1_02
+35,Ontario,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,7.6.1,2021A000235,True,C,quality_A_D,True,5.6,True,True,,not_assessed_W1_02
+35,Ontario,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,7.7.1,2021A000235,True,A,quality_A_D,True,1.3,True,True,,not_assessed_W1_02
+35,Ontario,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,7.8.1,2021A000235,True,A,quality_A_D,True,2.4,True,True,,not_assessed_W1_02
+35,Ontario,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,7.9.1,2021A000235,True,C,quality_A_D,True,16.3,True,True,,not_assessed_W1_02
+35,Ontario,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,7.10.1,2021A000235,True,C,quality_A_D,True,14.3,True,True,,not_assessed_W1_02
+35,Ontario,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,7.11.1,2021A000235,True,B,quality_A_D,True,3.5,True,True,,not_assessed_W1_02
+35,Ontario,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,7.12.1,2021A000235,True,B,quality_A_D,True,11.0,True,True,,not_assessed_W1_02
+35,Ontario,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,7.13.1,2021A000235,True,D,quality_A_D,True,17.2,True,True,,not_assessed_W1_02
+35,Ontario,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,7.14.1,2021A000235,True,B,quality_A_D,True,6.0,True,True,,not_assessed_W1_02
+35,Ontario,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,7.15.1,2021A000235,True,A,quality_A_D,True,4.9,True,True,,not_assessed_W1_02
+35,Ontario,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,7.16.1,2021A000235,True,A,quality_A_D,True,0.2,True,True,,not_assessed_W1_02
+35,Ontario,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,7.17.1,2021A000235,True,A,quality_A_D,True,0.5,True,True,,not_assessed_W1_02
+46,Manitoba,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,8.2.1,2021A000246,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,8.3.1,2021A000246,True,A,quality_A_D,True,1.0,True,True,,not_assessed_W1_02
+46,Manitoba,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,8.4.1,2021A000246,True,A,quality_A_D,True,2.2,True,True,,not_assessed_W1_02
+46,Manitoba,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,8.5.1,2021A000246,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+46,Manitoba,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,8.6.1,2021A000246,True,A,quality_A_D,True,1.4,True,True,,not_assessed_W1_02
+46,Manitoba,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,8.7.1,2021A000246,True,A,quality_A_D,True,1.7,True,True,,not_assessed_W1_02
+46,Manitoba,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,8.8.1,2021A000246,True,A,quality_A_D,True,2.2,True,True,,not_assessed_W1_02
+46,Manitoba,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,8.9.1,2021A000246,True,B,quality_A_D,True,5.9,True,True,,not_assessed_W1_02
+46,Manitoba,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,8.10.1,2021A000246,True,B,quality_A_D,True,4.3,True,True,,not_assessed_W1_02
+46,Manitoba,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,8.11.1,2021A000246,True,C,quality_A_D,True,8.8,True,True,,not_assessed_W1_02
+46,Manitoba,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,8.12.1,2021A000246,True,A,quality_A_D,True,3.9,True,True,,not_assessed_W1_02
+46,Manitoba,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,8.13.1,2021A000246,True,A,quality_A_D,True,1.6,True,True,,not_assessed_W1_02
+46,Manitoba,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,8.14.1,2021A000246,True,C,quality_A_D,True,11.8,True,True,,not_assessed_W1_02
+46,Manitoba,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,8.15.1,2021A000246,True,B,quality_A_D,True,6.1,True,True,,not_assessed_W1_02
+46,Manitoba,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,8.16.1,2021A000246,True,A,quality_A_D,True,2.2,True,True,,not_assessed_W1_02
+46,Manitoba,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,8.17.1,2021A000246,True,B,quality_A_D,True,5.6,True,True,,not_assessed_W1_02
+47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,9.2.1,2021A000247,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,9.3.1,2021A000247,True,A,quality_A_D,True,2.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,9.4.1,2021A000247,True,A,quality_A_D,True,1.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,9.5.1,2021A000247,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,9.6.1,2021A000247,True,D,quality_A_D,True,20.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,9.7.1,2021A000247,True,A,quality_A_D,True,2.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,9.8.1,2021A000247,True,A,quality_A_D,True,0.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,9.9.1,2021A000247,True,B,quality_A_D,True,7.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,9.10.1,2021A000247,True,B,quality_A_D,True,6.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,9.11.1,2021A000247,True,A,quality_A_D,True,0.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,9.12.1,2021A000247,True,C,quality_A_D,True,14.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,9.13.1,2021A000247,True,C,quality_A_D,True,11.7,True,True,,not_assessed_W1_02
+47,Saskatchewan,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,9.14.1,2021A000247,True,B,quality_A_D,True,6.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,9.15.1,2021A000247,True,D,quality_A_D,True,20.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,9.16.1,2021A000247,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+47,Saskatchewan,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,9.17.1,2021A000247,True,C,quality_A_D,True,13.1,True,True,,not_assessed_W1_02
+48,Alberta,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,10.2.1,2021A000248,True,A,quality_A_D,True,1.7,True,True,,not_assessed_W1_02
+48,Alberta,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,10.3.1,2021A000248,True,A,quality_A_D,True,0.3,True,True,,not_assessed_W1_02
+48,Alberta,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,10.4.1,2021A000248,True,A,quality_A_D,True,0.6,True,True,,not_assessed_W1_02
+48,Alberta,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,10.5.1,2021A000248,True,A,quality_A_D,True,2.5,True,True,,not_assessed_W1_02
+48,Alberta,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,10.6.1,2021A000248,True,D,quality_A_D,True,13.6,True,True,,not_assessed_W1_02
+48,Alberta,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,10.7.1,2021A000248,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+48,Alberta,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,10.8.1,2021A000248,True,A,quality_A_D,True,0.8,True,True,,not_assessed_W1_02
+48,Alberta,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,10.9.1,2021A000248,True,B,quality_A_D,True,5.7,True,True,,not_assessed_W1_02
+48,Alberta,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,10.10.1,2021A000248,True,C,quality_A_D,True,9.3,True,True,,not_assessed_W1_02
+48,Alberta,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,10.11.1,2021A000248,True,C,quality_A_D,True,11.6,True,True,,not_assessed_W1_02
+48,Alberta,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,10.12.1,2021A000248,True,C,quality_A_D,True,11.7,True,True,,not_assessed_W1_02
+48,Alberta,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,10.13.1,2021A000248,True,C,quality_A_D,True,11.3,True,True,,not_assessed_W1_02
+48,Alberta,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,10.14.1,2021A000248,True,B,quality_A_D,True,5.2,True,True,,not_assessed_W1_02
+48,Alberta,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,10.15.1,2021A000248,True,B,quality_A_D,True,6.3,True,True,,not_assessed_W1_02
+48,Alberta,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,10.16.1,2021A000248,True,A,quality_A_D,True,2.3,True,True,,not_assessed_W1_02
+48,Alberta,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,10.17.1,2021A000248,True,A,quality_A_D,True,1.7,True,True,,not_assessed_W1_02
+59,British Columbia,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,11.2.1,2021A000259,True,A,quality_A_D,True,0.6,True,True,,not_assessed_W1_02
+59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,11.3.1,2021A000259,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+59,British Columbia,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,11.4.1,2021A000259,True,A,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+59,British Columbia,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,11.5.1,2021A000259,True,A,quality_A_D,True,0.7,True,True,,not_assessed_W1_02
+59,British Columbia,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,11.6.1,2021A000259,True,A,quality_A_D,True,3.0,True,True,,not_assessed_W1_02
+59,British Columbia,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,11.7.1,2021A000259,True,A,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+59,British Columbia,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,11.8.1,2021A000259,True,A,quality_A_D,True,1.4,True,True,,not_assessed_W1_02
+59,British Columbia,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,11.9.1,2021A000259,True,E,quality_E,True,36.2,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+59,British Columbia,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,11.10.1,2021A000259,True,B,quality_A_D,True,6.2,True,True,,not_assessed_W1_02
+59,British Columbia,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,11.11.1,2021A000259,True,A,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+59,British Columbia,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,11.12.1,2021A000259,True,B,quality_A_D,True,7.1,True,True,,not_assessed_W1_02
+59,British Columbia,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,11.13.1,2021A000259,True,C,quality_A_D,True,9.5,True,True,,not_assessed_W1_02
+59,British Columbia,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,11.14.1,2021A000259,True,C,quality_A_D,True,8.2,True,True,,not_assessed_W1_02
+59,British Columbia,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,11.15.1,2021A000259,True,C,quality_A_D,True,8.4,True,True,,not_assessed_W1_02
+59,British Columbia,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,11.16.1,2021A000259,True,A,quality_A_D,True,0.1,True,True,,not_assessed_W1_02
+59,British Columbia,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,11.17.1,2021A000259,True,A,quality_A_D,True,2.4,True,True,,not_assessed_W1_02
+60,Yukon,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,12.2.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,12.3.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,12.4.1,2021A000260,True,B,quality_A_D,True,4.4,True,True,,not_assessed_W1_02
+60,Yukon,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,12.5.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,12.6.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,12.7.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,12.8.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,12.9.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,12.10.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,12.11.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,12.12.1,2021A000260,True,A,quality_A_D,True,3.5,True,True,,not_assessed_W1_02
+60,Yukon,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,12.13.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,12.14.1,2021A000260,True,C,quality_A_D,True,7.7,True,True,,not_assessed_W1_02
+60,Yukon,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,12.15.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,12.16.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,12.17.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,13.2.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,13.3.1,2021A000261,True,B,quality_A_D,True,10.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,13.4.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,13.5.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,13.6.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,13.7.1,2021A000261,True,A,quality_A_D,True,1.2,True,True,,not_assessed_W1_02
+61,Northwest Territories,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,13.8.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,13.9.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,13.10.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,13.11.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,13.12.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,13.13.1,2021A000261,True,E,quality_E,True,10.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+61,Northwest Territories,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,13.14.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,13.15.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,13.16.1,2021A000261,True,C,quality_A_D,True,6.7,True,True,,not_assessed_W1_02
+61,Northwest Territories,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,13.17.1,2021A000261,True,C,quality_A_D,True,8.8,True,True,,not_assessed_W1_02
+62,Nunavut,11,"Agriculture, forestry, fishing and hunting",2024,Q2,past_12_month_actual_AI_use,33100825,14.2.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",2024,Q2,past_12_month_actual_AI_use,33100825,14.3.1,2021A000262,True,..,unavailable,False,,False,False,not_available,not_assessed_W1_02
+62,Nunavut,23,Construction,2024,Q2,past_12_month_actual_AI_use,33100825,14.4.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,31-33,Manufacturing,2024,Q2,past_12_month_actual_AI_use,33100825,14.5.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,41,Wholesale trade,2024,Q2,past_12_month_actual_AI_use,33100825,14.6.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,44-45,Retail trade,2024,Q2,past_12_month_actual_AI_use,33100825,14.7.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,48-49,Transportation and warehousing,2024,Q2,past_12_month_actual_AI_use,33100825,14.8.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,51,Information and cultural industries,2024,Q2,past_12_month_actual_AI_use,33100825,14.9.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,52,Finance and insurance,2024,Q2,past_12_month_actual_AI_use,33100825,14.10.1,2021A000262,True,D,quality_A_D,True,24.8,True,True,,not_assessed_W1_02
+62,Nunavut,53,Real estate and rental and leasing,2024,Q2,past_12_month_actual_AI_use,33100825,14.11.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,54,"Professional, scientific and technical services",2024,Q2,past_12_month_actual_AI_use,33100825,14.12.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,56,"Administrative and support, waste management and remediation services",2024,Q2,past_12_month_actual_AI_use,33100825,14.13.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,62,Health care and social assistance,2024,Q2,past_12_month_actual_AI_use,33100825,14.14.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,71,"Arts, entertainment and recreation",2024,Q2,past_12_month_actual_AI_use,33100825,14.15.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,72,Accommodation and food services,2024,Q2,past_12_month_actual_AI_use,33100825,14.16.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,81,Other services (except public administration),2024,Q2,past_12_month_actual_AI_use,33100825,14.17.1,2021A000262,True,B,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,2.2.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,2.3.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,2.4.1,2021A000210,True,A,quality_A_D,True,0.1,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,2.5.1,2021A000210,True,B,quality_A_D,True,5.7,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,2.6.1,2021A000210,True,A,quality_A_D,True,1.6,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,2.7.1,2021A000210,True,A,quality_A_D,True,1.3,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,2.8.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,2.9.1,2021A000210,True,E,quality_E,True,28.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,2.10.1,2021A000210,True,E,quality_E,True,21.6,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,2.11.1,2021A000210,True,E,quality_E,True,10.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,2.12.1,2021A000210,True,E,quality_E,True,22.1,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,2.13.1,2021A000210,True,B,quality_A_D,True,2.6,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,2.14.1,2021A000210,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,2.15.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,2.16.1,2021A000210,True,A,quality_A_D,True,0.9,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,2.17.1,2021A000210,True,A,quality_A_D,True,1.7,True,True,,not_assessed_W1_02
+11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,3.2.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,3.3.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,3.4.1,2021A000211,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+11,Prince Edward Island,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,3.5.1,2021A000211,True,C,quality_A_D,True,9.5,True,True,,not_assessed_W1_02
+11,Prince Edward Island,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,3.6.1,2021A000211,True,E,quality_E,True,22.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,3.7.1,2021A000211,True,E,quality_E,True,22.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,3.8.1,2021A000211,True,B,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+11,Prince Edward Island,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,3.9.1,2021A000211,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+11,Prince Edward Island,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,3.10.1,2021A000211,True,B,quality_A_D,True,8.4,True,True,,not_assessed_W1_02
+11,Prince Edward Island,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,3.11.1,2021A000211,True,C,quality_A_D,True,13.8,True,True,,not_assessed_W1_02
+11,Prince Edward Island,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,3.12.1,2021A000211,True,E,quality_E,True,23.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,3.13.1,2021A000211,True,C,quality_A_D,True,10.8,True,True,,not_assessed_W1_02
+11,Prince Edward Island,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,3.14.1,2021A000211,True,A,quality_A_D,True,1.5,True,True,,not_assessed_W1_02
+11,Prince Edward Island,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,3.15.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,3.16.1,2021A000211,True,A,quality_A_D,True,2.4,True,True,,not_assessed_W1_02
+11,Prince Edward Island,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,3.17.1,2021A000211,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,4.2.1,2021A000212,True,B,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,4.3.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,4.4.1,2021A000212,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,4.5.1,2021A000212,True,B,quality_A_D,True,4.8,True,True,,not_assessed_W1_02
+12,Nova Scotia,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,4.6.1,2021A000212,True,E,quality_E,True,13.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,4.7.1,2021A000212,True,A,quality_A_D,True,1.2,True,True,,not_assessed_W1_02
+12,Nova Scotia,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,4.8.1,2021A000212,True,B,quality_A_D,True,4.8,True,True,,not_assessed_W1_02
+12,Nova Scotia,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,4.9.1,2021A000212,True,E,quality_E,True,33.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,4.10.1,2021A000212,True,E,quality_E,True,27.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,4.11.1,2021A000212,True,E,quality_E,True,28.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,4.12.1,2021A000212,True,E,quality_E,True,33.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,4.13.1,2021A000212,True,E,quality_E,True,19.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,4.14.1,2021A000212,True,D,quality_A_D,True,18.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,4.15.1,2021A000212,True,B,quality_A_D,True,8.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,4.16.1,2021A000212,True,A,quality_A_D,True,2.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,4.17.1,2021A000212,True,B,quality_A_D,True,4.8,True,True,,not_assessed_W1_02
+13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,5.2.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,5.3.1,2021A000213,True,A,quality_A_D,True,3.6,True,True,,not_assessed_W1_02
+13,New Brunswick,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,5.4.1,2021A000213,True,D,quality_A_D,True,9.7,True,True,,not_assessed_W1_02
+13,New Brunswick,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,5.5.1,2021A000213,True,B,quality_A_D,True,4.0,True,True,,not_assessed_W1_02
+13,New Brunswick,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,5.6.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,5.7.1,2021A000213,True,A,quality_A_D,True,2.1,True,True,,not_assessed_W1_02
+13,New Brunswick,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,5.8.1,2021A000213,True,A,quality_A_D,True,2.1,True,True,,not_assessed_W1_02
+13,New Brunswick,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,5.9.1,2021A000213,True,E,quality_E,True,47.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,5.10.1,2021A000213,True,E,quality_E,True,34.5,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,5.11.1,2021A000213,True,C,quality_A_D,True,11.7,True,True,,not_assessed_W1_02
+13,New Brunswick,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,5.12.1,2021A000213,True,E,quality_E,True,36.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,5.13.1,2021A000213,True,B,quality_A_D,True,6.6,True,True,,not_assessed_W1_02
+13,New Brunswick,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,5.14.1,2021A000213,True,B,quality_A_D,True,7.0,True,True,,not_assessed_W1_02
+13,New Brunswick,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,5.15.1,2021A000213,True,E,quality_E,True,20.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,5.16.1,2021A000213,True,A,quality_A_D,True,1.2,True,True,,not_assessed_W1_02
+13,New Brunswick,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,5.17.1,2021A000213,True,A,quality_A_D,True,1.6,True,True,,not_assessed_W1_02
+24,Quebec,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,6.2.1,2021A000224,True,A,quality_A_D,True,0.3,True,True,,not_assessed_W1_02
+24,Quebec,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,6.3.1,2021A000224,True,B,quality_A_D,True,8.6,True,True,,not_assessed_W1_02
+24,Quebec,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,6.4.1,2021A000224,True,A,quality_A_D,True,2.3,True,True,,not_assessed_W1_02
+24,Quebec,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,6.5.1,2021A000224,True,C,quality_A_D,True,11.3,True,True,,not_assessed_W1_02
+24,Quebec,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,6.6.1,2021A000224,True,C,quality_A_D,True,15.2,True,True,,not_assessed_W1_02
+24,Quebec,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,6.7.1,2021A000224,True,C,quality_A_D,True,12.6,True,True,,not_assessed_W1_02
+24,Quebec,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,6.8.1,2021A000224,True,B,quality_A_D,True,2.9,True,True,,not_assessed_W1_02
+24,Quebec,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,6.9.1,2021A000224,True,E,quality_E,True,44.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+24,Quebec,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,6.10.1,2021A000224,True,E,quality_E,True,55.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+24,Quebec,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,6.11.1,2021A000224,True,D,quality_A_D,True,16.7,True,True,,not_assessed_W1_02
+24,Quebec,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,6.12.1,2021A000224,True,E,quality_E,True,36.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+24,Quebec,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,6.13.1,2021A000224,True,B,quality_A_D,True,8.2,True,True,,not_assessed_W1_02
+24,Quebec,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,6.14.1,2021A000224,True,B,quality_A_D,True,8.9,True,True,,not_assessed_W1_02
+24,Quebec,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,6.15.1,2021A000224,True,D,quality_A_D,True,29.5,True,True,,not_assessed_W1_02
+24,Quebec,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,6.16.1,2021A000224,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+24,Quebec,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,6.17.1,2021A000224,True,D,quality_A_D,True,13.7,True,True,,not_assessed_W1_02
+35,Ontario,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,7.2.1,2021A000235,True,A,quality_A_D,True,2.5,True,True,,not_assessed_W1_02
+35,Ontario,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,7.3.1,2021A000235,True,E,quality_E,True,11.5,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+35,Ontario,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,7.4.1,2021A000235,True,A,quality_A_D,True,1.5,True,True,,not_assessed_W1_02
+35,Ontario,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,7.5.1,2021A000235,True,D,quality_A_D,True,17.4,True,True,,not_assessed_W1_02
+35,Ontario,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,7.6.1,2021A000235,True,B,quality_A_D,True,8.2,True,True,,not_assessed_W1_02
+35,Ontario,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,7.7.1,2021A000235,True,A,quality_A_D,True,3.7,True,True,,not_assessed_W1_02
+35,Ontario,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,7.8.1,2021A000235,True,A,quality_A_D,True,1.2,True,True,,not_assessed_W1_02
+35,Ontario,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,7.9.1,2021A000235,True,D,quality_A_D,True,29.6,True,True,,not_assessed_W1_02
+35,Ontario,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,7.10.1,2021A000235,True,C,quality_A_D,True,27.1,True,True,,not_assessed_W1_02
+35,Ontario,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,7.11.1,2021A000235,True,C,quality_A_D,True,13.3,True,True,,not_assessed_W1_02
+35,Ontario,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,7.12.1,2021A000235,True,D,quality_A_D,True,39.2,True,True,,not_assessed_W1_02
+35,Ontario,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,7.13.1,2021A000235,True,B,quality_A_D,True,8.0,True,True,,not_assessed_W1_02
+35,Ontario,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,7.14.1,2021A000235,True,C,quality_A_D,True,18.3,True,True,,not_assessed_W1_02
+35,Ontario,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,7.15.1,2021A000235,True,C,quality_A_D,True,7.3,True,True,,not_assessed_W1_02
+35,Ontario,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,7.16.1,2021A000235,True,A,quality_A_D,True,0.5,True,True,,not_assessed_W1_02
+35,Ontario,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,7.17.1,2021A000235,True,B,quality_A_D,True,8.5,True,True,,not_assessed_W1_02
+46,Manitoba,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,8.2.1,2021A000246,True,B,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,8.3.1,2021A000246,True,A,quality_A_D,True,2.5,True,True,,not_assessed_W1_02
+46,Manitoba,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,8.4.1,2021A000246,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+46,Manitoba,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,8.5.1,2021A000246,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+46,Manitoba,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,8.6.1,2021A000246,True,E,quality_E,True,17.9,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+46,Manitoba,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,8.7.1,2021A000246,True,A,quality_A_D,True,1.4,True,True,,not_assessed_W1_02
+46,Manitoba,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,8.8.1,2021A000246,True,C,quality_A_D,True,5.5,True,True,,not_assessed_W1_02
+46,Manitoba,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,8.9.1,2021A000246,True,E,quality_E,True,30.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+46,Manitoba,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,8.10.1,2021A000246,True,D,quality_A_D,True,22.7,True,True,,not_assessed_W1_02
+46,Manitoba,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,8.11.1,2021A000246,True,E,quality_E,True,15.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+46,Manitoba,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,8.12.1,2021A000246,True,D,quality_A_D,True,31.9,True,True,,not_assessed_W1_02
+46,Manitoba,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,8.13.1,2021A000246,True,A,quality_A_D,True,4.7,True,True,,not_assessed_W1_02
+46,Manitoba,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,8.14.1,2021A000246,True,C,quality_A_D,True,7.0,True,True,,not_assessed_W1_02
+46,Manitoba,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,8.15.1,2021A000246,True,D,quality_A_D,True,17.3,True,True,,not_assessed_W1_02
+46,Manitoba,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,8.16.1,2021A000246,True,D,quality_A_D,True,12.8,True,True,,not_assessed_W1_02
+46,Manitoba,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,8.17.1,2021A000246,True,B,quality_A_D,True,3.7,True,True,,not_assessed_W1_02
+47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,9.2.1,2021A000247,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,9.3.1,2021A000247,True,B,quality_A_D,True,3.8,True,True,,not_assessed_W1_02
+47,Saskatchewan,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,9.4.1,2021A000247,True,A,quality_A_D,True,1.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,9.5.1,2021A000247,True,D,quality_A_D,True,12.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,9.6.1,2021A000247,True,B,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+47,Saskatchewan,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,9.7.1,2021A000247,True,A,quality_A_D,True,1.6,True,True,,not_assessed_W1_02
+47,Saskatchewan,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,9.8.1,2021A000247,True,A,quality_A_D,True,0.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,9.9.1,2021A000247,True,C,quality_A_D,True,12.4,True,True,,not_assessed_W1_02
+47,Saskatchewan,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,9.10.1,2021A000247,True,E,quality_E,True,39.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+47,Saskatchewan,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,9.11.1,2021A000247,True,E,quality_E,True,21.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+47,Saskatchewan,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,9.12.1,2021A000247,True,C,quality_A_D,True,16.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,9.13.1,2021A000247,True,A,quality_A_D,True,1.5,True,True,,not_assessed_W1_02
+47,Saskatchewan,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,9.14.1,2021A000247,True,D,quality_A_D,True,22.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,9.15.1,2021A000247,True,D,quality_A_D,True,16.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,9.16.1,2021A000247,True,A,quality_A_D,True,3.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,9.17.1,2021A000247,True,B,quality_A_D,True,2.9,True,True,,not_assessed_W1_02
+48,Alberta,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,10.2.1,2021A000248,True,B,quality_A_D,True,3.3,True,True,,not_assessed_W1_02
+48,Alberta,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,10.3.1,2021A000248,True,B,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+48,Alberta,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,10.4.1,2021A000248,True,C,quality_A_D,True,10.1,True,True,,not_assessed_W1_02
+48,Alberta,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,10.5.1,2021A000248,True,D,quality_A_D,True,13.6,True,True,,not_assessed_W1_02
+48,Alberta,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,10.6.1,2021A000248,True,B,quality_A_D,True,3.4,True,True,,not_assessed_W1_02
+48,Alberta,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,10.7.1,2021A000248,True,D,quality_A_D,True,12.8,True,True,,not_assessed_W1_02
+48,Alberta,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,10.8.1,2021A000248,True,A,quality_A_D,True,0.9,True,True,,not_assessed_W1_02
+48,Alberta,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,10.9.1,2021A000248,True,D,quality_A_D,True,25.2,True,True,,not_assessed_W1_02
+48,Alberta,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,10.10.1,2021A000248,True,E,quality_E,True,26.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+48,Alberta,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,10.11.1,2021A000248,True,C,quality_A_D,True,8.2,True,True,,not_assessed_W1_02
+48,Alberta,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,10.12.1,2021A000248,True,C,quality_A_D,True,16.7,True,True,,not_assessed_W1_02
+48,Alberta,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,10.13.1,2021A000248,True,C,quality_A_D,True,17.0,True,True,,not_assessed_W1_02
+48,Alberta,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,10.14.1,2021A000248,True,D,quality_A_D,True,31.2,True,True,,not_assessed_W1_02
+48,Alberta,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,10.15.1,2021A000248,True,B,quality_A_D,True,5.3,True,True,,not_assessed_W1_02
+48,Alberta,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,10.16.1,2021A000248,True,A,quality_A_D,True,1.4,True,True,,not_assessed_W1_02
+48,Alberta,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,10.17.1,2021A000248,True,A,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+59,British Columbia,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,11.2.1,2021A000259,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,11.3.1,2021A000259,True,D,quality_A_D,True,10.1,True,True,,not_assessed_W1_02
+59,British Columbia,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,11.4.1,2021A000259,True,B,quality_A_D,True,5.1,True,True,,not_assessed_W1_02
+59,British Columbia,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,11.5.1,2021A000259,True,B,quality_A_D,True,6.6,True,True,,not_assessed_W1_02
+59,British Columbia,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,11.6.1,2021A000259,True,D,quality_A_D,True,17.1,True,True,,not_assessed_W1_02
+59,British Columbia,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,11.7.1,2021A000259,True,A,quality_A_D,True,6.0,True,True,,not_assessed_W1_02
+59,British Columbia,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,11.8.1,2021A000259,True,A,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+59,British Columbia,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,11.9.1,2021A000259,True,E,quality_E,True,44.5,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+59,British Columbia,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,11.10.1,2021A000259,True,E,quality_E,True,20.5,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+59,British Columbia,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,11.11.1,2021A000259,True,A,quality_A_D,True,3.1,True,True,,not_assessed_W1_02
+59,British Columbia,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,11.12.1,2021A000259,True,C,quality_A_D,True,22.9,True,True,,not_assessed_W1_02
+59,British Columbia,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,11.13.1,2021A000259,True,C,quality_A_D,True,12.9,True,True,,not_assessed_W1_02
+59,British Columbia,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,11.14.1,2021A000259,True,C,quality_A_D,True,20.4,True,True,,not_assessed_W1_02
+59,British Columbia,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,11.15.1,2021A000259,True,C,quality_A_D,True,8.4,True,True,,not_assessed_W1_02
+59,British Columbia,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,11.16.1,2021A000259,True,A,quality_A_D,True,1.9,True,True,,not_assessed_W1_02
+59,British Columbia,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,11.17.1,2021A000259,True,A,quality_A_D,True,1.1,True,True,,not_assessed_W1_02
+60,Yukon,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,12.2.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,12.3.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,12.4.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,12.5.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,12.6.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,12.7.1,2021A000260,True,A,quality_A_D,True,1.3,True,True,,not_assessed_W1_02
+60,Yukon,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,12.8.1,2021A000260,True,C,quality_A_D,True,6.2,True,True,,not_assessed_W1_02
+60,Yukon,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,12.9.1,2021A000260,True,B,quality_A_D,True,5.2,True,True,,not_assessed_W1_02
+60,Yukon,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,12.10.1,2021A000260,True,E,quality_E,True,19.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+60,Yukon,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,12.11.1,2021A000260,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+60,Yukon,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,12.12.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,12.13.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,12.14.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,12.15.1,2021A000260,True,A,quality_A_D,True,3.4,True,True,,not_assessed_W1_02
+60,Yukon,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,12.16.1,2021A000260,True,A,quality_A_D,True,1.5,True,True,,not_assessed_W1_02
+60,Yukon,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,12.17.1,2021A000260,True,B,quality_A_D,True,4.8,True,True,,not_assessed_W1_02
+61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,13.2.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,13.3.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,13.4.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,13.5.1,2021A000261,True,..,unavailable,False,,False,False,not_available,not_assessed_W1_02
+61,Northwest Territories,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,13.6.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,13.7.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,13.8.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,13.9.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,13.10.1,2021A000261,True,C,quality_A_D,True,8.1,True,True,,not_assessed_W1_02
+61,Northwest Territories,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,13.11.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,13.12.1,2021A000261,True,A,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+61,Northwest Territories,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,13.13.1,2021A000261,True,A,quality_A_D,True,1.5,True,True,,not_assessed_W1_02
+61,Northwest Territories,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,13.14.1,2021A000261,True,A,quality_A_D,True,2.6,True,True,,not_assessed_W1_02
+61,Northwest Territories,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,13.15.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,13.16.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,13.17.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,11,"Agriculture, forestry, fishing and hunting",2025,Q2,past_12_month_actual_AI_use,33101004,14.2.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",2025,Q2,past_12_month_actual_AI_use,33101004,14.3.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,23,Construction,2025,Q2,past_12_month_actual_AI_use,33101004,14.4.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,31-33,Manufacturing,2025,Q2,past_12_month_actual_AI_use,33101004,14.5.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,41,Wholesale trade,2025,Q2,past_12_month_actual_AI_use,33101004,14.6.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,44-45,Retail trade,2025,Q2,past_12_month_actual_AI_use,33101004,14.7.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,48-49,Transportation and warehousing,2025,Q2,past_12_month_actual_AI_use,33101004,14.8.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,51,Information and cultural industries,2025,Q2,past_12_month_actual_AI_use,33101004,14.9.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,52,Finance and insurance,2025,Q2,past_12_month_actual_AI_use,33101004,14.10.1,2021A000262,True,E,quality_E,True,39.6,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+62,Nunavut,53,Real estate and rental and leasing,2025,Q2,past_12_month_actual_AI_use,33101004,14.11.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,54,"Professional, scientific and technical services",2025,Q2,past_12_month_actual_AI_use,33101004,14.12.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,56,"Administrative and support, waste management and remediation services",2025,Q2,past_12_month_actual_AI_use,33101004,14.13.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,62,Health care and social assistance,2025,Q2,past_12_month_actual_AI_use,33101004,14.14.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,71,"Arts, entertainment and recreation",2025,Q2,past_12_month_actual_AI_use,33101004,14.15.1,2021A000262,True,..,unavailable,False,,False,False,not_available,not_assessed_W1_02
+62,Nunavut,72,Accommodation and food services,2025,Q2,past_12_month_actual_AI_use,33101004,14.16.1,2021A000262,True,E,quality_E,True,19.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+62,Nunavut,81,Other services (except public administration),2025,Q2,past_12_month_actual_AI_use,33101004,14.17.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,2.2.1,2021A000210,True,B,quality_A_D,True,5.7,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,2.3.1,2021A000210,True,E,quality_E,True,21.2,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,2.4.1,2021A000210,True,B,quality_A_D,True,5.8,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,2.5.1,2021A000210,True,A,quality_A_D,True,1.8,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,2.6.1,2021A000210,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,2.7.1,2021A000210,True,C,quality_A_D,True,16.9,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,2.8.1,2021A000210,True,B,quality_A_D,True,3.5,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,2.9.1,2021A000210,True,E,quality_E,True,56.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,2.10.1,2021A000210,True,E,quality_E,True,26.1,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,2.11.1,2021A000210,True,E,quality_E,True,26.1,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,2.12.1,2021A000210,True,E,quality_E,True,37.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,2.13.1,2021A000210,True,D,quality_A_D,True,13.7,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,2.14.1,2021A000210,True,D,quality_A_D,True,27.4,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,2.15.1,2021A000210,True,D,quality_A_D,True,29.3,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,2.16.1,2021A000210,True,A,quality_A_D,True,2.7,True,True,,not_assessed_W1_02
+10,Newfoundland and Labrador,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,2.17.1,2021A000210,True,D,quality_A_D,True,13.1,True,True,,not_assessed_W1_02
+11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,3.2.1,2021A000211,True,E,quality_E,True,11.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,3.3.1,2021A000211,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+11,Prince Edward Island,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,3.4.1,2021A000211,True,D,quality_A_D,True,28.2,True,True,,not_assessed_W1_02
+11,Prince Edward Island,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,3.5.1,2021A000211,True,E,quality_E,True,25.0,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,3.6.1,2021A000211,True,D,quality_A_D,True,14.8,True,True,,not_assessed_W1_02
+11,Prince Edward Island,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,3.7.1,2021A000211,True,D,quality_A_D,True,14.4,True,True,,not_assessed_W1_02
+11,Prince Edward Island,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,3.8.1,2021A000211,True,B,quality_A_D,True,4.9,True,True,,not_assessed_W1_02
+11,Prince Edward Island,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,3.9.1,2021A000211,True,E,quality_E,True,56.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,3.10.1,2021A000211,True,E,quality_E,True,48.4,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,3.11.1,2021A000211,True,D,quality_A_D,True,12.6,True,True,,not_assessed_W1_02
+11,Prince Edward Island,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,3.12.1,2021A000211,True,E,quality_E,True,36.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,3.13.1,2021A000211,True,D,quality_A_D,True,13.8,True,True,,not_assessed_W1_02
+11,Prince Edward Island,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,3.14.1,2021A000211,True,D,quality_A_D,True,18.6,True,True,,not_assessed_W1_02
+11,Prince Edward Island,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,3.15.1,2021A000211,True,B,quality_A_D,True,4.2,True,True,,not_assessed_W1_02
+11,Prince Edward Island,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,3.16.1,2021A000211,True,C,quality_A_D,True,25.8,True,True,,not_assessed_W1_02
+11,Prince Edward Island,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,3.17.1,2021A000211,True,C,quality_A_D,True,13.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,4.2.1,2021A000212,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,4.3.1,2021A000212,True,A,quality_A_D,True,1.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,4.4.1,2021A000212,True,C,quality_A_D,True,13.2,True,True,,not_assessed_W1_02
+12,Nova Scotia,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,4.5.1,2021A000212,True,C,quality_A_D,True,9.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,4.6.1,2021A000212,True,C,quality_A_D,True,7.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,4.7.1,2021A000212,True,C,quality_A_D,True,8.6,True,True,,not_assessed_W1_02
+12,Nova Scotia,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,4.8.1,2021A000212,True,C,quality_A_D,True,11.5,True,True,,not_assessed_W1_02
+12,Nova Scotia,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,4.9.1,2021A000212,True,E,quality_E,True,53.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,4.10.1,2021A000212,True,E,quality_E,True,40.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,4.11.1,2021A000212,True,E,quality_E,True,26.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+12,Nova Scotia,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,4.12.1,2021A000212,True,D,quality_A_D,True,49.0,True,True,,not_assessed_W1_02
+12,Nova Scotia,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,4.13.1,2021A000212,True,B,quality_A_D,True,7.7,True,True,,not_assessed_W1_02
+12,Nova Scotia,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,4.14.1,2021A000212,True,D,quality_A_D,True,16.6,True,True,,not_assessed_W1_02
+12,Nova Scotia,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,4.15.1,2021A000212,True,D,quality_A_D,True,14.1,True,True,,not_assessed_W1_02
+12,Nova Scotia,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,4.16.1,2021A000212,True,B,quality_A_D,True,9.9,True,True,,not_assessed_W1_02
+12,Nova Scotia,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,4.17.1,2021A000212,True,D,quality_A_D,True,20.0,True,True,,not_assessed_W1_02
+13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,5.2.1,2021A000213,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,5.3.1,2021A000213,True,B,quality_A_D,True,9.8,True,True,,not_assessed_W1_02
+13,New Brunswick,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,5.4.1,2021A000213,True,C,quality_A_D,True,8.4,True,True,,not_assessed_W1_02
+13,New Brunswick,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,5.5.1,2021A000213,True,B,quality_A_D,True,11.2,True,True,,not_assessed_W1_02
+13,New Brunswick,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,5.6.1,2021A000213,True,B,quality_A_D,True,6.6,True,True,,not_assessed_W1_02
+13,New Brunswick,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,5.7.1,2021A000213,True,B,quality_A_D,True,7.6,True,True,,not_assessed_W1_02
+13,New Brunswick,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,5.8.1,2021A000213,True,B,quality_A_D,True,5.8,True,True,,not_assessed_W1_02
+13,New Brunswick,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,5.9.1,2021A000213,True,E,quality_E,True,51.6,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+13,New Brunswick,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,5.10.1,2021A000213,True,D,quality_A_D,True,46.7,True,True,,not_assessed_W1_02
+13,New Brunswick,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,5.11.1,2021A000213,True,C,quality_A_D,True,18.5,True,True,,not_assessed_W1_02
+13,New Brunswick,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,5.12.1,2021A000213,True,D,quality_A_D,True,29.9,True,True,,not_assessed_W1_02
+13,New Brunswick,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,5.13.1,2021A000213,True,C,quality_A_D,True,12.6,True,True,,not_assessed_W1_02
+13,New Brunswick,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,5.14.1,2021A000213,True,D,quality_A_D,True,26.3,True,True,,not_assessed_W1_02
+13,New Brunswick,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,5.15.1,2021A000213,True,C,quality_A_D,True,19.5,True,True,,not_assessed_W1_02
+13,New Brunswick,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,5.16.1,2021A000213,True,B,quality_A_D,True,11.2,True,True,,not_assessed_W1_02
+13,New Brunswick,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,5.17.1,2021A000213,True,C,quality_A_D,True,14.6,True,True,,not_assessed_W1_02
+24,Quebec,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,6.2.1,2021A000224,True,B,quality_A_D,True,4.3,True,True,,not_assessed_W1_02
+24,Quebec,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,6.3.1,2021A000224,True,D,quality_A_D,True,19.1,True,True,,not_assessed_W1_02
+24,Quebec,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,6.4.1,2021A000224,True,B,quality_A_D,True,12.5,True,True,,not_assessed_W1_02
+24,Quebec,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,6.5.1,2021A000224,True,C,quality_A_D,True,17.4,True,True,,not_assessed_W1_02
+24,Quebec,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,6.6.1,2021A000224,True,B,quality_A_D,True,6.6,True,True,,not_assessed_W1_02
+24,Quebec,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,6.7.1,2021A000224,True,D,quality_A_D,True,27.5,True,True,,not_assessed_W1_02
+24,Quebec,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,6.8.1,2021A000224,True,C,quality_A_D,True,18.1,True,True,,not_assessed_W1_02
+24,Quebec,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,6.9.1,2021A000224,True,D,quality_A_D,True,35.1,True,True,,not_assessed_W1_02
+24,Quebec,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,6.10.1,2021A000224,True,D,quality_A_D,True,49.8,True,True,,not_assessed_W1_02
+24,Quebec,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,6.11.1,2021A000224,True,E,quality_E,True,37.5,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+24,Quebec,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,6.12.1,2021A000224,True,C,quality_A_D,True,30.7,True,True,,not_assessed_W1_02
+24,Quebec,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,6.13.1,2021A000224,True,C,quality_A_D,True,15.8,True,True,,not_assessed_W1_02
+24,Quebec,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,6.14.1,2021A000224,True,C,quality_A_D,True,18.1,True,True,,not_assessed_W1_02
+24,Quebec,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,6.15.1,2021A000224,True,D,quality_A_D,True,29.6,True,True,,not_assessed_W1_02
+24,Quebec,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,6.16.1,2021A000224,True,C,quality_A_D,True,19.2,True,True,,not_assessed_W1_02
+24,Quebec,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,6.17.1,2021A000224,True,C,quality_A_D,True,22.2,True,True,,not_assessed_W1_02
+35,Ontario,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,7.2.1,2021A000235,True,B,quality_A_D,True,6.6,True,True,,not_assessed_W1_02
+35,Ontario,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,7.3.1,2021A000235,True,B,quality_A_D,True,4.5,True,True,,not_assessed_W1_02
+35,Ontario,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,7.4.1,2021A000235,True,A,quality_A_D,True,4.6,True,True,,not_assessed_W1_02
+35,Ontario,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,7.5.1,2021A000235,True,C,quality_A_D,True,13.8,True,True,,not_assessed_W1_02
+35,Ontario,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,7.6.1,2021A000235,True,B,quality_A_D,True,5.4,True,True,,not_assessed_W1_02
+35,Ontario,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,7.7.1,2021A000235,True,B,quality_A_D,True,15.1,True,True,,not_assessed_W1_02
+35,Ontario,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,7.8.1,2021A000235,True,B,quality_A_D,True,7.0,True,True,,not_assessed_W1_02
+35,Ontario,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,7.9.1,2021A000235,True,D,quality_A_D,True,30.9,True,True,,not_assessed_W1_02
+35,Ontario,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,7.10.1,2021A000235,True,E,quality_E,True,39.6,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+35,Ontario,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,7.11.1,2021A000235,True,C,quality_A_D,True,8.3,True,True,,not_assessed_W1_02
+35,Ontario,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,7.12.1,2021A000235,True,B,quality_A_D,True,31.8,True,True,,not_assessed_W1_02
+35,Ontario,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,7.13.1,2021A000235,True,B,quality_A_D,True,12.5,True,True,,not_assessed_W1_02
+35,Ontario,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,7.14.1,2021A000235,True,C,quality_A_D,True,28.6,True,True,,not_assessed_W1_02
+35,Ontario,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,7.15.1,2021A000235,True,E,quality_E,True,28.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+35,Ontario,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,7.16.1,2021A000235,True,C,quality_A_D,True,13.3,True,True,,not_assessed_W1_02
+35,Ontario,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,7.17.1,2021A000235,True,C,quality_A_D,True,19.9,True,True,,not_assessed_W1_02
+46,Manitoba,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,8.2.1,2021A000246,True,A,quality_A_D,True,0.8,True,True,,not_assessed_W1_02
+46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,8.3.1,2021A000246,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+46,Manitoba,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,8.4.1,2021A000246,True,B,quality_A_D,True,7.3,True,True,,not_assessed_W1_02
+46,Manitoba,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,8.5.1,2021A000246,True,B,quality_A_D,True,6.7,True,True,,not_assessed_W1_02
+46,Manitoba,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,8.6.1,2021A000246,True,B,quality_A_D,True,6.9,True,True,,not_assessed_W1_02
+46,Manitoba,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,8.7.1,2021A000246,True,C,quality_A_D,True,7.9,True,True,,not_assessed_W1_02
+46,Manitoba,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,8.8.1,2021A000246,True,B,quality_A_D,True,7.3,True,True,,not_assessed_W1_02
+46,Manitoba,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,8.9.1,2021A000246,True,C,quality_A_D,True,47.1,True,True,,not_assessed_W1_02
+46,Manitoba,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,8.10.1,2021A000246,True,E,quality_E,True,46.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+46,Manitoba,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,8.11.1,2021A000246,True,C,quality_A_D,True,14.2,True,True,,not_assessed_W1_02
+46,Manitoba,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,8.12.1,2021A000246,True,D,quality_A_D,True,46.2,True,True,,not_assessed_W1_02
+46,Manitoba,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,8.13.1,2021A000246,True,B,quality_A_D,True,8.8,True,True,,not_assessed_W1_02
+46,Manitoba,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,8.14.1,2021A000246,True,C,quality_A_D,True,19.0,True,True,,not_assessed_W1_02
+46,Manitoba,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,8.15.1,2021A000246,True,C,quality_A_D,True,10.2,True,True,,not_assessed_W1_02
+46,Manitoba,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,8.16.1,2021A000246,True,C,quality_A_D,True,13.2,True,True,,not_assessed_W1_02
+46,Manitoba,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,8.17.1,2021A000246,True,A,quality_A_D,True,0.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,9.2.1,2021A000247,True,D,quality_A_D,True,7.6,True,True,,not_assessed_W1_02
+47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,9.3.1,2021A000247,True,A,quality_A_D,True,1.4,True,True,,not_assessed_W1_02
+47,Saskatchewan,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,9.4.1,2021A000247,True,D,quality_A_D,True,13.8,True,True,,not_assessed_W1_02
+47,Saskatchewan,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,9.5.1,2021A000247,True,D,quality_A_D,True,16.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,9.6.1,2021A000247,True,B,quality_A_D,True,4.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,9.7.1,2021A000247,True,B,quality_A_D,True,9.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,9.8.1,2021A000247,True,A,quality_A_D,True,0.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,9.9.1,2021A000247,True,D,quality_A_D,True,46.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,9.10.1,2021A000247,True,D,quality_A_D,True,38.3,True,True,,not_assessed_W1_02
+47,Saskatchewan,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,9.11.1,2021A000247,True,D,quality_A_D,True,22.1,True,True,,not_assessed_W1_02
+47,Saskatchewan,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,9.12.1,2021A000247,True,D,quality_A_D,True,33.0,True,True,,not_assessed_W1_02
+47,Saskatchewan,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,9.13.1,2021A000247,True,B,quality_A_D,True,3.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,9.14.1,2021A000247,True,C,quality_A_D,True,17.9,True,True,,not_assessed_W1_02
+47,Saskatchewan,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,9.15.1,2021A000247,True,D,quality_A_D,True,23.2,True,True,,not_assessed_W1_02
+47,Saskatchewan,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,9.16.1,2021A000247,True,B,quality_A_D,True,9.7,True,True,,not_assessed_W1_02
+47,Saskatchewan,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,9.17.1,2021A000247,True,B,quality_A_D,True,6.3,True,True,,not_assessed_W1_02
+48,Alberta,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,10.2.1,2021A000248,True,C,quality_A_D,True,9.7,True,True,,not_assessed_W1_02
+48,Alberta,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,10.3.1,2021A000248,True,C,quality_A_D,True,13.4,True,True,,not_assessed_W1_02
+48,Alberta,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,10.4.1,2021A000248,True,C,quality_A_D,True,8.1,True,True,,not_assessed_W1_02
+48,Alberta,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,10.5.1,2021A000248,True,C,quality_A_D,True,9.3,True,True,,not_assessed_W1_02
+48,Alberta,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,10.6.1,2021A000248,True,B,quality_A_D,True,5.9,True,True,,not_assessed_W1_02
+48,Alberta,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,10.7.1,2021A000248,True,D,quality_A_D,True,13.4,True,True,,not_assessed_W1_02
+48,Alberta,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,10.8.1,2021A000248,True,A,quality_A_D,True,0.8,True,True,,not_assessed_W1_02
+48,Alberta,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,10.9.1,2021A000248,True,C,quality_A_D,True,69.8,True,True,,not_assessed_W1_02
+48,Alberta,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,10.10.1,2021A000248,True,E,quality_E,True,36.6,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+48,Alberta,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,10.11.1,2021A000248,True,C,quality_A_D,True,18.9,True,True,,not_assessed_W1_02
+48,Alberta,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,10.12.1,2021A000248,True,D,quality_A_D,True,28.0,True,True,,not_assessed_W1_02
+48,Alberta,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,10.13.1,2021A000248,True,B,quality_A_D,True,10.6,True,True,,not_assessed_W1_02
+48,Alberta,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,10.14.1,2021A000248,True,D,quality_A_D,True,39.9,True,True,,not_assessed_W1_02
+48,Alberta,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,10.15.1,2021A000248,True,E,quality_E,True,35.8,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+48,Alberta,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,10.16.1,2021A000248,True,B,quality_A_D,True,6.7,True,True,,not_assessed_W1_02
+48,Alberta,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,10.17.1,2021A000248,True,C,quality_A_D,True,10.7,True,True,,not_assessed_W1_02
+59,British Columbia,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,11.2.1,2021A000259,True,A,quality_A_D,True,0.4,True,True,,not_assessed_W1_02
+59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,11.3.1,2021A000259,True,E,quality_E,True,27.7,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+59,British Columbia,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,11.4.1,2021A000259,True,B,quality_A_D,True,13.2,True,True,,not_assessed_W1_02
+59,British Columbia,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,11.5.1,2021A000259,True,B,quality_A_D,True,6.0,True,True,,not_assessed_W1_02
+59,British Columbia,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,11.6.1,2021A000259,True,D,quality_A_D,True,25.4,True,True,,not_assessed_W1_02
+59,British Columbia,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,11.7.1,2021A000259,True,D,quality_A_D,True,34.5,True,True,,not_assessed_W1_02
+59,British Columbia,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,11.8.1,2021A000259,True,D,quality_A_D,True,17.6,True,True,,not_assessed_W1_02
+59,British Columbia,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,11.9.1,2021A000259,True,D,quality_A_D,True,52.3,True,True,,not_assessed_W1_02
+59,British Columbia,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,11.10.1,2021A000259,True,E,quality_E,True,35.2,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+59,British Columbia,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,11.11.1,2021A000259,True,D,quality_A_D,True,31.0,True,True,,not_assessed_W1_02
+59,British Columbia,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,11.12.1,2021A000259,True,C,quality_A_D,True,36.4,True,True,,not_assessed_W1_02
+59,British Columbia,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,11.13.1,2021A000259,True,C,quality_A_D,True,9.7,True,True,,not_assessed_W1_02
+59,British Columbia,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,11.14.1,2021A000259,True,D,quality_A_D,True,42.3,True,True,,not_assessed_W1_02
+59,British Columbia,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,11.15.1,2021A000259,True,C,quality_A_D,True,12.8,True,True,,not_assessed_W1_02
+59,British Columbia,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,11.16.1,2021A000259,True,D,quality_A_D,True,11.2,True,True,,not_assessed_W1_02
+59,British Columbia,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,11.17.1,2021A000259,True,C,quality_A_D,True,15.9,True,True,,not_assessed_W1_02
+60,Yukon,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,12.2.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,12.3.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,12.4.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,12.5.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,12.6.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,12.7.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,12.8.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,12.9.1,2021A000260,True,A,quality_A_D,True,3.8,True,True,,not_assessed_W1_02
+60,Yukon,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,12.10.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,12.11.1,2021A000260,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+60,Yukon,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,12.12.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,12.13.1,2021A000260,True,A,quality_A_D,True,0.8,True,True,,not_assessed_W1_02
+60,Yukon,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,12.14.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,12.15.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+60,Yukon,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,12.16.1,2021A000260,True,A,quality_A_D,True,2.8,True,True,,not_assessed_W1_02
+60,Yukon,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,12.17.1,2021A000260,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,13.2.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,13.3.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,13.4.1,2021A000261,True,D,quality_A_D,True,10.4,True,True,,not_assessed_W1_02
+61,Northwest Territories,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,13.5.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,13.6.1,2021A000261,True,E,quality_E,True,21.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+61,Northwest Territories,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,13.7.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,13.8.1,2021A000261,True,B,quality_A_D,True,3.8,True,True,,not_assessed_W1_02
+61,Northwest Territories,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,13.9.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,13.10.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,13.11.1,2021A000261,True,C,quality_A_D,True,4.9,True,True,,not_assessed_W1_02
+61,Northwest Territories,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,13.12.1,2021A000261,True,B,quality_A_D,True,6.8,True,True,,not_assessed_W1_02
+61,Northwest Territories,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,13.13.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,13.14.1,2021A000261,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+61,Northwest Territories,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,13.15.1,2021A000261,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+61,Northwest Territories,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,13.16.1,2021A000261,True,C,quality_A_D,True,5.5,True,True,,not_assessed_W1_02
+61,Northwest Territories,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,13.17.1,2021A000261,True,E,quality_E,True,18.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+62,Nunavut,11,"Agriculture, forestry, fishing and hunting",2026,Q2,past_12_month_actual_AI_use,33101167,14.2.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",2026,Q2,past_12_month_actual_AI_use,33101167,14.3.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,23,Construction,2026,Q2,past_12_month_actual_AI_use,33101167,14.4.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,31-33,Manufacturing,2026,Q2,past_12_month_actual_AI_use,33101167,14.5.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,41,Wholesale trade,2026,Q2,past_12_month_actual_AI_use,33101167,14.6.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,44-45,Retail trade,2026,Q2,past_12_month_actual_AI_use,33101167,14.7.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,48-49,Transportation and warehousing,2026,Q2,past_12_month_actual_AI_use,33101167,14.8.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,51,Information and cultural industries,2026,Q2,past_12_month_actual_AI_use,33101167,14.9.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,52,Finance and insurance,2026,Q2,past_12_month_actual_AI_use,33101167,14.10.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,53,Real estate and rental and leasing,2026,Q2,past_12_month_actual_AI_use,33101167,14.11.1,2021A000262,True,E,quality_E,True,14.3,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+62,Nunavut,54,"Professional, scientific and technical services",2026,Q2,past_12_month_actual_AI_use,33101167,14.12.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,56,"Administrative and support, waste management and remediation services",2026,Q2,past_12_month_actual_AI_use,33101167,14.13.1,2021A000262,True,A,quality_A_D,True,3.8,True,True,,not_assessed_W1_02
+62,Nunavut,62,Health care and social assistance,2026,Q2,past_12_month_actual_AI_use,33101167,14.14.1,2021A000262,True,F,unreliable_F,False,,False,False,too_unreliable_to_publish,not_assessed_W1_02
+62,Nunavut,71,"Arts, entertainment and recreation",2026,Q2,past_12_month_actual_AI_use,33101167,14.15.1,2021A000262,True,A,quality_A_D,True,0.0,True,True,,not_assessed_W1_02
+62,Nunavut,72,Accommodation and food services,2026,Q2,past_12_month_actual_AI_use,33101167,14.16.1,2021A000262,True,E,quality_E,True,19.1,False,True,quality_E_primary_exclusion,not_assessed_W1_02
+62,Nunavut,81,Other services (except public administration),2026,Q2,past_12_month_actual_AI_use,33101167,14.17.1,2021A000262,True,A,quality_A_D,True,4.1,True,True,,not_assessed_W1_02

@@ -1,0 +1,222 @@
+{
+  "validation_passed": true,
+  "candidate_keys": 624,
+  "annual_denominator": 208,
+  "primary_retained": 527,
+  "numeric_available": 592,
+  "published_zeros": 113,
+  "by_year": {
+    "2024": {
+      "candidate_keys": 208,
+      "source_rows": 208,
+      "quality_flags": {
+        "..": 2,
+        "A": 118,
+        "B": 34,
+        "C": 29,
+        "D": 13,
+        "E": 7,
+        "F": 5
+      },
+      "coverage_classes": {
+        "quality_A_D": 194,
+        "unavailable": 2,
+        "quality_E": 7,
+        "unreliable_F": 5
+      },
+      "numeric_available": 201,
+      "retained_primary": 194,
+      "retained_sensitivity": 201,
+      "published_zeros": 53
+    },
+    "2025": {
+      "candidate_keys": 208,
+      "source_rows": 208,
+      "quality_flags": {
+        "..": 2,
+        "A": 86,
+        "B": 35,
+        "C": 25,
+        "D": 21,
+        "E": 32,
+        "F": 7
+      },
+      "coverage_classes": {
+        "quality_A_D": 167,
+        "quality_E": 32,
+        "unreliable_F": 7,
+        "unavailable": 2
+      },
+      "numeric_available": 199,
+      "retained_primary": 167,
+      "retained_sensitivity": 199,
+      "published_zeros": 37
+    },
+    "2026": {
+      "candidate_keys": 208,
+      "source_rows": 208,
+      "quality_flags": {
+        "A": 38,
+        "B": 40,
+        "C": 45,
+        "D": 43,
+        "E": 26,
+        "F": 16
+      },
+      "coverage_classes": {
+        "quality_A_D": 166,
+        "quality_E": 26,
+        "unreliable_F": 16
+      },
+      "numeric_available": 192,
+      "retained_primary": 166,
+      "retained_sensitivity": 192,
+      "published_zeros": 23
+    }
+  },
+  "marginal_classifications": {
+    "geography_code": {
+      "10": {
+        "quality_A_D": 39,
+        "quality_E": 9
+      },
+      "11": {
+        "quality_A_D": 36,
+        "unavailable": 1,
+        "quality_E": 10,
+        "unreliable_F": 1
+      },
+      "12": {
+        "quality_A_D": 38,
+        "quality_E": 10
+      },
+      "13": {
+        "quality_A_D": 41,
+        "quality_E": 7
+      },
+      "24": {
+        "quality_A_D": 44,
+        "quality_E": 4
+      },
+      "35": {
+        "quality_A_D": 45,
+        "quality_E": 3
+      },
+      "46": {
+        "quality_A_D": 44,
+        "quality_E": 4
+      },
+      "47": {
+        "quality_A_D": 46,
+        "quality_E": 2
+      },
+      "48": {
+        "quality_A_D": 45,
+        "quality_E": 3
+      },
+      "59": {
+        "quality_A_D": 43,
+        "quality_E": 5
+      },
+      "60": {
+        "quality_A_D": 35,
+        "unreliable_F": 12,
+        "quality_E": 1
+      },
+      "61": {
+        "quality_A_D": 35,
+        "unreliable_F": 9,
+        "quality_E": 3,
+        "unavailable": 1
+      },
+      "62": {
+        "quality_A_D": 36,
+        "unavailable": 2,
+        "unreliable_F": 6,
+        "quality_E": 4
+      }
+    },
+    "industry_code": {
+      "11": {
+        "quality_A_D": 38,
+        "quality_E": 1
+      },
+      "21": {
+        "quality_A_D": 33,
+        "unavailable": 2,
+        "quality_E": 4
+      },
+      "23": {
+        "quality_A_D": 38,
+        "unreliable_F": 1
+      },
+      "31-33": {
+        "quality_A_D": 35,
+        "unreliable_F": 2,
+        "unavailable": 1,
+        "quality_E": 1
+      },
+      "41": {
+        "quality_A_D": 33,
+        "quality_E": 4,
+        "unreliable_F": 2
+      },
+      "44-45": {
+        "quality_A_D": 37,
+        "quality_E": 1,
+        "unreliable_F": 1
+      },
+      "48-49": {
+        "quality_A_D": 36,
+        "quality_E": 1,
+        "unreliable_F": 2
+      },
+      "51": {
+        "quality_A_D": 23,
+        "quality_E": 11,
+        "unreliable_F": 5
+      },
+      "52": {
+        "quality_A_D": 21,
+        "unreliable_F": 2,
+        "quality_E": 16
+      },
+      "53": {
+        "quality_A_D": 30,
+        "unreliable_F": 1,
+        "quality_E": 8
+      },
+      "54": {
+        "quality_A_D": 28,
+        "quality_E": 7,
+        "unreliable_F": 4
+      },
+      "56": {
+        "quality_A_D": 35,
+        "quality_E": 3,
+        "unreliable_F": 1
+      },
+      "62": {
+        "quality_A_D": 35,
+        "unreliable_F": 4
+      },
+      "71": {
+        "quality_A_D": 32,
+        "quality_E": 5,
+        "unavailable": 1,
+        "unreliable_F": 1
+      },
+      "72": {
+        "quality_A_D": 37,
+        "quality_E": 2
+      },
+      "81": {
+        "quality_A_D": 36,
+        "unreliable_F": 2,
+        "quality_E": 1
+      }
+    }
+  },
+  "denominator_note": "13 provinces/territories x 16 CSBC industries x 3 Q2 survey years. Not calendar-year adoption and not predictive transition eligibility.",
+  "csv_round_trip_passed": true
+}

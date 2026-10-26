@@ -1,0 +1,52 @@
+{
+  "inventory_sha256": "26895794781f3518e98582ac6d9cffd94a115f91615ed931553dcb3da998d735",
+  "inputs": [
+    {
+      "relative_path": "01_Actual_Adoption_Q2_2024/33100825.csv",
+      "bytes": 3958233,
+      "sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+    },
+    {
+      "relative_path": "01_Actual_Adoption_Q2_2024/33100825_MetaData.csv",
+      "bytes": 10145,
+      "sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+    },
+    {
+      "relative_path": "02_Actual_Adoption_Q2_2025/33101004.csv",
+      "bytes": 3964099,
+      "sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+    },
+    {
+      "relative_path": "02_Actual_Adoption_Q2_2025/33101004_MetaData.csv",
+      "bytes": 10146,
+      "sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+    },
+    {
+      "relative_path": "03_Actual_Adoption_Q2_2026/33101167.csv",
+      "bytes": 3966295,
+      "sha256": "f1a913a677f60c599db0e6a4341b403428b85303337284f6a4bc70e78a22735f",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+    },
+    {
+      "relative_path": "03_Actual_Adoption_Q2_2026/33101167_MetaData.csv",
+      "bytes": 10147,
+      "sha256": "f5d60c4d7fe6844901f1907bb5fba09ae0246db0e68673203163f08ae952cfc7",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+    }
+  ],
+  "approved_snapshot_id": "W1-01-original-Q2-2024-2026",
+  "approved_input_manifest": "config/W1-01_approved_inputs.json",
+  "approved_input_manifest_sha256": "668b9b19099cd9f571e805708a696035f1d55633269069c4f78ad7a92721653c",
+  "python_version": "3.13.5",
+  "pipeline": "W1-01/Q2-single-year-v2",
+  "implementation_sha256": "076bb0361afd8b352e787eba340e11393eb4050d2cd4304d7b328f676da47ace",
+  "retrieval_date": "not established by local inventory; hashes identify snapshot",
+  "outputs_sha256": {
+    "coverage_matrix.csv": "211c39e0ed885263c115b52eeb02b1f975c9982ce988c96a8d5191643823562f",
+    "coverage_heatmap.svg": "74e117891118b150313886bf32521401c00b6688cba8b759a2bb27ef911a0238"
+  }
+}
