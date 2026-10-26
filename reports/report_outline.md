@@ -55,7 +55,7 @@ Deliverable for W1-08 (Luana Mergener). Structure only: no findings are stated h
 ## 5. Data Preparation and Analytical Readiness
 - 5.1 Pipeline: raw files → category selection → harmonized keys → quality checks → analytical datasets
 - 5.2 Joins, variable definitions, types, units and inclusion rules
-- 5.3 Candidate versus usable observations per analysis (624 keys; Core 302 pairs; A/B 274 pairs)
+- 5.3 Candidate versus usable observations per analysis: 624 segment-year keys (208 per year); 416 candidate transition pairs (208 per transition); Core A–D 156 development / 146 test; A/B A–D 142 / 132
 - 5.4 Missingness, suppression, quality ratings and attrition by restriction
 - 5.5 Published zeros retained; A–D primary sample and E sensitivity
 - 5.6 Separate datasets per survey family (no blanket complete-case join)
@@ -74,14 +74,14 @@ Deliverable for W1-08 (Luana Mergener). Structure only: no findings are stated h
 - 7.1 Adoption distributions by year, region and industry
 - 7.2 Percentage-point gaps and within-segment changes
 - 7.3 Coverage and quality as constraints on interpretation
-- 7.4 Regression contrasts as aggregate associations
+- 7.4 Regression contrasts as aggregate associations (optional; not assigned in the six-sprint plan; owner to be confirmed)
 - 7.5 Diagnostics: residuals, influence, regional dependence, collinearity, bounded rates
 - **Owner:** W5-01 (Fernando) · **Inputs:** W2-01, W2-03, W2-04, W2-07, W2-08
 
 ## 8. Barrier and Planned-Change Profiles
 - 8.1 Coverage and quality of selected features
 - 8.2 Barrier profiles (non-planners only)
-- 8.3 Planned-change profiles (planners only; intentions, not completed changes)
+- 8.3 Planned-change profiles (planners only; intentions, not completed changes; not assigned in the six-sprint plan; owner to be confirmed)
 - 8.4 Clustering: features, scaling, k selection, stability; go/no-go decision
 - 8.5 Descriptive fallback where clustering is unstable
 - **Owner:** W5-01 (Fernando) · **Inputs:** W4-03, W4-04
@@ -160,4 +160,7 @@ Deliverable for W1-08 (Luana Mergener). Structure only: no findings are stated h
 
 ## Open Items
 - Confirm whether the official DAMO 699 template requires additional sections (e.g., project management, team reflection).
-- Confirm the dashboard tool with the team.
+- Assign owners for 7.4 (regression contrasts) and 8.3 (planned-change profiles); neither is assigned in the six-sprint plan (traceability matrix O1.4 and O4.3).
+
+## Decisions Recorded
+- Dashboard tool: Tableau (Taiga task 44).
