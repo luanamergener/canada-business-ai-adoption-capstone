@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# W1-02 labels must remain external to Git. This is defense in depth, not access control.
+**/core_test_labels*.csv
+**/core_restricted_manifest.json
+/data/restricted/
+/restricted/

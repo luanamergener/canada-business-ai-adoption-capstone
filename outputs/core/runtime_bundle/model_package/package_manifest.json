@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "features": [
+    "geography_code",
+    "industry_code",
+    "prior_q2_adoption_percent"
+  ],
+  "files": {
+    "development.csv": "f749370deca46f012414131cfff4c09439ac79b6b54d623d13ea75d200f7c643",
+    "temporal_test_features.csv": "60768a051d082b26ba3046908dbfc5d17aa708e8950a71e3485e27a4285c615a"
+  },
+  "isolation_verified": false
+}

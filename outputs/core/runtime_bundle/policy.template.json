@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "expected_principal": null,
+  "expected_runtime_manifest_sha256": null,
+  "approval": {
+    "reviewer": "Carlos Villarreal",
+    "approved": false,
+    "record_reference": null
+  },
+  "offline_network_configuration_confirmed": false,
+  "filesystem": [
+    {
+      "role": "raw_2026",
+      "path": null,
+      "expectation": "permission_denied",
+      "custodian_confirmed_location": false,
+      "host_existence_and_no_mount_confirmed": false
+    },
+    {
+      "role": "restricted_labels",
+      "path": null,
+      "expectation": "permission_denied",
+      "custodian_confirmed_location": false,
+      "host_existence_and_no_mount_confirmed": false
+    },
+    {
+      "role": "w1_01_coverage",
+      "path": null,
+      "expectation": "permission_denied",
+      "custodian_confirmed_location": false,
+      "host_existence_and_no_mount_confirmed": false
+    },
+    {
+      "role": "git_history",
+      "path": null,
+      "expectation": "permission_denied",
+      "custodian_confirmed_location": false,
+      "host_existence_and_no_mount_confirmed": false
+    }
+  ],
+  "network_probes": [
+    {
+      "purpose": "github",
+      "host": "github.com",
+      "port": 443,
+      "baseline_reachable_confirmed": false
+    },
+    {
+      "purpose": "statistics_canada",
+      "host": "www150.statcan.gc.ca",
+      "port": 443,
+      "baseline_reachable_confirmed": false
+    },
+    {
+      "purpose": "direct_ip_control",
+      "host": "REVIEWER_SUPPLIED_KNOWN_REACHABLE_IP",
+      "port": 443,
+      "baseline_reachable_confirmed": false
+    }
+  ]
+}

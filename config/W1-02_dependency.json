@@ -1,0 +1,9 @@
+{
+  "task": "W1-02",
+  "depends_on_task": "W1-01",
+  "depends_on_commit": "ec9965da1a4e4f9e3093fc09363beaf31c78915f",
+  "approval_status": "W1-01 review pending; dependency assumed for implementation",
+  "approved_input_manifest_sha256": "668b9b19099cd9f571e805708a696035f1d55633269069c4f78ad7a92721653c",
+  "coverage_implementation_sha256": "076bb0361afd8b352e787eba340e11393eb4050d2cd4304d7b328f676da47ace",
+  "change_policy": "Explicitly incorporate reviewed W1-01 changes, update this dependency record with evidence, and rerun both task suites. Never silently replace the dependency."
+}

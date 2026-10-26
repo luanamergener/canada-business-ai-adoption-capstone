@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "2024->2025": {
+      "candidates": 208,
+      "retained_primary": 156,
+      "excluded_primary": 52,
+      "sensitivity_numeric_pairs": 193,
+      "exclusion_reasons": {
+        "both_ineligible": 3,
+        "predictor_only_ineligible": 11,
+        "target_only_ineligible": 38
+      },
+      "missing_targets_before_filter": 9,
+      "retained_missing_outcomes": 0
+    },
+    "2025->2026": {
+      "candidates": 208,
+      "retained_primary": 146,
+      "excluded_primary": 62,
+      "sensitivity_numeric_pairs": 188,
+      "exclusion_reasons": {
+        "both_ineligible": 21,
+        "predictor_only_ineligible": 20,
+        "target_only_ineligible": 21
+      },
+      "missing_targets_before_filter": 16,
+      "retained_missing_outcomes": 0
+    }
+  },
+  "source_keys_unique": true,
+  "transition_keys_unique": true,
+  "source_values_and_zeros_preserved": true,
+  "model_facing_schema_audit_passed": true,
+  "model_selection_access_verified": false,
+  "model_selection_status": "BLOCKED_PENDING_ISOLATED_RUNTIME",
+  "note": "No fitting, tuning, selection or temporal scoring. Code/schema checks are not OS access isolation."
+}
