@@ -23,7 +23,7 @@ The source register (`source_register.csv`) records the official Statistics Cana
 - **Canadian Business Counts:** These provide business-count context. The proposal explicitly cautions that they are not CSBC respondent counts or survey weights and that NAICS/population differences and official warnings limit time-series interpretation.
 - **GDP and productivity:** The proposal treats these as descriptive context because publication timing and revised vintages fail the historical availability checks for prediction.
 
-The source register records the 17 Statistics Canada table references identified in the project proposal. According to the review confirmation for PR #1, the 17 table IDs and titles have been verified against the W1-04 catalogue; the catalogue also records the release dates for the survey tables. This verification is limited to the metadata documented in that catalogue. URLs and any remaining bibliographic details should be treated as verified only where supporting evidence has been recorded.
+The source register records the 17 Statistics Canada table references identified in the project proposal. During peer review of W1-05, the 17 table IDs and titles were checked against the W1-04 source catalogue (PR #1). The catalogue also records the release dates for the survey tables. This verification is limited to the metadata documented in that catalogue. URLs and any remaining bibliographic details should be treated as verified only where supporting evidence has been recorded.
 
 ## 3. Preliminary analytical evidence supplied in the proposal
 
