@@ -1,8 +1,31 @@
 # W1-02 reviewer-controlled isolation and evaluation protocol
 
-Owner/preparer: Fernando Vera. Proposed label custodian and evaluator: Carlos Villarreal.
+Owner/preparer: Fernando Vera. Technical reviewer: Carlos Villarreal. Label custodian and isolation operator: pending explicit team agreement and acceptance.
 
-**Status: implemented tooling; custody, isolated environment and Carlos's approval are pending.** This document assigns responsibilities; it is not a claim that Carlos has accepted custody, signed approval or run checks. No model fitting, selection or temporal scoring occurs in W1-02.
+**Status: implemented tooling; custody, isolated environment and Carlos's approval are pending.** Carlos's [submitted review 5660615988](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/6#pullrequestreview-5660615988) explicitly states that he has not accepted custody and training remains disabled. This protocol does not assign him custody, environment operation or final evaluation. References to Carlos performing those actions below describe a conditional proposal only, requiring his acceptance and team agreement before execution. His existing technical-review role and the unapproved tooling do not establish those additional responsibilities. No model fitting, selection or temporal scoring occurs in W1-02.
+
+## Review clarification: Core compatibility and later responsibilities
+
+The submitted Group 3 Capstone Proposal, Table 1 and sections 5 / Levels 3-4 (pages 4, 6-7), specifies prior Q2 adoption, geography and industry as Core, persistence as the primary benchmark, the training mean as an additional comparison, and Linear as the frozen regression challenger. It specifies 156 development and 146 temporal-test observations; reproduction does not reopen model selection.
+
+- Persistence predicts the next Q2 rate from `prior_q2_adoption_percent`, which is already in the model-facing feature allowlist. A benchmark need not use every Core predictor.
+- The training-mean benchmark uses only development training-fold outcomes (`next_q2_adoption_percent`); the held-out development region must not contribute to its fold mean. For the later frozen temporal prediction, its reference is the approved development training sample, never 2026 outcomes or test-feature distributions.
+- Compare baselines and the Linear challenger on identical eligible observations and leave-one-region-out development folds. Fit learned preprocessing within training folds. No fitted baseline/model implementation or performance confirmation is delivered by W1-02; methodological compatibility does not establish runtime readiness or authorize training.
+- Ridge reproduction in the task plan is a development exercise; it does not authorize replacing the proposal's frozen Linear temporal challenger based on 2026 performance. Any conflict between a later task and the final proposal requires explicit team resolution before execution.
+
+The following mapping comes from the workspace's `DAMO699_Taiga_Import_Tasks_with_Row_Tasks.csv`, not a live Taiga verification. These are recorded planned assignments, not new assignments or evidence that anyone has accepted label custody. Confirm current Taiga ownership and team agreement before the later work.
+
+| Task | Planned owner / reviewer in local task export | Boundary |
+| --- | --- | --- |
+| W1-02: construction and temporal separation | Fernando Vera / Carlos Villarreal | Operational isolation and accepted independent custody remain unresolved acceptance requirements; no new operator is assigned here. |
+| W3-01: persistence and mean baselines | Fernando Vera / Carlos Villarreal | Development-only reproduction on matched folds/samples after readiness approval. |
+| W3-03: Linear and Ridge reproduction | Carlos Villarreal / Angelyza Antonio | Development-only, fold-fitted preprocessing; preserve the final proposal's frozen temporal challenger. |
+| W3-05: methods and selection protocol | Angelyza Antonio / Luana Mergener | Record permitted predictors, preprocessing, validation and criteria before temporal evaluation. |
+| W3-06: reproducibility and environment | Angelyza Antonio / Luana Mergener | Future clean-run validation; this assignment is not acceptance of custody or isolation operation. |
+| W3-08: model freeze packet | Luana Mergener / Fernando Vera | Requires documented approval from all four members before the temporal test. |
+| W4-01: one-time temporal test | Fernando Vera / Carlos Villarreal | Recorded owner remains Fernando; any separate label-holding evaluator and controlled execution arrangement require explicit agreement. No automatic reassignment to Carlos. |
+
+Required before readiness can be claimed: an accepted custodian and environment operator; independently approved bundle/feature/source/label digests kept in the appropriate public/private records; OS identity and mount/ACL evidence; denied file and network checks under the actual model-running identity with confirmed controls; independent signoff. Private evidence and labels remain outside Git. The loader stays blocked and target inaccessibility remains **Not verified** until that evidence and the later approved execution workflow exist.
 
 ## Practical setup
 
@@ -111,6 +134,6 @@ W1-02 implements the construction, packaging and checks; it does not perform the
 | --- | --- |
 | Join keys unique | Automated source, ID, composite-key and oracle checks pass |
 | Leakage audit | Code/schema, bundle inventory and negative-path regressions pass; deployment probes are pending |
-| Targets inaccessible during actual model selection | Not established: Carlos's custody, isolated runtime and actual-identity file/network checks require completion |
+| Targets inaccessible during actual model selection | Not established: accepted independent custody, isolated runtime and actual-identity file/network checks require completion |
 
 No Carlos approval, denied OS access or disabled networking is claimed from a template, synthetic test, same-user directory name or Git exclusion.
