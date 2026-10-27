@@ -276,6 +276,91 @@ def load_retention():
     return totals
 
 
+
+# Panel layout for coverage_figures.pdf. Each figure is split into one panel per page so that its text
+# reaches the APA 7 minimum (8 pt) at page size. Cells, bars, values, labels and colours are unchanged;
+# only positions change (legend repositioned, row labels repeated for panels that had none).
+MIN_TEXT_PT = 8.0
+
+# W1-01 heatmap SVG (1620 x 650 user units): panel x origin per survey year; 16 columns of 27 units.
+HEATMAP_PANEL_X = {"2024": 232.0, "2025": 690.0, "2026": 1148.0}
+HEATMAP_CROP = (0.0, 90.0, 720.0, 432.0)          # x, y, width, height of each panel view
+HEATMAP_LEGEND_X = {24.0: 24.0, 554.0: 262.0, 1084.0: 452.0}   # legend columns: original x -> panel x
+HEATMAP_LEGEND_Y = {496.0: 476.0, 524.0: 500.0, 512.0: 492.0, 540.0: 516.0}  # legend rows moved up
+HEATMAP_SMALLEST_FONT = 9.0                        # column codes; cell labels use 10
+
+# W1-03 PNGs (180 dpi): label strip, panel columns per transition, plot rows and legend box, in pixels.
+RETENTION_LAYOUT = {
+    "geo_png": {"size": (2861, 1269), "labels": (0, 385), "rows": (140, 1050),
+                "panels": {"2025": (385, 1610), "2026": (1629, 2852)}, "legend": (400, 1052, 900, 1086)},
+    "ind_png": {"size": (2863, 1501), "labels": (0, 540), "rows": (147, 1240),
+                "panels": {"2025": (540, 1690), "2026": (1708, 2858)}, "legend": (555, 1262, 1050, 1300)},
+}
+RETENTION_DPI = 180.0
+RETENTION_SMALLEST_FONT = 9.0                      # retained/candidate labels; ticks and legend use 10
+
+
+def heatmap_panel_svg(svg_path, year):
+    """Return SVG text for one survey-year panel of the W1-01 heatmap, built from its original elements."""
+    import xml.etree.ElementTree as ET
+    ns = "http://www.w3.org/2000/svg"
+    root = ET.parse(svg_path).getroot()
+    group = root.find(f"{{{ns}}}g")
+    base = HEATMAP_PANEL_X[year]
+    shift = base - HEATMAP_PANEL_X["2024"]
+    lo, hi = base - 15.0, base + 16 * 27.0
+    keep = []
+    for el in group:
+        tag = el.tag.split("}")[1]
+        x, y = float(el.get("x", 0)), float(el.get("y", 0))
+        in_grid_rows = 110.0 <= y <= 480.0 if tag == "text" else 100.0 <= y <= 470.0
+        if tag == "text" and x == 218.0 and in_grid_rows:                 # province/territory labels
+            keep.append(el)
+        elif (tag == "rect" and el.get("width") == "25" and lo <= x <= hi) or \
+             (tag == "text" and lo <= x <= hi and (y == 99.0 or in_grid_rows)):   # cells, cell labels, codes
+            el.set("x", f"{x - shift:g}")
+            keep.append(el)
+        elif y in (496.0, 524.0, 512.0, 540.0):                           # legend swatches and labels
+            col = x if tag == "rect" else x - 31.0
+            if col in HEATMAP_LEGEND_X:
+                el.set("x", f"{HEATMAP_LEGEND_X[col] + (0.0 if tag == 'rect' else 31.0):g}")
+                el.set("y", f"{HEATMAP_LEGEND_Y[y]:g}")
+                keep.append(el)
+    cx, cy, cw, ch = HEATMAP_CROP
+    attrs = " ".join(f'{k}="{v}"' for k, v in group.attrib.items())
+    body = "".join(ET.tostring(el, encoding="unicode").replace(f' xmlns:ns0="{ns}"', "").replace("ns0:", "")
+                   for el in keep)
+    return (f'<svg xmlns="{ns}" width="{cw:g}" height="{ch:g}" viewBox="{cx:g} {cy:g} {cw:g} {ch:g}">'
+            f'<rect x="{cx:g}" y="{cy:g}" width="{cw:g}" height="{ch:g}" fill="#ffffff"/>'
+            f"<g {attrs}>{body}</g></svg>")
+
+
+def retention_panel_png(png_path, key, year):
+    """Return PNG bytes for one transition panel of a W1-03 figure: label strip + panel + legend."""
+    import io
+    from PIL import Image as PILImage
+    lay = RETENTION_LAYOUT[key]
+    src = PILImage.open(png_path).convert("RGB")
+    if src.size != lay["size"]:
+        raise ValueError(f"{png_path}: unexpected size {src.size}")
+    (l0, l1), (top, bottom) = lay["labels"], lay["rows"]
+    p0, p1 = lay["panels"][year]
+    g0, g1, g2, g3 = lay["legend"]
+    labels = src.crop((l0, top, l1, bottom))
+    panel = src.crop((p0, top, p1, bottom))
+    legend = src.crop((g0, g1, g2, g3))
+    width = labels.width + panel.width
+    height = labels.height + legend.height
+    out = PILImage.new("RGB", (width, height), (255, 255, 255))
+    out.paste(labels, (0, 0))
+    out.paste(panel, (labels.width, 0))
+    out.paste(legend, (labels.width + (g0 - lay["labels"][1]), labels.height))
+    buf = io.BytesIO()
+    out.save(buf, format="PNG", compress_level=6)
+    buf.seek(0)
+    return buf, out.size
+
+
 def build_pdf(counts, memo, out):
     """Compile the Week 1 coverage figures and the quality-flag table (Taiga #49)."""
     from reportlab.lib import colors
@@ -332,10 +417,11 @@ def build_pdf(counts, memo, out):
     doc.addPageTemplates([
         PageTemplate("portrait", frames=[Frame(margin, margin, pw - 2 * margin, ph - 2 * margin, id="p")],
                      pagesize=portrait_size, onPage=footer),
-        PageTemplate("landscape", frames=[Frame(margin, margin, lw - 2 * margin, lh - 2 * margin, id="l")],
+        PageTemplate("landscape", frames=[Frame(margin, 0.75 * inch, lw - 2 * margin, lh - 1.5 * inch, id="l",
+                                             leftPadding=0, rightPadding=0, topPadding=0, bottomPadding=0)],
                      pagesize=landscape_size, onPage=footer),
     ])
-    frame_w_land = lw - 2 * margin
+    frame_w_land, frame_h_land = lw - 2 * margin, lh - 1.5 * inch
     story = []
 
     # Cover and scope ---------------------------------------------------------
@@ -362,9 +448,9 @@ def build_pdf(counts, memo, out):
     contents.append([item("Table 1. Quality flags by survey year", "outputs/tables/quality_flag_distribution.csv"),
                      Paragraph("Mergener / W1-07", cellstyle), Paragraph("W1-07", cellstyle),
                      Paragraph("generated by this script", cellstyle)])
-    for name, key in (("Figure 1. Coverage and quality class", "heatmap"),
-                      ("Figure 2. Retention by province/territory", "geo_png"),
-                      ("Figure 3. Retention by industry", "ind_png")):
+    for name, key in (("Figures 1–3. Coverage and quality class, one panel per survey year", "heatmap"),
+                      ("Figures 4–5. Retention by province/territory, one panel per transition", "geo_png"),
+                      ("Figures 6–7. Retention by industry, one panel per transition", "ind_png")):
         path, digest, commit = PDF_INPUTS[key]
         owner = "Vera / W1-01" if commit == W1_01_COMMIT else "Villarreal / W1-03"
         contents.append([item(name, path), Paragraph(owner, cellstyle),
@@ -378,12 +464,13 @@ def build_pdf(counts, memo, out):
         ("LEFTPADDING", (0, 0), (-1, -1), 3), ("RIGHTPADDING", (0, 0), (-1, -1), 3),
     ]))
     story += [ctab, Paragraph("Conventions", h2), Paragraph(esc(
-        "Encodings, terminology and note content follow docs/visual_standards.md (W1-07). Figures are "
-        "reproduced unaltered from their source commits, including titles and notes drawn inside the "
-        "images. They were drawn at about 16–17 in wide for diagnostic review and are reduced here, so "
-        "their text is below the APA 7 minimum of 8 pt at this size; report versions at final size will be "
-        "prepared when the figures are incorporated into the report. Counts are segment-year keys or "
-        "transition pairs as stated in each note, not businesses, respondents or survey weights. No 2026 "
+        "Encodings, terminology and note content follow docs/visual_standards.md (W1-07). Figures come from "
+        "their source commits and are split into one panel per page so that all text meets the APA 7 minimum "
+        "of 8 pt at page size: the W1-01 heatmap by survey year and the W1-03 figures by transition. No cell, "
+        "bar, value, label or colour is altered; legends are repositioned, row labels are repeated where a "
+        "panel had none, and the titles and notes drawn inside the original images are restated in the APA "
+        "notes. Counts are segment-year keys or transition pairs as stated in each note, not businesses, "
+        "respondents or survey weights. No 2026 "
         "adoption values are shown."), body)]
 
     # Table 1 -----------------------------------------------------------------
@@ -427,66 +514,82 @@ def build_pdf(counts, memo, out):
     story += [t1, Spacer(1, 6), note(md_note)]
 
     # Figures -----------------------------------------------------------------
-    def fit_image(path, max_w, max_h):
-        img = Image(path)
-        scale = min(max_w / img.imageWidth, max_h / img.imageHeight)
-        img.drawWidth, img.drawHeight = img.imageWidth * scale, img.imageHeight * scale
-        return img
+    import tempfile
+    tables = {"2024": ("33-10-0825-01", "2024e"), "2025": ("33-10-1004-01", "2025g"),
+              "2026": ("33-10-1167-01", "2026g")}
+    vera = f"Vera, W1-01 (commit {short(W1_01_COMMIT)})"
+    villarreal = f"Villarreal, W1-03 (commit {short(W1_03_COMMIT)})"
+    figures = []
+    for year in YEARS:
+        tid, key = tables[year]
+        a_d = sum(counts[year][f] for f in "ABCD")
+        extra = " Quality metadata only; no 2026 adoption values are shown." if year == "2026" else ""
+        figures.append(("heatmap", year,
+            f"Coverage and Quality Class of Q2 {year} Actual-Use Estimates by Province/Territory and Industry",
+            f"Provisional (W1-01 pending peer review). Q2 {year} panel of the W1-01 coverage heatmap. Cell labels "
+            "show the quality and availability class of each published estimate, not adoption rates: AD = A–D, "
+            "primary and sensitivity; E = sensitivity only; F = too unreliable to be published; .. = unavailable. "
+            "Q2 estimates describe reported AI use in the previous 12 months, not calendar-year adoption, for the "
+            "in-scope employer-establishment population of each segment (W1-04); valid numeric zeros are preserved. "
+            f"Denominator: 208 candidate segment-year keys; {a_d} A–D (Table 1), single-year coverage, not "
+            f"transition eligibility (Figures 4–7). Column codes are CSBC NAICS categories.{extra} Source: Statistics Canada, "
+            f"Table {tid} (Statistics Canada, {key}); {vera}."))
+    for key, group, per, title_group in (("geo_png", "province/territory", 16, "Province/Territory"),
+                                         ("ind_png", "industry", 13, "Industry")):
+        for year in ("2025", "2026"):
+            r = retention[year]
+            prev = str(int(year) - 1)
+            stage = "Development" if year == "2025" else "Temporal Test, Eligibility Metadata Only"
+            extra = " No 2026 adoption values are shown." if year == "2026" else ""
+            figures.append((key, year,
+                f"Retention of Core A–D Transition Pairs by {title_group}, {prev} to {year} ({stage})",
+                "Provisional (W1-03; labelled provisional by its author pending reconciliation with W1-01 and "
+                f"W1-02). {prev} to {year} panel of the W1-03 figure by {group}. "
+                "Bars show the share of candidate transition pairs retained under the primary rule (numeric and "
+                f"A–D quality in both cycles); labels show retained/candidate pairs ({per} per {group}). "
+                f"Retained: {r['retained_pairs']} of {r['candidate_pairs']} ({pct(r['retained_pairs'])}%).{extra} "
+                "Pair counts are not business counts or survey weights. Source: Statistics Canada, Tables "
+                f"{tables[prev][0]} and {tables[year][0]} (Statistics Canada, {tables[prev][1]}, "
+                f"{tables[year][1]}); {villarreal}."))
 
-    def fit_svg(path, max_w, max_h):
-        drawing = svg2rlg(path)
-        scale = min(max_w / drawing.width, max_h / drawing.height)
-        drawing.width, drawing.height = drawing.width * scale, drawing.height * scale
-        drawing.scale(scale, scale)
-        return drawing
-
-    max_fig_h = lh - 2 * margin - 2.3 * inch
-    d, n = retention["2025"], retention["2026"]
-    fig_common = (
-        f"Bars show the share of candidate transition pairs retained under the primary rule (numeric and "
-        f"A–D quality in both cycles); labels show retained/candidate pairs. Denominator: 208 candidate "
-        f"pairs per transition. Retained: {d['retained_pairs']} of {d['candidate_pairs']} "
-        f"({pct(d['retained_pairs'])}%) for {TRANSITIONS['2025']} and {n['retained_pairs']} of "
-        f"{n['candidate_pairs']} ({pct(n['retained_pairs'])}%) for {TRANSITIONS['2026']}. The "
-        f"{TRANSITIONS['2026']} panel uses eligibility metadata only; no 2026 adoption values are shown. "
-        "Pair counts are not business counts or survey weights. The figure was labelled provisional by its "
-        "author pending reconciliation with W1-01 and W1-02.")
-    figures = [
-        ("Figure 1", "Coverage and Quality Class of Q2 Actual-Use Estimates by Province/Territory and "
-         "Industry, 2024–2026", fit_svg(PDF_INPUTS["heatmap"][0], frame_w_land, max_fig_h),
-         "Provisional (W1-01 pending peer review). Measure: quality and availability class of each published "
-         "Q2 estimate of AI use in the previous 12 months; each estimate refers to the in-scope "
-         "employer-establishment population of its segment (W1-04). Cell labels show the class, not adoption rates. "
-         "Denominator: 208 candidate segments per survey year (13 provinces/territories × 16 industries); 624 "
-         "in total. Classes: A–D primary and sensitivity; E sensitivity only; F too unreliable to be published "
-         "(suppressed by Statistics Canada for quality); .. unavailable; X source row absent (none in this "
-         "scope). Retention shown is single-year coverage, not transition eligibility; counts by class are "
-         f"given in Table 1. 2026 cells show quality metadata only. Source: {SOURCES_Q2}; Vera, W1-01 "
-         f"(commit {short(W1_01_COMMIT)})."),
-        ("Figure 2", "Retention of Core A–D Transition Pairs by Province/Territory, 2024 to 2025 and "
-         "2025 to 2026", fit_image(PDF_INPUTS["geo_png"][0], frame_w_land, max_fig_h),
-         "Provisional (W1-03). Groups: 16 candidate pairs per province/territory. " + fig_common +
-         f" Source: {SOURCES_Q2}; Villarreal, W1-03 (commit {short(W1_03_COMMIT)})."),
-        ("Figure 3", "Retention of Core A–D Transition Pairs by Industry, 2024 to 2025 and 2025 to 2026",
-         fit_image(PDF_INPUTS["ind_png"][0], frame_w_land, max_fig_h),
-         "Provisional (W1-03). Groups: 13 candidate pairs per industry. " + fig_common +
-         f" Source: {SOURCES_Q2}; Villarreal, W1-03 (commit {short(W1_03_COMMIT)})."),
-    ]
+    smallest = []
     story.append(NextPageTemplate("landscape"))
-    for i, (num, ttl, flowable, txt) in enumerate(figures):
-        story.append(PageBreak())
-        story.append(KeepTogether([Paragraph(num, label), Paragraph(esc(ttl), title), flowable,
-                                   Spacer(1, 6), note(txt)]))
+    with tempfile.TemporaryDirectory() as tmp:
+        for number, (kind, year, ttl, txt) in enumerate(figures, start=1):
+            head = [Paragraph(f"Figure {number}", label), Paragraph(esc(ttl), title)]
+            tail = [Spacer(1, 6), note(txt)]
+            used = sum(f.wrap(frame_w_land, frame_h_land)[1] + f.getSpaceBefore() + f.getSpaceAfter()
+                       for f in head + tail)
+            max_w, max_h = frame_w_land, frame_h_land - used - 4
+            if kind == "heatmap":
+                svg_file = Path(tmp) / f"heatmap_{year}.svg"
+                svg_file.write_text(heatmap_panel_svg(PDF_INPUTS["heatmap"][0], year), encoding="utf-8")
+                drawing = svg2rlg(str(svg_file))
+                scale = min(max_w / drawing.width, max_h / drawing.height)
+                drawing.width, drawing.height = drawing.width * scale, drawing.height * scale
+                drawing.scale(scale, scale)
+                flowable, text_pt = drawing, HEATMAP_SMALLEST_FONT * scale
+            else:
+                buf, (w_px, h_px) = retention_panel_png(PDF_INPUTS[kind][0], kind, year)
+                w_pt, h_pt = w_px / RETENTION_DPI * 72, h_px / RETENTION_DPI * 72
+                scale = min(max_w / w_pt, max_h / h_pt)
+                flowable = Image(buf, width=w_pt * scale, height=h_pt * scale)
+                text_pt = RETENTION_SMALLEST_FONT * scale
+            smallest.append((f"Figure {number}", round(text_pt, 2)))
+            if text_pt < MIN_TEXT_PT:
+                raise ValueError(f"Figure {number}: smallest text {text_pt:.2f} pt is below {MIN_TEXT_PT} pt")
+            story.append(PageBreak())
+            story.append(KeepTogether(head + [flowable] + tail))
 
-    # References ---------------------------------------------------------------
-    hanging = ParagraphStyle("ref", parent=body, leftIndent=0.5 * inch, firstLineIndent=-0.5 * inch,
-                             spaceAfter=8)
-    story += [NextPageTemplate("portrait"), PageBreak(), Paragraph("References", h2)]
-    story += [Paragraph(ref, hanging) for ref in REFERENCES]
+        # References -----------------------------------------------------------
+        hanging = ParagraphStyle("ref", parent=body, leftIndent=0.5 * inch, firstLineIndent=-0.5 * inch,
+                                 spaceAfter=8)
+        story += [NextPageTemplate("portrait"), PageBreak(), Paragraph("References", h2)]
+        story += [Paragraph(ref, hanging) for ref in REFERENCES]
 
-    out.parent.mkdir(parents=True, exist_ok=True)
-    doc.build(story)
-    return retention
+        out.parent.mkdir(parents=True, exist_ok=True)
+        doc.build(story)
+    return smallest
 
 
 def main():
@@ -506,8 +609,9 @@ def main():
     write_markdown(counts, memo, out / "quality_flag_distribution.md")
     print(f"Wrote {out / 'quality_flag_distribution.csv'} and {out / 'quality_flag_distribution.md'}")
     if not args.tables_only:
-        build_pdf(counts, memo, Path(args.pdf))
-        print(f"Wrote {args.pdf}")
+        smallest = build_pdf(counts, memo, Path(args.pdf))
+        print(f"Wrote {args.pdf}; smallest figure text (pt): " +
+              ", ".join(f"{name} {size}" for name, size in smallest))
 
 
 if __name__ == "__main__":
