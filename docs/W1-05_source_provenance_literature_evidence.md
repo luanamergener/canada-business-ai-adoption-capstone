@@ -2,7 +2,7 @@
 **Owner:** Angelyza Antonio (Angel)  
 **Project:** *Predictive Analytics of Artificial Intelligence Adoption Across Canadian Business Segments*  
 **Deliverable:** W1-05 — source provenance and literature evidence  
-**Status:** Working draft based only on the supplied proposal and six-week execution plan
+**Status:** Revised working document; dedicated literature synthesis scheduled for W2-05
 
 ## 1. Research context and evidence boundary
 
@@ -23,27 +23,28 @@ The source register (`source_register.csv`) records the official Statistics Cana
 - **Canadian Business Counts:** These provide business-count context. The proposal explicitly cautions that they are not CSBC respondent counts or survey weights and that NAICS/population differences and official warnings limit time-series interpretation.
 - **GDP and productivity:** The proposal treats these as descriptive context because publication timing and revised vintages fail the historical availability checks for prediction.
 
-The proposal states that all 17 recommended Statistics Canada tables were downloaded and audited. The register includes the 17 table references named in the proposal and the related publications cited there. The register reflects the proposal's description; the final team should re-check exact titles, table metadata, URLs, and release dates against the original source pages before submission.
+The source register records the 17 Statistics Canada table references identified in the project proposal. According to the review confirmation for PR #1, the 17 table IDs and titles have been verified against the W1-04 catalogue; the catalogue also records the release dates for the survey tables. This verification is limited to the metadata documented in that catalogue. URLs and any remaining bibliographic details should be treated as verified only where supporting evidence has been recorded.
 
 ## 3. Preliminary analytical evidence supplied in the proposal
 
 The proposal describes the audit and development comparisons as preliminary feasibility work. For the primary Core architecture—prior Q2 actual use, geography, and industry—the A–D design contains 156 development observations for 2024→2025 and 146 observations reserved for the 2025→2026 temporal test. The 2026 segment-level outcomes are not to be used for feature, model, hyperparameter, or threshold selection; the test is planned as a one-time evaluation after model freeze.
 
-In the supplied preliminary results, the Core Linear model's MAE is 4.568 percentage points compared with 4.469 for persistence. Linear therefore does not currently outperform persistence on MAE, although its reported RMSE is lower (6.334 compared with 7.169). These results do not establish practical predictive value; the proposal says meaningful improvement must be judged against a stakeholder-reviewed tolerance. Incremental feature comparisons using planned use and business counts did not meet the stated feasibility rule, and Ridge B produced negative predictions. The frozen Core architecture and Linear challenger should therefore be described accurately, with persistence retained as the primary benchmark.
+The proposal-reported preliminary results indicate that the Core Linear model's MAE is 4.568 percentage points compared with 4.469 for persistence. Linear therefore does not currently outperform persistence on MAE, although its reported RMSE is lower (6.334 compared with 7.169). These results do not establish practical predictive value; the proposal says meaningful improvement must be judged against a stakeholder-reviewed tolerance. Incremental feature comparisons using planned use and business counts did not meet the stated feasibility rule, and Ridge B produced negative predictions. The frozen Core architecture and Linear challenger should therefore be described accurately, with persistence retained as the primary benchmark.
 
 The proposal also reports an exploratory 2025 non-planning barrier profile with a two-cluster solution under the stated checks. The proposal itself limits interpretation: these are conditional aggregate profiles, not confirmed business types. Other years and organizational-change profiles did not support robust segmentation. These exploratory results should not be promoted into definitive business categories.
 
 ## 4. Literature evidence: current status and next work
 
-The supplied proposal contains official statistical references and an analytical publication by Do, Sood, and Johnston (2026). It does **not** provide a list of separate peer-reviewed academic studies on AI adoption drivers, diffusion, barriers, or policy interventions. Consequently, this draft does not attribute findings to unspecified academic literature or claim that a systematic literature review has been completed.
+The project proposal cites official statistical sources and an analytical publication by Do, Sood, and Johnston (2026). The current evidence base does not yet document a dedicated synthesis of peer-reviewed research on business AI adoption, adoption drivers, diffusion, barriers, or policy interventions. Accordingly, this deliverable does not claim that a systematic literature review or dedicated academic literature synthesis has been completed.
 
-To complete the literature component, Angel should add verified academic and policy sources addressing:
-1. business-level AI adoption and diffusion;
-2. organizational, workforce, cost, knowledge, privacy/security, and infrastructure factors that may relate to adoption;
-3. responsible interpretation of aggregate adoption indicators for regional or industry policy;
-4. prediction benchmarks, temporal validation, and the limits of short time series.
+The dedicated literature review and synthesis are scheduled for W2-05. The planned review will examine:
 
-For each added source, record the exact bibliographic details, research setting and population, method, findings actually reported by the authors, limitations, and relevance to the project's research question. Do not use a general claim as evidence unless the cited source directly supports it. Keep published Statistics Canada estimates distinct from findings in external studies and from the team's own analyses.
+1. Business-level AI adoption and diffusion.
+2. Organizational, workforce, cost, knowledge, privacy and security, and infrastructure factors associated with adoption.
+3. Responsible interpretation of aggregate adoption indicators for regional and industry policy.
+4. Prediction benchmarks, temporal validation, and the limitations of short time series.
+
+For each source included in the W2-05 synthesis, the team will record its bibliographic details, research setting and population, method, findings reported by the authors, limitations, and relevance to the research question. Claims will be attributed to sources only where the cited evidence supports them. Published Statistics Canada estimates, findings from external research, and results from the team's own analyses will remain clearly distinguished.
 
 ## 5. Interpretation safeguards
 
