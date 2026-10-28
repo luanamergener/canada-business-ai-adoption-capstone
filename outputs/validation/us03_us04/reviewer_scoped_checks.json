@@ -1,0 +1,99 @@
+{
+  "status": "INCOMPLETE",
+  "exit_code": 2,
+  "checks": {
+    "source_fingerprints": {
+      "status": "BLOCKED",
+      "required_fingerprints": 145,
+      "verified_fingerprints": 0,
+      "archive_directory_available": false,
+      "source_bytes_read": false,
+      "reason": "Archive unavailable or full-source access not authorized in safe reviewer mode; a directory alone does not establish integrity"
+    },
+    "independent_deliverables": {
+      "status": "PASSED",
+      "synthetic_zero_F_E_and_key_checks": true,
+      "aggregate_partitions_and_dictionary_checks": true,
+      "script_static_safety": [
+        {
+          "script": "build_notebook.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "execute_notebook_inprocess.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "measurement_workflow.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "reconcile_handoff.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "selection_workflow.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "validate_deliverables.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        },
+        {
+          "script": "test_integration_contract.py",
+          "syntax": "Passed",
+          "forbidden_imports": []
+        }
+      ],
+      "reconciliation_synthetic_tests": {
+        "passed": 10,
+        "checks": [
+          "valid metadata scope and internal joins",
+          "duplicate keys rejected",
+          "wrong lag rejected",
+          "false-negative A-D rejected",
+          "numeric suppressed pair rejected",
+          "coverage-quality mismatch rejected",
+          "safe CSV schema accepted",
+          "outcome column rejected before row parsing",
+          "end-to-end synthetic mismatch surfaced without adoption",
+          "checksum mismatch rejected"
+        ],
+        "fixtures": "Synthetic metadata only; no real Fernando deliverable processed"
+      },
+      "source_data_read": false,
+      "independent_acceptance": false
+    },
+    "notebook_execution_binding": {
+      "status": "BLOCKED",
+      "changed_scripts": [
+        "validate_deliverables.py"
+      ],
+      "reason": "Historical notebook is not evidence of execution with changed scripts"
+    },
+    "source_metadata_joins": {
+      "status": "BLOCKED",
+      "reason": "Legacy loader opens mixed-year outcome-bearing files; not executed"
+    }
+  },
+  "original_archive_bytes_read": false,
+  "project_models_fitted": false,
+  "source_integrity_passed": false,
+  "independent_acceptance": false,
+  "historical_records_preserved": true,
+  "validator_sha256": "6439a7090d00dec47d873bc09af1189e542e756dc0b5fa15760b43a5b9c10dad",
+  "focused_regression_tests": {
+    "tests_run": 9,
+    "passed": 9,
+    "failures": 0,
+    "errors": 0,
+    "script_sha256": "dd5b69833dd21526bc44465b5aa2fd9cdccb697a88f8be2baa9ced3882259be0",
+    "scope": "Artificial files and controlled failure-state tests; executed for this publication"
+  }
+}
