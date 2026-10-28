@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "W1-01-original-Q2-2024-2026",
+  "approval_basis": "Hashes copied from the previously verified W1-01 execution manifest, independently checked during the read-only review. They were not recalculated from current source files to establish approval.",
+  "inputs": [
+    {
+      "relative_path": "01_Actual_Adoption_Q2_2024/33100825.csv",
+      "bytes": 3958233,
+      "sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+    },
+    {
+      "relative_path": "01_Actual_Adoption_Q2_2024/33100825_MetaData.csv",
+      "bytes": 10145,
+      "sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+    },
+    {
+      "relative_path": "02_Actual_Adoption_Q2_2025/33101004.csv",
+      "bytes": 3964099,
+      "sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+    },
+    {
+      "relative_path": "02_Actual_Adoption_Q2_2025/33101004_MetaData.csv",
+      "bytes": 10146,
+      "sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+    },
+    {
+      "relative_path": "03_Actual_Adoption_Q2_2026/33101167.csv",
+      "bytes": 3966295,
+      "sha256": "f1a913a677f60c599db0e6a4341b403428b85303337284f6a4bc70e78a22735f",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+    },
+    {
+      "relative_path": "03_Actual_Adoption_Q2_2026/33101167_MetaData.csv",
+      "bytes": 10147,
+      "sha256": "f5d60c4d7fe6844901f1907bb5fba09ae0246db0e68673203163f08ae952cfc7",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+    },
+    {
+      "relative_path": "Inventario.csv",
+      "sha256": "26895794781f3518e98582ac6d9cffd94a115f91615ed931553dcb3da998d735",
+      "role": "Local inventory; validated after the six source files so a changed estimate reports its own hash mismatch."
+    }
+  ],
+  "verification_limits": "Pins the approved local bytes; does not establish source authenticity, retrieval date, publication eligibility or methodological validity. A new snapshot requires explicit review of this version-controlled manifest. The execution pipeline never updates this file."
+}
