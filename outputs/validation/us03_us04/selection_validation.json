@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "panel_rows": 624,
+    "geographies": 13,
+    "industries": 16,
+    "candidate_transition_rows": 416,
+    "per_transition_counts": [
+      {
+        "target_year": 2025,
+        "candidate_pairs": 208,
+        "retained_pairs": 156,
+        "numeric_pairs": 193,
+        "excluded_pairs": 52,
+        "retained_percent": 75.0
+      },
+      {
+        "target_year": 2026,
+        "candidate_pairs": 208,
+        "retained_pairs": 146,
+        "numeric_pairs": 188,
+        "excluded_pairs": 62,
+        "retained_percent": 70.1923076923077
+      }
+    ],
+    "test_numeric_availability": "Inherited core_numeric flag; outcome values not loaded",
+    "test_target_value_columns_loaded": [],
+    "test_flags_independently_recomputed_from_values": false,
+    "development_flags_independently_recomputed": true,
+    "independent_reviewer_approval": false,
+    "publication_status": "Local only",
+    "source_status": "Local proposal-stage package; not published in GitHub; provisional pending Fernando reconciliation",
+    "count_reconciliation": [
+      {
+        "year": 2025,
+        "reference": 156,
+        "observed": 156,
+        "matches": true
+      },
+      {
+        "year": 2026,
+        "reference": 146,
+        "observed": 146,
+        "matches": true
+      }
+    ],
+    "structural_checks_pass": true
+  },
+  "read_operations": [
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/predictive_development_2024_2025.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_actual",
+        "lag_actual",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "operation": "explicit usecols projection"
+    },
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/predictive_temporal_test_2025_2026.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "operation": "explicit usecols projection"
+    },
+    {
+      "file": "SOURCE_ARCHIVE_NOT_INCLUDED/data_cleaned/master_segment_year_panel.csv",
+      "columns": [
+        "Year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "actual_quality",
+        "planned_quality"
+      ],
+      "operation": "explicit usecols projection"
+    }
+  ],
+  "environment": {
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.2"
+  },
+  "notebook_execution": "All code cells executed in order"
+}

@@ -1,0 +1,46 @@
+{
+  "source_package": "SOURCE_ARCHIVE_NOT_INCLUDED",
+  "github_repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "github_commit": "41e79c9b3cb93e398655982e5044161c192821f2",
+  "source_status": "Local proposal-stage package; not published in GitHub; provisional pending Fernando reconciliation",
+  "primary_quality": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "test_metadata_allowlist": [
+    "target_year",
+    "GEO",
+    "NAICS",
+    "segment_id",
+    "predictor_year",
+    "target_quality",
+    "lag_actual_quality",
+    "core_numeric",
+    "core_AD"
+  ],
+  "panel_metadata_allowlist": [
+    "Year",
+    "GEO",
+    "NAICS",
+    "segment_id",
+    "actual_quality",
+    "planned_quality"
+  ],
+  "development_allowlist": [
+    "target_year",
+    "GEO",
+    "NAICS",
+    "segment_id",
+    "predictor_year",
+    "target_actual",
+    "lag_actual",
+    "target_quality",
+    "lag_actual_quality",
+    "core_numeric",
+    "core_AD"
+  ],
+  "audit_date": "2026-10-22",
+  "timezone": "America/Toronto"
+}

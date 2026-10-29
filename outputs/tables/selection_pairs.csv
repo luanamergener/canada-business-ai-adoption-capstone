@@ -1,0 +1,417 @@
+target_year,GEO,NAICS,segment_id,predictor_year,target_quality,lag_actual_quality,core_numeric,core_AD,selection_category,has_F,has_x,has_unavailable,has_not_applicable,has_E
+2025,Newfoundland and Labrador,11,Newfoundland and Labrador|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,21,Newfoundland and Labrador|21,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,23,Newfoundland and Labrador|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,31-33,Newfoundland and Labrador|31-33,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,41,Newfoundland and Labrador|41,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,44-45,Newfoundland and Labrador|44-45,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,48-49,Newfoundland and Labrador|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,51,Newfoundland and Labrador|51,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Newfoundland and Labrador,52,Newfoundland and Labrador|52,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Newfoundland and Labrador,53,Newfoundland and Labrador|53,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Newfoundland and Labrador,54,Newfoundland and Labrador|54,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Newfoundland and Labrador,56,Newfoundland and Labrador|56,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,62,Newfoundland and Labrador|62,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,71,Newfoundland and Labrador|71,2024,A,C,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,72,Newfoundland and Labrador|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Newfoundland and Labrador,81,Newfoundland and Labrador|81,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,11,Prince Edward Island|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,21,Prince Edward Island|21,2024,A,..,False,False,Excluded: nonnumeric,False,False,True,False,False
+2025,Prince Edward Island,23,Prince Edward Island|23,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,31-33,Prince Edward Island|31-33,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,41,Prince Edward Island|41,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Prince Edward Island,44-45,Prince Edward Island|44-45,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Prince Edward Island,48-49,Prince Edward Island|48-49,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,51,Prince Edward Island|51,2024,F,C,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Prince Edward Island,52,Prince Edward Island|52,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,53,Prince Edward Island|53,2024,C,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,54,Prince Edward Island|54,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Prince Edward Island,56,Prince Edward Island|56,2024,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Prince Edward Island,62,Prince Edward Island|62,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,71,Prince Edward Island|71,2024,A,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Prince Edward Island,72,Prince Edward Island|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Prince Edward Island,81,Prince Edward Island|81,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,11,Nova Scotia|11,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,21,Nova Scotia|21,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,23,Nova Scotia|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,31-33,Nova Scotia|31-33,2024,B,B,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,41,Nova Scotia|41,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,44-45,Nova Scotia|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,48-49,Nova Scotia|48-49,2024,B,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,51,Nova Scotia|51,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,52,Nova Scotia|52,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,53,Nova Scotia|53,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,54,Nova Scotia|54,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,56,Nova Scotia|56,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nova Scotia,62,Nova Scotia|62,2024,D,C,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,71,Nova Scotia|71,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,72,Nova Scotia|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nova Scotia,81,Nova Scotia|81,2024,B,B,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,11,New Brunswick|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,21,New Brunswick|21,2024,A,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,New Brunswick,23,New Brunswick|23,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,31-33,New Brunswick|31-33,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,41,New Brunswick|41,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,44-45,New Brunswick|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,48-49,New Brunswick|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,51,New Brunswick|51,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,New Brunswick,52,New Brunswick|52,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,New Brunswick,53,New Brunswick|53,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,54,New Brunswick|54,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,New Brunswick,56,New Brunswick|56,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,62,New Brunswick|62,2024,B,B,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,71,New Brunswick|71,2024,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,New Brunswick,72,New Brunswick|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,New Brunswick,81,New Brunswick|81,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,11,Quebec|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,21,Quebec|21,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,23,Quebec|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,31-33,Quebec|31-33,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,41,Quebec|41,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,44-45,Quebec|44-45,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,48-49,Quebec|48-49,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,51,Quebec|51,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Quebec,52,Quebec|52,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Quebec,53,Quebec|53,2024,D,D,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,54,Quebec|54,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Quebec,56,Quebec|56,2024,B,C,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,62,Quebec|62,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,71,Quebec|71,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,72,Quebec|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Quebec,81,Quebec|81,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,11,Ontario|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,21,Ontario|21,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Ontario,23,Ontario|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,31-33,Ontario|31-33,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,41,Ontario|41,2024,B,C,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,44-45,Ontario|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,48-49,Ontario|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,51,Ontario|51,2024,D,C,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,52,Ontario|52,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,53,Ontario|53,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,54,Ontario|54,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,56,Ontario|56,2024,B,D,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,62,Ontario|62,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,71,Ontario|71,2024,C,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,72,Ontario|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Ontario,81,Ontario|81,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,11,Manitoba|11,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,21,Manitoba|21,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,23,Manitoba|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,31-33,Manitoba|31-33,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,41,Manitoba|41,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Manitoba,44-45,Manitoba|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,48-49,Manitoba|48-49,2024,C,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,51,Manitoba|51,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Manitoba,52,Manitoba|52,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,53,Manitoba|53,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Manitoba,54,Manitoba|54,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,56,Manitoba|56,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,62,Manitoba|62,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,71,Manitoba|71,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,72,Manitoba|72,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Manitoba,81,Manitoba|81,2024,B,B,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,11,Saskatchewan|11,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,21,Saskatchewan|21,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,23,Saskatchewan|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,31-33,Saskatchewan|31-33,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,41,Saskatchewan|41,2024,B,D,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,44-45,Saskatchewan|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,48-49,Saskatchewan|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,51,Saskatchewan|51,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,52,Saskatchewan|52,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Saskatchewan,53,Saskatchewan|53,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Saskatchewan,54,Saskatchewan|54,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,56,Saskatchewan|56,2024,A,C,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,62,Saskatchewan|62,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,71,Saskatchewan|71,2024,D,D,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,72,Saskatchewan|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Saskatchewan,81,Saskatchewan|81,2024,B,C,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,11,Alberta|11,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,21,Alberta|21,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,23,Alberta|23,2024,C,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,31-33,Alberta|31-33,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,41,Alberta|41,2024,B,D,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,44-45,Alberta|44-45,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,48-49,Alberta|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,51,Alberta|51,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,52,Alberta|52,2024,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Alberta,53,Alberta|53,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,54,Alberta|54,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,56,Alberta|56,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,62,Alberta|62,2024,D,B,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,71,Alberta|71,2024,B,B,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,72,Alberta|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Alberta,81,Alberta|81,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,11,British Columbia|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,21,British Columbia|21,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,23,British Columbia|23,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,31-33,British Columbia|31-33,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,41,British Columbia|41,2024,D,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,44-45,British Columbia|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,48-49,British Columbia|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,51,British Columbia|51,2024,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,British Columbia,52,British Columbia|52,2024,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2025,British Columbia,53,British Columbia|53,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,54,British Columbia|54,2024,C,B,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,56,British Columbia|56,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,62,British Columbia|62,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,71,British Columbia|71,2024,C,C,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,72,British Columbia|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,British Columbia,81,British Columbia|81,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,11,Yukon|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,21,Yukon|21,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,23,Yukon|23,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,31-33,Yukon|31-33,2024,A,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Yukon,41,Yukon|41,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,44-45,Yukon|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,48-49,Yukon|48-49,2024,C,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,51,Yukon|51,2024,B,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Yukon,52,Yukon|52,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Yukon,53,Yukon|53,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,54,Yukon|54,2024,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Yukon,56,Yukon|56,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,62,Yukon|62,2024,F,C,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Yukon,71,Yukon|71,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,72,Yukon|72,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Yukon,81,Yukon|81,2024,B,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,11,Northwest Territories|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,21,Northwest Territories|21,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,23,Northwest Territories|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,31-33,Northwest Territories|31-33,2024,..,A,False,False,Excluded: nonnumeric,False,False,True,False,False
+2025,Northwest Territories,41,Northwest Territories|41,2024,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Northwest Territories,44-45,Northwest Territories|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,48-49,Northwest Territories|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,51,Northwest Territories|51,2024,F,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Northwest Territories,52,Northwest Territories|52,2024,C,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Northwest Territories,53,Northwest Territories|53,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,54,Northwest Territories|54,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,56,Northwest Territories|56,2024,A,E,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Northwest Territories,62,Northwest Territories|62,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,71,Northwest Territories|71,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,72,Northwest Territories|72,2024,A,C,True,True,Retained A-D,False,False,False,False,False
+2025,Northwest Territories,81,Northwest Territories|81,2024,F,C,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Nunavut,11,Nunavut|11,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,21,Nunavut|21,2024,A,..,False,False,Excluded: nonnumeric,False,False,True,False,False
+2025,Nunavut,23,Nunavut|23,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,31-33,Nunavut|31-33,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,41,Nunavut|41,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,44-45,Nunavut|44-45,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,48-49,Nunavut|48-49,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,51,Nunavut|51,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,52,Nunavut|52,2024,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nunavut,53,Nunavut|53,2024,A,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Nunavut,54,Nunavut|54,2024,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2025,Nunavut,56,Nunavut|56,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,62,Nunavut|62,2024,A,A,True,True,Retained A-D,False,False,False,False,False
+2025,Nunavut,71,Nunavut|71,2024,..,A,False,False,Excluded: nonnumeric,False,False,True,False,False
+2025,Nunavut,72,Nunavut|72,2024,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2025,Nunavut,81,Nunavut|81,2024,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,11,Newfoundland and Labrador|11,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,21,Newfoundland and Labrador|21,2025,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Newfoundland and Labrador,23,Newfoundland and Labrador|23,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,31-33,Newfoundland and Labrador|31-33,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,41,Newfoundland and Labrador|41,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,44-45,Newfoundland and Labrador|44-45,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,48-49,Newfoundland and Labrador|48-49,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,51,Newfoundland and Labrador|51,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Newfoundland and Labrador,52,Newfoundland and Labrador|52,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Newfoundland and Labrador,53,Newfoundland and Labrador|53,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Newfoundland and Labrador,54,Newfoundland and Labrador|54,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Newfoundland and Labrador,56,Newfoundland and Labrador|56,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,62,Newfoundland and Labrador|62,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,71,Newfoundland and Labrador|71,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,72,Newfoundland and Labrador|72,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Newfoundland and Labrador,81,Newfoundland and Labrador|81,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,11,Prince Edward Island|11,2025,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,21,Prince Edward Island|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,23,Prince Edward Island|23,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,31-33,Prince Edward Island|31-33,2025,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,41,Prince Edward Island|41,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,44-45,Prince Edward Island|44-45,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,48-49,Prince Edward Island|48-49,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,51,Prince Edward Island|51,2025,E,F,False,False,Excluded: nonnumeric,True,False,False,False,True
+2026,Prince Edward Island,52,Prince Edward Island|52,2025,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,53,Prince Edward Island|53,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,54,Prince Edward Island|54,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Prince Edward Island,56,Prince Edward Island|56,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,62,Prince Edward Island|62,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,71,Prince Edward Island|71,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,72,Prince Edward Island|72,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Prince Edward Island,81,Prince Edward Island|81,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,11,Nova Scotia|11,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,21,Nova Scotia|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,23,Nova Scotia|23,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,31-33,Nova Scotia|31-33,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,41,Nova Scotia|41,2025,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,44-45,Nova Scotia|44-45,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,48-49,Nova Scotia|48-49,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,51,Nova Scotia|51,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,52,Nova Scotia|52,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,53,Nova Scotia|53,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,54,Nova Scotia|54,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,56,Nova Scotia|56,2025,B,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nova Scotia,62,Nova Scotia|62,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,71,Nova Scotia|71,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,72,Nova Scotia|72,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nova Scotia,81,Nova Scotia|81,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,11,New Brunswick|11,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,21,New Brunswick|21,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,23,New Brunswick|23,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,31-33,New Brunswick|31-33,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,41,New Brunswick|41,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,44-45,New Brunswick|44-45,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,48-49,New Brunswick|48-49,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,51,New Brunswick|51,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,New Brunswick,52,New Brunswick|52,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,New Brunswick,53,New Brunswick|53,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,54,New Brunswick|54,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,New Brunswick,56,New Brunswick|56,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,62,New Brunswick|62,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,71,New Brunswick|71,2025,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,New Brunswick,72,New Brunswick|72,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,New Brunswick,81,New Brunswick|81,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,11,Quebec|11,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,21,Quebec|21,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,23,Quebec|23,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,31-33,Quebec|31-33,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,41,Quebec|41,2025,B,C,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,44-45,Quebec|44-45,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,48-49,Quebec|48-49,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,51,Quebec|51,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Quebec,52,Quebec|52,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Quebec,53,Quebec|53,2025,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Quebec,54,Quebec|54,2025,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Quebec,56,Quebec|56,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,62,Quebec|62,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,71,Quebec|71,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,72,Quebec|72,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Quebec,81,Quebec|81,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,11,Ontario|11,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,21,Ontario|21,2025,B,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Ontario,23,Ontario|23,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,31-33,Ontario|31-33,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,41,Ontario|41,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,44-45,Ontario|44-45,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,48-49,Ontario|48-49,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,51,Ontario|51,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,52,Ontario|52,2025,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Ontario,53,Ontario|53,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,54,Ontario|54,2025,B,D,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,56,Ontario|56,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,62,Ontario|62,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,71,Ontario|71,2025,E,C,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Ontario,72,Ontario|72,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Ontario,81,Ontario|81,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,11,Manitoba|11,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,21,Manitoba|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,23,Manitoba|23,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,31-33,Manitoba|31-33,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,41,Manitoba|41,2025,B,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Manitoba,44-45,Manitoba|44-45,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,48-49,Manitoba|48-49,2025,B,C,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,51,Manitoba|51,2025,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Manitoba,52,Manitoba|52,2025,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Manitoba,53,Manitoba|53,2025,C,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Manitoba,54,Manitoba|54,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,56,Manitoba|56,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,62,Manitoba|62,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,71,Manitoba|71,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,72,Manitoba|72,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Manitoba,81,Manitoba|81,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,11,Saskatchewan|11,2025,D,B,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,21,Saskatchewan|21,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,23,Saskatchewan|23,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,31-33,Saskatchewan|31-33,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,41,Saskatchewan|41,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,44-45,Saskatchewan|44-45,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,48-49,Saskatchewan|48-49,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,51,Saskatchewan|51,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,52,Saskatchewan|52,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Saskatchewan,53,Saskatchewan|53,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Saskatchewan,54,Saskatchewan|54,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,56,Saskatchewan|56,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,62,Saskatchewan|62,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,71,Saskatchewan|71,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,72,Saskatchewan|72,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Saskatchewan,81,Saskatchewan|81,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,11,Alberta|11,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,21,Alberta|21,2025,C,B,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,23,Alberta|23,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,31-33,Alberta|31-33,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,41,Alberta|41,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,44-45,Alberta|44-45,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,48-49,Alberta|48-49,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,51,Alberta|51,2025,C,D,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,52,Alberta|52,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Alberta,53,Alberta|53,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,54,Alberta|54,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,56,Alberta|56,2025,B,C,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,62,Alberta|62,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,71,Alberta|71,2025,E,B,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Alberta,72,Alberta|72,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Alberta,81,Alberta|81,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,11,British Columbia|11,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,21,British Columbia|21,2025,E,D,True,False,Excluded: numeric E,False,False,False,False,True
+2026,British Columbia,23,British Columbia|23,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,31-33,British Columbia|31-33,2025,B,B,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,41,British Columbia|41,2025,D,D,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,44-45,British Columbia|44-45,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,48-49,British Columbia|48-49,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,51,British Columbia|51,2025,D,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,British Columbia,52,British Columbia|52,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,British Columbia,53,British Columbia|53,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,54,British Columbia|54,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,56,British Columbia|56,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,62,British Columbia|62,2025,D,C,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,71,British Columbia|71,2025,C,C,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,72,British Columbia|72,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,British Columbia,81,British Columbia|81,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,11,Yukon|11,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,21,Yukon|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,23,Yukon|23,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,31-33,Yukon|31-33,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,41,Yukon|41,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,44-45,Yukon|44-45,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,48-49,Yukon|48-49,2025,F,C,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,51,Yukon|51,2025,A,B,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,52,Yukon|52,2025,A,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Yukon,53,Yukon|53,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,54,Yukon|54,2025,F,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,56,Yukon|56,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,62,Yukon|62,2025,F,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,71,Yukon|71,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Yukon,72,Yukon|72,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Yukon,81,Yukon|81,2025,F,B,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Northwest Territories,11,Northwest Territories|11,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,21,Northwest Territories|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,23,Northwest Territories|23,2025,D,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,31-33,Northwest Territories|31-33,2025,F,..,False,False,Excluded: nonnumeric,True,False,True,False,False
+2026,Northwest Territories,41,Northwest Territories|41,2025,E,F,False,False,Excluded: nonnumeric,True,False,False,False,True
+2026,Northwest Territories,44-45,Northwest Territories|44-45,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,48-49,Northwest Territories|48-49,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,51,Northwest Territories|51,2025,F,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Northwest Territories,52,Northwest Territories|52,2025,A,C,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,53,Northwest Territories|53,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,54,Northwest Territories|54,2025,B,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,56,Northwest Territories|56,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Northwest Territories,62,Northwest Territories|62,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Northwest Territories,71,Northwest Territories|71,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,72,Northwest Territories|72,2025,C,A,True,True,Retained A-D,False,False,False,False,False
+2026,Northwest Territories,81,Northwest Territories|81,2025,E,F,False,False,Excluded: nonnumeric,True,False,False,False,True
+2026,Nunavut,11,Nunavut|11,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,21,Nunavut|21,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,23,Nunavut|23,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,31-33,Nunavut|31-33,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,41,Nunavut|41,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,44-45,Nunavut|44-45,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,48-49,Nunavut|48-49,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Nunavut,51,Nunavut|51,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,52,Nunavut|52,2025,F,E,False,False,Excluded: nonnumeric,True,False,False,False,True
+2026,Nunavut,53,Nunavut|53,2025,E,A,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nunavut,54,Nunavut|54,2025,F,F,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Nunavut,56,Nunavut|56,2025,A,A,True,True,Retained A-D,False,False,False,False,False
+2026,Nunavut,62,Nunavut|62,2025,F,A,False,False,Excluded: nonnumeric,True,False,False,False,False
+2026,Nunavut,71,Nunavut|71,2025,A,..,False,False,Excluded: nonnumeric,False,False,True,False,False
+2026,Nunavut,72,Nunavut|72,2025,E,E,True,False,Excluded: numeric E,False,False,False,False,True
+2026,Nunavut,81,Nunavut|81,2025,A,A,True,True,Retained A-D,False,False,False,False,False

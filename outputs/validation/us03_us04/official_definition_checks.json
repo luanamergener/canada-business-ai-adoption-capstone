@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-10-22",
+  "scope": "AI overall-use/planning wording, response branches and conditional follow-up populations; no outcome values",
+  "instruments": {
+    "2024Q2": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17",
+      "item": "Q22 overall use; application types under Yes",
+      "route": "Overall prior-12-month use; realized changes are a separate user-only follow-up",
+      "access": "Official web page"
+    },
+    "2025Q2": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21?wbdisable=true",
+      "item": "Q28 overall use; application types under Yes",
+      "route": "Yes routes to Q29 changes; non-Yes skips to Q32; not a Q3 planner denominator",
+      "access": "Official web page with accessibility query parameter"
+    },
+    "2026Q2": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25",
+      "item": "Q33 overall use; application types under Yes",
+      "route": "Yes routes to Q34 realized changes; non-Yes routes to Q35 barriers; follow-up module differs",
+      "access": "Official web page"
+    },
+    "2024Q3": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18",
+      "item": "Q27 planning; No-branch reasons; Q29 intended changes",
+      "route": "Yes routes through Q28 to Q29; non-Yes skips to Q30",
+      "access": "Official page rendered in in-app browser after web-fetch failure"
+    },
+    "2025Q3": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22",
+      "item": "Q32 planning; No-branch reasons; Q34 intended changes",
+      "route": "Yes routes through Q33 to Q34; non-Yes skips to Q35",
+      "access": "Official page rendered in in-app browser after web-fetch failure"
+    },
+    "2026Q3": {
+      "url": "https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26",
+      "item": "Q34 planning; No-branch reasons; Q36 intended changes",
+      "route": "Yes routes through Q35 to Q36; non-Yes skips to Q37; LLM examples added under application type",
+      "access": "Official web page"
+    }
+  },
+  "conclusion": "Overall Q2 construct and Q3 conditional populations verified in all six instruments. Complete questionnaire invariance is not claimed; question numbering/context and 2026 follow-up/examples differ.",
+  "nonsurvey_unit_projection": {
+    "36100711": [
+      "Prices",
+      "UOM",
+      "SCALAR_FACTOR"
+    ],
+    "36100713": [
+      "Labour productivity and related measures",
+      "UOM",
+      "SCALAR_FACTOR"
+    ],
+    "VALUE_loaded": false,
+    "gdp_selected_unit": "Dollars, millions; Chained (2017) dollars price category",
+    "productivity_selected_unit": "Dollars, units; measure is real value added / hours worked; base-year not inferred from UOM"
+  },
+  "open_items": [
+    "Original retrieval timestamps and historical vintages",
+    "Final Fernando schema/version",
+    "Independent review"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "source_fingerprints_unchanged": 145,
+  "changed_sources": [],
+  "synthetic_zero_preserved": true,
+  "synthetic_F_missing_preserved": true,
+  "synthetic_E_excluded_from_primary": true,
+  "duplicate_keys_rejected": true,
+  "group_totals_reconcile": true,
+  "local_panel_transition_reconciliation": [
+    {
+      "cohort": "development",
+      "cycle": 2025,
+      "quality_field": "target_quality",
+      "matched_domains": 208
+    },
+    {
+      "cohort": "development",
+      "cycle": 2024,
+      "quality_field": "lag_actual_quality",
+      "matched_domains": 208
+    },
+    {
+      "cohort": "test_metadata",
+      "cycle": 2026,
+      "quality_field": "target_quality",
+      "matched_domains": 208
+    },
+    {
+      "cohort": "test_metadata",
+      "cycle": 2025,
+      "quality_field": "lag_actual_quality",
+      "matched_domains": 208
+    }
+  ],
+  "false_negative_AD_flag_rejected": true,
+  "output_dictionary_coverage": "All selection CSV columns documented",
+  "source_measures_documented": 17,
+  "dictionary_source_and_denominator_checks": "Passed",
+  "percentage_and_partition_checks": "Passed",
+  "reconciliation_synthetic_tests": {
+    "passed": 10,
+    "checks": [
+      "valid metadata scope and internal joins",
+      "duplicate keys rejected",
+      "wrong lag rejected",
+      "false-negative A-D rejected",
+      "numeric suppressed pair rejected",
+      "coverage-quality mismatch rejected",
+      "safe CSV schema accepted",
+      "outcome column rejected before row parsing",
+      "end-to-end synthetic mismatch surfaced without adoption",
+      "checksum mismatch rejected"
+    ],
+    "fixtures": "Synthetic metadata only; no real Fernando deliverable processed"
+  },
+  "real_Fernando_reconciliation": "Pending; no real handoff processed",
+  "script_static_safety": [
+    {
+      "script": "build_notebook.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "execute_notebook_inprocess.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "measurement_workflow.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "reconcile_handoff.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "selection_workflow.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "validate_deliverables.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    },
+    {
+      "script": "test_integration_contract.py",
+      "syntax": "Passed",
+      "forbidden_imports": []
+    }
+  ],
+  "notebook_execution": {
+    "code_cells_executed": 9,
+    "errors": 0,
+    "executed_at_utc": "2026-10-23T01:52:41.743957+00:00",
+    "python_version": "3.12.7",
+    "package_versions": {
+      "pandas": "2.2.2",
+      "numpy": "1.26.4",
+      "matplotlib": "3.9.2",
+      "IPython": "8.27.0",
+      "nbformat": "5.10.4"
+    },
+    "script_sha256": {
+      "build_notebook.py": "f123e7517617d6c54a7deccc127cb49be6a823202bf659dcb34fe194a5aefe5b",
+      "execute_notebook_inprocess.py": "01edb9fb198475c980ee5ca91652f9f78d4af5936aa244eeb6ee1f13a1358d84",
+      "measurement_workflow.py": "3bc78d9ad8dafa8f0d0bd69b5ab99c0f3834d4e197a2ecc880a9fae9b5ab930c",
+      "reconcile_handoff.py": "02ab3a31925bea88770f24032347b0d18714199fb12f0c0fa6a4686c56e42460",
+      "selection_workflow.py": "c64c5d52741deddf9c15e5b0fd7b50938c014dd420a15f0638a3eee6e1112db4",
+      "validate_deliverables.py": "2462f382148caa712dac48001b55d85b7aeb4ec6e583a2e36384d82ebea3b21d",
+      "test_integration_contract.py": "b571ae3ef943cdb37eab960e7ee5609ca499933eba2505224f9719498137b2f2"
+    },
+    "source_baseline_sha256": "9113fb238ef0459ef6023e85ef6aaadc0eb3aecc59f32eb8c856a7c11efd3831",
+    "execution_method": "Fresh-process, sequential IPython execution; socket-backed kernel blocked by sandbox",
+    "jupyter_kernel_launch": "Not verified: PermissionError binding local port",
+    "notebook_format_validation": "Passed",
+    "original_pipeline_executed": false
+  },
+  "independent_approval": false,
+  "publication": "Local only"
+}
