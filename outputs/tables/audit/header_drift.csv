@@ -1,0 +1,96 @@
+family,left_table,right_table,column_position,position_basis,left_header,right_header,change_type,review_status,evidence_source,left_header_observed,right_header_observed
+actual,33100825,33101004,1,CSV_columns,REF_DATE,REF_DATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,2,CSV_columns,GEO,GEO,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,3,CSV_columns,DGUID,DGUID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,4,CSV_columns,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,5,CSV_columns,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,6,CSV_columns,UOM,UOM,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,7,CSV_columns,UOM_ID,UOM_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,8,CSV_columns,SCALAR_FACTOR,SCALAR_FACTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,9,CSV_columns,SCALAR_ID,SCALAR_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,10,CSV_columns,VECTOR,VECTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,11,CSV_columns,COORDINATE,COORDINATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,12,CSV_columns,VALUE,VALUE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,13,CSV_columns,STATUS,STATUS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,14,CSV_columns,SYMBOL,SYMBOL,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,15,CSV_columns,TERMINATED,TERMINATED,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33100825,33101004,16,CSV_columns,DECIMALS,DECIMALS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+actual,33101004,33101167,1,metadata_dimensions,Geography,Geography,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+actual,33101004,33101167,2,metadata_dimensions,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+actual,33101004,33101167,3,metadata_dimensions,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+changes,33100881,33101048,1,CSV_columns,REF_DATE,REF_DATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,2,CSV_columns,GEO,GEO,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,3,CSV_columns,DGUID,DGUID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,4,CSV_columns,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,5,CSV_columns,Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services,Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,6,CSV_columns,UOM,UOM,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,7,CSV_columns,UOM_ID,UOM_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,8,CSV_columns,SCALAR_FACTOR,SCALAR_FACTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,9,CSV_columns,SCALAR_ID,SCALAR_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,10,CSV_columns,VECTOR,VECTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,11,CSV_columns,COORDINATE,COORDINATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,12,CSV_columns,VALUE,VALUE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,13,CSV_columns,STATUS,STATUS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,14,CSV_columns,SYMBOL,SYMBOL,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,15,CSV_columns,TERMINATED,TERMINATED,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33100881,33101048,16,CSV_columns,DECIMALS,DECIMALS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+changes,33101048,33101210,1,metadata_dimensions,Geography,Geography,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+changes,33101048,33101210,2,metadata_dimensions,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+changes,33101048,33101210,3,metadata_dimensions,Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services,Changes businesses or organizations will make when using artificial intelligence (AI) to produce goods or deliver services,wording_change_candidate,REQUIRES_REVIEW,metadata_dimension_names,False,False
+counts,33100761,33101014,1,CSV_columns,REF_DATE,REF_DATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,2,CSV_columns,GEO,GEO,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,3,CSV_columns,DGUID,DGUID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,4,CSV_columns,Employment size,Employment size,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,5,CSV_columns,North American Industry Classification System (NAICS),North American Industry Classification System (NAICS),unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,6,CSV_columns,UOM,UOM,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,7,CSV_columns,UOM_ID,UOM_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,8,CSV_columns,SCALAR_FACTOR,SCALAR_FACTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,9,CSV_columns,SCALAR_ID,SCALAR_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,10,CSV_columns,VECTOR,VECTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,11,CSV_columns,COORDINATE,COORDINATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,12,CSV_columns,VALUE,VALUE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,13,CSV_columns,STATUS,STATUS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,14,CSV_columns,SYMBOL,SYMBOL,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,15,CSV_columns,TERMINATED,TERMINATED,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33100761,33101014,16,CSV_columns,DECIMALS,DECIMALS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+counts,33101014,33101174,1,metadata_dimensions,Geography,Geography,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+counts,33101014,33101174,2,metadata_dimensions,Employment size,Employment size,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+counts,33101014,33101174,3,metadata_dimensions,North American Industry Classification System (NAICS),North American Industry Classification System (NAICS),unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+planned,33100878,33101045,1,CSV_columns,REF_DATE,REF_DATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,2,CSV_columns,GEO,GEO,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,3,CSV_columns,DGUID,DGUID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,4,CSV_columns,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,5,CSV_columns,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,6,CSV_columns,UOM,UOM,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,7,CSV_columns,UOM_ID,UOM_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,8,CSV_columns,SCALAR_FACTOR,SCALAR_FACTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,9,CSV_columns,SCALAR_ID,SCALAR_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,10,CSV_columns,VECTOR,VECTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,11,CSV_columns,COORDINATE,COORDINATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,12,CSV_columns,VALUE,VALUE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,13,CSV_columns,STATUS,STATUS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,14,CSV_columns,SYMBOL,SYMBOL,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,15,CSV_columns,TERMINATED,TERMINATED,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33100878,33101045,16,CSV_columns,DECIMALS,DECIMALS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+planned,33101045,33101207,1,metadata_dimensions,Geography,Geography,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+planned,33101045,33101207,2,metadata_dimensions,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+planned,33101045,33101207,3,metadata_dimensions,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months,Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+reasons,33100879,33101046,1,CSV_columns,REF_DATE,REF_DATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,2,CSV_columns,GEO,GEO,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,3,CSV_columns,DGUID,DGUID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,4,CSV_columns,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,5,CSV_columns,Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months ,Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months,formatting_only,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,6,CSV_columns,UOM,UOM,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,7,CSV_columns,UOM_ID,UOM_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,8,CSV_columns,SCALAR_FACTOR,SCALAR_FACTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,9,CSV_columns,SCALAR_ID,SCALAR_ID,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,10,CSV_columns,VECTOR,VECTOR,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,11,CSV_columns,COORDINATE,COORDINATE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,12,CSV_columns,VALUE,VALUE,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,13,CSV_columns,STATUS,STATUS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,14,CSV_columns,SYMBOL,SYMBOL,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,15,CSV_columns,TERMINATED,TERMINATED,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33100879,33101046,16,CSV_columns,DECIMALS,DECIMALS,unchanged,STRUCTURAL_MATCH,observed_headers,True,True
+reasons,33101046,33101208,1,metadata_dimensions,Geography,Geography,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+reasons,33101046,33101208,2,metadata_dimensions,Business characteristics,Business characteristics,unchanged,STRUCTURAL_MATCH,metadata_dimension_names,False,False
+reasons,33101046,33101208,3,metadata_dimensions,Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months,Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months ,formatting_only,STRUCTURAL_MATCH,metadata_dimension_names,False,False
