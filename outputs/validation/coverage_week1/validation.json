@@ -1,0 +1,82 @@
+{
+  "PDF_compilation_deferred_to_integration": true,
+  "PNG_resolution_dpi": 300,
+  "actual_use_W1_01_reconciliation": {
+    "2024": {
+      "candidate_keys": 208,
+      "numeric_available": 201,
+      "published_zeros": 53,
+      "quality_flags": {
+        "..": 2,
+        "A": 118,
+        "B": 34,
+        "C": 29,
+        "D": 13,
+        "E": 7,
+        "F": 5
+      },
+      "source_rows": 208,
+      "status": "MATCHED_W1_01"
+    },
+    "2025": {
+      "candidate_keys": 208,
+      "numeric_available": 199,
+      "published_zeros": 37,
+      "quality_flags": {
+        "..": 2,
+        "A": 86,
+        "B": 35,
+        "C": 25,
+        "D": 21,
+        "E": 32,
+        "F": 7
+      },
+      "source_rows": 208,
+      "status": "MATCHED_W1_01"
+    }
+  },
+  "adoption_cell_rows_checked": 832,
+  "all_figure_labels_match_exported_tables": true,
+  "conditional_profile_rows_checked": 832,
+  "dependency_hashes_verified": {
+    "src/__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+    "src/config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+    "src/data_audit.py": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+    "src/data_quality.py": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b"
+  },
+  "figures_visually_reviewed": 7,
+  "final_width_inches": 6.5,
+  "independent_segment_year_profiles_matched": 1664,
+  "metadata_sources": 8,
+  "minimum_text_pt": 8.5,
+  "protected_observation_files_opened": 0,
+  "raw_rows_independently_checked": 116312,
+  "skipped_tests": 0,
+  "source_values_exported": false,
+  "status": "PASSED",
+  "survey_sources": 8,
+  "task_2_reconciliation": {
+    "comparison_scope": "in_scope_present_and_numeric_estimate_counts",
+    "reference_sha256": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
+    "status": "MATCHED"
+  },
+  "tests_run": 41,
+  "unique_source_files_opened": [
+    "33100825.csv",
+    "33100825_MetaData.csv",
+    "33100878.csv",
+    "33100878_MetaData.csv",
+    "33100879.csv",
+    "33100879_MetaData.csv",
+    "33100881.csv",
+    "33100881_MetaData.csv",
+    "33101004.csv",
+    "33101004_MetaData.csv",
+    "33101045.csv",
+    "33101045_MetaData.csv",
+    "33101046.csv",
+    "33101046_MetaData.csv",
+    "33101048.csv",
+    "33101048_MetaData.csv"
+  ]
+}

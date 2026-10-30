@@ -1,0 +1,52 @@
+{
+  "validation_passed": true,
+  "annual_denominator": 208,
+  "by_year": {
+    "2024": {
+      "candidate_keys": 208,
+      "source_rows": 208,
+      "quality_flags": {
+        "..": 2,
+        "A": 118,
+        "B": 34,
+        "C": 29,
+        "D": 13,
+        "E": 7,
+        "F": 5
+      },
+      "coverage_classes": {
+        "quality_A_D": 194,
+        "unavailable": 2,
+        "quality_E": 7,
+        "unreliable_F": 5
+      },
+      "numeric_available": 201,
+      "retained_primary": 194,
+      "retained_sensitivity": 201,
+      "published_zeros": 53
+    },
+    "2025": {
+      "candidate_keys": 208,
+      "source_rows": 208,
+      "quality_flags": {
+        "..": 2,
+        "A": 86,
+        "B": 35,
+        "C": 25,
+        "D": 21,
+        "E": 32,
+        "F": 7
+      },
+      "coverage_classes": {
+        "quality_A_D": 167,
+        "quality_E": 32,
+        "unreliable_F": 7,
+        "unavailable": 2
+      },
+      "numeric_available": 199,
+      "retained_primary": 167,
+      "retained_sensitivity": 199,
+      "published_zeros": 37
+    }
+  }
+}

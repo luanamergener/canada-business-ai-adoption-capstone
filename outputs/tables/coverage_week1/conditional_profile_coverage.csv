@@ -1,0 +1,833 @@
+table_id,family,year,geography_code,geography,industry_code,industry,population_role,defined_response_categories,observed_category_rows,missing_category_rows,numeric_categories,AD_categories,E_categories,F_categories,unavailable_categories,confidential_categories,not_applicable_categories,unclassified_categories,published_zero_categories,numeric_complete_profile,AD_complete_profile,denominator_rows,denominator_basis
+33100879,reasons,2024,10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,9,2,0,0,0,0,0,9,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,31-33,Manufacturing,non_planners,11,11,0,11,10,1,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,41,Wholesale trade,non_planners,11,11,0,9,9,0,2,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,44-45,Retail trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,51,Information and cultural industries,non_planners,11,11,0,10,10,0,1,0,0,0,0,5,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,53,Real estate and rental and leasing,non_planners,11,11,0,11,7,4,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,54,"Professional, scientific and technical services",non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,8,3,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,10,Newfoundland and Labrador,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,31-33,Manufacturing,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,41,Wholesale trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,44-45,Retail trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,51,Information and cultural industries,non_planners,11,11,0,9,9,0,2,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,52,Finance and insurance,non_planners,11,11,0,10,8,2,1,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,53,Real estate and rental and leasing,non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,9,2,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,72,Accommodation and food services,non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,11,Prince Edward Island,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,23,Construction,non_planners,11,11,0,11,8,3,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,48-49,Transportation and warehousing,non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,51,Information and cultural industries,non_planners,11,11,0,11,8,3,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,62,Health care and social assistance,non_planners,11,11,0,11,10,1,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,12,Nova Scotia,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,23,Construction,non_planners,11,11,0,10,8,2,1,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,31-33,Manufacturing,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,51,Information and cultural industries,non_planners,11,11,0,9,9,0,2,0,0,0,0,3,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,54,"Professional, scientific and technical services",non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,10,6,4,1,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,72,Accommodation and food services,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,13,New Brunswick,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,0,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,9,2,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,23,Construction,non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,31-33,Manufacturing,non_planners,11,11,0,11,10,1,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,44-45,Retail trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,51,Information and cultural industries,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,53,Real estate and rental and leasing,non_planners,11,11,0,11,7,4,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,10,1,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,24,Quebec,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,23,Construction,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,48-49,Transportation and warehousing,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,51,Information and cultural industries,non_planners,11,11,0,10,9,1,1,0,0,0,0,1,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,52,Finance and insurance,non_planners,11,11,0,7,7,0,4,0,0,0,0,5,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,62,Health care and social assistance,non_planners,11,11,0,11,9,2,0,0,0,0,0,0,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,72,Accommodation and food services,non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,35,Ontario,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,9,9,0,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,41,Wholesale trade,non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,44-45,Retail trade,non_planners,11,11,0,11,5,6,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,51,Information and cultural industries,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,54,"Professional, scientific and technical services",non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,62,Health care and social assistance,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,46,Manitoba,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,8,3,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,23,Construction,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,44-45,Retail trade,non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,48-49,Transportation and warehousing,non_planners,11,11,0,11,8,3,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,53,Real estate and rental and leasing,non_planners,11,11,0,11,9,2,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,62,Health care and social assistance,non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,47,Saskatchewan,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,8,3,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,44-45,Retail trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,51,Information and cultural industries,non_planners,11,11,0,11,9,2,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,52,Finance and insurance,non_planners,11,11,0,8,7,1,3,0,0,0,0,3,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,53,Real estate and rental and leasing,non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,9,2,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,72,Accommodation and food services,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,48,Alberta,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,9,2,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,23,Construction,non_planners,11,11,0,11,9,2,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,0,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,48-49,Transportation and warehousing,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,51,Information and cultural industries,non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,54,"Professional, scientific and technical services",non_planners,11,11,0,11,10,1,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,9,2,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,59,British Columbia,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,23,Construction,non_planners,11,11,0,11,9,2,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,41,Wholesale trade,non_planners,11,11,0,8,8,0,3,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,54,"Professional, scientific and technical services",non_planners,11,11,0,8,6,2,3,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,62,Health care and social assistance,non_planners,11,11,0,6,5,1,5,0,0,0,0,5,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,71,"Arts, entertainment and recreation",non_planners,11,11,0,9,8,1,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,60,Yukon,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,48-49,Transportation and warehousing,non_planners,11,11,0,9,9,0,2,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,54,"Professional, scientific and technical services",non_planners,11,11,0,9,8,1,2,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,72,Accommodation and food services,non_planners,11,11,0,9,8,1,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,61,Northwest Territories,81,Other services (except public administration),non_planners,11,11,0,11,9,2,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,23,Construction,non_planners,11,11,0,11,8,3,0,0,0,0,0,8,True,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,41,Wholesale trade,non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,44-45,Retail trade,non_planners,11,11,0,9,9,0,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,8,8,0,3,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,62,Health care and social assistance,non_planners,11,11,0,6,6,0,5,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,72,Accommodation and food services,non_planners,11,11,0,8,8,0,3,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33100879,reasons,2024,62,Nunavut,81,Other services (except public administration),non_planners,11,11,0,11,9,2,0,0,0,0,0,9,True,False,11,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,31-33,Manufacturing,AI_planners,10,10,0,10,8,2,0,0,0,0,0,8,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,41,Wholesale trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,44-45,Retail trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,48-49,Transportation and warehousing,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,51,Information and cultural industries,AI_planners,10,10,0,6,4,2,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,52,Finance and insurance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,53,Real estate and rental and leasing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,54,"Professional, scientific and technical services",AI_planners,10,10,0,5,5,0,5,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,7,7,0,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,62,Health care and social assistance,AI_planners,10,10,0,10,7,3,0,0,0,0,0,7,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,72,Accommodation and food services,AI_planners,10,10,0,8,8,0,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,10,Newfoundland and Labrador,81,Other services (except public administration),AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,31-33,Manufacturing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,5,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,44-45,Retail trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,51,Information and cultural industries,AI_planners,10,10,0,8,8,0,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,52,Finance and insurance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,53,Real estate and rental and leasing,AI_planners,10,10,0,8,7,1,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,54,"Professional, scientific and technical services",AI_planners,10,10,0,8,4,4,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,9,9,0,1,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,62,Health care and social assistance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,72,Accommodation and food services,AI_planners,10,10,0,8,6,2,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,11,Prince Edward Island,81,Other services (except public administration),AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,4,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,31-33,Manufacturing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,41,Wholesale trade,AI_planners,10,10,0,5,4,1,5,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,44-45,Retail trade,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,48-49,Transportation and warehousing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,51,Information and cultural industries,AI_planners,10,10,0,10,8,2,0,0,0,0,0,2,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,52,Finance and insurance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,53,Real estate and rental and leasing,AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,54,"Professional, scientific and technical services",AI_planners,10,10,0,8,6,2,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,7,5,2,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,62,Health care and social assistance,AI_planners,10,10,0,3,3,0,7,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,71,"Arts, entertainment and recreation",AI_planners,10,10,0,8,8,0,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,72,Accommodation and food services,AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,12,Nova Scotia,81,Other services (except public administration),AI_planners,10,10,0,8,8,0,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,31-33,Manufacturing,AI_planners,10,10,0,9,9,0,1,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,41,Wholesale trade,AI_planners,10,10,0,5,5,0,5,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,51,Information and cultural industries,AI_planners,10,10,0,10,7,3,0,0,0,0,0,2,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,52,Finance and insurance,AI_planners,10,10,0,10,8,2,0,0,0,0,0,4,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,53,Real estate and rental and leasing,AI_planners,10,10,0,8,7,1,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,54,"Professional, scientific and technical services",AI_planners,10,10,0,8,5,3,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,62,Health care and social assistance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,71,"Arts, entertainment and recreation",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,72,Accommodation and food services,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,13,New Brunswick,81,Other services (except public administration),AI_planners,10,10,0,6,6,0,4,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,9,9,0,1,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,3,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,31-33,Manufacturing,AI_planners,10,10,0,6,4,2,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,41,Wholesale trade,AI_planners,10,10,0,8,6,2,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,44-45,Retail trade,AI_planners,10,10,0,10,6,4,0,0,0,0,0,4,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,48-49,Transportation and warehousing,AI_planners,10,10,0,10,8,2,0,0,0,0,0,4,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,51,Information and cultural industries,AI_planners,10,10,0,5,5,0,5,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,52,Finance and insurance,AI_planners,10,10,0,6,4,2,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,53,Real estate and rental and leasing,AI_planners,10,10,0,8,7,1,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,6,1,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,8,5,3,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,62,Health care and social assistance,AI_planners,10,10,0,8,6,2,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,71,"Arts, entertainment and recreation",AI_planners,10,10,0,6,5,1,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,72,Accommodation and food services,AI_planners,10,10,0,8,7,1,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,24,Quebec,81,Other services (except public administration),AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,9,7,2,1,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,23,Construction,AI_planners,10,10,0,7,7,0,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,31-33,Manufacturing,AI_planners,10,10,0,8,5,3,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,41,Wholesale trade,AI_planners,10,10,0,3,2,1,7,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,44-45,Retail trade,AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,48-49,Transportation and warehousing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,4,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,51,Information and cultural industries,AI_planners,10,10,0,5,3,2,5,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,52,Finance and insurance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,53,Real estate and rental and leasing,AI_planners,10,10,0,8,8,0,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,4,6,0,0,0,0,0,0,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,8,7,1,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,62,Health care and social assistance,AI_planners,10,10,0,7,4,3,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,6,1,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,72,Accommodation and food services,AI_planners,10,10,0,8,8,0,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,35,Ontario,81,Other services (except public administration),AI_planners,10,10,0,8,8,0,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,5,5,0,5,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,31-33,Manufacturing,AI_planners,10,10,0,7,5,2,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,41,Wholesale trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,44-45,Retail trade,AI_planners,10,10,0,7,2,5,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,48-49,Transportation and warehousing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,51,Information and cultural industries,AI_planners,10,10,0,9,7,2,1,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,52,Finance and insurance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,54,"Professional, scientific and technical services",AI_planners,10,10,0,6,4,2,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,62,Health care and social assistance,AI_planners,10,10,0,6,5,1,4,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,71,"Arts, entertainment and recreation",AI_planners,10,10,0,4,3,1,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,72,Accommodation and food services,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,46,Manitoba,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,9,5,4,1,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,23,Construction,AI_planners,10,10,0,10,7,3,0,0,0,0,0,7,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,31-33,Manufacturing,AI_planners,10,10,0,10,8,2,0,0,0,0,0,8,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,41,Wholesale trade,AI_planners,10,10,0,8,8,0,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,48-49,Transportation and warehousing,AI_planners,10,10,0,10,8,2,0,0,0,0,0,4,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,51,Information and cultural industries,AI_planners,10,10,0,8,4,4,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,52,Finance and insurance,AI_planners,10,10,0,8,6,2,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,53,Real estate and rental and leasing,AI_planners,10,10,0,9,9,0,1,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,5,2,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,6,0,4,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,62,Health care and social assistance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,71,"Arts, entertainment and recreation",AI_planners,10,10,0,8,8,0,2,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,72,Accommodation and food services,AI_planners,10,10,0,6,6,0,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,47,Saskatchewan,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,5,5,0,5,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,31-33,Manufacturing,AI_planners,10,10,0,8,6,2,2,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,41,Wholesale trade,AI_planners,10,10,0,10,4,6,0,0,0,0,0,3,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,44-45,Retail trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,51,Information and cultural industries,AI_planners,10,10,0,7,7,0,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,52,Finance and insurance,AI_planners,10,10,0,4,3,1,6,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,3,4,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,8,6,2,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,62,Health care and social assistance,AI_planners,10,10,0,5,4,1,5,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,72,Accommodation and food services,AI_planners,10,10,0,8,8,0,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,48,Alberta,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,5,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,8,8,0,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,7,5,2,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,23,Construction,AI_planners,10,10,0,10,6,4,0,0,0,0,0,3,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,31-33,Manufacturing,AI_planners,10,10,0,3,3,0,7,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,41,Wholesale trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,44-45,Retail trade,AI_planners,10,10,0,8,8,0,2,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,48-49,Transportation and warehousing,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,51,Information and cultural industries,AI_planners,10,10,0,2,2,0,8,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,52,Finance and insurance,AI_planners,10,10,0,7,5,2,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,53,Real estate and rental and leasing,AI_planners,10,10,0,8,5,3,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,54,"Professional, scientific and technical services",AI_planners,10,10,0,6,3,3,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,7,7,0,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,62,Health care and social assistance,AI_planners,10,10,0,4,3,1,6,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,7,0,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,72,Accommodation and food services,AI_planners,10,10,0,8,6,2,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,59,British Columbia,81,Other services (except public administration),AI_planners,10,10,0,8,5,3,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,31-33,Manufacturing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,41,Wholesale trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,48-49,Transportation and warehousing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,51,Information and cultural industries,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,52,Finance and insurance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,53,Real estate and rental and leasing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,8,2,0,0,0,0,0,8,True,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,62,Health care and social assistance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,71,"Arts, entertainment and recreation",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,72,Accommodation and food services,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,60,Yukon,81,Other services (except public administration),AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,31-33,Manufacturing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,41,Wholesale trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,44-45,Retail trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,51,Information and cultural industries,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,52,Finance and insurance,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,54,"Professional, scientific and technical services",AI_planners,10,10,0,8,8,0,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,62,Health care and social assistance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,71,"Arts, entertainment and recreation",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,72,Accommodation and food services,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,61,Northwest Territories,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,31-33,Manufacturing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,44-45,Retail trade,AI_planners,10,10,0,9,7,2,1,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,51,Information and cultural industries,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,52,Finance and insurance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,54,"Professional, scientific and technical services",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,62,Health care and social assistance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,71,"Arts, entertainment and recreation",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,72,Accommodation and food services,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33100881,changes,2024,62,Nunavut,81,Other services (except public administration),AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,8,3,0,0,0,0,0,7,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,8,3,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,23,Construction,non_planners,11,11,0,11,10,1,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,41,Wholesale trade,non_planners,11,11,0,9,9,0,2,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,48-49,Transportation and warehousing,non_planners,11,11,0,11,8,3,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,51,Information and cultural industries,non_planners,11,11,0,7,7,0,4,0,0,0,0,3,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,52,Finance and insurance,non_planners,11,11,0,9,7,2,2,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,53,Real estate and rental and leasing,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,54,"Professional, scientific and technical services",non_planners,11,11,0,10,8,2,1,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,7,4,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,10,Newfoundland and Labrador,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,6,6,0,5,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,51,Information and cultural industries,non_planners,11,11,0,8,7,1,3,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,52,Finance and insurance,non_planners,11,11,0,9,9,0,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,54,"Professional, scientific and technical services",non_planners,11,11,0,11,8,3,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,62,Health care and social assistance,non_planners,11,11,0,9,9,0,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,11,Prince Edward Island,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,31-33,Manufacturing,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,41,Wholesale trade,non_planners,11,11,0,11,4,7,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,51,Information and cultural industries,non_planners,11,11,0,11,8,3,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,52,Finance and insurance,non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,12,Nova Scotia,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,31-33,Manufacturing,non_planners,11,11,0,11,8,3,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,44-45,Retail trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,48-49,Transportation and warehousing,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,51,Information and cultural industries,non_planners,11,11,0,8,6,2,3,0,0,0,0,1,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,13,New Brunswick,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,31-33,Manufacturing,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,51,Information and cultural industries,non_planners,11,11,0,11,7,4,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,52,Finance and insurance,non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,53,Real estate and rental and leasing,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,72,Accommodation and food services,non_planners,11,11,0,11,9,2,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,24,Quebec,81,Other services (except public administration),non_planners,11,11,0,11,7,4,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,41,Wholesale trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,0,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,48-49,Transportation and warehousing,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,51,Information and cultural industries,non_planners,11,11,0,8,4,4,3,0,0,0,0,2,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,52,Finance and insurance,non_planners,11,11,0,10,9,1,1,0,0,0,0,1,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,35,Ontario,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,31-33,Manufacturing,non_planners,11,11,0,11,10,1,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,41,Wholesale trade,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,51,Information and cultural industries,non_planners,11,11,0,11,6,5,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,54,"Professional, scientific and technical services",non_planners,11,11,0,11,9,2,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,46,Manitoba,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,31-33,Manufacturing,non_planners,11,11,0,11,9,2,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,41,Wholesale trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,48-49,Transportation and warehousing,non_planners,11,11,0,11,6,5,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,51,Information and cultural industries,non_planners,11,11,0,6,6,0,5,0,0,0,0,5,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,62,Health care and social assistance,non_planners,11,11,0,11,10,1,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,47,Saskatchewan,81,Other services (except public administration),non_planners,11,11,0,11,10,1,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,31-33,Manufacturing,non_planners,11,11,0,11,11,0,0,0,0,0,0,5,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,44-45,Retail trade,non_planners,11,11,0,11,7,4,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,48-49,Transportation and warehousing,non_planners,11,11,0,11,6,5,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,51,Information and cultural industries,non_planners,11,11,0,10,7,3,1,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,3,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,54,"Professional, scientific and technical services",non_planners,11,11,0,11,10,1,0,0,0,0,0,5,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,62,Health care and social assistance,non_planners,11,11,0,11,6,5,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,72,Accommodation and food services,non_planners,11,11,0,11,8,3,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,48,Alberta,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,8,3,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,31-33,Manufacturing,non_planners,11,11,0,11,10,1,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,41,Wholesale trade,non_planners,11,11,0,11,9,2,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,44-45,Retail trade,non_planners,11,11,0,11,7,4,0,0,0,0,0,3,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,51,Information and cultural industries,non_planners,11,11,0,11,10,1,0,0,0,0,0,1,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,52,Finance and insurance,non_planners,11,11,0,11,8,3,0,0,0,0,0,4,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,7,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,54,"Professional, scientific and technical services",non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,4,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,2,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,8,3,0,0,0,0,0,2,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,1,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,59,British Columbia,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,23,Construction,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,31-33,Manufacturing,non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,41,Wholesale trade,non_planners,11,11,0,9,9,0,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,44-45,Retail trade,non_planners,11,11,0,7,7,0,4,0,0,0,0,4,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,6,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,51,Information and cultural industries,non_planners,11,11,0,7,7,0,4,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,54,"Professional, scientific and technical services",non_planners,11,11,0,8,8,0,3,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,71,"Arts, entertainment and recreation",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,60,Yukon,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,23,Construction,non_planners,11,11,0,7,7,0,4,0,0,0,0,6,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,31-33,Manufacturing,non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,44-45,Retail trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,0,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,48-49,Transportation and warehousing,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,53,Real estate and rental and leasing,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,54,"Professional, scientific and technical services",non_planners,11,11,0,9,8,1,2,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,62,Health care and social assistance,non_planners,11,11,0,8,8,0,3,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,71,"Arts, entertainment and recreation",non_planners,11,11,0,7,7,0,4,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,61,Northwest Territories,81,Other services (except public administration),non_planners,11,11,0,9,7,2,2,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,11,"Agriculture, forestry, fishing and hunting",non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,23,Construction,non_planners,11,11,0,11,8,3,0,0,0,0,0,6,True,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,31-33,Manufacturing,non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,41,Wholesale trade,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,44-45,Retail trade,non_planners,11,11,0,10,9,1,1,0,0,0,0,8,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,48-49,Transportation and warehousing,non_planners,11,11,0,9,9,0,2,0,0,0,0,7,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,51,Information and cultural industries,non_planners,11,11,0,11,11,0,0,0,0,0,0,8,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,52,Finance and insurance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,53,Real estate and rental and leasing,non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,54,"Professional, scientific and technical services",non_planners,11,11,0,9,9,0,2,0,0,0,0,9,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,56,"Administrative and support, waste management and remediation services",non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,62,Health care and social assistance,non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,71,"Arts, entertainment and recreation",non_planners,11,11,0,0,0,0,0,11,0,0,0,0,False,False,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,72,Accommodation and food services,non_planners,11,11,0,11,11,0,0,0,0,0,0,9,True,True,11,metadata_defined_response_categories_for_this_source
+33101046,reasons,2025,62,Nunavut,81,Other services (except public administration),non_planners,11,11,0,11,11,0,0,0,0,0,0,10,True,True,11,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,6,5,1,4,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,23,Construction,AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,31-33,Manufacturing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,41,Wholesale trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,44-45,Retail trade,AI_planners,10,10,0,10,5,5,0,0,0,0,0,3,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,48-49,Transportation and warehousing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,51,Information and cultural industries,AI_planners,10,10,0,8,7,1,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,52,Finance and insurance,AI_planners,10,10,0,3,3,0,7,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,53,Real estate and rental and leasing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,6,4,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,6,0,4,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,62,Health care and social assistance,AI_planners,10,10,0,6,6,0,4,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,72,Accommodation and food services,AI_planners,10,10,0,7,4,3,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,10,Newfoundland and Labrador,81,Other services (except public administration),AI_planners,10,10,0,5,5,0,5,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,31-33,Manufacturing,AI_planners,10,10,0,5,4,1,5,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,41,Wholesale trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,44-45,Retail trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,48-49,Transportation and warehousing,AI_planners,10,10,0,10,7,3,0,0,0,0,0,7,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,51,Information and cultural industries,AI_planners,10,10,0,9,3,6,1,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,52,Finance and insurance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,53,Real estate and rental and leasing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,54,"Professional, scientific and technical services",AI_planners,10,10,0,8,6,2,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,5,5,0,5,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,62,Health care and social assistance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,71,"Arts, entertainment and recreation",AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,72,Accommodation and food services,AI_planners,10,10,0,7,6,1,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,11,Prince Edward Island,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,23,Construction,AI_planners,10,10,0,8,8,0,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,31-33,Manufacturing,AI_planners,10,10,0,3,2,1,7,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,41,Wholesale trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,44-45,Retail trade,AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,48-49,Transportation and warehousing,AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,51,Information and cultural industries,AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,52,Finance and insurance,AI_planners,10,10,0,7,6,1,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,53,Real estate and rental and leasing,AI_planners,10,10,0,6,4,2,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,6,4,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,4,2,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,62,Health care and social assistance,AI_planners,10,10,0,8,7,1,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,5,2,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,72,Accommodation and food services,AI_planners,10,10,0,3,2,1,7,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,12,Nova Scotia,81,Other services (except public administration),AI_planners,10,10,0,8,8,0,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,6,6,0,4,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,23,Construction,AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,31-33,Manufacturing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,48-49,Transportation and warehousing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,51,Information and cultural industries,AI_planners,10,10,0,5,4,1,5,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,52,Finance and insurance,AI_planners,10,10,0,7,4,3,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,53,Real estate and rental and leasing,AI_planners,10,10,0,5,5,0,5,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,5,5,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,62,Health care and social assistance,AI_planners,10,10,0,7,5,2,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,71,"Arts, entertainment and recreation",AI_planners,10,10,0,8,7,1,2,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,72,Accommodation and food services,AI_planners,10,10,0,7,7,0,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,13,New Brunswick,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,8,8,0,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,7,6,1,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,23,Construction,AI_planners,10,10,0,7,4,3,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,31-33,Manufacturing,AI_planners,10,10,0,4,3,1,6,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,41,Wholesale trade,AI_planners,10,10,0,6,5,1,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,44-45,Retail trade,AI_planners,10,10,0,5,4,1,5,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,48-49,Transportation and warehousing,AI_planners,10,10,0,6,5,1,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,51,Information and cultural industries,AI_planners,10,10,0,7,7,0,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,52,Finance and insurance,AI_planners,10,10,0,7,7,0,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,53,Real estate and rental and leasing,AI_planners,10,10,0,8,6,2,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,4,6,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,10,7,3,0,0,0,0,0,3,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,62,Health care and social assistance,AI_planners,10,10,0,9,6,3,1,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,71,"Arts, entertainment and recreation",AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,72,Accommodation and food services,AI_planners,10,10,0,7,5,2,3,0,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,24,Quebec,81,Other services (except public administration),AI_planners,10,10,0,7,7,0,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,6,5,1,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,8,5,3,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,23,Construction,AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,31-33,Manufacturing,AI_planners,10,10,0,2,2,0,8,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,41,Wholesale trade,AI_planners,10,10,0,7,3,4,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,44-45,Retail trade,AI_planners,10,10,0,6,4,2,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,48-49,Transportation and warehousing,AI_planners,10,10,0,6,3,3,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,51,Information and cultural industries,AI_planners,10,10,0,10,5,5,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,52,Finance and insurance,AI_planners,10,10,0,6,4,2,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,53,Real estate and rental and leasing,AI_planners,10,10,0,6,5,1,4,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,5,2,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,9,6,3,1,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,62,Health care and social assistance,AI_planners,10,10,0,10,7,3,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,71,"Arts, entertainment and recreation",AI_planners,10,10,0,8,6,2,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,72,Accommodation and food services,AI_planners,10,10,0,8,7,1,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,35,Ontario,81,Other services (except public administration),AI_planners,10,10,0,5,5,0,5,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,23,Construction,AI_planners,10,10,0,7,6,1,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,31-33,Manufacturing,AI_planners,10,10,0,8,4,4,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,41,Wholesale trade,AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,44-45,Retail trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,48-49,Transportation and warehousing,AI_planners,10,10,0,6,6,0,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,51,Information and cultural industries,AI_planners,10,10,0,8,8,0,2,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,52,Finance and insurance,AI_planners,10,10,0,5,3,2,5,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,53,Real estate and rental and leasing,AI_planners,10,10,0,7,6,1,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,54,"Professional, scientific and technical services",AI_planners,10,10,0,5,5,0,5,0,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,5,1,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,62,Health care and social assistance,AI_planners,10,10,0,7,6,1,3,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,71,"Arts, entertainment and recreation",AI_planners,10,10,0,4,4,0,6,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,72,Accommodation and food services,AI_planners,10,10,0,6,5,1,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,46,Manitoba,81,Other services (except public administration),AI_planners,10,10,0,6,5,1,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,7,7,0,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,23,Construction,AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,31-33,Manufacturing,AI_planners,10,10,0,7,7,0,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,41,Wholesale trade,AI_planners,10,10,0,6,6,0,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,44-45,Retail trade,AI_planners,10,10,0,4,4,0,6,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,48-49,Transportation and warehousing,AI_planners,10,10,0,5,5,0,5,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,51,Information and cultural industries,AI_planners,10,10,0,8,7,1,2,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,52,Finance and insurance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,53,Real estate and rental and leasing,AI_planners,10,10,0,2,2,0,8,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,54,"Professional, scientific and technical services",AI_planners,10,10,0,6,5,1,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,9,9,0,1,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,62,Health care and social assistance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,71,"Arts, entertainment and recreation",AI_planners,10,10,0,9,9,0,1,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,72,Accommodation and food services,AI_planners,10,10,0,10,10,0,0,0,0,0,0,5,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,47,Saskatchewan,81,Other services (except public administration),AI_planners,10,10,0,8,4,4,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,23,Construction,AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,31-33,Manufacturing,AI_planners,10,10,0,8,8,0,2,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,44-45,Retail trade,AI_planners,10,10,0,4,4,0,6,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,51,Information and cultural industries,AI_planners,10,10,0,3,3,0,7,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,52,Finance and insurance,AI_planners,10,10,0,9,6,3,1,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,53,Real estate and rental and leasing,AI_planners,10,10,0,4,4,0,6,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,54,"Professional, scientific and technical services",AI_planners,10,10,0,10,7,3,0,0,0,0,0,1,True,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,6,4,2,4,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,62,Health care and social assistance,AI_planners,10,10,0,4,4,0,6,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,71,"Arts, entertainment and recreation",AI_planners,10,10,0,7,7,0,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,72,Accommodation and food services,AI_planners,10,10,0,7,6,1,3,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,48,Alberta,81,Other services (except public administration),AI_planners,10,10,0,8,8,0,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,10,10,0,0,0,0,0,0,3,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,5,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,31-33,Manufacturing,AI_planners,10,10,0,3,3,0,7,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,41,Wholesale trade,AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,44-45,Retail trade,AI_planners,10,10,0,7,7,0,3,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,48-49,Transportation and warehousing,AI_planners,10,10,0,7,5,2,3,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,51,Information and cultural industries,AI_planners,10,10,0,9,6,3,1,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,52,Finance and insurance,AI_planners,10,10,0,9,2,7,1,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,53,Real estate and rental and leasing,AI_planners,10,10,0,8,7,1,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,54,"Professional, scientific and technical services",AI_planners,10,10,0,5,5,0,5,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,8,7,1,2,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,62,Health care and social assistance,AI_planners,10,10,0,5,4,1,5,0,0,0,0,1,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,71,"Arts, entertainment and recreation",AI_planners,10,10,0,6,6,0,4,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,72,Accommodation and food services,AI_planners,10,10,0,8,7,1,2,0,0,0,0,3,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,59,British Columbia,81,Other services (except public administration),AI_planners,10,10,0,8,8,0,2,0,0,0,0,2,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,8,8,0,2,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,23,Construction,AI_planners,10,10,0,10,10,0,0,0,0,0,0,7,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,31-33,Manufacturing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,51,Information and cultural industries,AI_planners,10,10,0,9,9,0,1,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,52,Finance and insurance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,6,1,3,0,0,0,0,4,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,62,Health care and social assistance,AI_planners,10,10,0,8,8,0,2,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,71,"Arts, entertainment and recreation",AI_planners,10,10,0,9,9,0,1,0,0,0,0,8,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,72,Accommodation and food services,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,60,Yukon,81,Other services (except public administration),AI_planners,10,10,0,7,7,0,3,0,0,0,0,5,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,31-33,Manufacturing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,41,Wholesale trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,44-45,Retail trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,48-49,Transportation and warehousing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,51,Information and cultural industries,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,52,Finance and insurance,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,53,Real estate and rental and leasing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,54,"Professional, scientific and technical services",AI_planners,10,10,0,6,6,0,4,0,0,0,0,6,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,62,Health care and social assistance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,4,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,71,"Arts, entertainment and recreation",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,72,Accommodation and food services,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,61,Northwest Territories,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,11,"Agriculture, forestry, fishing and hunting",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,23,Construction,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,31-33,Manufacturing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,41,Wholesale trade,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,44-45,Retail trade,AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,48-49,Transportation and warehousing,AI_planners,10,10,0,10,10,0,0,0,0,0,0,6,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,51,Information and cultural industries,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,52,Finance and insurance,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,53,Real estate and rental and leasing,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,54,"Professional, scientific and technical services",AI_planners,10,10,0,7,7,0,3,0,0,0,0,7,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,56,"Administrative and support, waste management and remediation services",AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,62,Health care and social assistance,AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,71,"Arts, entertainment and recreation",AI_planners,10,10,0,0,0,0,0,10,0,0,0,0,False,False,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,72,Accommodation and food services,AI_planners,10,10,0,10,10,0,0,0,0,0,0,9,True,True,10,metadata_defined_response_categories_for_this_source
+33101048,changes,2025,62,Nunavut,81,Other services (except public administration),AI_planners,10,10,0,10,10,0,0,0,0,0,0,8,True,True,10,metadata_defined_response_categories_for_this_source

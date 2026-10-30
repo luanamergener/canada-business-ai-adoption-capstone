@@ -1,0 +1,68 @@
+{
+  "commit_created": false,
+  "coverage_table_sha256": {
+    "adoption_coverage_cells.csv": "810bf1d9b4010ee800b39d3f8ac593c37e99cd1f919bb7e1205dbb8e6e12ed6d",
+    "conditional_profile_coverage.csv": "1c25da54d696b92b476eb96ec8624ca2350842223b65440f09182ddf93d881c7",
+    "coverage_summary.csv": "3b51f9ce445bd1c6892a3f3574b39624ae34dc527b9ed9a296e8e73904d02ccd"
+  },
+  "coverage_tables_byte_identical_after_corrections": true,
+  "dependency_modules_unchanged": {
+    "src/__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+    "src/config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+    "src/data_audit.py": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+    "src/data_quality.py": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b"
+  },
+  "findings": [
+    {
+      "correction": "Use private Figure/CanvasAgg objects and an isolated rc_context. Restore caller settings on success and failure; do not switch the global backend.",
+      "impact": "Could affect later figures in the shared main.py workflow; current tabulated coverage counts were unaffected",
+      "issue": "Rendering modified the caller global Matplotlib style and backend",
+      "observed_before_fix": {
+        "backend_after": "Agg",
+        "backend_before": "macosx",
+        "font_size_after": 8.5,
+        "font_size_before": 10.0
+      }
+    },
+    {
+      "correction": "Place small-count labels outside the bar in dark text; retain inside white labels for sufficiently long bars",
+      "impact": "Reproduced with synthetic low-coverage input; the four current real-data summary bars were already long enough",
+      "issue": "White labels on very short bars could sit outside the bar and lose contrast"
+    }
+  ],
+  "independent_original_source_validation": "116312 rows scanned; all 1664 study segment-year profiles matched",
+  "new_regression_tests": [
+    "Caller style and backend remain unchanged",
+    "Caller style restored after a rendering exception",
+    "Exports independent of caller styling",
+    "Short-bar labels are dark and placed outside the bar"
+  ],
+  "protected_2026_observation_files_opened": 0,
+  "push_performed": false,
+  "reconciliation": "W1-01 actual-use counts for both years and Task 2 scope availability matched",
+  "remaining_integration_steps": [
+    "APA figure numbering and existing pinned PDF compilation at report integration"
+  ],
+  "repository_modified": false,
+  "review_scope": "Local Task 3 package and permitted original 2024/2025 source files",
+  "skipped_tests": 0,
+  "statistical_or_scope_errors_found_in_current_counts": false,
+  "status": "PASSED_AFTER_CORRECTIONS",
+  "tests_passed": 36,
+  "unchanged_real_figure_files": [
+    "planned_coverage_2024.png",
+    "planned_coverage_2024.svg",
+    "planned_coverage_2025.png",
+    "planned_coverage_2025.svg",
+    "reasons_coverage_2024.png",
+    "reasons_coverage_2024.svg",
+    "reasons_coverage_2025.png",
+    "reasons_coverage_2025.svg",
+    "changes_coverage_2024.png",
+    "changes_coverage_2024.svg",
+    "changes_coverage_2025.png",
+    "changes_coverage_2025.svg",
+    "adoption_availability_summary.png",
+    "adoption_availability_summary.svg"
+  ]
+}

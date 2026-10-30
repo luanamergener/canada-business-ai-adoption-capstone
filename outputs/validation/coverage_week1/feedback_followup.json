@@ -1,0 +1,68 @@
+{
+  "PR_dependency_check": {
+    "all_four_pinned_dependencies_match": true,
+    "dependency_status": "ALREADY_MATCHED_REVIEWED_TASK_2",
+    "files": [
+      {
+        "PR_sha256": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b",
+        "local_reviewed_sha256": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b",
+        "repository_path": "src/data_quality.py",
+        "status": "MATCHED"
+      },
+      {
+        "PR_sha256": "ba713216cb03b730abecdbbd5809631d4eeaba2fa5e52b263e057f93b774c4d5",
+        "local_reviewed_sha256": "ba713216cb03b730abecdbbd5809631d4eeaba2fa5e52b263e057f93b774c4d5",
+        "repository_path": "tests/test_data_quality.py",
+        "status": "MATCHED"
+      },
+      {
+        "PR_sha256": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
+        "local_reviewed_sha256": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
+        "repository_path": "outputs/tables/data_quality/data_quality_summary.csv",
+        "status": "MATCHED"
+      },
+      {
+        "PR_sha256": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+        "local_reviewed_sha256": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+        "repository_path": "src/data_audit.py",
+        "status": "MATCHED"
+      },
+      {
+        "PR_sha256": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+        "local_reviewed_sha256": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+        "repository_path": "src/config/data_audit_sources.json",
+        "status": "MATCHED"
+      },
+      {
+        "PR_sha256": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+        "local_reviewed_sha256": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+        "repository_path": "src/__init__.py",
+        "status": "MATCHED"
+      }
+    ],
+    "head_branch": "feature/week1-data-quality",
+    "head_commit_checked": "ddbe95cfc383a1e21438df69f3a44a74308641fe",
+    "interpretation": "The checked PR head already contains the reviewed b86df24a version; no remote update was required for this dependency",
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/16"
+  },
+  "commit_created": false,
+  "findings_update": {
+    "category_cell_denominator_per_year": 2080,
+    "clustering_eligibility_not_decided": true,
+    "complete_A_E_intended_change_profiles": {
+      "2024": 54,
+      "2025": 43
+    },
+    "generated_from": "outputs/tables/coverage_week1/coverage_summary.csv",
+    "segment_denominator_per_year": 208,
+    "unreliable_F_category_cells": {
+      "2024": 344,
+      "2025": 481
+    }
+  },
+  "push_performed": false,
+  "remote_repository_modified": false,
+  "reviewed_module_sha256": "348f6737647cbad16a09f3f70a902fea10dfff1bd0ab2cf34e4595d529c5b1f6",
+  "status": "COMPLETED",
+  "tests_passed": 41
+}
