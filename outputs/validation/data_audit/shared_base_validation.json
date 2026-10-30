@@ -1,0 +1,28 @@
+{
+  "allowed_inputs_unchanged_after_execution": 42,
+  "base_commit": "e7b4552fcaffc1362e4a51cadd1175de2e60143d",
+  "catalogue_sha256": "dfe60b2cf745574b383956afb20369469bcddf71e4aa7bf5d3c9744735b39ae5",
+  "cli_expected_exit_code": 2,
+  "development_columns": 28,
+  "development_rows": 208,
+  "files_sha256": {
+    "src/config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+    "src/data_audit.py": "48be74e655765730df928a1d03d79c603c9b75d707b5556d5a0bf4c7bc713988",
+    "tests/test_data_audit.py": "b85db6cbc28d1f3d48a5943a43759ad75b1b1fbac0b902072688530de9742a15"
+  },
+  "independent_acceptance": false,
+  "luana_extensions_implemented": false,
+  "metadata_files_passed": 17,
+  "models_fitted": false,
+  "prior_determinism_evidence": "Reused from unchanged structural summary logic; not a new two-run claim for this adapter",
+  "proposed_branch": "feature/data-preprocessing",
+  "protected_outcomes_accessed": false,
+  "protected_sources_blocked": 5,
+  "python_version": "3.12.7",
+  "source_archive_verification_enabled": true,
+  "source_files_structurally_passed": 12,
+  "source_results_match_previous_validated_package": true,
+  "source_rows_checked": 1104636,
+  "status": "PROVISIONAL_LOCAL_VALIDATION",
+  "tests_passed": 54
+}
