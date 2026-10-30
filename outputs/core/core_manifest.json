@@ -1,0 +1,100 @@
+{
+  "w1_01_dependency": {
+    "task": "W1-02",
+    "depends_on_task": "W1-01",
+    "depends_on_commit": "ec9965da1a4e4f9e3093fc09363beaf31c78915f",
+    "approval_status": "W1-01 review pending; dependency assumed for implementation",
+    "approved_input_manifest_sha256": "668b9b19099cd9f571e805708a696035f1d55633269069c4f78ad7a92721653c",
+    "coverage_implementation_sha256": "076bb0361afd8b352e787eba340e11393eb4050d2cd4304d7b328f676da47ace",
+    "change_policy": "Explicitly incorporate reviewed W1-01 changes, update this dependency record with evidence, and rerun both task suites. Never silently replace the dependency."
+  },
+  "source_provenance": {
+    "inventory_sha256": "26895794781f3518e98582ac6d9cffd94a115f91615ed931553dcb3da998d735",
+    "inputs": [
+      {
+        "relative_path": "01_Actual_Adoption_Q2_2024/33100825.csv",
+        "bytes": 3958233,
+        "sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+      },
+      {
+        "relative_path": "01_Actual_Adoption_Q2_2024/33100825_MetaData.csv",
+        "bytes": 10145,
+        "sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501"
+      },
+      {
+        "relative_path": "02_Actual_Adoption_Q2_2025/33101004.csv",
+        "bytes": 3964099,
+        "sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+      },
+      {
+        "relative_path": "02_Actual_Adoption_Q2_2025/33101004_MetaData.csv",
+        "bytes": 10146,
+        "sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401"
+      },
+      {
+        "relative_path": "03_Actual_Adoption_Q2_2026/33101167.csv",
+        "bytes": 3966295,
+        "sha256": "f1a913a677f60c599db0e6a4341b403428b85303337284f6a4bc70e78a22735f",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+      },
+      {
+        "relative_path": "03_Actual_Adoption_Q2_2026/33101167_MetaData.csv",
+        "bytes": 10147,
+        "sha256": "f5d60c4d7fe6844901f1907bb5fba09ae0246db0e68673203163f08ae952cfc7",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+      }
+    ],
+    "approved_snapshot_id": "W1-01-original-Q2-2024-2026",
+    "approved_input_manifest": "config/W1-01_approved_inputs.json",
+    "approved_input_manifest_sha256": "668b9b19099cd9f571e805708a696035f1d55633269069c4f78ad7a92721653c",
+    "python_version": "3.13.5",
+    "pipeline": "W1-01/Q2-single-year-v2",
+    "implementation_sha256": "076bb0361afd8b352e787eba340e11393eb4050d2cd4304d7b328f676da47ace",
+    "retrieval_date": "not established by local inventory; hashes identify snapshot"
+  },
+  "task": "W1-02",
+  "python_version": "3.13.5",
+  "implementation_sha256": "051b9a9f0267f1a8021ad99ee1fdaeffbb6ac3c3106ac7f0f6a612972dffb9e4",
+  "model_loader_sha256": "87dc8c36268cf0b8fbe97eb92ee6de57c80b1aeed14c11c98d1392fb531c7175",
+  "dependency_record_sha256": "7492d1884ca127f46e25c63e0b96b71651df36b0e50237eb9eb59a73a64b9b0c",
+  "output_hashes": {
+    "transition_eligibility.csv": "9c2e1c5670df5e4cb5a4018de37e01d693dad47bb8f0c37612440868e9aa9d1d",
+    "core_reconciliation.json": "97627ce2bce120237e225cd4fb5d6afb8e2dc97215133f235b362363414bf4b1",
+    "model_package/development.csv": "f749370deca46f012414131cfff4c09439ac79b6b54d623d13ea75d200f7c643",
+    "model_package/temporal_test_features.csv": "60768a051d082b26ba3046908dbfc5d17aa708e8950a71e3485e27a4285c615a",
+    "model_package/package_manifest.json": "8df9eeaa31a4b9b0ba33bf26895fd073e88c36b208b6e1b2d892f7994f300fe3"
+  },
+  "restricted_labels": "External package, not published; 146 primary labels. No access-isolation claim.",
+  "counts": {
+    "2024->2025": {
+      "candidates": 208,
+      "retained_primary": 156,
+      "excluded_primary": 52,
+      "sensitivity_numeric_pairs": 193,
+      "exclusion_reasons": {
+        "both_ineligible": 3,
+        "predictor_only_ineligible": 11,
+        "target_only_ineligible": 38
+      },
+      "missing_targets_before_filter": 9,
+      "retained_missing_outcomes": 0
+    },
+    "2025->2026": {
+      "candidates": 208,
+      "retained_primary": 146,
+      "excluded_primary": 62,
+      "sensitivity_numeric_pairs": 188,
+      "exclusion_reasons": {
+        "both_ineligible": 21,
+        "predictor_only_ineligible": 20,
+        "target_only_ineligible": 21
+      },
+      "missing_targets_before_filter": 16,
+      "retained_missing_outcomes": 0
+    }
+  }
+}
