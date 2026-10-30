@@ -1,0 +1,31 @@
+transition,dimension,code,category,candidates,eligible_primary,eligible_sensitivity,sensitivity_only,excluded_primary
+2024_2025,overall,all,All study segments,208,156,193,37,52
+2024_2025,geography,10,Newfoundland and Labrador,16,12,16,4,4
+2024_2025,geography,11,Prince Edward Island,16,9,14,5,7
+2024_2025,geography,12,Nova Scotia,16,9,16,7,7
+2024_2025,geography,13,New Brunswick,16,11,16,5,5
+2024_2025,geography,24,Quebec,16,13,16,3,3
+2024_2025,geography,35,Ontario,16,15,16,1,1
+2024_2025,geography,46,Manitoba,16,13,16,3,3
+2024_2025,geography,47,Saskatchewan,16,14,16,2,2
+2024_2025,geography,48,Alberta,16,15,16,1,1
+2024_2025,geography,59,British Columbia,16,14,16,2,2
+2024_2025,geography,60,Yukon,16,11,12,1,5
+2024_2025,geography,61,Northwest Territories,16,10,11,1,6
+2024_2025,geography,62,Nunavut,16,10,12,2,6
+2024_2025,industry,11,"Agriculture, forestry, fishing and hunting",13,13,13,0,0
+2024_2025,industry,21,"Mining, quarrying, and oil and gas extraction",13,9,11,2,4
+2024_2025,industry,23,Construction,13,13,13,0,0
+2024_2025,industry,31-33,Manufacturing,13,11,11,0,2
+2024_2025,industry,41,Wholesale trade,13,9,12,3,4
+2024_2025,industry,44-45,Retail trade,13,12,13,1,1
+2024_2025,industry,48-49,Transportation and warehousing,13,12,13,1,1
+2024_2025,industry,51,Information and cultural industries,13,4,10,6,9
+2024_2025,industry,52,Finance and insurance,13,3,12,9,10
+2024_2025,industry,53,Real estate and rental and leasing,13,8,12,4,5
+2024_2025,industry,54,"Professional, scientific and technical services",13,6,11,5,7
+2024_2025,industry,56,"Administrative and support, waste management and remediation services",13,10,13,3,3
+2024_2025,industry,62,Health care and social assistance,13,12,12,0,1
+2024_2025,industry,71,"Arts, entertainment and recreation",13,10,12,2,3
+2024_2025,industry,72,Accommodation and food services,13,12,13,1,1
+2024_2025,industry,81,Other services (except public administration),13,12,12,0,1
