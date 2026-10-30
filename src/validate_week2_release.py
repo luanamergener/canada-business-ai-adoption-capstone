@@ -28,21 +28,58 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_inherited_parent(root, validation):
+    """Enforce the explicit accepted parent; preserve historical base evidence.
+
+    New-parent mode verifies both manifest provenance and every owned W1 byte.
+    Legacy mode keeps the original manifest checks without rewriting that file.
+    No source dataset or analytical pipeline is executed by this function.
+    """
+    root, validation = Path(root), Path(validation)
+    accepted = validation / "accepted_week1_manifest.csv"
+    version = validation / "accepted_week1_version.json"
+    if accepted.is_symlink() or version.is_symlink():
+        raise ValueError("Parent records must not be symlinks")
+    if accepted.exists() != version.exists():
+        raise ValueError("Accepted-parent manifest and version must be provided together")
+    if accepted.exists():
+        record = json.loads(version.read_text())
+        if record["historical_manifest"] != "week1_base_manifest.csv":
+            raise ValueError("Historical parent path must be the fixed local manifest")
+        if (validation / record["historical_manifest"]).is_symlink():
+            raise ValueError("Historical parent record must not be a symlink")
+        if digest(validation / record["historical_manifest"]) != record["historical_manifest_sha256"]:
+            raise ValueError("Historical parent manifest changed")
+        if digest(accepted) != record["accepted_manifest_sha256"]:
+            raise ValueError("Accepted parent manifest changed")
+        manifest = accepted
+    else:
+        manifest = validation / "week1_base_manifest.csv"
+    with manifest.open() as handle:
+        rows = list(csv.DictReader(handle))
+    names = [row["path"] for row in rows]
+    if not rows or len(names) != len(set(names)):
+        raise ValueError("Empty or duplicate parent inventory")
+    for row in rows:
+        rel = Path(row["path"])
+        if rel.is_absolute() or ".." in rel.parts:
+            raise ValueError("Unsafe parent inventory path")
+        target = root / rel
+        # Reject symlink escapes before opening bytes; manifest metadata cannot
+        # authorize access outside this explicitly selected candidate root.
+        if target.is_symlink() or not target.resolve().is_relative_to(root.resolve()):
+            raise ValueError("Parent inventory escapes the candidate root")
+        if digest(target) != row["sha256"]:
+            raise ValueError("Inherited W1 content changed: " + str(rel))
+    return rows
+
+
 def validate():
     """Fail on changed base files, broken links, stale arithmetic or forbidden files."""
-    baseline = (
-        list(csv.DictReader(APPROVED.open()))
-        if APPROVED.exists()
-        else list(csv.DictReader((VALIDATION / "week1_base_manifest.csv").open()))
-    )
+    baseline = verify_inherited_parent(ROOT, VALIDATION)
     base = {row["path"] for row in baseline}
-    for row in baseline:
-        assert (
-            digest(ROOT / row["path"]) == row["sha256"]
-        ), f'Inherited Week 1 file modified: {row["path"]}'
-    # Store only paths and hashes: no source rows, credentials or raw datasets.
-    if APPROVED.exists():
-        (VALIDATION / "week1_base_manifest.csv").write_bytes(APPROVED.read_bytes())
+    # Historical publication fingerprints are immutable. A new accepted parent
+    # is a separate reviewed version, never an overwrite of the original base.
     # Explicit ownership keeps Git metadata and current/future teammate files
     # outside this contribution's audit and inventory, including when run in a worktree.
     week2_sources = {
@@ -50,6 +87,7 @@ def validate():
         "run_week2_notebooks.py",
         "test_week2.py",
         "validate_week2_release.py",
+        "test_parent_alignment.py",
         "requirements_week2.txt",
         "visualization_workflow.py", "validate_visualization.py", "requirements_visualization.txt",
     }
