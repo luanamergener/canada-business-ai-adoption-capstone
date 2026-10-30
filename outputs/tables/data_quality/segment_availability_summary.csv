@@ -1,0 +1,209 @@
+transition_id,geography_code,geography,industry_code,industry,predictor_year,target_year,predictor_row_present,target_row_present,predictor_numeric_available,target_numeric_available,availability_status,denominator_rows,denominator_basis
+core:10:11:2024:2025,10,Newfoundland and Labrador,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:21:2024:2025,10,Newfoundland and Labrador,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:23:2024:2025,10,Newfoundland and Labrador,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:31-33:2024:2025,10,Newfoundland and Labrador,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:41:2024:2025,10,Newfoundland and Labrador,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:44-45:2024:2025,10,Newfoundland and Labrador,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:48-49:2024:2025,10,Newfoundland and Labrador,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:51:2024:2025,10,Newfoundland and Labrador,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:52:2024:2025,10,Newfoundland and Labrador,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:53:2024:2025,10,Newfoundland and Labrador,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:54:2024:2025,10,Newfoundland and Labrador,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:56:2024:2025,10,Newfoundland and Labrador,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:62:2024:2025,10,Newfoundland and Labrador,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:71:2024:2025,10,Newfoundland and Labrador,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:72:2024:2025,10,Newfoundland and Labrador,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:10:81:2024:2025,10,Newfoundland and Labrador,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:11:2024:2025,11,Prince Edward Island,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:21:2024:2025,11,Prince Edward Island,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:23:2024:2025,11,Prince Edward Island,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:31-33:2024:2025,11,Prince Edward Island,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:41:2024:2025,11,Prince Edward Island,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:44-45:2024:2025,11,Prince Edward Island,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:48-49:2024:2025,11,Prince Edward Island,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:51:2024:2025,11,Prince Edward Island,51,Information and cultural industries,2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:52:2024:2025,11,Prince Edward Island,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:53:2024:2025,11,Prince Edward Island,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:54:2024:2025,11,Prince Edward Island,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:56:2024:2025,11,Prince Edward Island,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:62:2024:2025,11,Prince Edward Island,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:71:2024:2025,11,Prince Edward Island,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:72:2024:2025,11,Prince Edward Island,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:11:81:2024:2025,11,Prince Edward Island,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:11:2024:2025,12,Nova Scotia,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:21:2024:2025,12,Nova Scotia,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:23:2024:2025,12,Nova Scotia,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:31-33:2024:2025,12,Nova Scotia,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:41:2024:2025,12,Nova Scotia,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:44-45:2024:2025,12,Nova Scotia,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:48-49:2024:2025,12,Nova Scotia,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:51:2024:2025,12,Nova Scotia,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:52:2024:2025,12,Nova Scotia,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:53:2024:2025,12,Nova Scotia,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:54:2024:2025,12,Nova Scotia,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:56:2024:2025,12,Nova Scotia,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:62:2024:2025,12,Nova Scotia,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:71:2024:2025,12,Nova Scotia,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:72:2024:2025,12,Nova Scotia,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:12:81:2024:2025,12,Nova Scotia,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:11:2024:2025,13,New Brunswick,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:21:2024:2025,13,New Brunswick,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:23:2024:2025,13,New Brunswick,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:31-33:2024:2025,13,New Brunswick,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:41:2024:2025,13,New Brunswick,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:44-45:2024:2025,13,New Brunswick,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:48-49:2024:2025,13,New Brunswick,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:51:2024:2025,13,New Brunswick,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:52:2024:2025,13,New Brunswick,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:53:2024:2025,13,New Brunswick,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:54:2024:2025,13,New Brunswick,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:56:2024:2025,13,New Brunswick,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:62:2024:2025,13,New Brunswick,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:71:2024:2025,13,New Brunswick,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:72:2024:2025,13,New Brunswick,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:13:81:2024:2025,13,New Brunswick,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:11:2024:2025,24,Quebec,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:21:2024:2025,24,Quebec,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:23:2024:2025,24,Quebec,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:31-33:2024:2025,24,Quebec,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:41:2024:2025,24,Quebec,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:44-45:2024:2025,24,Quebec,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:48-49:2024:2025,24,Quebec,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:51:2024:2025,24,Quebec,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:52:2024:2025,24,Quebec,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:53:2024:2025,24,Quebec,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:54:2024:2025,24,Quebec,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:56:2024:2025,24,Quebec,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:62:2024:2025,24,Quebec,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:71:2024:2025,24,Quebec,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:72:2024:2025,24,Quebec,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:24:81:2024:2025,24,Quebec,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:11:2024:2025,35,Ontario,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:21:2024:2025,35,Ontario,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:23:2024:2025,35,Ontario,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:31-33:2024:2025,35,Ontario,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:41:2024:2025,35,Ontario,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:44-45:2024:2025,35,Ontario,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:48-49:2024:2025,35,Ontario,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:51:2024:2025,35,Ontario,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:52:2024:2025,35,Ontario,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:53:2024:2025,35,Ontario,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:54:2024:2025,35,Ontario,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:56:2024:2025,35,Ontario,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:62:2024:2025,35,Ontario,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:71:2024:2025,35,Ontario,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:72:2024:2025,35,Ontario,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:35:81:2024:2025,35,Ontario,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:11:2024:2025,46,Manitoba,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:21:2024:2025,46,Manitoba,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:23:2024:2025,46,Manitoba,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:31-33:2024:2025,46,Manitoba,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:41:2024:2025,46,Manitoba,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:44-45:2024:2025,46,Manitoba,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:48-49:2024:2025,46,Manitoba,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:51:2024:2025,46,Manitoba,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:52:2024:2025,46,Manitoba,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:53:2024:2025,46,Manitoba,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:54:2024:2025,46,Manitoba,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:56:2024:2025,46,Manitoba,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:62:2024:2025,46,Manitoba,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:71:2024:2025,46,Manitoba,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:72:2024:2025,46,Manitoba,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:46:81:2024:2025,46,Manitoba,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:11:2024:2025,47,Saskatchewan,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:21:2024:2025,47,Saskatchewan,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:23:2024:2025,47,Saskatchewan,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:31-33:2024:2025,47,Saskatchewan,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:41:2024:2025,47,Saskatchewan,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:44-45:2024:2025,47,Saskatchewan,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:48-49:2024:2025,47,Saskatchewan,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:51:2024:2025,47,Saskatchewan,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:52:2024:2025,47,Saskatchewan,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:53:2024:2025,47,Saskatchewan,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:54:2024:2025,47,Saskatchewan,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:56:2024:2025,47,Saskatchewan,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:62:2024:2025,47,Saskatchewan,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:71:2024:2025,47,Saskatchewan,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:72:2024:2025,47,Saskatchewan,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:47:81:2024:2025,47,Saskatchewan,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:11:2024:2025,48,Alberta,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:21:2024:2025,48,Alberta,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:23:2024:2025,48,Alberta,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:31-33:2024:2025,48,Alberta,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:41:2024:2025,48,Alberta,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:44-45:2024:2025,48,Alberta,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:48-49:2024:2025,48,Alberta,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:51:2024:2025,48,Alberta,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:52:2024:2025,48,Alberta,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:53:2024:2025,48,Alberta,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:54:2024:2025,48,Alberta,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:56:2024:2025,48,Alberta,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:62:2024:2025,48,Alberta,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:71:2024:2025,48,Alberta,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:72:2024:2025,48,Alberta,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:48:81:2024:2025,48,Alberta,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:11:2024:2025,59,British Columbia,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:21:2024:2025,59,British Columbia,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:23:2024:2025,59,British Columbia,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:31-33:2024:2025,59,British Columbia,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:41:2024:2025,59,British Columbia,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:44-45:2024:2025,59,British Columbia,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:48-49:2024:2025,59,British Columbia,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:51:2024:2025,59,British Columbia,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:52:2024:2025,59,British Columbia,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:53:2024:2025,59,British Columbia,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:54:2024:2025,59,British Columbia,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:56:2024:2025,59,British Columbia,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:62:2024:2025,59,British Columbia,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:71:2024:2025,59,British Columbia,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:72:2024:2025,59,British Columbia,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:59:81:2024:2025,59,British Columbia,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:11:2024:2025,60,Yukon,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:21:2024:2025,60,Yukon,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:23:2024:2025,60,Yukon,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:31-33:2024:2025,60,Yukon,31-33,Manufacturing,2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:41:2024:2025,60,Yukon,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:44-45:2024:2025,60,Yukon,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:48-49:2024:2025,60,Yukon,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:51:2024:2025,60,Yukon,51,Information and cultural industries,2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:52:2024:2025,60,Yukon,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:53:2024:2025,60,Yukon,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:54:2024:2025,60,Yukon,54,"Professional, scientific and technical services",2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:56:2024:2025,60,Yukon,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:62:2024:2025,60,Yukon,62,Health care and social assistance,2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:71:2024:2025,60,Yukon,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:72:2024:2025,60,Yukon,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:60:81:2024:2025,60,Yukon,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:11:2024:2025,61,Northwest Territories,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:21:2024:2025,61,Northwest Territories,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:23:2024:2025,61,Northwest Territories,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:31-33:2024:2025,61,Northwest Territories,31-33,Manufacturing,2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:41:2024:2025,61,Northwest Territories,41,Wholesale trade,2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:44-45:2024:2025,61,Northwest Territories,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:48-49:2024:2025,61,Northwest Territories,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:51:2024:2025,61,Northwest Territories,51,Information and cultural industries,2024,2025,True,True,False,False,neither_year,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:52:2024:2025,61,Northwest Territories,52,Finance and insurance,2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:53:2024:2025,61,Northwest Territories,53,Real estate and rental and leasing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:54:2024:2025,61,Northwest Territories,54,"Professional, scientific and technical services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:56:2024:2025,61,Northwest Territories,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:62:2024:2025,61,Northwest Territories,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:71:2024:2025,61,Northwest Territories,71,"Arts, entertainment and recreation",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:72:2024:2025,61,Northwest Territories,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:61:81:2024:2025,61,Northwest Territories,81,Other services (except public administration),2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:11:2024:2025,62,Nunavut,11,"Agriculture, forestry, fishing and hunting",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:21:2024:2025,62,Nunavut,21,"Mining, quarrying, and oil and gas extraction",2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:23:2024:2025,62,Nunavut,23,Construction,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:31-33:2024:2025,62,Nunavut,31-33,Manufacturing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:41:2024:2025,62,Nunavut,41,Wholesale trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:44-45:2024:2025,62,Nunavut,44-45,Retail trade,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:48-49:2024:2025,62,Nunavut,48-49,Transportation and warehousing,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:51:2024:2025,62,Nunavut,51,Information and cultural industries,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:52:2024:2025,62,Nunavut,52,Finance and insurance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:53:2024:2025,62,Nunavut,53,Real estate and rental and leasing,2024,2025,True,True,False,True,2025_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:54:2024:2025,62,Nunavut,54,"Professional, scientific and technical services",2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:56:2024:2025,62,Nunavut,56,"Administrative and support, waste management and remediation services",2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:62:2024:2025,62,Nunavut,62,Health care and social assistance,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:71:2024:2025,62,Nunavut,71,"Arts, entertainment and recreation",2024,2025,True,True,True,False,2024_only,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:72:2024:2025,62,Nunavut,72,Accommodation and food services,2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
+core:62:81:2024:2025,62,Nunavut,81,Other services (except public administration),2024,2025,True,True,True,True,both_years,2,two_expected_Q2_actual_use_endpoints_in_the_declared_study_grid
