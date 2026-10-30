@@ -1,8 +1,8 @@
 """Validate the real scoped outputs and useful exclusion-rule edge cases.
 
-No model or held-out outcome is loaded here. Permitted development values are
-read through the allowlisted helper for local consistency checks. Source hashes
-are checked byte-for-byte without interpreting held-out values.
+Independent checks use published derived tables and synthetic fixtures only.
+Archive fingerprints and source joins are explicitly blocked in this safe mode.
+No original archive bytes, model inputs or held-out values are read.
 """
 
 import ast
@@ -17,22 +17,49 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from selection_workflow import classify_pairs, validate_keys, load_inputs, SOURCE, SCOPED_SCRIPTS
+from selection_workflow import classify_pairs, validate_keys, SOURCE, SCOPED_SCRIPTS
 from reconcile_handoff import self_test
 
 
-def validate() -> None:
-    """Check source immutability, output reconciliation and exclusion boundaries.
+def check_file_fingerprint(path, expected_sha256):
+    """Check an explicitly permitted file; absence blocks, changed bytes fail.
 
-    Parameters: none. Returns: None; writes outputs/validation/us03_us04/final_checks.json.
-    Assumptions: prior fingerprints were captured before the final check.
-    Limitations: checks do not establish publication or independent acceptance.
+    This primitive does not grant permission to open a source. The default
+    validation path never calls it for original archive members.
     """
-    fingerprints = list(csv.DictReader((ROOT / "outputs/validation/us03_us04/input_fingerprints.csv").open()))
-    changed = [x["source_path"] for x in fingerprints
-               if hashlib.sha256((SOURCE / Path(x["source_path"]).relative_to("SOURCE_ARCHIVE_NOT_INCLUDED")).read_bytes()).hexdigest() != x["sha256"]]
-    if changed:
-        raise ValueError(f"Original source files changed: {changed}")
+    path = Path(path)
+    if not path.is_file():
+        return {"status": "BLOCKED", "reason": "Required file unavailable"}
+    actual = hashlib.sha256(path.read_bytes()).hexdigest()
+    return {"status": "PASSED" if actual == expected_sha256 else "FAILED",
+            "expected_sha256": expected_sha256, "actual_sha256": actual}
+
+
+def source_preflight(source=SOURCE):
+    """Report required archive checks without opening any archive member.
+
+    Full-manifest hashing would read protected/mixed-year files. It is not
+    authorized in this safe reviewer mode, even when the directory exists.
+    Missing files are never certified and existing hash requirements remain.
+    """
+    manifest = ROOT / "outputs/validation/us03_us04/input_fingerprints.csv"
+    with manifest.open() as handle:
+        rows = list(csv.DictReader(handle))
+    prefix = Path("SOURCE_ARCHIVE_NOT_INCLUDED")
+    for row in rows:
+        relative = Path(row["source_path"]).relative_to(prefix)
+        if ".." in relative.parts or relative.is_absolute():
+            raise ValueError("Unsafe fingerprint manifest path")
+        if len(row["sha256"]) != 64 or any(c not in "0123456789abcdef" for c in row["sha256"]):
+            raise ValueError("Invalid fingerprint digest")
+    return {"status": "BLOCKED", "required_fingerprints": len(rows),
+            "verified_fingerprints": 0, "archive_directory_available": Path(source).is_dir(),
+            "source_bytes_read": False,
+            "reason": "Archive unavailable or full-source access not authorized in safe reviewer mode; a directory alone does not establish integrity"}
+
+
+def independent_checks():
+    """Run unchanged synthetic, aggregate-table, dictionary and static checks."""
     # Synthetic boundary cases are unrelated to actual held-out business data.
     synthetic = pd.DataFrame({"GEO": ["Example"] * 3, "NAICS": ["11", "21", "23"],
         "target_actual": [0.0, float("nan"), 5.0], "lag_actual": [0.0, 1.0, 3.0],
@@ -47,25 +74,6 @@ def validate() -> None:
     except ValueError:
         rejected_duplicates = True
     assert rejected_duplicates
-    # Reconcile transition metadata against the local panel by explicit keys.
-    # This checks internal coherence only; it does not certify Fernando's
-    # unpublished handoff or load any 2026 numerical outcome/predictor values.
-    inputs = load_inputs()
-    panel = inputs["panel_metadata"]
-    reconciled = []
-    for name in ["development", "test_metadata"]:
-        pairs = inputs[name]
-        assert pairs.segment_id.eq(pairs.GEO + "|" + pairs.NAICS).all()
-        for year_column, quality_column in [("target_year", "target_quality"), ("predictor_year", "lag_actual_quality")]:
-            # Restrict panel to the compared cycle before the full key join;
-            # otherwise unrelated panel years would appear as false unmatched rows.
-            year = int(pairs[year_column].iloc[0])
-            cycle = panel[panel.Year.eq(year)][["Year", "GEO", "NAICS", "actual_quality"]]
-            joined = pairs.merge(cycle, left_on=[year_column, "GEO", "NAICS"],
-                right_on=["Year", "GEO", "NAICS"], how="outer", validate="one_to_one", indicator=True)
-            assert joined._merge.eq("both").all()
-            assert joined[quality_column].eq(joined.actual_quality).all()
-            reconciled.append({"cohort": name, "cycle": year, "quality_field": quality_column, "matched_domains": len(joined)})
     invalid_flags = synthetic.iloc[[0]].copy()
     invalid_flags["core_AD"] = False
     rejected_false_negative = False
@@ -150,23 +158,60 @@ def validate() -> None:
                     if isinstance(node, ast.Import) for alias in node.names}
         assert not imports & forbidden_imports, (path.name, imports & forbidden_imports)
         script_safety.append({"script": path.name, "syntax": "Passed", "forbidden_imports": []})
+    return {"status": "PASSED", "synthetic_zero_F_E_and_key_checks": True,
+            "aggregate_partitions_and_dictionary_checks": True,
+            "script_static_safety": script_safety, "reconciliation_synthetic_tests": self_test(),
+            "source_data_read": False, "independent_acceptance": False}
+
+
+def notebook_binding():
+    """Keep old execution evidence historical when any bound script changes."""
     execution = json.loads((ROOT / "outputs/validation/us03_us04/notebook_execution.json").read_text())
-    assert execution["errors"] == 0 and execution["code_cells_executed"] == 9
-    # Bind the recorded execution to the exact current scripts, not just a
-    # successful run count from an older code version.
-    assert set(execution["script_sha256"]) == set(SCOPED_SCRIPTS)
-    for name, digest in execution["script_sha256"].items():
-        assert hashlib.sha256((ROOT / "src" / name).read_bytes()).hexdigest() == digest
-    reconciliation_tests = self_test()
-    result = {"source_fingerprints_unchanged": len(fingerprints), "changed_sources": changed,
-        "synthetic_zero_preserved": True, "synthetic_F_missing_preserved": True,
-        "synthetic_E_excluded_from_primary": True, "duplicate_keys_rejected": True,
-        "group_totals_reconcile": True, "local_panel_transition_reconciliation": reconciled, "false_negative_AD_flag_rejected": True, "output_dictionary_coverage": "All selection CSV columns documented",
-        "source_measures_documented": 17, "dictionary_source_and_denominator_checks": "Passed", "percentage_and_partition_checks": "Passed", "reconciliation_synthetic_tests": reconciliation_tests, "real_Fernando_reconciliation": "Pending; no real handoff processed", "script_static_safety": script_safety,
-        "notebook_execution": execution, "independent_approval": False, "publication": "Local only"}
-    (ROOT / "outputs/validation/us03_us04/final_checks.json").write_text(json.dumps(result, indent=2))
+    if execution["errors"] != 0 or execution["code_cells_executed"] != 9:
+        return {"status": "FAILED", "reason": "Historical execution reported errors or wrong cell count"}
+    if set(execution["script_sha256"]) != set(SCOPED_SCRIPTS):
+        return {"status": "FAILED", "reason": "Execution binding has missing or extra scripts"}
+    changed = [name for name, digest in execution["script_sha256"].items()
+               if hashlib.sha256((ROOT / "src" / name).read_bytes()).hexdigest() != digest]
+    return {"status": "BLOCKED" if changed else "PASSED", "changed_scripts": changed,
+            "reason": "Historical notebook is not evidence of execution with changed scripts" if changed else "Historical script bindings match"}
+
+
+def overall_status(checks):
+    """Failed checks dominate blocked checks; incomplete runs never pass."""
+    states = [x["status"] for x in checks.values()]
+    if "FAILED" in states:
+        return "FAILED", 1
+    if "BLOCKED" in states:
+        return "INCOMPLETE", 2
+    return "PASSED", 0
+
+
+def validate():
+    """Write a separate scoped report; preserve historical full-validation JSON."""
+    checks = {}
+    for name, function in [("source_fingerprints", source_preflight),
+                           ("independent_deliverables", independent_checks),
+                           ("notebook_execution_binding", notebook_binding)]:
+        try:
+            checks[name] = function()
+        except (AssertionError, ValueError, FileNotFoundError, KeyError, OSError) as error:
+            # A missing published artifact or invalid input is a failure. Only
+            # deliberately identified unavailable source evidence is BLOCKED.
+            checks[name] = {"status": "FAILED", "error_type": type(error).__name__,
+                            "reason": str(error)}
+    checks["source_metadata_joins"] = {"status": "BLOCKED", "reason": "Legacy loader opens mixed-year outcome-bearing files; not executed"}
+    status, code = overall_status(checks)
+    result = {"status": status, "exit_code": code, "checks": checks,
+              "original_archive_bytes_read": False, "project_models_fitted": False,
+              "source_integrity_passed": False, "independent_acceptance": False,
+              "historical_records_preserved": True,
+              "validator_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+    output = ROOT / "outputs/validation/us03_us04/reviewer_scoped_checks.json"
+    output.write_text(json.dumps(result, indent=2)+"\n")
     print(json.dumps(result, indent=2))
+    return code
 
 
 if __name__ == "__main__":
-    validate()
+    sys.exit(validate())

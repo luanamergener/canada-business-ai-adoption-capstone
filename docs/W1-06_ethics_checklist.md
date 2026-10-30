@@ -52,13 +52,17 @@
 
 | Item | Status (Not checked / In progress / Verified / Not applicable) | Evidence or file location | Checked by | Date | Notes |
 |---|---|---|---|---|---|
-| TCPS certification for each member | Not checked |  |  |  | Verify individually; do not assume completion |
-| Supervisor/institutional requirements | Not checked |  |  |  | Confirm course guidance |
-| Statistics Canada licensing and attribution | In progress | Proposal references; source register | Angel / team |  | Confirm applicable terms |
-| Source titles, table IDs, URLs, release dates | In progress | `source_register.csv` |  |  | Re-check original source pages |
-| Suppression and quality handling | In progress | Audit scripts and data dictionary |  |  | Preserve missingness/flags |
-| Temporal test protection | In progress | Model freeze packet and run log |  |  | Test once after approval |
-| Final figures and dashboard consistency | Not checked |  |  |  | Final QA gate |
+| TCPS certification — Angelyza Antonio (Angel) | Not checked | Completion evidence to be supplied, if applicable |  |  | Confirm individually; do not assume completion |
+| TCPS certification — Carlos Villarreal | Not checked | Completion evidence to be supplied, if applicable |  |  | Confirm individually; do not assume completion |
+| TCPS certification — Fernando Vera | Not checked | Completion evidence to be supplied, if applicable |  |  | Confirm individually; do not assume completion |
+| TCPS certification — Luana Mergener | Not checked | Completion evidence to be supplied, if applicable |  |  | Confirm individually; do not assume completion |
+| Supervisor/institutional requirements | Not checked | Course or supervisor guidance to be confirmed |  |  | Confirm applicable requirements |
+| Statistics Canada licensing and attribution | In progress | Project proposal; `source_register.csv` |  |  | Confirm applicable terms |
+| Table IDs, titles, and survey-table release dates | Verified | W1-04 catalogue (PR #1 review confirmation) |  |  | Verification is limited to metadata recorded in the catalogue |
+| Source URLs and remaining bibliographic details | In progress | `source_register.csv`; supporting source evidence where recorded |  |  | Do not claim independent verification without supporting evidence |
+| Suppression and quality handling | In progress | W1-01 validation evidence (PR #5) |  |  | Preserve missingness and quality flags |
+| Temporal test protection | In progress | W1-02 protocol (PR #6) |  |  | Follow the documented temporal-test protocol |
+| Final figures and dashboard consistency | Not checked | Final figures and dashboard outputs to be reviewed |  |  | Complete the final QA check |
 
 ## Completion note
 

@@ -1,0 +1,4 @@
+# Preserve exact bytes for files referenced by SHA-256 execution provenance.
+/src/coverage_matrix.py -text
+/config/W1-01_approved_inputs.json -text
+/outputs/coverage/* -text whitespace=trailing-space,space-before-tab,cr-at-eol

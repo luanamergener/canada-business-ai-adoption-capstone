@@ -1,3 +1,5 @@
+> **Scoped validation update, October 27:** the reproduction commands and full-source fingerprint claims below describe the historical package. They must not be executed under the current no-protected-outcome-access restriction. Use docs/US-03_US-04_reviewer_validation.md for the safe partial validator, explicit BLOCKED states and non-success exit codes. Full source integrity is not certified. The development handoff has since been reconciled in the separately published PR #9; earlier “pending handoff” wording is historical, not the current integration status.
+
 # US-03 and US-04 reproducibility after local restructuring
 
 W1-03 / W1-04 · October 22, 2026. Current analytical source remains the local proposal-stage archive. Fernando's final US-01/US-02 has not been processed. All team integration and independent acceptance remain pending. No GitHub or Taiga changes were made in this revision.
