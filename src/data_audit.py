@@ -262,7 +262,7 @@ def audit_source_rows(rows, columns, contract):
 
 
 DEFAULT_SOURCE_CONTRACT = Path(__file__).resolve().parent/'config'/'data_audit_sources.json'
-DEFAULT_AUDIT_OUTPUT = Path('outputs/tables/audit')
+DEFAULT_AUDIT_OUTPUT = Path('outputs/tables')
 
 
 def source_registry(contract_path=DEFAULT_SOURCE_CONTRACT):
