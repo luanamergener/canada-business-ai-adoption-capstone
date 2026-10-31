@@ -19,11 +19,20 @@
     "tests/test_panel_contract.py": "430645db0f91663f93a047647d15d58a4c731b17fef4e5a4a07eca4b9b27297c",
     "tests/test_state_panel.py": "ea1b779c3dafc1c6ba5e17fc8e3c19a405ef3f5a0d0e749f2b210e185f79a8cb",
     "docs/development_panel_schema.md": "dcd0ceda697f0e8737b480871d0da3f4d31b56f2d4dc339795ae8c20a9ce764f",
-    "docs/development_panel_reproduction.md": "bc0f08c5294f41f7b3548ff72d70129f5a3daed805c6df5bbedb080cee6d0328"
+    "docs/development_panel_reproduction.md": "0124b5f536cf3a8942999f03fa452714b152134fa2aacd1709f831bfbe9f6caa",
+    "src/panel_handoff.py": "688245e2e6bca891b164ec540f944d19b56b028a899c1904d6858cbcd03be073",
+    "tests/test_panel_handoff.py": "5d52f781626804369389d79a6ca0313dc3fec229dcb0649d58abc58b54856d0e",
+    "docs/development_panel_dictionary.md": "56e2d016e8becf98a38fa00d8a26e837a7731c812b311f5189d05afb379e7fed"
   },
   "state_adapter_checks": 14,
   "legacy_contract_checks": 13,
   "source_callbacks_invoked": "Synthetic fixtures only",
-  "actual_source_adapter_implemented": false,
-  "existing_environment_reused": true
+  "actual_source_adapter_implemented": "Configurable mechanism only; real mapping/state rules pending",
+  "existing_environment_reused": true,
+  "latest_adapter_tests": {
+    "executed": 8,
+    "passed": 8,
+    "scope": "Source-shaped synthetic fixtures only",
+    "previous_27_checks": "Reused unchanged evidence, not rerun"
+  }
 }
