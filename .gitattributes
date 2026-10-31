@@ -8,3 +8,11 @@
 /src/core_isolation_check.py -text
 /config/W1-02_dependency.json -text
 /outputs/core/** -text
+
+# Keep pinned coverage dependencies and references consistent across platforms.
+/src/__init__.py text eol=lf
+/src/data_audit.py text eol=lf
+/src/data_quality.py text eol=lf
+/src/config/data_audit_sources.json text eol=lf
+/docs/visual_standards.md text eol=lf
+/validation_inputs/w1_01_2024_2025.json text eol=lf
