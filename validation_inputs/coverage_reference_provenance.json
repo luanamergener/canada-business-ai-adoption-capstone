@@ -1,0 +1,20 @@
+{
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "snapshot_ref": "main",
+  "identity_basis": "Immutable Git blob IDs and SHA-256; the branch name is only retrieval context",
+  "W1_01": {
+    "repository_path": "outputs/coverage/coverage_reconciliation.json",
+    "git_blob_sha1": "2c73299c51b646ec76587656ad9772686af0d888",
+    "original_sha256": "fcb9df2e51ac9e651efb5aa40031794a5e82941f4861aeb2c96547becf6f1f99",
+    "extracted_path": "validation_inputs/w1_01_2024_2025.json",
+    "extracted_sha256": "f5a568e9c640a1713f345d945099aa68e074818d9d4cd4970d634d7e4049745d",
+    "extraction_rule": "Retain validation_passed, annual_denominator and only by_year 2024 and 2025; no 2026 observations or outcomes are included"
+  },
+  "visual_standards": {
+    "repository_path": "docs/visual_standards.md",
+    "git_blob_sha1": "19c63ca21cdac70f10e85cb64049a361f20a2196",
+    "sha256": "c493692ab374c59d0f0d13add39857aaf70c47ccafbd8316eba7f6ff0064770f",
+    "version": "Draft v0.2 for team review; final team approval is not asserted",
+    "snapshot_unchanged": true
+  }
+}

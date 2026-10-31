@@ -1,0 +1,77 @@
+{
+  "actual_use_reconciliation": {
+    "2024": {
+      "candidate_keys": 208,
+      "numeric_available": 201,
+      "published_zeros": 53,
+      "quality_flags": {
+        "..": 2,
+        "A": 118,
+        "B": 34,
+        "C": 29,
+        "D": 13,
+        "E": 7,
+        "F": 5
+      },
+      "source_rows": 208,
+      "status": "MATCHED_W1_01"
+    },
+    "2025": {
+      "candidate_keys": 208,
+      "numeric_available": 199,
+      "published_zeros": 37,
+      "quality_flags": {
+        "..": 2,
+        "A": 86,
+        "B": 35,
+        "C": 25,
+        "D": 21,
+        "E": 32,
+        "F": 7
+      },
+      "source_rows": 208,
+      "status": "MATCHED_W1_01"
+    }
+  },
+  "additional_failure_tests": [
+    "Failure after a partial image export never publishes the staged result",
+    "Publication failure invalidates the old completion marker",
+    "Successful publication writes the manifest after every staged asset",
+    "CLI returns an unsuccessful exit code and a readable message on output IO failure"
+  ],
+  "all_fourteen_real_image_files_byte_identical": true,
+  "all_three_coverage_tables_byte_identical": true,
+  "commit_created": false,
+  "dependency_files_unchanged": {
+    "src/__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+    "src/config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+    "src/data_audit.py": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+    "src/data_quality.py": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b"
+  },
+  "finding": {
+    "correction": "Generate all tables, figures and manifest in a temporary staging directory. Publish generated assets only after generation succeeds, and publish the completion manifest last.",
+    "issue": "A failed render could replace tables while leaving an older completed manifest in place",
+    "publication_failure_behavior": "If publication itself fails, partially replaced assets may remain, but no stale completed manifest remains. A successful rerun rebuilds the complete set.",
+    "regression_test": "OutputLifecycleTests.test_render_failure_preserves_previous_complete_outputs",
+    "reproduced_before_correction": true,
+    "unrelated_files_preserved": true
+  },
+  "independent_segment_year_profiles_matched": 1664,
+  "independent_source_rows_scanned": 116312,
+  "integration_remaining": "Standalone PNG/SVG assets are complete; final APA numbering and the pinned PDF compiler remain a later integration step",
+  "protected_2026_observation_files_opened": 0,
+  "push_performed": false,
+  "repository_modified": false,
+  "review_pass": 3,
+  "reviewed_module_sha256": "348f6737647cbad16a09f3f70a902fea10dfff1bd0ab2cf34e4595d529c5b1f6",
+  "skipped_tests": 0,
+  "statistical_or_interpretation_errors_found_in_current_results": false,
+  "status": "PASSED_AFTER_CORRECTION",
+  "supersedes": "outputs/validation/coverage_week1/second_review.json",
+  "task_2_reconciliation": {
+    "comparison_scope": "in_scope_present_and_numeric_estimate_counts",
+    "reference_sha256": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
+    "status": "MATCHED"
+  },
+  "tests_passed": 41
+}
