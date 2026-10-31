@@ -6,6 +6,7 @@ on:
     branches:
       - feature/week1-audit-diagnostics
       - feature/week1-data-quality
+      - feature/week1-coverage-visualizations
   workflow_dispatch:
 
 permissions:
@@ -21,8 +22,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install coverage dependencies
+        run: python -m pip install -r src/requirements_coverage.txt
+
       - name: Run audit tests
         run: python -B -m unittest discover -s tests -p "test_*audit*.py" -v
 
       - name: Run data quality tests
         run: python -B -m unittest discover -s tests -p "test_data_quality.py" -v
+
+      - name: Run coverage tests
+        run: python -B -m unittest discover -s tests -p "test_coverage_visualization.py" -v

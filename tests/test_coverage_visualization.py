@@ -259,7 +259,7 @@ class OutputLifecycleTests(unittest.TestCase):
 
     def test_render_failure_preserves_previous_complete_outputs(self):
         with tempfile.TemporaryDirectory() as directory:
-            root=Path(directory)/'outputs';tables=root/'tables/coverage_week1'
+            root=Path(directory)/'outputs';tables=root/'tables'
             tables.mkdir(parents=True)
             (tables/'adoption_coverage_cells.csv').write_text('previous reviewed table\n')
             (tables/'coverage_manifest.json').write_text('{"status":"COMPLETED_PERMITTED_SCOPE"}\n')
@@ -288,9 +288,9 @@ class OutputLifecycleTests(unittest.TestCase):
     def test_publication_failure_cannot_leave_an_old_completion_marker(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);stage=root/'stage';destination=root/'outputs'
-            marker=Path('tables/coverage_week1/coverage_manifest.json')
-            table=Path('tables/coverage_week1/adoption_coverage_cells.csv')
-            image=Path('figures/coverage_week1/planned_coverage_2024.png')
+            marker=Path('tables/coverage_manifest.json')
+            table=Path('tables/adoption_coverage_cells.csv')
+            image=Path('figures/planned_coverage_2024.png')
             for relative in (marker,table,image):
                 (stage/relative).parent.mkdir(parents=True,exist_ok=True)
                 (stage/relative).write_text('new result')
@@ -310,9 +310,9 @@ class OutputLifecycleTests(unittest.TestCase):
     def test_successful_publication_writes_manifest_last_and_preserves_unrelated_files(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);stage=root/'stage';destination=root/'outputs'
-            marker=Path('tables/coverage_week1/coverage_manifest.json')
-            table=Path('tables/coverage_week1/adoption_coverage_cells.csv')
-            image=Path('figures/coverage_week1/planned_coverage_2024.png')
+            marker=Path('tables/coverage_manifest.json')
+            table=Path('tables/adoption_coverage_cells.csv')
+            image=Path('figures/planned_coverage_2024.png')
             for relative in (marker,table,image):
                 (stage/relative).parent.mkdir(parents=True,exist_ok=True)
                 (stage/relative).write_text('new result')

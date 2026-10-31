@@ -7,7 +7,7 @@
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <ns2:Agent>
-      <dc:title>Week 1 coverage visualization</dc:title>
+      <dc:title>Week 2 coverage visualization</dc:title>
      </ns2:Agent>
     </dc:creator>
    </ns2:Work>
@@ -1483,25 +1483,25 @@
     <path d="M 21.69 436.963266  L 38.69 436.963266  L 38.69 431.013266  L 21.69 431.013266  z " style="fill: #b9dfce; stroke: #74818b; stroke-linejoin: miter" />
    </g>
    <g id="text_242">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.49" y="436.963266" transform="rotate(-0 45.49 436.963266)">A-D: primary + sensitivity</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.49" y="436.963266" transform="rotate(-0 45.49 436.963266)">A-D: excellent to acceptable quality</text>
    </g>
    <g id="patch_216">
     <path d="M 21.69 449.439672  L 38.69 449.439672  L 38.69 443.489672  L 21.69 443.489672  z " style="fill: #f5d68a; stroke: #74818b; stroke-linejoin: miter" />
    </g>
    <g id="text_243">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.49" y="449.439672" transform="rotate(-0 45.49 449.439672)">E: sensitivity only</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="45.49" y="449.439672" transform="rotate(-0 45.49 449.439672)">E: use with caution</text>
    </g>
    <g id="patch_217">
-    <path d="M 165.564453 436.963266  L 182.564453 436.963266  L 182.564453 431.013266  L 165.564453 431.013266  z " style="fill: #deb7c7; stroke: #74818b; stroke-linejoin: miter" />
+    <path d="M 207.456172 436.963266  L 224.456172 436.963266  L 224.456172 431.013266  L 207.456172 431.013266  z " style="fill: #deb7c7; stroke: #74818b; stroke-linejoin: miter" />
    </g>
    <g id="text_244">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="189.364453" y="436.963266" transform="rotate(-0 189.364453 436.963266)">F: too unreliable to publish</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="231.256172" y="436.963266" transform="rotate(-0 231.256172 436.963266)">F: too unreliable to publish</text>
    </g>
    <g id="patch_218">
-    <path d="M 165.564453 449.439672  L 182.564453 449.439672  L 182.564453 443.489672  L 165.564453 443.489672  z " style="fill: #d6dde4; stroke: #74818b; stroke-linejoin: miter" />
+    <path d="M 207.456172 449.439672  L 224.456172 449.439672  L 224.456172 443.489672  L 207.456172 443.489672  z " style="fill: #d6dde4; stroke: #74818b; stroke-linejoin: miter" />
    </g>
    <g id="text_245">
-    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="189.364453" y="449.439672" transform="rotate(-0 189.364453 449.439672)">..: unavailable</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="231.256172" y="449.439672" transform="rotate(-0 231.256172 449.439672)">..: unavailable</text>
    </g>
   </g>
  </g>

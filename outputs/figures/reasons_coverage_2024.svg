@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:ns4="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="468pt" height="561.6pt" viewBox="0 0 468 561.6" version="1.1" role="img" aria-labelledby="coverage-title coverage-desc">
- <title id="coverage-title">Coverage of Reasons for Not Planning AI Use, 2024</title><desc id="coverage-desc">Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.</desc><metadata>
+ <title id="coverage-title">Coverage of Reasons for Not Planning AI Use, 2024</title><desc id="coverage-desc">Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.</desc><metadata>
   <rdf:RDF>
    <ns2:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <ns2:Agent>
-      <dc:title>Week 1 coverage visualization</dc:title>
+      <dc:title>Week 2 coverage visualization</dc:title>
      </ns2:Agent>
     </dc:creator>
    </ns2:Work>
@@ -1633,9 +1633,10 @@
   </g>
   <g id="text_245">
    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 497.858672)">Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric</text>
-   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 507.053879)">categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a</text>
-   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 516.249086)">business percentage. X denotes a wholly absent profile. Published zeros count as available. No</text>
-   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 525.444293)">cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.</text>
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 507.053879)">categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a</text>
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 516.249086)">business percentage. 0 means no published numeric categories, not zero businesses. X denotes a</text>
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 525.444293)">wholly absent profile. Published zeros count as available. No cross-year category harmonization.</text>
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(14.04 534.6395)">Source: Statistics Canada, Table 33-10-0879-01. Provisional.</text>
   </g>
  </g>
  <defs>

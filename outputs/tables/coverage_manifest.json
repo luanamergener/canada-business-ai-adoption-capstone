@@ -39,8 +39,8 @@
   "dependency_sha256": {
     "src/__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
     "src/config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
-    "src/data_audit.py": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
-    "src/data_quality.py": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b"
+    "src/data_audit.py": "74cc77c5de911ed5d0ed553434414d30f99bd8e5ade7032c0ca9c93fb7779c33",
+    "src/data_quality.py": "9b68cc140aec5b7d89017746b15026236dcfe653ce16a377b27104af2dcfb0b6"
   },
   "existing_artifact_repository": "https://github.com/luanamergener/canada-business-ai-adoption-capstone",
   "existing_artifacts": [
@@ -294,12 +294,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
       "note": "Note. Q3 overall Yes plans for the next 12 months; 208 segments (13 provinces/territories \u00d7 16 industries). Cells show single-year quality classes, not transition eligibility. Published zeros remain available. Source: Statistics Canada, Table 33-10-0878-01. Visual standards v0.2; provisional.",
       "output_sha256": {
-        "planned_coverage_2024.png": "de41707d7a9238740a30cf5c1e9f15d9fe409ff09caca6b48cc6962eb6fe2ea4",
-        "planned_coverage_2024.svg": "64be972e0b55c68f04169697190558d91d73adaf3572d7cb9d9ef5298a6d4dd3"
+        "planned_coverage_2024.png": "5882b51b4e33f9102b9d196c96bd103edff418b46a06771ddca0143b6c6573e8",
+        "planned_coverage_2024.svg": "80a4d797dca0a419e42e9c941cf10ade8ce70958c925cb4878c690832c0cb407"
       },
       "png": "planned_coverage_2024.png",
       "scale": "categorical_quality",
@@ -555,12 +555,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
       "note": "Note. Q3 overall Yes plans for the next 12 months; 208 segments (13 provinces/territories \u00d7 16 industries). Cells show single-year quality classes, not transition eligibility. Published zeros remain available. Source: Statistics Canada, Table 33-10-1045-01. Visual standards v0.2; provisional.",
       "output_sha256": {
-        "planned_coverage_2025.png": "046acc9ae47307685a0efdcaf6bbd235fc9fe643b7b4c9bd48f4813649097189",
-        "planned_coverage_2025.svg": "f0784edac89b0c7cff6f027e93ca36a35bd2e4506e4ab9bbcb6441d09eaaba2c"
+        "planned_coverage_2025.png": "58ab6ab86fa2276661281cb5ad253ba68d6991675be3c43f165234ddfbc00205",
+        "planned_coverage_2025.svg": "2ec1dd811dac4b10a1f97be92bc2b70424726219cc0cb7f226cdb61bd525baf9"
       },
       "png": "planned_coverage_2025.png",
       "scale": "categorical_quality",
@@ -571,7 +571,7 @@
       "year": "2025"
     },
     {
-      "alt_text": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.",
+      "alt_text": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.",
       "backing_table": "conditional_profile_coverage.csv",
       "cell_labels": [
         [
@@ -816,12 +816,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
-      "note": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.",
+      "note": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0879-01. Provisional.",
       "output_sha256": {
-        "reasons_coverage_2024.png": "34c3cc1e9a7dab167a5b94b3e63ddcb6a2575299b3bf2fa954e80116a4f6b02b",
-        "reasons_coverage_2024.svg": "99e47d4163ee3dfc27da2ccf98933bedee418351046ddd43012ad2548b61a3c0"
+        "reasons_coverage_2024.png": "438bef8015d8653986dbf8fd4a00e682fb3d427f58ea1214a7cd78c17544c037",
+        "reasons_coverage_2024.svg": "43e66a09ce106d1237b3e290af67c6b41b2e99d9b4e8cb0b8f0fc6d92502198b"
       },
       "png": "reasons_coverage_2024.png",
       "scale": "sequential_published_category_count",
@@ -832,7 +832,7 @@
       "year": "2024"
     },
     {
-      "alt_text": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1046-01. Provisional.",
+      "alt_text": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1046-01. Provisional.",
       "backing_table": "conditional_profile_coverage.csv",
       "cell_labels": [
         [
@@ -1077,12 +1077,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
-      "note": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1046-01. Provisional.",
+      "note": "Note. Q3 conditional population: businesses not planning AI use. Each cell shows n published numeric categories of 11 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1046-01. Provisional.",
       "output_sha256": {
-        "reasons_coverage_2025.png": "8e7a8cffd36c364331828fe63c9db1321d72c63e817a1d20a1a159e08fe06d1e",
-        "reasons_coverage_2025.svg": "c6968bcf6c1d52c2b2a7efca74935d6189797a60a6aed4ad522b500dc1d6d7a0"
+        "reasons_coverage_2025.png": "f87bc1852618284c65b044ca52edb51a66e31743b17ff75b9c9f6e4e21126a94",
+        "reasons_coverage_2025.svg": "7beaee262c7ec198fd8570293b6f2d34581ba3f0553e8c798c42e54de22d88e9"
       },
       "png": "reasons_coverage_2025.png",
       "scale": "sequential_published_category_count",
@@ -1093,7 +1093,7 @@
       "year": "2025"
     },
     {
-      "alt_text": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0881-01. Provisional.",
+      "alt_text": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0881-01. Provisional.",
       "backing_table": "conditional_profile_coverage.csv",
       "cell_labels": [
         [
@@ -1338,12 +1338,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
-      "note": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0881-01. Provisional.",
+      "note": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-0881-01. Provisional.",
       "output_sha256": {
-        "changes_coverage_2024.png": "7a49ac618ea57d99301b96532d1a4b5eb7bc1e9b663517158ad176f06c68cfd1",
-        "changes_coverage_2024.svg": "45311b884777a8e1ea1662abcf0f0325ef268d98995b466da7948acd36527f6f"
+        "changes_coverage_2024.png": "ccc9f27f443196844a969b685f0c989ecc2b9b0f3e7ea79356e2f1a0c78dad54",
+        "changes_coverage_2024.svg": "4d78aae86f41bbb7c3d28c6906f890239a0eaecf364c6017b064055879772e2c"
       },
       "png": "changes_coverage_2024.png",
       "scale": "sequential_published_category_count",
@@ -1354,7 +1354,7 @@
       "year": "2024"
     },
     {
-      "alt_text": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1048-01. Provisional.",
+      "alt_text": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1048-01. Provisional.",
       "backing_table": "conditional_profile_coverage.csv",
       "cell_labels": [
         [
@@ -1599,12 +1599,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 7.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
-      "note": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric; A-D primary, E sensitivity only), not a business percentage. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1048-01. Provisional.",
+      "note": "Note. Q3 conditional population: businesses planning AI use. Each cell shows n published numeric categories of 10 metadata-defined categories (A-E numeric, including E: use with caution), not a business percentage. 0 means no published numeric categories, not zero businesses. X denotes a wholly absent profile. Published zeros count as available. No cross-year category harmonization. Source: Statistics Canada, Table 33-10-1048-01. Provisional.",
       "output_sha256": {
-        "changes_coverage_2025.png": "703d43fb8ce750a04dfc20915f1f4538b699c3e4dd13ed0bf1f7f241b7efc663",
-        "changes_coverage_2025.svg": "8950317b7cce5ff9dcd61509547e635163d3fd7cd5be9c08b5a40fcbcfa8ffdb"
+        "changes_coverage_2025.png": "d5ab16bc2fbcc44175e69746cb770e88bcd03c453bbcbce802e5cbaab9bcf43a",
+        "changes_coverage_2025.svg": "ed233acdd0a84d0325fb7cf7d5d1ef550cec79542729fc55aa5a54ffa8617c48"
       },
       "png": "changes_coverage_2025.png",
       "scale": "sequential_published_category_count",
@@ -1641,12 +1641,12 @@
       "figure_role": "standalone_review_asset",
       "font": "DejaVu Sans (guide fallback)",
       "height_inches": 4.8,
-      "matplotlib_version": "3.10.7",
+      "matplotlib_version": "3.10.8",
       "minimum_text_pt": 8.5,
       "note": "Note. Counts describe published numeric overall Yes estimates, including A-E quality, not adoption rates or businesses. Actual and planned use are different measures. Published zeros remain available. Sources: Statistics Canada, Tables 33-10-0825-01, 33-10-1004-01, 33-10-0878-01 and 33-10-1045-01. Provisional.",
       "output_sha256": {
-        "adoption_availability_summary.png": "e3efa4464de0fe161e36e6ea91bffe830b5fb57807e052e7ee5950650f952aeb",
-        "adoption_availability_summary.svg": "5abef69c44d3dfc68278f993962692a225d942eefe5a5cf6575c5828a072edc9"
+        "adoption_availability_summary.png": "65ded2cb98ba5101af340b98e323e48b3c2cc9b165b5897e7a6c5142cd08b3ce",
+        "adoption_availability_summary.svg": "3e10b72f26cc56f3f67ed8bdfbc8dc23fa204d1e274498178c313a0c42276ce4"
       },
       "png": "adoption_availability_summary.png",
       "scale": "availability_counts_zero_based",
@@ -1657,11 +1657,11 @@
     }
   ],
   "missing_estimate_rows": 0,
-  "module_sha256": "348f6737647cbad16a09f3f70a902fea10dfff1bd0ab2cf34e4595d529c5b1f6",
+  "module_sha256": "b64ec0205c2d33a849521c9bf6f42d85bbd803a8b5e5bfcef84e626a978a576b",
   "protected_observation_files_opened": 0,
   "quality_reconciliation": {
     "comparison_scope": "in_scope_present_and_numeric_estimate_counts",
-    "reference_sha256": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
+    "reference_sha256": "cf075065ec55682a7d5cb62d19acf30bfbf8fe0f3d2f6b2de8d2bcdf79711773",
     "status": "MATCHED"
   },
   "source_rates_exported": false,
@@ -1743,7 +1743,7 @@
   "table_sha256": {
     "adoption_coverage_cells.csv": "810bf1d9b4010ee800b39d3f8ac593c37e99cd1f919bb7e1205dbb8e6e12ed6d",
     "conditional_profile_coverage.csv": "1c25da54d696b92b476eb96ec8624ca2350842223b65440f09182ddf93d881c7",
-    "coverage_findings.md": "88dba72bceb76ef93ca062fe90f2ca536e2f46cdbc263c16c39362e3dc83f98d",
+    "coverage_findings.md": "4eea1afcb4b7098ad19d11fcbcd681ba1890b3e41788636ed250b35c3efdc4f1",
     "coverage_summary.csv": "3b51f9ce445bd1c6892a3f3574b39624ae34dc527b9ed9a296e8e73904d02ccd"
   },
   "visual_standards_sha256": "c493692ab374c59d0f0d13add39857aaf70c47ccafbd8316eba7f6ff0064770f",
