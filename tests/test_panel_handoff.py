@@ -49,3 +49,23 @@ class Tests(unittest.TestCase):
         p,l=adapt_source_rows(rows(),**config())
         with tempfile.TemporaryDirectory(dir='/private/tmp') as t:
             with self.assertRaises(ValueError):write_provisional_bundle(p,l,destination=Path(t)/'processed'/'bundle',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'})
+
+class ProvenanceBoundaryTests(unittest.TestCase):
+    def test_invalid_fingerprint_and_contract_rejected(self):
+        for changes in [dict(source_sha256='z'*64),dict(response_filter='yes'),
+                        dict(geography_mapping={'Example':''}),dict(state_for_token={('..','F'):'invalid'})]:
+            with self.assertRaises(ValueError):adapt_source_rows(rows(),**dict(config(),**changes))
+    def test_lineage_missing_fields_and_year_identity_rejected(self):
+        p,l=adapt_source_rows(rows(),**config())
+        for invalid in [l.drop(columns=['source_sha256']),l.assign(Year=2025),l.assign(source_sha256='z'*64)]:
+            with tempfile.TemporaryDirectory(dir='/private/tmp') as t:
+                dest=Path(t)/'new'
+                with self.assertRaises(ValueError):write_provisional_bundle(p,invalid,destination=dest,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'})
+                self.assertFalse(dest.exists())
+    def test_manifest_fingerprints_all_implementation_components(self):
+        p,l=adapt_source_rows(rows(),**config())
+        with tempfile.TemporaryDirectory(dir='/private/tmp') as t:
+            m=write_provisional_bundle(p,l,destination=Path(t)/'new',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'})
+            self.assertEqual(set(m['code_sha256']),{'panel_handoff.py','data_preprocessing.py','data_validation.py'})
+            self.assertEqual(m['provenance_verification'],'Caller-supplied; not independently authenticated')
+            self.assertIn('python',m['execution_environment'])

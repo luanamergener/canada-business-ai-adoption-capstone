@@ -8,7 +8,9 @@ from pathlib import Path
 import hashlib
 import json
 import math
-import numbers
+import platform
+import re
+import sys
 import shutil
 import tempfile
 import pandas as pd
@@ -33,7 +35,7 @@ def load_development_rows(year, *, audit, source_root, registry):
     contract = registry.get(table, {})
     if contract.get('family') != 'actual' or contract.get('reference_years') != [str(year)] or contract.get('access') != 'pre2026_observations':
         raise ValueError('Registry identity/period/access mismatch')
-    if not isinstance(contract.get('csv_sha256'), str) or len(contract['csv_sha256']) != 64:
+    if not isinstance(contract.get('csv_sha256'), str) or not re.fullmatch(r'[0-9a-f]{64}', contract['csv_sha256']):
         raise ValueError('Pinned source fingerprint required')
     with audit.load_table(table, source_root=source_root, registry=registry, raw_subdir='data/raw') as reader:
         return list(reader)
@@ -56,8 +58,16 @@ def adapt_source_rows(rows, *, year, source_table, source_sha256, population_id,
     required = {'year','geography','industry','value','quality','unit','scalar','coordinate','dguid'}
     if set(columns) != required or len(set(columns.values())) != len(columns):
         raise ValueError('Exact source-column role mapping required')
-    if not population_id or len(source_sha256) != 64 or not response_filter or not numeric_quality:
+    if not isinstance(population_id, str) or not population_id.strip() or not isinstance(source_sha256, str) or not re.fullmatch(r'[0-9a-f]{64}', source_sha256) or not response_filter or not numeric_quality:
         raise ValueError('Explicit source/population/response/numeric rules required')
+    if not isinstance(response_filter, (tuple,list)) or len(response_filter) != 2 or any(not isinstance(x,str) or not x for x in response_filter):
+        raise ValueError('Explicit two-string response filter required')
+    for mapping in (geography_mapping,industry_mapping):
+        if not isinstance(mapping,dict) or not mapping or any(not isinstance(k,str) or not k.strip() or not isinstance(v,str) or not v.strip() for k,v in mapping.items()):
+            raise ValueError('Nonblank source-to-canonical string mappings required')
+    for token_key, state_rule in state_for_token.items():
+        if not isinstance(token_key,tuple) or len(token_key)!=2 or any(not isinstance(x,str) for x in token_key) or not isinstance(state_rule,(tuple,list)) or len(state_rule)!=2 or any(not isinstance(x,str) for x in state_rule):
+            raise ValueError('Malformed token/state mapping')
     response_column, response_value = response_filter
     panel, lineage = [], []
     for row in rows:
@@ -126,7 +136,10 @@ def write_provisional_bundle(panel, lineage, *, destination, validation_options,
         raise ValueError('Accepted dataset location prohibited for provisional bundle')
     checked = validate_state_panel(panel, **validation_options)
     keys = ['GEO','NAICS','Year']
-    if lineage.columns.duplicated().any() or not set(keys) <= set(lineage.columns) or lineage.duplicated(keys).any():
+    required_lineage = set(keys+['source_table_id','source_coordinate','source_dguid',
+        'original_geography','original_industry','original_status','original_nonnumeric_symbol',
+        'source_sha256','source_population_id','source_unit','source_scalar'])
+    if lineage.columns.duplicated().any() or set(lineage.columns) != required_lineage or lineage.duplicated(keys).any():
         raise ValueError('Unique keyed lineage required')
     if not set(lineage.columns) <= set(keys+['source_table_id','source_coordinate','source_dguid',
         'original_geography','original_industry','original_status','original_nonnumeric_symbol',
@@ -134,6 +147,13 @@ def write_provisional_bundle(panel, lineage, *, destination, validation_options,
         raise ValueError('Unexpected lineage columns prohibited')
     if set(map(tuple,checked[keys].to_numpy())) != set(map(tuple,lineage[keys].to_numpy())):
         raise ValueError('Lineage keys must exactly match panel keys')
+    for row in lineage.to_dict('records'):
+        if type(row['Year']) is not int or SOURCES.get(row['Year']) != row['source_table_id']:
+            raise ValueError('Lineage source identity/year mismatch')
+        if any(not isinstance(row[k],str) for k in required_lineage-set(['Year'])):
+            raise ValueError('Lineage fields must be explicit strings')
+        if not re.fullmatch(r'[0-9a-f]{64}',row['source_sha256']) or not row['source_population_id'].strip():
+            raise ValueError('Lineage needs a source fingerprint and population')
     if not provenance or not isinstance(provenance, dict):
         raise ValueError('Explicit provenance mapping required')
     summary = validate_state_sample(checked, **validation_options, retained_quality=retained_quality)
@@ -144,9 +164,12 @@ def write_provisional_bundle(panel, lineage, *, destination, validation_options,
         lineage.sort_values(keys).to_csv(stage/'source_lineage.csv',index=False,lineterminator='\n')
         contract = dict(validation_options, retained_quality=list(retained_quality))
         manifest = dict(status='PROVISIONAL_NOT_ACCEPTED',dataset_frozen=False,summary=summary,
-            provenance=provenance,configuration=contract,
+            schema_version='proposed-development-panel-v1',
+            execution_environment=dict(python=sys.version.split()[0],pandas=pd.__version__,platform=platform.system()),
+            provenance=provenance,provenance_verification='Caller-supplied; not independently authenticated',configuration=contract,
             configuration_sha256=hashlib.sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest(),
-            code_sha256={Path(__file__).name:hashlib.sha256(Path(__file__).read_bytes()).hexdigest()},
+            code_sha256={name:hashlib.sha256((Path(__file__).parent/name).read_bytes()).hexdigest()
+                         for name in ['panel_handoff.py','data_preprocessing.py','data_validation.py']},
             output_sha256={n:hashlib.sha256((stage/n).read_bytes()).hexdigest()
                            for n in ['development_panel.csv','source_lineage.csv']})
         (stage/'manifest.json').write_text(json.dumps(manifest,sort_keys=True,indent=2)+'\n')

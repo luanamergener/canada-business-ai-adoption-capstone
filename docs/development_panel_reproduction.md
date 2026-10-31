@@ -51,3 +51,7 @@ python -B -m unittest discover -s tests -p test_panel_handoff.py -v
 ```
 
 Eight new tests passed in the existing minimal environment. The unchanged 27 contract checks are reused as previous evidence; do not describe this checkpoint as a newly executed 35-test full suite. No real source was opened or exported. Synthetic bundles exist only inside temporary test directories and are removed after each test. The panel handoff is interface preparation, not provisional real data or an accepted dataset.
+
+## Current provenance-hardening checkpoint
+
+Eleven affected source-shaped synthetic tests passed. Three added regressions cover malformed fingerprints/configuration, incomplete or inconsistent lineage, and complete implementation fingerprints. Bundle manifests now include the proposed schema version, Python/pandas/platform information, all three module fingerprints and an explicit caller-supplied-provenance disclaimer. The prior eight-test checkpoint and 27 contract checks remain historical/reused evidence; no new whole-suite claim is made. See [the scoped Level A handoff](development_panel_handoff.md) for current blockers and usable artifacts.

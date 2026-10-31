@@ -19,10 +19,11 @@
     "tests/test_panel_contract.py": "430645db0f91663f93a047647d15d58a4c731b17fef4e5a4a07eca4b9b27297c",
     "tests/test_state_panel.py": "ea1b779c3dafc1c6ba5e17fc8e3c19a405ef3f5a0d0e749f2b210e185f79a8cb",
     "docs/development_panel_schema.md": "dcd0ceda697f0e8737b480871d0da3f4d31b56f2d4dc339795ae8c20a9ce764f",
-    "docs/development_panel_reproduction.md": "0124b5f536cf3a8942999f03fa452714b152134fa2aacd1709f831bfbe9f6caa",
-    "src/panel_handoff.py": "688245e2e6bca891b164ec540f944d19b56b028a899c1904d6858cbcd03be073",
-    "tests/test_panel_handoff.py": "5d52f781626804369389d79a6ca0313dc3fec229dcb0649d58abc58b54856d0e",
-    "docs/development_panel_dictionary.md": "56e2d016e8becf98a38fa00d8a26e837a7731c812b311f5189d05afb379e7fed"
+    "docs/development_panel_reproduction.md": "3c030d85d8c37a595c5f659810d9a9db67fb8f7231e9b705902df26cc5436cd7",
+    "src/panel_handoff.py": "5352c251b5f7808abed9ce5aafa6c4b47193edaadbd2ed5ac414c35eb1d28547",
+    "tests/test_panel_handoff.py": "37d1ef2ffa8cebb7fea486b39723008a4d4b576eb20defec2a3f7b192f1faabd",
+    "docs/development_panel_dictionary.md": "56e2d016e8becf98a38fa00d8a26e837a7731c812b311f5189d05afb379e7fed",
+    "docs/development_panel_handoff.md": "d811ae6e7c09ad682b045e291e232cbc6d9fd353124811070b525072afad48c9"
   },
   "state_adapter_checks": 14,
   "legacy_contract_checks": 13,
@@ -30,9 +31,9 @@
   "actual_source_adapter_implemented": "Configurable mechanism only; real mapping/state rules pending",
   "existing_environment_reused": true,
   "latest_adapter_tests": {
-    "executed": 8,
-    "passed": 8,
-    "scope": "Source-shaped synthetic fixtures only",
-    "previous_27_checks": "Reused unchanged evidence, not rerun"
+    "executed": 11,
+    "passed": 11,
+    "scope": "Synthetic source-shaped fixtures; no real input IO",
+    "previous_27_checks": "Reused unchanged evidence"
   }
 }
