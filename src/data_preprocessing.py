@@ -122,12 +122,15 @@ def validate_state_panel(frame, *, geography_keys, industry_keys, years, state_q
     """
     if tuple(frame.columns) != STATE_COLUMNS or frame.empty:
         raise ValueError('Exact ordered seven-column nonempty panel required')
-    if not years or any(type(y) is not int or y not in (2024, 2025) for y in years):
+    if not years or len(set(years)) != len(years) or any(type(y) is not int or y not in (2024, 2025) for y in years):
         raise ValueError('Explicit development-only year contract required')
     if not frame.Year.map(lambda x: isinstance(x, numbers.Integral) and not isinstance(x, bool)).all() or not frame.Year.isin(years).all():
         raise ValueError('Protected or invalid year rejected before estimate processing')
     if set(state_quality_rules) != VALUE_STATES:
         raise ValueError('Explicit quality rules for every value state required')
+    for state, rules in state_quality_rules.items():
+        if not isinstance(rules, (tuple, list)) or not rules or any(not isinstance(q, str) for q in rules) or len(set(rules)) != len(rules):
+            raise ValueError('Each value state requires explicit unique string quality codes')
     for keys in (geography_keys, industry_keys):
         if not keys or len(set(keys)) != len(keys) or any(not isinstance(k, str) or not k.strip() for k in keys):
             raise ValueError('Unique canonical string keys required')
@@ -139,7 +142,7 @@ def validate_state_panel(frame, *, geography_keys, industry_keys, years, state_q
     for row in frame.to_dict('records'):
         state = row['actual_value_state']; quality = row['actual_quality']
         present = row['source_row_present']; value = row['actual_use_pct']
-        if state not in VALUE_STATES or not isinstance(quality, str) or quality not in state_quality_rules[state]:
+        if not isinstance(state, str) or state not in VALUE_STATES or not isinstance(quality, str) or quality not in state_quality_rules[state]:
             raise ValueError('Unapproved value-state/quality combination')
         if type(present) is not bool or present == (state == 'structurally_absent'):
             raise ValueError('Source-row presence conflicts with value state')
@@ -152,3 +155,29 @@ def validate_state_panel(frame, *, geography_keys, industry_keys, years, state_q
         elif not bool(missing):
             raise ValueError('Nonnumeric state must not contain an estimate')
     return frame.copy(deep=True)
+
+
+def prepare_development_panel(*, years, load_endpoint, adapt_endpoint,
+                              geography_keys, industry_keys, state_quality_rules):
+    """Inject reviewed source loading and mapping instead of guessing them.
+
+    load_endpoint(year) must be a separately approved pre-2026 loader adapter.
+    adapt_endpoint(raw, year) must return the proposed seven-column projection;
+    preserve source lineage separately. Callers own those scientific adapters.
+    This scaffolding performs no filesystem/network IO itself and does not
+    establish that an arbitrary supplied callback is safe or team-approved.
+    """
+    if not years or len(set(years)) != len(years) or any(type(y) is not int or y not in (2024, 2025) for y in years):
+        raise ValueError('Reject unsupported years before invoking source callbacks')
+    if not callable(load_endpoint) or not callable(adapt_endpoint):
+        raise ValueError('Explicit loader and scientific adapter callbacks required')
+    frames = []
+    for year in years:
+        frame = adapt_endpoint(load_endpoint(year), year)
+        # Validate each endpoint against its requested year to prevent a loader
+        # returning an extra cycle or silently substituting a different source.
+        frames.append(validate_state_panel(frame, geography_keys=geography_keys,
+            industry_keys=industry_keys, years=(year,), state_quality_rules=state_quality_rules))
+    return validate_state_panel(pd.concat(frames, ignore_index=True),
+        geography_keys=geography_keys, industry_keys=industry_keys, years=years,
+        state_quality_rules=state_quality_rules)

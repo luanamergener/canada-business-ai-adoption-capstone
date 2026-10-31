@@ -26,3 +26,12 @@ The Python year guard checks 2024/2025 before processing estimates; it cannot es
 Earlier W2 notebooks and EDA/selection outputs are retained as provisional historical work. They have not been regenerated from a frozen cleaned dataset. Existing reusable processing/checks remain available for the revised team workflow; this addition does not duplicate Fernando’s statistical module or Luana’s predictive models. After schema agreement, implement the approved source-to-panel adapter, validate quality/transition compatibility, and seek dataset freeze. Downstream owners then regenerate analyses from the frozen artifact.
 
 The separately prepared visual patch is deliberately excluded. No cleaned CSV or original dataset is added. Final schema, data dictionary/state mappings, crosswalks, lineage contract, independent validation and freeze are pending. Fernando is requested to review the framework; this is not a claim of acceptance.
+
+
+## Source-adapter boundary and contract hardening
+
+`prepare_development_panel(years=..., load_endpoint=..., adapt_endpoint=..., geography_keys=..., industry_keys=..., state_quality_rules=...)` provides orchestration only. It rejects unsupported/duplicate requested years before invoking callbacks, validates each adapted endpoint against the requested cycle, and checks the combined panel. The callback loader must wrap the separately reviewed audit interface, and the scientific mapping callback must implement agreed rules and preserve lineage. Neither is supplied or authorized by this scaffolding; no actual source is opened here.
+
+Duplicate contract years and malformed/empty/duplicated quality-code collections are now explicitly rejected. Fourteen state/adapter checks and the thirteen existing contract checks passed in the publication checkout using the previously installed minimal environment (27 checks total). This is not a new fresh installation or independent review. The shared audit-tests workflow is not claimed to execute these new tests; the two named local commands above are the verified coverage.
+
+No further schema reminder is posted: the existing linked proposal remains unanswered. Real-source callbacks, lineage, schema/state-rule approval, development execution, quality/transition review and dataset freeze remain pending. The generic orchestration is reusable software preparation, not a completed real-source adapter.

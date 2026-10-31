@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 import pandas as pd
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from data_preprocessing import STATE_COLUMNS, VALUE_STATES, validate_state_panel
+from data_preprocessing import STATE_COLUMNS, VALUE_STATES, validate_state_panel, prepare_development_panel
 from data_validation import validate_state_sample
 
 RULES = dict(numeric=('A','E'),quality_unpublished=('F',),
@@ -49,3 +49,34 @@ class StateTests(unittest.TestCase):
             with self.assertRaises(ValueError):validate_state_panel(f,**options())
     def test_no_mutation(self):
         f=fixture();copy=f.copy(deep=True);validate_state_panel(f,**options());pd.testing.assert_frame_equal(f,copy)
+
+
+class AdapterBoundaryTests(unittest.TestCase):
+    def test_duplicate_years_do_not_inflate_denominator(self):
+        with self.assertRaises(ValueError):
+            validate_state_panel(fixture(), **dict(options(), years=(2024,2024)))
+
+    def test_malformed_quality_rules_rejected(self):
+        for rules in [dict(RULES,numeric='AE'),dict(RULES,numeric=()),dict(RULES,numeric=('A','A'))]:
+            with self.assertRaises(ValueError):
+                validate_state_panel(fixture(), **dict(options(),state_quality_rules=rules))
+
+    def test_only_explicit_development_callbacks_and_order(self):
+        calls=[]
+        def load(year):
+            calls.append(year)
+            return fixture().loc[fixture().Year.eq(year)].copy()
+        result=prepare_development_panel(years=(2024,2025),load_endpoint=load,
+            adapt_endpoint=lambda raw,year: raw,**{k:v for k,v in options().items() if k!='years'})
+        self.assertEqual(calls,[2024,2025]);self.assertEqual(len(result),3)
+
+    def test_protected_year_never_calls_loader(self):
+        def denied(year):raise AssertionError('Source callback invoked')
+        with self.assertRaisesRegex(ValueError,'before invoking'):
+            prepare_development_panel(years=(2024,2026),load_endpoint=denied,
+                adapt_endpoint=lambda raw,year:raw,**{k:v for k,v in options().items() if k!='years'})
+
+    def test_wrong_endpoint_year_rejected(self):
+        with self.assertRaises(ValueError):
+            prepare_development_panel(years=(2024,),load_endpoint=lambda year:fixture(),
+                adapt_endpoint=lambda raw,year:raw,**{k:v for k,v in options().items() if k!='years'})

@@ -1,7 +1,7 @@
 {
   "status": "provisional synthetic-only framework",
-  "tests_run": 22,
-  "tests_passed": 22,
+  "tests_run": 27,
+  "tests_passed": 27,
   "skips": 0,
   "failures": 0,
   "errors": 0,
@@ -14,11 +14,16 @@
   "numpy": "1.26.4",
   "pandas": "2.2.2",
   "source_sha256": {
-    "src/data_preprocessing.py": "95446a09e9ec8e2732432bb00ca53dbc0dc32c6ac475b4b49fc747143cc574e5",
+    "src/data_preprocessing.py": "6f14daf2e7db1708749db9004e4090d4c654b8ddb86cd0411452b8af9b1da1d7",
     "src/data_validation.py": "224c53bf402c25cde8176a8ac36e324887cfd4b0531c1a50d69d1402e261ea68",
     "tests/test_panel_contract.py": "430645db0f91663f93a047647d15d58a4c731b17fef4e5a4a07eca4b9b27297c",
-    "tests/test_state_panel.py": "1b0b91ec90b01ccf69e9f3ffb8119af013bee0f2c4f0a1ffd8937e7a32ff045e",
+    "tests/test_state_panel.py": "ea1b779c3dafc1c6ba5e17fc8e3c19a405ef3f5a0d0e749f2b210e185f79a8cb",
     "docs/development_panel_schema.md": "dcd0ceda697f0e8737b480871d0da3f4d31b56f2d4dc339795ae8c20a9ce764f",
-    "docs/development_panel_reproduction.md": "d759d6b73b421cbac6967b4c750dcd44fb94a3087076db2b56c9de20e770a8f3"
-  }
+    "docs/development_panel_reproduction.md": "bc0f08c5294f41f7b3548ff72d70129f5a3daed805c6df5bbedb080cee6d0328"
+  },
+  "state_adapter_checks": 14,
+  "legacy_contract_checks": 13,
+  "source_callbacks_invoked": "Synthetic fixtures only",
+  "actual_source_adapter_implemented": false,
+  "existing_environment_reused": true
 }
