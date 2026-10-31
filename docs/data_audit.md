@@ -1,4 +1,4 @@
-# Shared data audit and Week 1 diagnostics
+# Shared data audit and Week 2 diagnostics
 
 This module audits source structure without cleaning data, fitting models or reopening the temporal test. It retains Carlos's common loader/registry/audit interface and adds Luana's opt-in label, header, presence and analytical scope diagnostics. Structural correspondence is not semantic approval or automatic harmonization.
 
@@ -27,7 +27,7 @@ report = run_data_audit(
     catalogue=Path('docs/US-04_source_measurement_catalogue.csv'),
     source_contracts=list(registry.values()),
     raw_subdir='data/raw',
-    output_root=Path('outputs/tables/audit'),
+    output_root=Path('outputs/tables'),
 )
 ```
 
@@ -35,7 +35,7 @@ report = run_data_audit(
 
 `source_registry(contract_path=DEFAULT_SOURCE_CONTRACT)` returns a fresh dictionary. It requires exactly the 17 known IDs and rejects access roles that contradict the hardcoded boundary.
 
-`run_data_audit(*, source_root=None, catalogue, output_root=DEFAULT_AUDIT_OUTPUT, source_contracts=None, raw_subdir='data/raw', verify_archive=False, include_diagnostics=False)` returns an aggregate report and writes inventory/summary. Pass the registry values to enable all permitted raw-source audits; without diagnostics, `source_contracts=None` preserves the earlier metadata/development-only API. With diagnostics enabled and no explicit contracts, the function uses the shared default source registry. The output default is `outputs/tables/audit/`. This function does not exit the calling process; inspect `report['status']` and `report['exit_code']`.
+`run_data_audit(*, source_root=None, catalogue, output_root=DEFAULT_AUDIT_OUTPUT, source_contracts=None, raw_subdir='data/raw', verify_archive=False, include_diagnostics=False)` returns an aggregate report and writes inventory/summary. Pass the registry values to enable all permitted raw-source audits; without diagnostics, `source_contracts=None` preserves the earlier metadata/development-only API. With diagnostics enabled and no explicit contracts, the function uses the shared default source registry. The output default is `outputs/tables/`. This function does not exit the calling process; inspect `report['status']` and `report['exit_code']`.
 
 The optional pinned development export remains at `data_cleaned/predictive_development_2024_2025.csv` under the supplied source root. A source-only handoff does not contain it: its check is BLOCKED rather than fabricated. No alternate development files are searched.
 
@@ -54,11 +54,11 @@ For the existing external archive, explicitly select its layout:
 python src/data_audit.py --source-root /path/to/authorized/archive --raw-subdir data_raw --verify-archive
 ```
 
-The CLI defaults to the existing W1 catalogue, this source registry and `outputs/tables/audit/`. It writes `dataset_inventory.csv` and `audit_summary.json`. Expected full permitted run: INCOMPLETE / exit 2, because five protected source audits and independent acceptance remain outstanding. Missing optional development input is separately BLOCKED. Exit 1 reports an observed failure; no exit 0 claim is made for the incomplete assignment. A source root omitted intentionally yields blocked checks, not fabricated success. Use a separate output directory for such missing-input checks rather than overwriting committed real-input evidence.
+The CLI defaults to the existing W1 catalogue, this source registry and `outputs/tables/`. It writes `dataset_inventory.csv` and `audit_summary.json`. Expected full permitted run: INCOMPLETE / exit 2, because five protected source audits and independent acceptance remain outstanding. Missing optional development input is separately BLOCKED. Exit 1 reports an observed failure; no exit 0 claim is made for the incomplete assignment. A source root omitted intentionally yields blocked checks, not fabricated success. Use a separate output directory for such missing-input checks rather than overwriting committed real-input evidence.
 
 ## Results and extension points
 
-Local evidence is recorded in `outputs/validation/data_audit/shared_base_validation.json`; the inventory is `outputs/tables/audit/dataset_inventory.csv`. The large generated audit summary is reproducible locally and is not part of this minimal publication list. The completed permitted source audit covers 1,104,636 rows in 12 tables. All 17 metadata checks passed. Fifty-four software tests passed; these are distinct from earlier W3 tests. Source results reconcile with the previous validated package. Local structural success is not independent acceptance, population completeness, representativeness, exact survey variance, or historical-vintage certification.
+Local evidence is recorded in `outputs/validation/data_audit/shared_base_validation.json`; the inventory is `outputs/tables/dataset_inventory.csv`. The large generated audit summary is reproducible locally and is not part of this minimal publication list. The completed permitted source audit covers 1,104,636 rows in 12 tables. All 17 metadata checks passed. Fifty-four software tests passed; these are distinct from earlier W3 tests. Source results reconcile with the previous validated package. Local structural success is not independent acceptance, population completeness, representativeness, exact survey variance, or historical-vintage certification.
 
 Survey keys retain response categories; context keys retain employment-size, prices or measure dimensions as appropriate, plus reference date, geography, unit and scale. Identifiers are preserved as text. Missing/source symbols, numeric zero and suppression are distinguished without imputation. Context-source checks are structural; their economic semantics are not inferred from numeric ranges. Core selection is not rebuilt.
 
