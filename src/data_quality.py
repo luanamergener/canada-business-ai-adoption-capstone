@@ -1,4 +1,4 @@
-"""Week 1 source-quality summaries for 2024 and 2025.
+"""Week 2 source-quality summaries for 2024 and 2025.
 
 Use the shared integrity-checked loader, structural audit and Task 1 scope rules.
 No audit_summary.json, derived development dataset or 2026 observations are read.
@@ -307,7 +307,7 @@ def run_data_quality_summary(*,source_root,output_root=None,transition_reference
     segments=segment_availability(collectors)
     paired_counts=dict(sorted(Counter(r['availability_status'] for r in segments).items()))
     reconciliation=reconcile_transition_table(segments,transition_reference) if transition_reference else {'status':'NOT_REQUESTED'}
-    output=Path(output_root) if output_root is not None else ROOT/'outputs/tables/data_quality'
+    output=Path(output_root) if output_root is not None else ROOT/'outputs/tables'
     output.mkdir(parents=True,exist_ok=True)
     products={'data_quality_summary.csv':quality,'quality_flag_summary.csv':flags,
         'duplicate_summary.csv':duplicates,'valid_zero_summary.csv':zeros,
@@ -318,7 +318,7 @@ def run_data_quality_summary(*,source_root,output_root=None,transition_reference
     total_x=sum(r['literal_x_seen_rows'] for r in quality if r['aggregation_level']=='source_total')
     total_na=sum(r['literal_not_applicable_seen_rows'] for r in quality if r['aggregation_level']=='source_total')
     findings=(
-        '# Week 1 data quality findings\n\n'
+        '# Week 2 data quality findings\n\n'
         'The 2024–2025 summaries use fresh reads of the 12 permitted sources through the shared loader. '
         'No audit_summary.json or historical derived development file is required. The agreed access policy excludes '
         '2026 observation sources; Q2 actual adoption is reserved for the temporal test. No approved outcome-free '
@@ -357,7 +357,7 @@ def run_data_quality_summary(*,source_root,output_root=None,transition_reference
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source-root',required=True,type=Path)
-    parser.add_argument('--output-root',type=Path,default=ROOT/'outputs/tables/data_quality')
+    parser.add_argument('--output-root',type=Path,default=ROOT/'outputs/tables')
     parser.add_argument('--transition-reference',type=Path,help='Optional Task 4 eligibility CSV for key/availability reconciliation')
     args=parser.parse_args()
     try:

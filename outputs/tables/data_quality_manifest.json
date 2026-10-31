@@ -1,14 +1,14 @@
 {
-  "audit_dependency_sha256": "6362d025a575d61f3ecd1d99d11e0b33d8abd0b29d4198ee9c1c4cd6999b38e0",
+  "audit_dependency_sha256": "e26db5fa22920db04f8730df7ac685c27cb4f7cd542390af455e68e18b8b21ef",
   "limitations": [
     "Completion applies to permitted observations only; 2026 quality is not assessed.",
     "Context quality grades are not applicable; context mapping/grain choices remain pending.",
     "Software checks are not independent peer acceptance or OS-level isolation."
   ],
   "models_fitted": false,
-  "module_sha256": "b86df24a873d2d85574f66332d7c2dce3b314db6bfcc12fea7c5c383c6fc981b",
+  "module_sha256": "9b68cc140aec5b7d89017746b15026236dcfe653ce16a377b27104af2dcfb0b6",
   "outputs": {
-    "data_quality_findings.md": "dd8506093e72e9057b509d55e38e2d353d3e7323f8bc26248b72c47ba498b562",
+    "data_quality_findings.md": "2003b2e5dbc1b17aea28f1c16119138f292d7c855ea2c2f547d40d4b7c888533",
     "data_quality_summary.csv": "564af096955b28ae55cd09b08541afcce7f4160b5f3d279801353c18e67fd07d",
     "duplicate_summary.csv": "57b8e76b4d4d33ff1d260337c82f70205f9a050faf011d8a9d4c0395ac83cbbe",
     "quality_flag_summary.csv": "92c93d1c8588051de02b78986c6428da7ec6c31c643c502df95f9f69ef0c783c",
