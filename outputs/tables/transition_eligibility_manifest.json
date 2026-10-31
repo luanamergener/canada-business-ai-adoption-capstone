@@ -6,20 +6,20 @@
   },
   "input_boundary": "Only two explicitly requested pre-2026 observation files; no source directory scan",
   "models_fitted": false,
-  "module_sha256": "08e6c129de0ea21e6b11cf7adc45d5a752e145a87b1ec745ea003d222a9b863b",
+  "module_sha256": "48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda",
   "outputs": {
-    "modeling_limitations.csv": "e342579a49253d2f18971b78ea12c0f8b3121b2c99c2b7c70db911c97cc61827",
-    "modeling_limitations.md": "3e2eeabb935ae15c7a8af70f47ce86ade2d0ceb41b8fb05e4398ed8a398a1a92",
+    "modeling_limitations.csv": "6ddf78d743a79ef6e86b5da3c1d27078dc252753b56301b43321b21bf5918062",
+    "modeling_limitations.md": "74a0f058434d6756a1ef500aefb60f1ac1197458134c5b1537c71699bfd75252",
     "transition_eligibility_preliminary.csv": "0e2598a0f0cd44683cc9d2a1826c06770ac2178261ade765372a50097f692d27",
     "transition_eligibility_summary.csv": "f3eac628991168768cea3d70468a44ef9736ccdc3bb35de0ecb1b5cdc86a62ed"
   },
-  "scope": "Week 1; 2024 to 2025 Q2 actual use; preliminary eligibility only",
+  "scope": "Week 2; 2024 to 2025 Q2 actual use; preliminary eligibility only",
   "scope_limitations": [
     "2025 to 2026 deferred",
     "Q3 planned use excluded from this task",
     "Structural checks and count reconciliation do not establish independent acceptance"
   ],
-  "shared_loader_sha256": "48be74e655765730df928a1d03d79c603c9b75d707b5556d5a0bf4c7bc713988",
+  "shared_loader_sha256": "3acbc1d64bdd8a34396393cf103c9889f913131023438851f459a5771d5012cd",
   "shared_loader_used": true,
   "sources": [
     {

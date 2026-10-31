@@ -1,4 +1,4 @@
-"""Week 1 integrity checks. Real sources are optional and supplied explicitly."""
+"""Week 2 integrity checks. Real sources are optional and supplied explicitly."""
 import copy
 import csv
 import importlib.util

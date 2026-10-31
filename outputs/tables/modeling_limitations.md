@@ -1,6 +1,6 @@
-# Week 1 preliminary transition assessment
+# Week 2 preliminary transition assessment
 
-## Preliminary Week 1 assessment
+## Preliminary Week 2 assessment
 
 Only 2024 to 2025 Q2 actual-use eligibility is assessed.
 

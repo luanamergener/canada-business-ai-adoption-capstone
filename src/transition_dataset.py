@@ -1,4 +1,4 @@
-"""Week 1 preliminary eligibility for the 2024 to 2025 Q2 actual-use transition.
+"""Week 2 preliminary eligibility for the 2024 to 2025 Q2 actual-use transition.
 
 Use the published data_audit.load_table interface and its pinned source registry.
 Only tables 33100825 (2024) and 33101004 (2025) are requested. No coverage matrix,
@@ -49,7 +49,7 @@ def _load_audit_module(audit_src_dir=None):
     """Import the shared loader without changing it or falling back to raw reads."""
     if audit_src_dir is not None:
         path = Path(audit_src_dir).resolve() / "data_audit.py"
-        spec = importlib.util.spec_from_file_location("week1_shared_data_audit", path)
+        spec = importlib.util.spec_from_file_location("week2_shared_data_audit", path)
         if spec is None or spec.loader is None:
             raise ValueError("Cannot load the supplied data_audit.py")
         module = importlib.util.module_from_spec(spec)
@@ -87,7 +87,7 @@ def _classify(value, flag):
 def extract_actual_records(rows, year, table):
     """Select the overall Yes response at the explicit 13 by 16 study grain."""
     if year not in SOURCE_TABLES or SOURCE_TABLES[year] != table:
-        raise ValueError("Week 1 input must be Q2 actual use for 2024 or 2025")
+        raise ValueError("Week 2 input must be Q2 actual use for 2024 or 2025")
     by_name = {name: code for code, name in GEOGRAPHIES.items()}
     selected = {}
     for row in rows:
@@ -127,12 +127,12 @@ def extract_actual_records(rows, year, table):
 def load_actual_year(year, *, source_root, audit, registry):
     """Request one pre-2026 source through Carlos's integrity-checked loader."""
     if year not in SOURCE_TABLES:
-        raise ValueError("Only 2024 and 2025 are in this Week 1 assessment")
+        raise ValueError("Only 2024 and 2025 are in this Week 2 assessment")
     table = SOURCE_TABLES[year]
     contract = registry[table]
     if (contract["family"] != "actual" or contract["reference_years"] != [year]
             or contract["access"] != "pre2026_observations"):
-        raise ValueError("Source registry does not match the Week 1 actual-use contract")
+        raise ValueError("Source registry does not match the Week 2 actual-use contract")
     with audit.load_table(table, source_root=source_root, registry=registry,
                           raw_subdir="data/raw") as reader:
         columns = tuple(reader.fieldnames)
@@ -222,7 +222,7 @@ def modeling_limitations(rows, targets, summary):
     sparse = min((s for s in summary if s["dimension"] != "overall"),
                  key=lambda s: (s["eligible_primary"], s["dimension"], s["code"]))
     items = [
-        ("Preliminary Week 1 assessment", "Only 2024 to 2025 Q2 actual-use eligibility is assessed.",
+        ("Preliminary Week 2 assessment", "Only 2024 to 2025 Q2 actual-use eligibility is assessed.",
          "The 2025 to 2026 transition is deferred. No 2026 file or outcome-bearing coverage matrix is opened."),
         ("One development transition", "Two observed years provide one year-to-year development transition.",
          "This assessment cannot demonstrate predictive performance, temporal stability or long-term trends."),
@@ -275,11 +275,11 @@ def build_transition_eligibility(*, source_root, tables_dir=None, audit_src_dir=
     for name, records in products.items():
         _write_csv(output / name, records)
     note = output / "modeling_limitations.md"
-    note.write_text("# Week 1 preliminary transition assessment\n\n" + "\n\n".join(
+    note.write_text("# Week 2 preliminary transition assessment\n\n" + "\n\n".join(
         f"## {r['limitation']}\n\n{r['evidence']}\n\n{r['implication']}" for r in limitations) + "\n", encoding="utf-8")
     paths = [output / name for name in products] + [note]
     manifest = {
-        "scope": "Week 1; 2024 to 2025 Q2 actual use; preliminary eligibility only",
+        "scope": "Week 2; 2024 to 2025 Q2 actual use; preliminary eligibility only",
         "counts": counts, "sources": [source_2024, source_2025],
         "shared_loader_sha256": hashlib.sha256(Path(audit.__file__).read_bytes()).hexdigest(),
         "module_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
