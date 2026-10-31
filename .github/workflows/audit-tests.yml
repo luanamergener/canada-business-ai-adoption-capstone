@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - feature/week1-audit-diagnostics
+      - feature/week1-data-quality
   workflow_dispatch:
 
 permissions:
@@ -22,3 +23,6 @@ jobs:
 
       - name: Run audit tests
         run: python -B -m unittest discover -s tests -p "test_*audit*.py" -v
+
+      - name: Run data quality tests
+        run: python -B -m unittest discover -s tests -p "test_data_quality.py" -v

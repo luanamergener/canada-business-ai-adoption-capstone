@@ -1,4 +1,4 @@
-# Week 1 data quality findings
+# Week 2 data quality findings
 
 The 2024–2025 summaries use fresh reads of the 12 permitted sources through the shared loader. No audit_summary.json or historical derived development file is required. The agreed access policy excludes 2026 observation sources; Q2 actual adoption is reserved for the temporal test. No approved outcome-free 2026 quality export is included in this handoff.
 
