@@ -105,8 +105,15 @@ def build(*, source_root, shared_src, destination):
         source_attribution='Adapted from Statistics Canada, Tables 33-10-0825-01 (2024) and 33-10-1004-01 (2025). This does not constitute an endorsement by Statistics Canada of this product.',
         source_terms='https://www.statcan.gc.ca/en/terms-conditions/open-licence',
         limitations='Archived snapshot fingerprints verified; original retrieval vintage not independently authenticated. Provisional, pending independent review and freeze.')
+    lineage_contract=dict(dguid_by_geography={g:'2021A0002'+g for g in transition.GEOGRAPHIES},
+        unit='Percent',scalar='0',sources_by_year={str(y):dict(table_id=table,
+        sha256=registry[table]['csv_sha256'],population=registry[table]['denominator'])
+        for y,table in [(2024,'33100825'),(2025,'33101004')]},
+        nonnumeric_symbols_by_state={'quality_unpublished':['','..'],
+        'confidentiality_suppressed':['','x'],'unavailable':['','..'],
+        'not_applicable':['','...'],'structurally_absent':['']})
     return write_provisional_bundle(panel,lineage,destination=destination,validation_options=options,
-        retained_quality=('A','B','C','D'),provenance=provenance)
+        retained_quality=('A','B','C','D'),provenance=provenance,lineage_contract=lineage_contract)
 
 
 def main():

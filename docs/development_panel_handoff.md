@@ -35,3 +35,11 @@ The bundle writer requires the full proposed lineage schema, checks source ident
 The intended accepted file remains data/processed/cleaned_analytical_dataset.csv. It has not been produced by this framework. Do not treat synthetic temporary bundles as project results or use historical figures as regenerated from this absent artifact. Existing historical W2 outputs remain available for review; later statistical/visual owners regenerate accepted results from the approved frozen dataset.
 
 No task swap has been accepted. Ownership remains preprocessing/sample validation here, Fernando reviewing and leading statistics, Luana modeling, and Angelyza visualization/Tableau.
+
+## Review progress and lineage hardening — November 1, 2026
+
+Fernando submitted APPROVE on commit 67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5 for the current provisional scope, explicitly retaining final compatibility/team validation before freeze. Luana's user-supplied screenshot reports byte-identical reproduction of both CSVs, all 416 records/lineage matching sources, and 208 candidate / 156 A–D / 193 A–E transition pairs with matching endpoints and changes. Her reported 44+10 test executions are third-party evidence, not checks executed in this correction. No corresponding Luana GitHub review was found at the refresh; the evidence is attributed to the screenshot.
+
+The reported future-bundle lineage gap is corrected in the writer with an explicit consistency contract. Fourteen affected handoff tests and six builder regressions passed. All 416 delivered rows pass strengthened validation; panel, lineage and historical manifest hashes are unchanged. See [current consistency evidence](../outputs/validation/preprocessing/lineage_consistency_validation.json).
+
+Fernando's approval covers the earlier provisional commit, not the new correction automatically. The appropriate next step is a scoped review of this validator fix, resolution of any remaining feedback, and explicit dataset-freeze approval. This is still Level B; no merge, freeze or training permission is inferred. The pinned transition dependency is unchanged pending Luana's future update.

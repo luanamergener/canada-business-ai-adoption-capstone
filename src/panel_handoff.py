@@ -116,8 +116,44 @@ def adapt_source_rows(rows, *, year, source_table, source_sha256, population_id,
     return frame, pd.DataFrame(lineage)
 
 
+def validate_lineage_consistency(panel, lineage, contract):
+    """Compare source lineage with keyed panel rows under an explicit contract.
+
+    No default DGUID/unit/population assumptions are imposed on generic data.
+    Current Q2 builds pass their reviewed contract explicitly; synthetic callers
+    must likewise declare their fictional source semantics. No source IO occurs.
+    """
+    required = {'dguid_by_geography','unit','scalar','sources_by_year','nonnumeric_symbols_by_state'}
+    if not isinstance(contract,dict) or set(contract) != required:
+        raise ValueError('Explicit complete lineage consistency contract required')
+    if not isinstance(contract['dguid_by_geography'],dict) or not isinstance(contract['sources_by_year'],dict):
+        raise ValueError('Lineage contract mappings required')
+    keys = ['GEO','NAICS','Year']
+    linked = panel.merge(lineage,on=keys,how='inner',validate='one_to_one')
+    if len(linked)!=len(panel) or len(linked)!=len(lineage):
+        raise ValueError('Lineage consistency requires exactly matching keys')
+    for row in linked.to_dict('records'):
+        if row['original_status']!=row['actual_quality']:
+            raise ValueError('Lineage status contradicts linked panel quality')
+        if row['source_dguid']!=contract['dguid_by_geography'].get(row['GEO']):
+            raise ValueError('Lineage DGUID contradicts canonical geography contract')
+        if row['source_unit']!=contract['unit'] or row['source_scalar']!=contract['scalar']:
+            raise ValueError('Lineage unit/scalar contradicts declared rate contract')
+        source=contract['sources_by_year'].get(str(row['Year']))
+        if not isinstance(source,dict) or set(source)!={'table_id','sha256','population'}:
+            raise ValueError('Explicit source identity/fingerprint/population contract required')
+        if (row['source_table_id'],row['source_sha256'],row['source_population_id'])!=(source['table_id'],source['sha256'],source['population']):
+            raise ValueError('Lineage source identity/fingerprint/population mismatch')
+        symbol=row['original_nonnumeric_symbol']
+        if row['actual_value_state']=='numeric':
+            if symbol!='':raise ValueError('Numeric panel row contains nonnumeric lineage symbol')
+        elif symbol not in contract['nonnumeric_symbols_by_state'].get(row['actual_value_state'],[]):
+            raise ValueError('Lineage symbol contradicts declared nonnumeric state contract')
+    return True
+
+
 def write_provisional_bundle(panel, lineage, *, destination, validation_options,
-                             retained_quality, provenance):
+                             retained_quality, provenance, lineage_contract):
     """Publish a new local directory only after complete validation and hashing.
 
     Never overwrite a prior bundle or the accepted cleaned-dataset path. Rename
@@ -154,6 +190,7 @@ def write_provisional_bundle(panel, lineage, *, destination, validation_options,
             raise ValueError('Lineage fields must be explicit strings')
         if not re.fullmatch(r'[0-9a-f]{64}',row['source_sha256']) or not row['source_population_id'].strip():
             raise ValueError('Lineage needs a source fingerprint and population')
+    validate_lineage_consistency(checked,lineage,lineage_contract)
     if not provenance or not isinstance(provenance, dict):
         raise ValueError('Explicit provenance mapping required')
     summary = validate_state_sample(checked, **validation_options, retained_quality=retained_quality)
@@ -162,7 +199,7 @@ def write_provisional_bundle(panel, lineage, *, destination, validation_options,
     try:
         checked.sort_values(keys).to_csv(stage/'development_panel.csv',index=False,lineterminator='\n',float_format='%.12g')
         lineage.sort_values(keys).to_csv(stage/'source_lineage.csv',index=False,lineterminator='\n')
-        contract = dict(validation_options, retained_quality=list(retained_quality))
+        contract = dict(validation_options, retained_quality=list(retained_quality), lineage_contract=lineage_contract)
         manifest = dict(status='PROVISIONAL_NOT_ACCEPTED',dataset_frozen=False,summary=summary,
             schema_version='proposed-development-panel-v1',
             execution_environment=dict(python=sys.version.split()[0],pandas=pd.__version__,platform=platform.system()),
