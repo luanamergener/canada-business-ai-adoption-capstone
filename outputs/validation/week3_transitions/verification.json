@@ -1,0 +1,71 @@
+{
+  "availability": {
+    "both_numeric": 193,
+    "neither_numeric": 1,
+    "only_2024": 8,
+    "only_2025": 6
+  },
+  "baseline_transition_sha256": "48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda",
+  "counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "current_output_bundle": "data/interim/week3_transitions_provisional_v3",
+  "finish_adjustments": [
+    "Summary mean exports use three decimals with ROUND_HALF_UP; pair/model data unchanged",
+    "Lineage documentation corrected to fourteen columns",
+    "Removed extra EOF blank line",
+    "Command and current package point to v3 only; v1/v2 archived externally",
+    "Findings document E-sample composition and n<5 caution without bias/performance claims"
+  ],
+  "git_checkouts_changed": false,
+  "independent_arithmetic_review": "All 208 pair values, changes and masks; unrounded internal means; exact half-up exported means; all medians, counts and directions in 60 summary rows checked with independent rational arithmetic",
+  "input_csv_reads": [
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_panel_compatibility_2026_11_01/pr_snapshot/data/interim/development_panel_provisional_v1/development_panel.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_panel_compatibility_2026_11_01/pr_snapshot/data/interim/development_panel_provisional_v1/source_lineage.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/development.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/transition_eligibility_preliminary.csv"
+  ],
+  "limitations": [
+    "Pipeline consistency is not independent validation",
+    "Dataset and new outputs remain provisional; no official model input selected",
+    "Carlos must coordinate any pinned dependency update before shared integration"
+  ],
+  "module_sha256": "581117e5f0e5b6b24c7b62684b63fae5eb24f4f534ce7cb0b2206f2c0df20467",
+  "old_source_mode_test": "Retained test separately read only 33100825.csv and 33101004.csv through the existing audit loader",
+  "original_source_audit_repeated_by_week3_route": false,
+  "paired_and_model_files_byte_identical_to_v2": true,
+  "protected_outcomes_accessed": false,
+  "python": "3.12.14",
+  "reconciliations": {
+    "historical_development": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "numeric_comparison": "Exact decimal equality; 0 and 0.0 are equivalent",
+      "pairs_compared": 156
+    },
+    "week2_eligibility": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "pairs_compared": 208
+    }
+  },
+  "repeat_outputs_byte_identical": true,
+  "result": "PASSED",
+  "review_corrections": [
+    "Malformed geography/industry lists now fail with a clear validation error before panel reads",
+    "Eligibility reference schema checked before transition ID lookup"
+  ],
+  "standard_library_only_for_new_route": true,
+  "summary_means_rounded_only_on_export": true,
+  "summary_other_fields_unchanged": true,
+  "tests_failed": 0,
+  "tests_run": 38,
+  "tests_skipped": 0,
+  "upstream_builder_config_changed": false,
+  "upstream_panel_commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5",
+  "upstream_panel_pr": 9
+}

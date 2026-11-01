@@ -1,0 +1,54 @@
+{
+  "commits_created": false,
+  "current_output_bundle": "data/interim/week3_transitions_provisional_v3",
+  "findings": [
+    {
+      "effect_on_reviewed_data": "None. Valid input results were correct.",
+      "issue": "Malformed geography/industry code lists could raise TypeError instead of a clear validation error.",
+      "status": "CORRECTED_AND_REGRESSION_TESTED"
+    },
+    {
+      "effect_on_reviewed_data": "None. No result bundle was published on this failure.",
+      "issue": "An eligibility reference lacking transition_id could raise KeyError before reporting its invalid schema.",
+      "status": "CORRECTED_AND_REGRESSION_TESTED"
+    }
+  ],
+  "finish_adjustments": [
+    "Summary mean exports use three decimals with ROUND_HALF_UP; pair/model data unchanged",
+    "Lineage documentation corrected to fourteen columns",
+    "Removed extra EOF blank line",
+    "Command and current package point to v3 only; v1/v2 archived externally",
+    "Findings document E-sample composition and n<5 caution without bias/performance claims"
+  ],
+  "implementation_status": "COMPLETE_FOR_PROVISIONAL_DEVELOPMENT_SCOPE",
+  "pushes_performed": false,
+  "remaining_process_steps": [
+    "Coordinate any transition-module hash/commit update with Carlos before shared builder integration; his configuration is unchanged here.",
+    "Obtain the separate preprocessing/sample review and explicit dataset-freeze decision.",
+    "Re-run and reconcile against the reviewed frozen bundle; agree which development export becomes the official Week 4 input."
+  ],
+  "structure_checks": {
+    "156_primary_and_193_sensitivity_masks_single_calculation": "PASS",
+    "208_master_pairs_and_exact_core_transition_ids": "PASS",
+    "208_pair_eligibility_and_156_pair_numeric_reference_reconciliation": "PASS",
+    "decimal_percentage_point_change_and_no_change_not_stability": "PASS",
+    "english_only_task_files": "PASS",
+    "explicit_csv_handoff_no_preprocessing_imports": "PASS",
+    "inherited_provisional_status_and_unfrozen_input": "PASS",
+    "legacy_functions_and_shared_constants_preserved": "PASS",
+    "legacy_primary_exclusion_reason_categories": "PASS",
+    "lineage_column_count_and_example_version": "PASS",
+    "no_2026_observations_future_pairs_model_fitting_or_graphics": "PASS",
+    "paired_unweighted_group_summaries_with_n_and_denominators": "PASS",
+    "reconciliation_labeled_pipeline_consistency_not_independent_validation": "PASS",
+    "same_bundle_lineage_labels_and_consistency": "PASS",
+    "schema_grid_unique_keys_numeric_state_and_hashes": "PASS",
+    "seven_column_model_exports_and_three_feature_allowlist": "PASS",
+    "small_group_flag_mean_median_direction_and_zero_to_zero_counts": "PASS",
+    "staged_publication_repeatability_and_output_fingerprints": "PASS",
+    "summary_rounding_is_export_only": "PASS",
+    "zeros_and_unpublished_states_preserved": "PASS"
+  },
+  "teammate_files_changed": false,
+  "verification_scope": "Current local package and explicitly versioned pre-2026 handoff/reference files; not a new live GitHub status audit."
+}
