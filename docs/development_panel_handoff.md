@@ -1,3 +1,7 @@
+# Current handoff: Level B provisional data
+
+Actual 416-row development data, lineage and validation are now available. See [the current handoff](provisional_development_panel.md) for artifact links, reproduction and pending acceptance. Luana owns transition compatibility; Fernando’s review and explicit dataset freeze remain pending. The following Level A description is retained as historical preparation evidence and is superseded for current availability.
+
 # Development-data handoff — Level A only
 
 ## Usable now

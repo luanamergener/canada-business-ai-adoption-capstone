@@ -54,3 +54,8 @@ Only after these decisions should the development panel be prepared, validated f
 I propose a development-only panel at data/processed/cleaned_analytical_dataset.csv with one GEO × NAICS × Year row for 2024–2025. The columns would be GEO, NAICS, Year, actual_use_pct, actual_quality, actual_value_state and source_row_present, with source lineage stored separately and conditional survey profiles kept separate. Could you confirm these fields and the mapping/state rules before I prepare the dataset?
 
 PR #9 must remain Draft. The existing 18-file visual patch is now supporting preparation, not the immediate publication plan: revised retained scope, module migration and regenerated outputs from the future frozen dataset take priority. Do not publish that patch automatically or regenerate outputs from an unapproved panel.
+
+
+## Provisional execution update
+
+Luana’s user-supplied October 31 message confirms the full 13 × 16 grid per year (416 rows), canonical string codes, quality/unavailable retention, valid zeros, explicit missing states, separate lineage and pre-freeze compatibility check. The user acknowledged and Luana agreed. These scoped requirements plus the reviewed source definitions support the actual provisional build now documented in provisional_development_panel.md. The seven fields are delivered, not independently accepted or frozen. The concrete provisional lineage path and columns are documented there for compatibility review. Earlier requests resolved by these messages are historical; do not repeat them wholesale.
