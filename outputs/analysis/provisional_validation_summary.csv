@@ -1,0 +1,14 @@
+﻿Validation check,Result,Status
+Panel size,416 segment-year records,Passed
+Survey scope,Q2 2024–2025 only,Passed
+Candidate grid,13 geographies × 16 industries × 2 years,Passed
+Keys,Complete grid; no missing or duplicate keys,Passed
+Lineage matching,All panel keys match lineage,Passed
+Numeric estimates,Finite and within 0–100 percent,Passed
+Nonnumeric states,No numerical estimates assigned,Passed
+Quality flags,Consistent with lineage status,Passed
+Source metadata,"Table IDs, units, scalar and DGUID checks",Passed
+Sample accounting,Grouped counts reconcile to annual totals,Passed
+Exact industry mapping,Requires reviewed contract confirmation,Pending
+Independent source verification,Not performed by this module,Not assessed
+Dataset freeze,Provisional; not accepted or frozen,Pending
