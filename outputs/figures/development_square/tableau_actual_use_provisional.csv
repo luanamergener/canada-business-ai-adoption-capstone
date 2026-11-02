@@ -1,0 +1,417 @@
+﻿GEO,NAICS,Year,original_geography,original_industry,actual_use_pct,actual_quality,actual_value_state,source_row_present,primary_eligible,sensitivity_eligible,primary_actual_use_pct,source_table_id,survey_cycle,unit,dataset_status,dataset_frozen
+10,11,2024,Newfoundland and Labrador,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,11,2025,Newfoundland and Labrador,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,21,2024,Newfoundland and Labrador,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,21,2025,Newfoundland and Labrador,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,23,2024,Newfoundland and Labrador,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,23,2025,Newfoundland and Labrador,Construction [23],0.1,A,numeric,True,True,True,0.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,31-33,2024,Newfoundland and Labrador,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,31-33,2025,Newfoundland and Labrador,Manufacturing [31-33],5.7,B,numeric,True,True,True,5.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,41,2024,Newfoundland and Labrador,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,41,2025,Newfoundland and Labrador,Wholesale trade [41],1.6,A,numeric,True,True,True,1.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,44-45,2024,Newfoundland and Labrador,Retail trade [44-45],4.2,B,numeric,True,True,True,4.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,44-45,2025,Newfoundland and Labrador,Retail trade [44-45],1.3,A,numeric,True,True,True,1.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,48-49,2024,Newfoundland and Labrador,Transportation and warehousing [48-49],2.4,A,numeric,True,True,True,2.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,48-49,2025,Newfoundland and Labrador,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,51,2024,Newfoundland and Labrador,Information and cultural industries [51],10.1,B,numeric,True,True,True,10.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,51,2025,Newfoundland and Labrador,Information and cultural industries [51],28.3,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,52,2024,Newfoundland and Labrador,Finance and insurance [52],14.4,C,numeric,True,True,True,14.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,52,2025,Newfoundland and Labrador,Finance and insurance [52],21.6,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,53,2024,Newfoundland and Labrador,Real estate and rental and leasing [53],8.9,C,numeric,True,True,True,8.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,53,2025,Newfoundland and Labrador,Real estate and rental and leasing [53],10.7,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,54,2024,Newfoundland and Labrador,"Professional, scientific and technical services [54]",13.4,D,numeric,True,True,True,13.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,54,2025,Newfoundland and Labrador,"Professional, scientific and technical services [54]",22.1,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,56,2024,Newfoundland and Labrador,"Administrative and support, waste management and remediation services [56]",0.3,A,numeric,True,True,True,0.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,56,2025,Newfoundland and Labrador,"Administrative and support, waste management and remediation services [56]",2.6,B,numeric,True,True,True,2.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,62,2024,Newfoundland and Labrador,Health care and social assistance [62],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,62,2025,Newfoundland and Labrador,Health care and social assistance [62],1.9,A,numeric,True,True,True,1.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,71,2024,Newfoundland and Labrador,"Arts, entertainment and recreation [71]",8.5,C,numeric,True,True,True,8.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,71,2025,Newfoundland and Labrador,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,72,2024,Newfoundland and Labrador,Accommodation and food services [72],2.4,A,numeric,True,True,True,2.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,72,2025,Newfoundland and Labrador,Accommodation and food services [72],0.9,A,numeric,True,True,True,0.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,81,2024,Newfoundland and Labrador,Other services (except public administration) [81],3.3,A,numeric,True,True,True,3.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+10,81,2025,Newfoundland and Labrador,Other services (except public administration) [81],1.7,A,numeric,True,True,True,1.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,11,2024,Prince Edward Island,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,11,2025,Prince Edward Island,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,21,2024,Prince Edward Island,"Mining, quarrying, and oil and gas extraction [21]",,..,unavailable,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,21,2025,Prince Edward Island,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,23,2024,Prince Edward Island,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,23,2025,Prince Edward Island,Construction [23],4.2,B,numeric,True,True,True,4.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,31-33,2024,Prince Edward Island,Manufacturing [31-33],2.9,B,numeric,True,True,True,2.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,31-33,2025,Prince Edward Island,Manufacturing [31-33],9.5,C,numeric,True,True,True,9.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,41,2024,Prince Edward Island,Wholesale trade [41],1.9,A,numeric,True,True,True,1.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,41,2025,Prince Edward Island,Wholesale trade [41],22.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,44-45,2024,Prince Edward Island,Retail trade [44-45],3.4,B,numeric,True,True,True,3.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,44-45,2025,Prince Edward Island,Retail trade [44-45],22.7,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,48-49,2024,Prince Edward Island,Transportation and warehousing [48-49],0.5,A,numeric,True,True,True,0.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,48-49,2025,Prince Edward Island,Transportation and warehousing [48-49],4.5,B,numeric,True,True,True,4.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,51,2024,Prince Edward Island,Information and cultural industries [51],15.1,C,numeric,True,True,True,15.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,51,2025,Prince Edward Island,Information and cultural industries [51],,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,52,2024,Prince Edward Island,Finance and insurance [52],1.9,A,numeric,True,True,True,1.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,52,2025,Prince Edward Island,Finance and insurance [52],8.4,B,numeric,True,True,True,8.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,53,2024,Prince Edward Island,Real estate and rental and leasing [53],3.1,A,numeric,True,True,True,3.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,53,2025,Prince Edward Island,Real estate and rental and leasing [53],13.8,C,numeric,True,True,True,13.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,54,2024,Prince Edward Island,"Professional, scientific and technical services [54]",16.5,C,numeric,True,True,True,16.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,54,2025,Prince Edward Island,"Professional, scientific and technical services [54]",23.3,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,56,2024,Prince Edward Island,"Administrative and support, waste management and remediation services [56]",14.9,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,56,2025,Prince Edward Island,"Administrative and support, waste management and remediation services [56]",10.8,C,numeric,True,True,True,10.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,62,2024,Prince Edward Island,Health care and social assistance [62],6.2,B,numeric,True,True,True,6.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,62,2025,Prince Edward Island,Health care and social assistance [62],1.5,A,numeric,True,True,True,1.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,71,2024,Prince Edward Island,"Arts, entertainment and recreation [71]",16.2,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,71,2025,Prince Edward Island,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,72,2024,Prince Edward Island,Accommodation and food services [72],2.0,A,numeric,True,True,True,2.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,72,2025,Prince Edward Island,Accommodation and food services [72],2.4,A,numeric,True,True,True,2.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,81,2024,Prince Edward Island,Other services (except public administration) [81],1.9,A,numeric,True,True,True,1.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+11,81,2025,Prince Edward Island,Other services (except public administration) [81],4.2,B,numeric,True,True,True,4.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,11,2024,Nova Scotia,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,11,2025,Nova Scotia,"Agriculture, forestry, fishing and hunting [11]",3.3,B,numeric,True,True,True,3.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,21,2024,Nova Scotia,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,21,2025,Nova Scotia,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,23,2024,Nova Scotia,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,23,2025,Nova Scotia,Construction [23],2.7,A,numeric,True,True,True,2.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,31-33,2024,Nova Scotia,Manufacturing [31-33],3.6,B,numeric,True,True,True,3.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,31-33,2025,Nova Scotia,Manufacturing [31-33],4.8,B,numeric,True,True,True,4.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,41,2024,Nova Scotia,Wholesale trade [41],6.7,B,numeric,True,True,True,6.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,41,2025,Nova Scotia,Wholesale trade [41],13.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,44-45,2024,Nova Scotia,Retail trade [44-45],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,44-45,2025,Nova Scotia,Retail trade [44-45],1.2,A,numeric,True,True,True,1.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,48-49,2024,Nova Scotia,Transportation and warehousing [48-49],17.9,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,48-49,2025,Nova Scotia,Transportation and warehousing [48-49],4.8,B,numeric,True,True,True,4.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,51,2024,Nova Scotia,Information and cultural industries [51],17.8,C,numeric,True,True,True,17.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,51,2025,Nova Scotia,Information and cultural industries [51],33.9,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,52,2024,Nova Scotia,Finance and insurance [52],20.1,D,numeric,True,True,True,20.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,52,2025,Nova Scotia,Finance and insurance [52],27.9,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,53,2024,Nova Scotia,Real estate and rental and leasing [53],12.1,D,numeric,True,True,True,12.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,53,2025,Nova Scotia,Real estate and rental and leasing [53],28.3,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,54,2024,Nova Scotia,"Professional, scientific and technical services [54]",20.2,C,numeric,True,True,True,20.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,54,2025,Nova Scotia,"Professional, scientific and technical services [54]",33.9,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,56,2024,Nova Scotia,"Administrative and support, waste management and remediation services [56]",1.8,A,numeric,True,True,True,1.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,56,2025,Nova Scotia,"Administrative and support, waste management and remediation services [56]",19.4,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,62,2024,Nova Scotia,Health care and social assistance [62],8.7,C,numeric,True,True,True,8.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,62,2025,Nova Scotia,Health care and social assistance [62],18.1,D,numeric,True,True,True,18.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,71,2024,Nova Scotia,"Arts, entertainment and recreation [71]",3.4,A,numeric,True,True,True,3.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,71,2025,Nova Scotia,"Arts, entertainment and recreation [71]",8.1,B,numeric,True,True,True,8.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,72,2024,Nova Scotia,Accommodation and food services [72],2.7,A,numeric,True,True,True,2.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,72,2025,Nova Scotia,Accommodation and food services [72],2.1,A,numeric,True,True,True,2.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,81,2024,Nova Scotia,Other services (except public administration) [81],4.2,B,numeric,True,True,True,4.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+12,81,2025,Nova Scotia,Other services (except public administration) [81],4.8,B,numeric,True,True,True,4.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,11,2024,New Brunswick,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,11,2025,New Brunswick,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,21,2024,New Brunswick,"Mining, quarrying, and oil and gas extraction [21]",13.0,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,21,2025,New Brunswick,"Mining, quarrying, and oil and gas extraction [21]",3.6,A,numeric,True,True,True,3.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,23,2024,New Brunswick,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,23,2025,New Brunswick,Construction [23],9.7,D,numeric,True,True,True,9.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,31-33,2024,New Brunswick,Manufacturing [31-33],2.8,A,numeric,True,True,True,2.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,31-33,2025,New Brunswick,Manufacturing [31-33],4.0,B,numeric,True,True,True,4.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,41,2024,New Brunswick,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,41,2025,New Brunswick,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,44-45,2024,New Brunswick,Retail trade [44-45],2.3,A,numeric,True,True,True,2.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,44-45,2025,New Brunswick,Retail trade [44-45],2.1,A,numeric,True,True,True,2.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,48-49,2024,New Brunswick,Transportation and warehousing [48-49],1.3,A,numeric,True,True,True,1.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,48-49,2025,New Brunswick,Transportation and warehousing [48-49],2.1,A,numeric,True,True,True,2.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,51,2024,New Brunswick,Information and cultural industries [51],46.6,D,numeric,True,True,True,46.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,51,2025,New Brunswick,Information and cultural industries [51],47.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,52,2024,New Brunswick,Finance and insurance [52],3.3,A,numeric,True,True,True,3.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,52,2025,New Brunswick,Finance and insurance [52],34.5,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,53,2024,New Brunswick,Real estate and rental and leasing [53],6.4,B,numeric,True,True,True,6.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,53,2025,New Brunswick,Real estate and rental and leasing [53],11.7,C,numeric,True,True,True,11.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,54,2024,New Brunswick,"Professional, scientific and technical services [54]",24.0,D,numeric,True,True,True,24.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,54,2025,New Brunswick,"Professional, scientific and technical services [54]",36.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,56,2024,New Brunswick,"Administrative and support, waste management and remediation services [56]",1.0,A,numeric,True,True,True,1.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,56,2025,New Brunswick,"Administrative and support, waste management and remediation services [56]",6.6,B,numeric,True,True,True,6.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,62,2024,New Brunswick,Health care and social assistance [62],3.6,B,numeric,True,True,True,3.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,62,2025,New Brunswick,Health care and social assistance [62],7.0,B,numeric,True,True,True,7.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,71,2024,New Brunswick,"Arts, entertainment and recreation [71]",30.2,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,71,2025,New Brunswick,"Arts, entertainment and recreation [71]",20.3,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,72,2024,New Brunswick,Accommodation and food services [72],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,72,2025,New Brunswick,Accommodation and food services [72],1.2,A,numeric,True,True,True,1.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,81,2024,New Brunswick,Other services (except public administration) [81],6.0,B,numeric,True,True,True,6.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+13,81,2025,New Brunswick,Other services (except public administration) [81],1.6,A,numeric,True,True,True,1.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,11,2024,Quebec,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,11,2025,Quebec,"Agriculture, forestry, fishing and hunting [11]",0.3,A,numeric,True,True,True,0.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,21,2024,Quebec,"Mining, quarrying, and oil and gas extraction [21]",1.8,A,numeric,True,True,True,1.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,21,2025,Quebec,"Mining, quarrying, and oil and gas extraction [21]",8.6,B,numeric,True,True,True,8.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,23,2024,Quebec,Construction [23],2.2,A,numeric,True,True,True,2.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,23,2025,Quebec,Construction [23],2.3,A,numeric,True,True,True,2.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,31-33,2024,Quebec,Manufacturing [31-33],11.2,C,numeric,True,True,True,11.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,31-33,2025,Quebec,Manufacturing [31-33],11.3,C,numeric,True,True,True,11.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,41,2024,Quebec,Wholesale trade [41],13.7,C,numeric,True,True,True,13.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,41,2025,Quebec,Wholesale trade [41],15.2,C,numeric,True,True,True,15.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,44-45,2024,Quebec,Retail trade [44-45],11.7,B,numeric,True,True,True,11.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,44-45,2025,Quebec,Retail trade [44-45],12.6,C,numeric,True,True,True,12.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,48-49,2024,Quebec,Transportation and warehousing [48-49],3.3,A,numeric,True,True,True,3.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,48-49,2025,Quebec,Transportation and warehousing [48-49],2.9,B,numeric,True,True,True,2.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,51,2024,Quebec,Information and cultural industries [51],20.2,D,numeric,True,True,True,20.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,51,2025,Quebec,Information and cultural industries [51],44.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,52,2024,Quebec,Finance and insurance [52],10.5,B,numeric,True,True,True,10.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,52,2025,Quebec,Finance and insurance [52],55.0,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,53,2024,Quebec,Real estate and rental and leasing [53],20.9,D,numeric,True,True,True,20.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,53,2025,Quebec,Real estate and rental and leasing [53],16.7,D,numeric,True,True,True,16.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,54,2024,Quebec,"Professional, scientific and technical services [54]",26.9,D,numeric,True,True,True,26.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,54,2025,Quebec,"Professional, scientific and technical services [54]",36.9,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,56,2024,Quebec,"Administrative and support, waste management and remediation services [56]",2.2,C,numeric,True,True,True,2.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,56,2025,Quebec,"Administrative and support, waste management and remediation services [56]",8.2,B,numeric,True,True,True,8.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,62,2024,Quebec,Health care and social assistance [62],3.5,A,numeric,True,True,True,3.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,62,2025,Quebec,Health care and social assistance [62],8.9,B,numeric,True,True,True,8.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,71,2024,Quebec,"Arts, entertainment and recreation [71]",9.4,B,numeric,True,True,True,9.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,71,2025,Quebec,"Arts, entertainment and recreation [71]",29.5,D,numeric,True,True,True,29.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,72,2024,Quebec,Accommodation and food services [72],1.0,A,numeric,True,True,True,1.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,72,2025,Quebec,Accommodation and food services [72],1.9,A,numeric,True,True,True,1.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,81,2024,Quebec,Other services (except public administration) [81],9.0,B,numeric,True,True,True,9.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+24,81,2025,Quebec,Other services (except public administration) [81],13.7,D,numeric,True,True,True,13.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,11,2024,Ontario,"Agriculture, forestry, fishing and hunting [11]",1.9,A,numeric,True,True,True,1.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,11,2025,Ontario,"Agriculture, forestry, fishing and hunting [11]",2.5,A,numeric,True,True,True,2.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,21,2024,Ontario,"Mining, quarrying, and oil and gas extraction [21]",3.6,B,numeric,True,True,True,3.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,21,2025,Ontario,"Mining, quarrying, and oil and gas extraction [21]",11.5,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,23,2024,Ontario,Construction [23],2.3,A,numeric,True,True,True,2.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,23,2025,Ontario,Construction [23],1.5,A,numeric,True,True,True,1.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,31-33,2024,Ontario,Manufacturing [31-33],0.8,A,numeric,True,True,True,0.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,31-33,2025,Ontario,Manufacturing [31-33],17.4,D,numeric,True,True,True,17.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,41,2024,Ontario,Wholesale trade [41],5.6,C,numeric,True,True,True,5.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,41,2025,Ontario,Wholesale trade [41],8.2,B,numeric,True,True,True,8.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,44-45,2024,Ontario,Retail trade [44-45],1.3,A,numeric,True,True,True,1.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,44-45,2025,Ontario,Retail trade [44-45],3.7,A,numeric,True,True,True,3.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,48-49,2024,Ontario,Transportation and warehousing [48-49],2.4,A,numeric,True,True,True,2.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,48-49,2025,Ontario,Transportation and warehousing [48-49],1.2,A,numeric,True,True,True,1.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,51,2024,Ontario,Information and cultural industries [51],16.3,C,numeric,True,True,True,16.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,51,2025,Ontario,Information and cultural industries [51],29.6,D,numeric,True,True,True,29.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,52,2024,Ontario,Finance and insurance [52],14.3,C,numeric,True,True,True,14.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,52,2025,Ontario,Finance and insurance [52],27.1,C,numeric,True,True,True,27.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,53,2024,Ontario,Real estate and rental and leasing [53],3.5,B,numeric,True,True,True,3.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,53,2025,Ontario,Real estate and rental and leasing [53],13.3,C,numeric,True,True,True,13.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,54,2024,Ontario,"Professional, scientific and technical services [54]",11.0,B,numeric,True,True,True,11.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,54,2025,Ontario,"Professional, scientific and technical services [54]",39.2,D,numeric,True,True,True,39.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,56,2024,Ontario,"Administrative and support, waste management and remediation services [56]",17.2,D,numeric,True,True,True,17.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,56,2025,Ontario,"Administrative and support, waste management and remediation services [56]",8.0,B,numeric,True,True,True,8.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,62,2024,Ontario,Health care and social assistance [62],6.0,B,numeric,True,True,True,6.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,62,2025,Ontario,Health care and social assistance [62],18.3,C,numeric,True,True,True,18.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,71,2024,Ontario,"Arts, entertainment and recreation [71]",4.9,A,numeric,True,True,True,4.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,71,2025,Ontario,"Arts, entertainment and recreation [71]",7.3,C,numeric,True,True,True,7.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,72,2024,Ontario,Accommodation and food services [72],0.2,A,numeric,True,True,True,0.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,72,2025,Ontario,Accommodation and food services [72],0.5,A,numeric,True,True,True,0.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,81,2024,Ontario,Other services (except public administration) [81],0.5,A,numeric,True,True,True,0.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+35,81,2025,Ontario,Other services (except public administration) [81],8.5,B,numeric,True,True,True,8.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,11,2024,Manitoba,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,11,2025,Manitoba,"Agriculture, forestry, fishing and hunting [11]",2.8,B,numeric,True,True,True,2.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,21,2024,Manitoba,"Mining, quarrying, and oil and gas extraction [21]",1.0,A,numeric,True,True,True,1.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,21,2025,Manitoba,"Mining, quarrying, and oil and gas extraction [21]",2.5,A,numeric,True,True,True,2.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,23,2024,Manitoba,Construction [23],2.2,A,numeric,True,True,True,2.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,23,2025,Manitoba,Construction [23],2.7,A,numeric,True,True,True,2.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,31-33,2024,Manitoba,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,31-33,2025,Manitoba,Manufacturing [31-33],1.8,A,numeric,True,True,True,1.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,41,2024,Manitoba,Wholesale trade [41],1.4,A,numeric,True,True,True,1.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,41,2025,Manitoba,Wholesale trade [41],17.9,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,44-45,2024,Manitoba,Retail trade [44-45],1.7,A,numeric,True,True,True,1.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,44-45,2025,Manitoba,Retail trade [44-45],1.4,A,numeric,True,True,True,1.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,48-49,2024,Manitoba,Transportation and warehousing [48-49],2.2,A,numeric,True,True,True,2.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,48-49,2025,Manitoba,Transportation and warehousing [48-49],5.5,C,numeric,True,True,True,5.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,51,2024,Manitoba,Information and cultural industries [51],5.9,B,numeric,True,True,True,5.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,51,2025,Manitoba,Information and cultural industries [51],30.7,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,52,2024,Manitoba,Finance and insurance [52],4.3,B,numeric,True,True,True,4.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,52,2025,Manitoba,Finance and insurance [52],22.7,D,numeric,True,True,True,22.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,53,2024,Manitoba,Real estate and rental and leasing [53],8.8,C,numeric,True,True,True,8.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,53,2025,Manitoba,Real estate and rental and leasing [53],15.3,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,54,2024,Manitoba,"Professional, scientific and technical services [54]",3.9,A,numeric,True,True,True,3.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,54,2025,Manitoba,"Professional, scientific and technical services [54]",31.9,D,numeric,True,True,True,31.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,56,2024,Manitoba,"Administrative and support, waste management and remediation services [56]",1.6,A,numeric,True,True,True,1.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,56,2025,Manitoba,"Administrative and support, waste management and remediation services [56]",4.7,A,numeric,True,True,True,4.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,62,2024,Manitoba,Health care and social assistance [62],11.8,C,numeric,True,True,True,11.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,62,2025,Manitoba,Health care and social assistance [62],7.0,C,numeric,True,True,True,7.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,71,2024,Manitoba,"Arts, entertainment and recreation [71]",6.1,B,numeric,True,True,True,6.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,71,2025,Manitoba,"Arts, entertainment and recreation [71]",17.3,D,numeric,True,True,True,17.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,72,2024,Manitoba,Accommodation and food services [72],2.2,A,numeric,True,True,True,2.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,72,2025,Manitoba,Accommodation and food services [72],12.8,D,numeric,True,True,True,12.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,81,2024,Manitoba,Other services (except public administration) [81],5.6,B,numeric,True,True,True,5.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+46,81,2025,Manitoba,Other services (except public administration) [81],3.7,B,numeric,True,True,True,3.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,11,2024,Saskatchewan,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,11,2025,Saskatchewan,"Agriculture, forestry, fishing and hunting [11]",4.2,B,numeric,True,True,True,4.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,21,2024,Saskatchewan,"Mining, quarrying, and oil and gas extraction [21]",2.1,A,numeric,True,True,True,2.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,21,2025,Saskatchewan,"Mining, quarrying, and oil and gas extraction [21]",3.8,B,numeric,True,True,True,3.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,23,2024,Saskatchewan,Construction [23],1.1,A,numeric,True,True,True,1.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,23,2025,Saskatchewan,Construction [23],1.2,A,numeric,True,True,True,1.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,31-33,2024,Saskatchewan,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,31-33,2025,Saskatchewan,Manufacturing [31-33],12.2,D,numeric,True,True,True,12.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,41,2024,Saskatchewan,Wholesale trade [41],20.3,D,numeric,True,True,True,20.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,41,2025,Saskatchewan,Wholesale trade [41],4.5,B,numeric,True,True,True,4.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,44-45,2024,Saskatchewan,Retail trade [44-45],2.3,A,numeric,True,True,True,2.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,44-45,2025,Saskatchewan,Retail trade [44-45],1.6,A,numeric,True,True,True,1.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,48-49,2024,Saskatchewan,Transportation and warehousing [48-49],0.9,A,numeric,True,True,True,0.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,48-49,2025,Saskatchewan,Transportation and warehousing [48-49],0.1,A,numeric,True,True,True,0.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,51,2024,Saskatchewan,Information and cultural industries [51],7.9,B,numeric,True,True,True,7.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,51,2025,Saskatchewan,Information and cultural industries [51],12.4,C,numeric,True,True,True,12.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,52,2024,Saskatchewan,Finance and insurance [52],6.3,B,numeric,True,True,True,6.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,52,2025,Saskatchewan,Finance and insurance [52],39.4,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,53,2024,Saskatchewan,Real estate and rental and leasing [53],0.3,A,numeric,True,True,True,0.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,53,2025,Saskatchewan,Real estate and rental and leasing [53],21.7,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,54,2024,Saskatchewan,"Professional, scientific and technical services [54]",14.3,C,numeric,True,True,True,14.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,54,2025,Saskatchewan,"Professional, scientific and technical services [54]",16.0,C,numeric,True,True,True,16.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,56,2024,Saskatchewan,"Administrative and support, waste management and remediation services [56]",11.7,C,numeric,True,True,True,11.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,56,2025,Saskatchewan,"Administrative and support, waste management and remediation services [56]",1.5,A,numeric,True,True,True,1.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,62,2024,Saskatchewan,Health care and social assistance [62],6.2,B,numeric,True,True,True,6.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,62,2025,Saskatchewan,Health care and social assistance [62],22.1,D,numeric,True,True,True,22.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,71,2024,Saskatchewan,"Arts, entertainment and recreation [71]",20.9,D,numeric,True,True,True,20.9,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,71,2025,Saskatchewan,"Arts, entertainment and recreation [71]",16.9,D,numeric,True,True,True,16.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,72,2024,Saskatchewan,Accommodation and food services [72],1.8,A,numeric,True,True,True,1.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,72,2025,Saskatchewan,Accommodation and food services [72],3.0,A,numeric,True,True,True,3.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,81,2024,Saskatchewan,Other services (except public administration) [81],13.1,C,numeric,True,True,True,13.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+47,81,2025,Saskatchewan,Other services (except public administration) [81],2.9,B,numeric,True,True,True,2.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,11,2024,Alberta,"Agriculture, forestry, fishing and hunting [11]",1.7,A,numeric,True,True,True,1.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,11,2025,Alberta,"Agriculture, forestry, fishing and hunting [11]",3.3,B,numeric,True,True,True,3.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,21,2024,Alberta,"Mining, quarrying, and oil and gas extraction [21]",0.3,A,numeric,True,True,True,0.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,21,2025,Alberta,"Mining, quarrying, and oil and gas extraction [21]",2.8,B,numeric,True,True,True,2.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,23,2024,Alberta,Construction [23],0.6,A,numeric,True,True,True,0.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,23,2025,Alberta,Construction [23],10.1,C,numeric,True,True,True,10.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,31-33,2024,Alberta,Manufacturing [31-33],2.5,A,numeric,True,True,True,2.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,31-33,2025,Alberta,Manufacturing [31-33],13.6,D,numeric,True,True,True,13.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,41,2024,Alberta,Wholesale trade [41],13.6,D,numeric,True,True,True,13.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,41,2025,Alberta,Wholesale trade [41],3.4,B,numeric,True,True,True,3.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,44-45,2024,Alberta,Retail trade [44-45],2.7,A,numeric,True,True,True,2.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,44-45,2025,Alberta,Retail trade [44-45],12.8,D,numeric,True,True,True,12.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,48-49,2024,Alberta,Transportation and warehousing [48-49],0.8,A,numeric,True,True,True,0.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,48-49,2025,Alberta,Transportation and warehousing [48-49],0.9,A,numeric,True,True,True,0.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,51,2024,Alberta,Information and cultural industries [51],5.7,B,numeric,True,True,True,5.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,51,2025,Alberta,Information and cultural industries [51],25.2,D,numeric,True,True,True,25.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,52,2024,Alberta,Finance and insurance [52],9.3,C,numeric,True,True,True,9.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,52,2025,Alberta,Finance and insurance [52],26.4,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,53,2024,Alberta,Real estate and rental and leasing [53],11.6,C,numeric,True,True,True,11.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,53,2025,Alberta,Real estate and rental and leasing [53],8.2,C,numeric,True,True,True,8.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,54,2024,Alberta,"Professional, scientific and technical services [54]",11.7,C,numeric,True,True,True,11.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,54,2025,Alberta,"Professional, scientific and technical services [54]",16.7,C,numeric,True,True,True,16.7,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,56,2024,Alberta,"Administrative and support, waste management and remediation services [56]",11.3,C,numeric,True,True,True,11.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,56,2025,Alberta,"Administrative and support, waste management and remediation services [56]",17.0,C,numeric,True,True,True,17.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,62,2024,Alberta,Health care and social assistance [62],5.2,B,numeric,True,True,True,5.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,62,2025,Alberta,Health care and social assistance [62],31.2,D,numeric,True,True,True,31.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,71,2024,Alberta,"Arts, entertainment and recreation [71]",6.3,B,numeric,True,True,True,6.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,71,2025,Alberta,"Arts, entertainment and recreation [71]",5.3,B,numeric,True,True,True,5.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,72,2024,Alberta,Accommodation and food services [72],2.3,A,numeric,True,True,True,2.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,72,2025,Alberta,Accommodation and food services [72],1.4,A,numeric,True,True,True,1.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,81,2024,Alberta,Other services (except public administration) [81],1.7,A,numeric,True,True,True,1.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+48,81,2025,Alberta,Other services (except public administration) [81],4.5,A,numeric,True,True,True,4.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,11,2024,British Columbia,"Agriculture, forestry, fishing and hunting [11]",0.6,A,numeric,True,True,True,0.6,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,11,2025,British Columbia,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,21,2024,British Columbia,"Mining, quarrying, and oil and gas extraction [21]",2.7,A,numeric,True,True,True,2.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,21,2025,British Columbia,"Mining, quarrying, and oil and gas extraction [21]",10.1,D,numeric,True,True,True,10.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,23,2024,British Columbia,Construction [23],2.8,A,numeric,True,True,True,2.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,23,2025,British Columbia,Construction [23],5.1,B,numeric,True,True,True,5.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,31-33,2024,British Columbia,Manufacturing [31-33],0.7,A,numeric,True,True,True,0.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,31-33,2025,British Columbia,Manufacturing [31-33],6.6,B,numeric,True,True,True,6.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,41,2024,British Columbia,Wholesale trade [41],3.0,A,numeric,True,True,True,3.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,41,2025,British Columbia,Wholesale trade [41],17.1,D,numeric,True,True,True,17.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,44-45,2024,British Columbia,Retail trade [44-45],4.2,A,numeric,True,True,True,4.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,44-45,2025,British Columbia,Retail trade [44-45],6.0,A,numeric,True,True,True,6.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,48-49,2024,British Columbia,Transportation and warehousing [48-49],1.4,A,numeric,True,True,True,1.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,48-49,2025,British Columbia,Transportation and warehousing [48-49],2.8,A,numeric,True,True,True,2.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,51,2024,British Columbia,Information and cultural industries [51],36.2,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,51,2025,British Columbia,Information and cultural industries [51],44.5,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,52,2024,British Columbia,Finance and insurance [52],6.2,B,numeric,True,True,True,6.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,52,2025,British Columbia,Finance and insurance [52],20.5,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,53,2024,British Columbia,Real estate and rental and leasing [53],3.3,A,numeric,True,True,True,3.3,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,53,2025,British Columbia,Real estate and rental and leasing [53],3.1,A,numeric,True,True,True,3.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,54,2024,British Columbia,"Professional, scientific and technical services [54]",7.1,B,numeric,True,True,True,7.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,54,2025,British Columbia,"Professional, scientific and technical services [54]",22.9,C,numeric,True,True,True,22.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,56,2024,British Columbia,"Administrative and support, waste management and remediation services [56]",9.5,C,numeric,True,True,True,9.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,56,2025,British Columbia,"Administrative and support, waste management and remediation services [56]",12.9,C,numeric,True,True,True,12.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,62,2024,British Columbia,Health care and social assistance [62],8.2,C,numeric,True,True,True,8.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,62,2025,British Columbia,Health care and social assistance [62],20.4,C,numeric,True,True,True,20.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,71,2024,British Columbia,"Arts, entertainment and recreation [71]",8.4,C,numeric,True,True,True,8.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,71,2025,British Columbia,"Arts, entertainment and recreation [71]",8.4,C,numeric,True,True,True,8.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,72,2024,British Columbia,Accommodation and food services [72],0.1,A,numeric,True,True,True,0.1,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,72,2025,British Columbia,Accommodation and food services [72],1.9,A,numeric,True,True,True,1.9,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,81,2024,British Columbia,Other services (except public administration) [81],2.4,A,numeric,True,True,True,2.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+59,81,2025,British Columbia,Other services (except public administration) [81],1.1,A,numeric,True,True,True,1.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,11,2024,Yukon,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,11,2025,Yukon,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,21,2024,Yukon,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,21,2025,Yukon,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,23,2024,Yukon,Construction [23],4.4,B,numeric,True,True,True,4.4,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,23,2025,Yukon,Construction [23],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,31-33,2024,Yukon,Manufacturing [31-33],,F,quality_unpublished,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,31-33,2025,Yukon,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,41,2024,Yukon,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,41,2025,Yukon,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,44-45,2024,Yukon,Retail trade [44-45],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,44-45,2025,Yukon,Retail trade [44-45],1.3,A,numeric,True,True,True,1.3,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,48-49,2024,Yukon,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,48-49,2025,Yukon,Transportation and warehousing [48-49],6.2,C,numeric,True,True,True,6.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,51,2024,Yukon,Information and cultural industries [51],,F,quality_unpublished,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,51,2025,Yukon,Information and cultural industries [51],5.2,B,numeric,True,True,True,5.2,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,52,2024,Yukon,Finance and insurance [52],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,52,2025,Yukon,Finance and insurance [52],19.8,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,53,2024,Yukon,Real estate and rental and leasing [53],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,53,2025,Yukon,Real estate and rental and leasing [53],1.8,A,numeric,True,True,True,1.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,54,2024,Yukon,"Professional, scientific and technical services [54]",3.5,A,numeric,True,True,True,3.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,54,2025,Yukon,"Professional, scientific and technical services [54]",,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,56,2024,Yukon,"Administrative and support, waste management and remediation services [56]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,56,2025,Yukon,"Administrative and support, waste management and remediation services [56]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,62,2024,Yukon,Health care and social assistance [62],7.7,C,numeric,True,True,True,7.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,62,2025,Yukon,Health care and social assistance [62],,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,71,2024,Yukon,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,71,2025,Yukon,"Arts, entertainment and recreation [71]",3.4,A,numeric,True,True,True,3.4,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,72,2024,Yukon,Accommodation and food services [72],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,72,2025,Yukon,Accommodation and food services [72],1.5,A,numeric,True,True,True,1.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,81,2024,Yukon,Other services (except public administration) [81],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+60,81,2025,Yukon,Other services (except public administration) [81],4.8,B,numeric,True,True,True,4.8,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,11,2024,Northwest Territories,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,11,2025,Northwest Territories,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,21,2024,Northwest Territories,"Mining, quarrying, and oil and gas extraction [21]",10.0,B,numeric,True,True,True,10.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,21,2025,Northwest Territories,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,23,2024,Northwest Territories,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,23,2025,Northwest Territories,Construction [23],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,31-33,2024,Northwest Territories,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,31-33,2025,Northwest Territories,Manufacturing [31-33],,..,unavailable,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,41,2024,Northwest Territories,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,41,2025,Northwest Territories,Wholesale trade [41],,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,44-45,2024,Northwest Territories,Retail trade [44-45],1.2,A,numeric,True,True,True,1.2,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,44-45,2025,Northwest Territories,Retail trade [44-45],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,48-49,2024,Northwest Territories,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,48-49,2025,Northwest Territories,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,51,2024,Northwest Territories,Information and cultural industries [51],,F,quality_unpublished,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,51,2025,Northwest Territories,Information and cultural industries [51],,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,52,2024,Northwest Territories,Finance and insurance [52],,F,quality_unpublished,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,52,2025,Northwest Territories,Finance and insurance [52],8.1,C,numeric,True,True,True,8.1,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,53,2024,Northwest Territories,Real estate and rental and leasing [53],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,53,2025,Northwest Territories,Real estate and rental and leasing [53],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,54,2024,Northwest Territories,"Professional, scientific and technical services [54]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,54,2025,Northwest Territories,"Professional, scientific and technical services [54]",4.5,A,numeric,True,True,True,4.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,56,2024,Northwest Territories,"Administrative and support, waste management and remediation services [56]",10.4,E,numeric,True,False,True,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,56,2025,Northwest Territories,"Administrative and support, waste management and remediation services [56]",1.5,A,numeric,True,True,True,1.5,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,62,2024,Northwest Territories,Health care and social assistance [62],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,62,2025,Northwest Territories,Health care and social assistance [62],2.6,A,numeric,True,True,True,2.6,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,71,2024,Northwest Territories,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,71,2025,Northwest Territories,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,72,2024,Northwest Territories,Accommodation and food services [72],6.7,C,numeric,True,True,True,6.7,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,72,2025,Northwest Territories,Accommodation and food services [72],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,81,2024,Northwest Territories,Other services (except public administration) [81],8.8,C,numeric,True,True,True,8.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+61,81,2025,Northwest Territories,Other services (except public administration) [81],,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,11,2024,Nunavut,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,11,2025,Nunavut,"Agriculture, forestry, fishing and hunting [11]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,21,2024,Nunavut,"Mining, quarrying, and oil and gas extraction [21]",,..,unavailable,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,21,2025,Nunavut,"Mining, quarrying, and oil and gas extraction [21]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,23,2024,Nunavut,Construction [23],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,23,2025,Nunavut,Construction [23],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,31-33,2024,Nunavut,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,31-33,2025,Nunavut,Manufacturing [31-33],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,41,2024,Nunavut,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,41,2025,Nunavut,Wholesale trade [41],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,44-45,2024,Nunavut,Retail trade [44-45],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,44-45,2025,Nunavut,Retail trade [44-45],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,48-49,2024,Nunavut,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,48-49,2025,Nunavut,Transportation and warehousing [48-49],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,51,2024,Nunavut,Information and cultural industries [51],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,51,2025,Nunavut,Information and cultural industries [51],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,52,2024,Nunavut,Finance and insurance [52],24.8,D,numeric,True,True,True,24.8,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,52,2025,Nunavut,Finance and insurance [52],39.6,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,53,2024,Nunavut,Real estate and rental and leasing [53],,F,quality_unpublished,True,False,False,,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,53,2025,Nunavut,Real estate and rental and leasing [53],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,54,2024,Nunavut,"Professional, scientific and technical services [54]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,54,2025,Nunavut,"Professional, scientific and technical services [54]",,F,quality_unpublished,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,56,2024,Nunavut,"Administrative and support, waste management and remediation services [56]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,56,2025,Nunavut,"Administrative and support, waste management and remediation services [56]",0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,62,2024,Nunavut,Health care and social assistance [62],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,62,2025,Nunavut,Health care and social assistance [62],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,71,2024,Nunavut,"Arts, entertainment and recreation [71]",0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,71,2025,Nunavut,"Arts, entertainment and recreation [71]",,..,unavailable,True,False,False,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,72,2024,Nunavut,Accommodation and food services [72],0.0,A,numeric,True,True,True,0.0,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,72,2025,Nunavut,Accommodation and food services [72],19.7,E,numeric,True,False,True,,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,81,2024,Nunavut,Other services (except public administration) [81],4.5,B,numeric,True,True,True,4.5,33100825,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
+62,81,2025,Nunavut,Other services (except public administration) [81],0.0,A,numeric,True,True,True,0.0,33101004,Q2,Percent,PROVISIONAL_NOT_ACCEPTED,False
