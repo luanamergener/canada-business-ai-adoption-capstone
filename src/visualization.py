@@ -420,12 +420,10 @@ def create_visualizations(bundle, output):
         "dataset_frozen",
     ]
 
-    export_path = output / "tableau_actual_use_provisional.csv"
-    tableau[export_columns].sort_values(KEY).to_csv(
-        export_path,
-        index=False,
-        encoding="utf-8-sig",
-    )
+    table_output = Path("outputs/tables")
+    table_output.mkdir(parents=True, exist_ok=True)
+    export_path = table_output / "tableau_actual_use_provisional.csv"
+
 
     print(f"Exported {len(tableau)} provisional Tableau rows.")
 
