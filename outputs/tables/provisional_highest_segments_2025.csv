@@ -1,0 +1,11 @@
+GEO,NAICS,Year,original_geography,original_industry,actual_use_pct,actual_quality,estimate_rank,eligible_n,candidate_n,source_table_id,dataset_status
+35,54,2025,Ontario,"Professional, scientific and technical services [54]",39.2,D,1,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+46,54,2025,Manitoba,"Professional, scientific and technical services [54]",31.9,D,2,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+48,62,2025,Alberta,Health care and social assistance [62],31.2,D,3,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+35,51,2025,Ontario,Information and cultural industries [51],29.6,D,4,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+24,71,2025,Quebec,"Arts, entertainment and recreation [71]",29.5,D,5,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+35,52,2025,Ontario,Finance and insurance [52],27.1,C,6,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+48,51,2025,Alberta,Information and cultural industries [51],25.2,D,7,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+59,54,2025,British Columbia,"Professional, scientific and technical services [54]",22.9,C,8,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+46,52,2025,Manitoba,Finance and insurance [52],22.7,D,9,167,208,33101004,PROVISIONAL_NOT_ACCEPTED
+47,62,2025,Saskatchewan,Health care and social assistance [62],22.1,D,10,167,208,33101004,PROVISIONAL_NOT_ACCEPTED

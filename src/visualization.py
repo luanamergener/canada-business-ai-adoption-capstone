@@ -1,6 +1,7 @@
 """Create provisional 2024–2025 actual AI-use heatmaps."""
 
 from pathlib import Path
+from io import BytesIO
 import argparse
 import textwrap
 
@@ -365,6 +366,293 @@ def create_group_comparisons(data, output):
 
     print("Created industry/geographic comparisons and backing tables.")
 
+def create_quality_composition(data, output):
+    """Show quality and availability for all development candidate rows."""
+    table_output = Path("outputs/tables")
+    table_output.mkdir(parents=True, exist_ok=True)
+
+    categories = [
+        "A–D numeric",
+        "E numeric",
+        "F: unpublished",
+        "Unavailable",
+        "Other",
+    ]
+    colours = [
+        "#9ECAE1",
+        "#6BAED6",
+        "#4292C6",
+        "#DEEBF7",
+        "#FFFFFF",
+    ]
+
+    working = data.copy()
+    working["quality_class"] = "Other"
+
+    numeric = working["actual_value_state"].eq("numeric")
+    working.loc[
+        numeric & working["actual_quality"].isin(list("ABCD")),
+        "quality_class",
+    ] = "A–D numeric"
+
+    working.loc[
+        numeric & working["actual_quality"].eq("E"),
+        "quality_class",
+    ] = "E numeric"
+
+    working.loc[
+        working["actual_value_state"].eq("quality_unpublished"),
+        "quality_class",
+    ] = "F: unpublished"
+
+    working.loc[
+        working["actual_value_state"].eq("unavailable"),
+        "quality_class",
+    ] = "Unavailable"
+
+    counts = (
+        working.groupby(["Year", "quality_class"])
+        .size()
+        .unstack(fill_value=0)
+        .reindex(index=YEARS, columns=categories, fill_value=0)
+    )
+
+    if not counts.sum(axis=1).eq(208).all():
+        raise ValueError("Quality counts must total 208 per year.")
+
+    backing = counts.rename_axis(columns="quality_class").stack().rename(
+        "segment_year_count"
+    ).reset_index()
+    backing["candidate_n"] = 208
+    backing["percentage"] = backing["segment_year_count"] / 208 * 100
+    backing["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    backing.to_csv(
+        table_output / "provisional_quality_composition.csv",
+        index=False,
+    )
+
+    fig, ax = plt.subplots(figsize=(8, 6))
+    positions = np.arange(len(YEARS))
+    left = np.zeros(len(YEARS))
+
+    for category, colour in zip(categories, colours):
+        values = counts[category].to_numpy()
+        if not values.any():
+            continue
+
+        ax.barh(
+            positions,
+            values,
+            left=left,
+            color=colour,
+            edgecolor="#74818b",
+            linewidth=0.8,
+            label=category,
+        )
+        for i, value in enumerate(values):
+            if value >= 8:
+                ax.text(
+                    left[i] + value / 2,
+                    i,
+                    str(value),
+                    ha="center",
+                    va="center",
+                    color="#172a3a",
+                    fontsize=10,
+                )
+        left += values
+
+    # Direct text accounts for every class, including very small bars.
+    for i, year in enumerate(YEARS):
+        breakdown = "; ".join(
+            f"{category}: {int(counts.loc[year, category])}"
+            for category in categories
+            if counts.loc[year, category] > 0
+        )
+        ax.text(
+            0, i + 0.48,
+            breakdown,
+            fontsize=8,
+            va="center",
+        )
+
+    ax.set_yticks(positions, [str(year) for year in YEARS])
+    ax.set_ylim(1.8, -0.6)
+    ax.set_xlim(0, 208)
+    ax.set_xlabel("Candidate segment-years (208 per Q2 survey cycle)")
+    ax.set_title(
+        "Provisional Quality and Availability of Actual AI-Use Estimates\n"
+        "Province/Territory × Industry, Q2 2024–2025"
+    )
+    ax.legend(
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.22),
+        ncol=2,
+        fontsize=9,
+    )
+
+    note = (
+        "PROVISIONAL — input not accepted or frozen. "
+        "Each year contains 208 candidate province/territory × industry "
+        "segment estimates, not 208 businesses. A–D numeric: primary "
+        "and sensitivity; E numeric: use with caution, sensitivity only; "
+        "F: too unreliable to publish; unavailable: no estimate available. "
+        "Valid zeros remain numeric. Colours encode quality, not adoption "
+        "levels. Source: Statistics Canada, Tables 33-10-0825-01 "
+        "and 33-10-1004-01."
+    )
+
+    fig.text(
+        0.04, 0.02,
+        textwrap.fill(note, 110),
+        fontsize=8,
+        va="bottom",
+    )
+    fig.subplots_adjust(
+        left=0.12, right=0.96, top=0.83, bottom=0.42
+    )
+
+    stem = output / "provisional_quality_composition"
+    fig.savefig(stem.with_suffix(".png"), dpi=300)
+    fig.savefig(
+        stem.with_suffix(".svg"),
+        metadata={
+            "Date": None,
+            "Title": "Provisional quality composition, Q2 2024–2025",
+            "Description": note,
+        },
+    )
+    plt.close(fig)
+    print("Created quality-composition chart and backing table.")
+
+def create_highest_segment_charts(data, output):
+    """Show highest A–D published estimates; include cutoff ties."""
+    table_output = Path("outputs/tables")
+    table_output.mkdir(parents=True, exist_ok=True)
+
+    eligible = data.loc[
+        data["actual_value_state"].eq("numeric")
+        & data["actual_quality"].isin(list("ABCD"))
+    ].copy()
+
+    for year in YEARS:
+        annual = eligible.loc[eligible["Year"].eq(year)].copy()
+        ordered = annual.sort_values(
+            ["actual_use_pct", "GEO", "NAICS"],
+            ascending=[False, True, True],
+        )
+
+        if ordered.empty:
+            raise ValueError(f"No eligible estimates for {year}.")
+
+        cutoff = ordered.iloc[min(9, len(ordered) - 1)]["actual_use_pct"]
+        selected = ordered.loc[
+            ordered["actual_use_pct"].ge(cutoff)
+        ].copy()
+
+        selected["estimate_rank"] = selected["actual_use_pct"].rank(
+            method="min", ascending=False
+        ).astype(int)
+        selected["eligible_n"] = len(annual)
+        selected["candidate_n"] = 208
+        selected["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+
+        columns = [
+            "GEO", "NAICS", "Year",
+            "original_geography", "original_industry",
+            "actual_use_pct", "actual_quality",
+            "estimate_rank", "eligible_n", "candidate_n",
+            "source_table_id", "dataset_status",
+        ]
+        selected[columns].to_csv(
+            table_output / f"provisional_highest_segments_{year}.csv",
+            index=False,
+        )
+
+        positions = np.arange(len(selected))
+        labels = [
+            textwrap.fill(
+                f"{row.original_geography} — {row.original_industry}",
+                width=48,
+            )
+            for row in selected.itertuples()
+        ]
+
+        fig, ax = plt.subplots(
+            figsize=(11.5, max(8, len(selected) * 0.55 + 2.5))
+        )
+
+        ax.scatter(
+            selected["actual_use_pct"],
+            positions,
+            color="#2166AC",
+            s=55,
+            zorder=3,
+        )
+
+        for position, row in zip(positions, selected.itertuples()):
+            ax.annotate(
+                f"{row.actual_use_pct:.1f}% | {row.actual_quality}",
+                (row.actual_use_pct, position),
+                xytext=(8, 0),
+                textcoords="offset points",
+                va="center",
+                fontsize=9,
+            )
+
+        ax.set_yticks(positions, labels, fontsize=9)
+        ax.set_ylim(len(selected) - 0.5, -0.5)
+        ax.set_xlim(0, 100)
+        ax.set_xlabel("Published segment AI-use estimate (%)")
+        ax.set_title(
+            f"Provisional Highest Eligible Actual AI-Use Estimates, Q2 {year}\n"
+            f"Top 10 Including Cutoff Ties — {len(selected)} Segments Shown"
+        )
+        ax.grid(axis="x", alpha=0.25)
+        ax.set_axisbelow(True)
+
+        note = (
+            "PROVISIONAL — input not accepted or frozen. "
+            "Measure: reported AI use during the previous 12 months among "
+            "each segment’s in-scope establishments. "
+            f"Selection: highest estimates among {len(annual)}/208 "
+            "A–D numeric candidate segment-years; all ties at the tenth "
+            "estimate are included using full precision. Labels show "
+            "percentage and source quality flag. E-quality and unpublished/"
+            "unavailable estimates excluded. Ordering describes published "
+            "point estimates, not statistically established differences or "
+            "a ranking of every segment. Annual eligible samples differ. "
+            f"Source: Statistics Canada, Table {SOURCE_TABLES[year]}."
+        )
+
+        fig.text(
+            0.03, 0.02,
+            textwrap.fill(note, width=140),
+            fontsize=9,
+            va="bottom",
+        )
+        fig.subplots_adjust(
+            left=0.43, right=0.97, top=0.88, bottom=0.24
+        )
+
+        stem = output / f"provisional_highest_segments_{year}"
+
+        with BytesIO() as buffer:
+            fig.savefig(buffer, format="png", dpi=300)
+            stem.with_suffix(".png").write_bytes(buffer.getvalue())
+
+        fig.savefig(
+            stem.with_suffix(".svg"),
+            metadata={
+                "Date": None,
+                "Title": f"Highest eligible segment estimates, Q2 {year}",
+                "Description": note,
+            },
+        )
+        plt.close(fig)
+
+    print("Created highest-segment charts and backing tables.")
+
 def create_visualizations(bundle, output):
     data = load_panel(bundle)
     output.mkdir(parents=True, exist_ok=True)
@@ -376,6 +664,8 @@ def create_visualizations(bundle, output):
     })
     create_distribution_chart(data, output)
     create_group_comparisons(data, output)
+    create_quality_composition(data, output)
+    create_highest_segment_charts(data, output)
     geos = sorted(data["GEO"].unique())
     industries = sorted(data["NAICS"].unique())
 
