@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "status": "PROVISIONAL_NOT_ACCEPTED",
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "years": [
+    2024,
+    2025
+  ],
+  "geography_codes": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "24",
+    "35",
+    "46",
+    "47",
+    "48",
+    "59",
+    "60",
+    "61",
+    "62"
+  ],
+  "industry_codes": [
+    "11",
+    "21",
+    "23",
+    "31-33",
+    "41",
+    "44-45",
+    "48-49",
+    "51",
+    "52",
+    "53",
+    "54",
+    "56",
+    "62",
+    "71",
+    "72",
+    "81"
+  ],
+  "sources": [
+    {
+      "id": "year_primary_AD",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_year_primary_AD.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_year_primary_AD.csv",
+      "git_blob_sha": "dd9fd4631d2616315a2659a6acd653b63f53d363",
+      "sha256": "21aa99bd3281330c95f886cc81570c01f0da2ed4190369cb173f43d25f8f4dc3",
+      "kind": "year",
+      "regime": "primary_AD"
+    },
+    {
+      "id": "year_sensitivity_AE",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_year_sensitivity_AE.csv",
+      "git_blob_sha": "3574c897062dccdd71a49f2abf8e76df4a1c1d20",
+      "sha256": "e66967cb0f1ecd50769b2e9eee8c2a508c431ab336bc8e8f683b986246d13924",
+      "kind": "year",
+      "regime": "sensitivity_AE"
+    },
+    {
+      "id": "industry_primary_AD",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_industry_primary_AD.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_industry_primary_AD.csv",
+      "git_blob_sha": "c789531fa0cf6dc51a40e819b63993f05953b955",
+      "sha256": "77aaf1bac7aa688268b8da6de849a624401aae3d925aaad1c29d3e971ab5252f",
+      "kind": "industry",
+      "regime": "primary_AD"
+    },
+    {
+      "id": "industry_sensitivity_AE",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_industry_sensitivity_AE.csv",
+      "git_blob_sha": "36c98c2b563308dc8a92cd45e5f50970e674dd5d",
+      "sha256": "c6a88f3d3e1668b5cb94312bf21551457dde96ee39494bf2aa8721ac8b6f631b",
+      "kind": "industry",
+      "regime": "sensitivity_AE"
+    },
+    {
+      "id": "geography_primary_AD",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_geography_primary_AD.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_geography_primary_AD.csv",
+      "git_blob_sha": "5d49e6048946642dfc19365941180b094636720c",
+      "sha256": "13ca626badd53157ab215c95a73eb111d921bab7a3fcb08ed41369ba408ec102",
+      "kind": "geography",
+      "regime": "primary_AD"
+    },
+    {
+      "id": "geography_sensitivity_AE",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_descriptive_geography_sensitivity_AE.csv",
+      "git_blob_sha": "6f289ff2393130bfbf47cc2cc8f5d7d8908e605d",
+      "sha256": "a61e25cfb0e7e03a7f15e7efeba17de00778b6ba47ed416dad0e61430a26abe6",
+      "kind": "geography",
+      "regime": "sensitivity_AE"
+    },
+    {
+      "id": "accounting",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/provisional_statistical_value_accounting.csv",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/provisional_statistical_value_accounting.csv",
+      "git_blob_sha": "cdc25e86423c2b770d543b1fc2f81762b108755a",
+      "sha256": "7498c726f9424471e90e75a57f11af4905d256dce0ac2debf0282138b4d4b1de",
+      "kind": "accounting",
+      "regime": null
+    },
+    {
+      "id": "validation",
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "outputs/analysis/statistical_panel_checks.json",
+      "local_file": "data/reference/statistical_findings/pr20-f2bea677/statistical_panel_checks.json",
+      "git_blob_sha": "93c67fda164becf5ddde03d0a00a986214d335e4",
+      "sha256": "6b4ec885a448de1318d260508bebb5211b8ff171e92457c8c0e720ad03211500",
+      "kind": "validation",
+      "regime": null
+    },
+    {
+      "id": "matched",
+      "pr": 18,
+      "commit": "161975d25b220e3142aa6e77cabe1aae6870376f",
+      "source_file": "data/interim/week3_transitions_provisional_v3/change_summary.csv",
+      "local_file": "data/reference/statistical_findings/pr18-161975d2/change_summary.csv",
+      "git_blob_sha": "43cadb1ea422e26cafc7a029f0d99a2dceef1433",
+      "sha256": "32013da322fd4f80074b952e69d1e00acee8057df84a2a20cf5299827289a532",
+      "kind": "matched",
+      "regime": null
+    }
+  ],
+  "reference_documents": [
+    {
+      "pr": 20,
+      "commit": "f2bea677ec640902d4bc98551f86c778e0342bd2",
+      "source_file": "src/statistical_analysis.py",
+      "sha256": "a2b734da26b1751eff830ba761bfe2965090324154e9b3e63033a9678a654ecb"
+    },
+    {
+      "pr": 18,
+      "commit": "161975d25b220e3142aa6e77cabe1aae6870376f",
+      "source_file": "docs/week3_transition_dataset.md",
+      "sha256": "88cdaf978b4ecc8ff6c904c77a7b070b3e22a231a719ac296e7071ea37570cf2"
+    },
+    {
+      "pr": 18,
+      "commit": "161975d25b220e3142aa6e77cabe1aae6870376f",
+      "source_file": "data/interim/week3_transitions_provisional_v3/transition_findings.md",
+      "sha256": "0d9ba3b616716a14a21d22428912b031b571176f076d71bc8a48099855f9831e"
+    },
+    {
+      "pr": 9,
+      "commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
+      "source_file": "docs/provisional_development_panel.md",
+      "sha256": "e5180e612a81f2dd90dd366eb8dc6bbedddcb3fb267ab74f1191a5206b0dba86"
+    },
+    {
+      "pr": 9,
+      "commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
+      "source_file": "docs/development_panel_dictionary.md",
+      "sha256": "8fbb55b2cc0f0ce1cbbdbadbca7e7338a801d98817a2e62fef31e64053b99a4e"
+    }
+  ],
+  "population_definitions": {
+    "annual": "Unweighted published Q2 actual-use estimates for eligible province/territory x industry segments in the named survey cycle; not business-level observations or official population rates.",
+    "matched": "Unweighted changes in published Q2 actual-use estimates for the same province/territory x industry segments in 2024 and 2025; both endpoints must meet the named quality rule."
+  },
+  "input_representation_note": "PR20 records CRLF input hashes. The canonical PR9 panel/lineage LF hashes are 4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a and 77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b. Their CRLF equivalents are b622aa18f1b357d80390faa59443fdbdfb6596cf8e7a9a4d4760bb53e778fb7b and a24b56cdf53655273389719d9998f65686b2d2e45265961e6de628a0610ba6f8. This byte-representation distinction does not establish freeze or authenticate original source retrieval."
+}
