@@ -142,6 +142,229 @@ def cell_label(row):
     return STATE_LABELS[row["actual_value_state"]]
 
 
+def create_distribution_chart(data, output):
+    """Compare annual A–D segment-rate distributions."""
+    eligible = data.loc[
+        data["actual_value_state"].eq("numeric")
+        & data["actual_quality"].isin(list("ABCD"))
+    ].copy()
+
+    samples = [
+        eligible.loc[
+            eligible["Year"].eq(year), "actual_use_pct"
+        ].to_numpy()
+        for year in YEARS
+    ]
+
+    if any(len(sample) == 0 for sample in samples):
+        raise ValueError("Each year needs eligible estimates.")
+
+    summary = (
+        eligible.groupby("Year")["actual_use_pct"]
+        .describe()
+        .reset_index()
+    )
+    summary["candidate_segment_years"] = 208
+    summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    summary.to_csv(
+        output / "provisional_adoption_distribution_summary.csv",
+        index=False,
+    )
+
+    fig, ax = plt.subplots(figsize=(8, 8))
+
+    boxes = ax.boxplot(
+        samples,
+        tick_labels=[
+            f"{year}\nn = {len(sample)}/208"
+            for year, sample in zip(YEARS, samples)
+        ],
+        patch_artist=True,
+        widths=0.4,
+        showfliers=True,
+        medianprops={"color": "#172a3a", "linewidth": 2},
+    )
+
+    for box in boxes["boxes"]:
+        box.set_facecolor("#bdd7e7")
+        box.set_edgecolor("#172a3a")
+
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("Published segment AI-use estimate (%)")
+    ax.set_xlabel("Q2 survey cycle")
+    ax.set_title(
+        "Provisional Distribution of Actual AI Use\n"
+        "Across Province/Territory × Industry Segments"
+    )
+    ax.grid(axis="y", alpha=0.25)
+
+    note = (
+        "PROVISIONAL — input not accepted or frozen. Population: "
+        "published estimates for each segment’s in-scope establishments. "
+        "A–D numeric estimates only; valid zeros retained. "
+        "208 candidate segments per year. Boxes show the middle 50% "
+        "of segment rates; lines show medians. Whiskers extend to the "
+        "most extreme values within 1.5 × IQR; circles show values beyond "
+        "the whiskers, not data errors. These are distributions of aggregate "
+        "segment estimates, not business-level observations or confidence "
+        "intervals. Annual eligible samples differ; this is not a matched "
+        "change analysis. Source: Statistics Canada, Tables "
+        "33-10-0825-01 and 33-10-1004-01."
+    )
+
+    fig.text(
+        0.04, 0.025,
+        textwrap.fill(note, width=110),
+        fontsize=9,
+        va="bottom",
+    )
+    fig.subplots_adjust(left=0.13, right=0.96, top=0.88, bottom=0.30)
+
+    stem = output / "provisional_adoption_distribution"
+    fig.savefig(stem.with_suffix(".png"), dpi=300)
+    fig.savefig(
+        stem.with_suffix(".svg"),
+        metadata={
+            "Date": None,
+            "Title": "Provisional actual AI-use distributions, 2024–2025",
+            "Description": note,
+        },
+    )
+    plt.close(fig)
+    print("Created distribution chart and backing summary table.")
+
+def create_group_comparisons(data, output):
+    """Display annual unweighted means, retaining group sample counts."""
+    eligible = (
+        data["actual_value_state"].eq("numeric")
+        & data["actual_quality"].isin(list("ABCD"))
+    )
+    working = data.copy()
+    working["eligible_value"] = working["actual_use_pct"].where(eligible)
+
+    for key, label, name, denominator in [
+        ("NAICS", "original_industry", "industry", 13),
+        ("GEO", "original_geography", "geography", 16),
+    ]:
+        summary = (
+            working.groupby([key, label, "Year"], as_index=False)
+            .agg(
+                mean_pct=("eligible_value", "mean"),
+                eligible_n=("eligible_value", "count"),
+                candidate_n=("actual_value_state", "size"),
+            )
+            .sort_values([key, "Year"])
+        )
+
+        if not summary["candidate_n"].eq(denominator).all():
+            raise ValueError(f"Unexpected {name} candidate counts.")
+
+        summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        summary.to_csv(
+            output / f"provisional_{name}_comparison.csv",
+            index=False,
+        )
+
+        groups = sorted(summary[key].unique())
+        labels = summary.drop_duplicates(key).set_index(key)[label]
+        positions = np.arange(len(groups))
+
+        fig, ax = plt.subplots(figsize=(11.5, 11.5))
+
+        for year, offset, marker, colour in [
+            (2024, -0.15, "o", "#2166ac"),
+            (2025, 0.15, "^", "#b35806"),
+        ]:
+            annual = (
+                summary.loc[summary["Year"].eq(year)]
+                .set_index(key)
+                .reindex(groups)
+            )
+
+            ax.scatter(
+                annual["mean_pct"],
+                positions + offset,
+                marker=marker,
+                color=colour,
+                s=45,
+                label=str(year),
+                zorder=3,
+            )
+
+            for position, (_, row) in zip(
+                positions + offset, annual.iterrows()
+            ):
+                n = int(row["eligible_n"])
+                if pd.isna(row["mean_pct"]):
+                    ax.text(
+                        1, position, f"No A–D estimate (0/{denominator})",
+                        fontsize=8, va="center",
+                    )
+                else:
+                    ax.annotate(
+                        f"{row['mean_pct']:.1f} ({n}/{denominator})",
+                        (row["mean_pct"], position),
+                        xytext=(7, 0),
+                        textcoords="offset points",
+                        fontsize=8,
+                        va="center",
+                    )
+
+        ax.set_yticks(
+            positions,
+            [textwrap.fill(labels[g], 38) for g in groups],
+            fontsize=9,
+        )
+        ax.set_ylim(len(groups) - 0.5, -0.5)
+        ax.set_xlim(0, 30)
+        ax.set_xlabel("Unweighted mean of eligible segment estimates (%)")
+        ax.set_title(
+            f"Provisional Actual AI Use by {name.title()}\n"
+            "Annual A–D Segment Means, Q2 2024–2025"
+        )
+        ax.legend(title="Q2 survey cycle", loc="lower right")
+        ax.grid(axis="x", alpha=0.25)
+        ax.set_axisbelow(True)
+
+        note = (
+            "PROVISIONAL — input not accepted or frozen. "
+            "Measure: reported AI use during the previous 12 months "
+            "among each segment’s in-scope establishments. "
+            f"Each dot averages eligible {'geographic' if key == 'NAICS' else 'industry'} "
+            "segment estimates equally; these are not official regional, "
+            "industry-wide or national adoption rates. "
+            f"Labels show mean (%) and eligible n/{denominator} candidate "
+            "segments per group and year. A–D numeric estimates only; "
+            "valid zeros retained. E and unpublished/unavailable values "
+            "excluded. Annual eligible samples differ; dot differences "
+            "are not matched-segment changes. "
+            "Source: Statistics Canada, Tables 33-10-0825-01 and "
+            "33-10-1004-01. Descriptive; no causal conclusions."
+        )
+
+        fig.text(
+            0.03, 0.02,
+            textwrap.fill(note, 145),
+            fontsize=9, va="bottom",
+        )
+        fig.subplots_adjust(
+            left=0.34, right=0.97, top=0.91, bottom=0.21
+        )
+
+        stem = output / f"provisional_{name}_comparison"
+        fig.savefig(stem.with_suffix(".png"), dpi=300)
+        fig.savefig(
+            stem.with_suffix(".svg"),
+            metadata={
+                "Date": None,
+                "Title": f"Provisional actual AI use by {name}",
+                "Description": note,
+            },
+        )
+        plt.close(fig)
+
+    print("Created industry/geographic comparisons and backing tables.")
+
 def create_visualizations(bundle, output):
     data = load_panel(bundle)
     output.mkdir(parents=True, exist_ok=True)
@@ -151,7 +374,8 @@ def create_visualizations(bundle, output):
         "font.size": 9,
         "svg.hashsalt": "development-adoption-v1",
     })
-
+    create_distribution_chart(data, output)
+    create_group_comparisons(data, output)
     geos = sorted(data["GEO"].unique())
     industries = sorted(data["NAICS"].unique())
 
