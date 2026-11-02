@@ -715,6 +715,12 @@ def create_visualizations(bundle, output):
     export_path = table_output / "tableau_actual_use_provisional.csv"
 
 
+    tableau[export_columns].sort_values(KEY).to_csv(
+        export_path,
+        index=False,
+        encoding="utf-8-sig",
+    )
+
     print(f"Exported {len(tableau)} provisional Tableau rows.")
 
     if len(geos) != 13 or len(industries) != 16:
