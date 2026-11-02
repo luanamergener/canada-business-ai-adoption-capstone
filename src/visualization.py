@@ -616,7 +616,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("outputs/figures/development_provisional"),
+        default=Path("outputs/figures"),
     )
 
     args = parser.parse_args()
