@@ -1504,6 +1504,239 @@ def create_week4_visualizations(raw_directory, figure_directory, table_directory
     print(f"Created four Week 4 charts (PNG/SVG) in {figure_directory}")
     print(f"Created three Tableau exports and four backing tables in {table_directory}")
 
+def export_combined_dashboard(
+    bundle=Path("data/interim/development_panel_provisional_v1"),
+    raw_directory=Path("data/raw"),
+    output=Path("outputs/tables/tableau_dashboard_provisional.csv"),
+):
+    """Append separate populations into one provisional Tableau source."""
+    frames = []
+
+    # Actual use: existing provisional Q2 development panel.
+    actual = load_panel(Path(bundle)).copy()
+
+    actual["family"] = "actual"
+    actual["population"] = (
+        "In-scope establishments reporting AI use "
+        "during the previous 12 months"
+    )
+    actual["survey_cycle"] = "Q2"
+    actual["response"] = "Used AI during the previous 12 months"
+    actual["original_response"] = actual["response"]
+
+    # Use readable geography labels consistently across all families.
+    actual["GEO"] = actual["original_geography"]
+    actual["industry"] = actual["original_industry"]
+
+    actual["quality"] = actual["actual_quality"].fillna("")
+    actual["value_state"] = actual["actual_value_state"]
+    actual["published_estimate_pct"] = actual["actual_use_pct"]
+
+    numeric = actual["actual_value_state"].eq("numeric")
+
+    actual["primary_eligible"] = (
+        numeric & actual["quality"].isin(list("ABCD"))
+    )
+    actual["sensitivity_eligible"] = (
+        numeric & actual["quality"].isin(list("ABCDE"))
+    )
+    actual["primary_estimate_pct"] = actual[
+        "published_estimate_pct"
+    ].where(actual["primary_eligible"])
+
+    actual["geography_scope"] = "Province/Territory"
+    actual["industry_scope"] = "Industry"
+    actual["source_table_id"] = actual[
+        "source_table_id"
+    ].astype(str)
+
+    actual["source_url"] = actual["source_table_id"].map(
+        lambda table_id: (
+            "https://www150.statcan.gc.ca/t1/tbl1/en/"
+            f"tv.action?pid={table_id}01"
+        )
+    )
+
+    actual["unit"] = "Percent"
+    actual["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    actual["dataset_frozen"] = False
+    frames.append(actual)
+
+        # Official national context; separate from the 416 segment rows.
+    for year, table_id in [
+        (2024, "33100825"),
+        (2025, "33101004"),
+    ]:
+        source = pd.read_csv(
+            Path(raw_directory) / f"{table_id}.csv",
+            encoding="utf-8-sig",
+        )
+        source.columns = source.columns.str.strip()
+
+        response_columns = [
+            column for column in source.columns
+            if column.startswith("Use of artificial")
+        ]
+        if len(response_columns) != 1:
+            raise ValueError(f"{table_id}: ambiguous response column")
+
+        response_column = response_columns[0]
+        response_label = (
+            "Yes, business used AI for producing goods or delivering "
+            "services over the last 12 months"
+        )
+
+        national = source.loc[
+            source["GEO"].eq("Canada")
+            & source["Business characteristics"].eq(ALL_INDUSTRIES)
+            & source[response_column].str.strip().eq(response_label)
+        ].copy()
+
+        if len(national) != 1:
+            raise ValueError(
+                f"{table_id}: expected exactly one national actual-use row"
+            )
+
+        row = national.iloc[0]
+        value = pd.to_numeric(row["VALUE"], errors="raise")
+        quality = str(row["STATUS"]).strip()
+
+        if (
+            int(row["REF_DATE"]) != year
+            or row["UOM"] != "Percent"
+            or row["SCALAR_FACTOR"] != "units"
+            or quality not in {"A", "B", "C", "D"}
+            or not np.isfinite(value)
+            or not 0 <= value <= 100
+        ):
+            raise ValueError(f"{table_id}: invalid national estimate")
+
+        frames.append(pd.DataFrame([{
+            "family": "actual",
+            "population": (
+                "All in-scope businesses or organizations; "
+                "reported AI use during the previous 12 months"
+            ),
+            "GEO": "Canada",
+            "industry": ALL_INDUSTRIES,
+            "Year": year,
+            "survey_cycle": "Q2",
+            "response": "Used AI during the previous 12 months",
+            "original_response": row[response_column],
+            "published_estimate_pct": float(value),
+            "primary_estimate_pct": float(value),
+            "quality": quality,
+            "value_state": "numeric",
+            "primary_eligible": True,
+            "sensitivity_eligible": True,
+            "geography_scope": "National context",
+            "industry_scope": "All industries",
+            "source_table_id": table_id,
+            "source_url": (
+                "https://www150.statcan.gc.ca/t1/tbl1/en/"
+                f"tv.action?pid={table_id}01"
+            ),
+            "unit": "Percent",
+            "dataset_status": "PROVISIONAL_NOT_ACCEPTED",
+            "dataset_frozen": False,
+        }]))
+
+    # Planned use, reasons, and intended changes retain separate populations.
+    for family in WEEK4_SOURCES:
+        data = load_week4_data(
+            Path(raw_directory), family
+        ).copy()
+
+        data["industry"] = data["Business characteristics"]
+        data["unit"] = data["UOM"]
+        data["value_state"] = data["quality"].map({
+            **{flag: "numeric" for flag in "ABCDE"},
+            "F": "quality_unpublished",
+            "..": "unavailable",
+            "...": "not_applicable",
+            "x": "confidentiality_suppressed",
+            "": "quality_unknown",
+        })
+
+        frames.append(data)
+
+    columns = [
+        "family",
+        "population",
+        "GEO",
+        "industry",
+        "Year",
+        "survey_cycle",
+        "response",
+        "original_response",
+        "published_estimate_pct",
+        "primary_estimate_pct",
+        "quality",
+        "value_state",
+        "primary_eligible",
+        "sensitivity_eligible",
+        "geography_scope",
+        "industry_scope",
+        "source_table_id",
+        "source_url",
+        "unit",
+        "dataset_status",
+        "dataset_frozen",
+    ]
+
+    combined = pd.concat(
+        [frame[columns] for frame in frames],
+        ignore_index=True,
+    )
+
+    # Remove trailing NAICS codes from display labels consistently.
+    combined["industry"] = (
+        combined["industry"]
+        .str.replace(r"\s*\[[\d-]+\]$", "", regex=True)
+        .str.strip()
+    )
+    combined["GEO"] = combined["GEO"].str.strip()
+
+    keys = [
+        "family", "GEO", "industry",
+        "Year", "survey_cycle", "response",
+    ]
+
+    if combined[keys].isna().any().any():
+        raise ValueError("Combined dashboard export has missing keys.")
+
+    if combined.duplicated(keys).any():
+        raise ValueError("Combined dashboard export has duplicate keys.")
+
+    if set(combined["Year"]) != {2024, 2025}:
+        raise ValueError("Only 2024 and 2025 are permitted.")
+
+    excluded = ~combined["primary_eligible"]
+
+    if combined.loc[excluded, "primary_estimate_pct"].notna().any():
+        raise ValueError("Excluded cells contain primary display values.")
+
+    eligible_values = combined.loc[
+        combined["primary_eligible"], "primary_estimate_pct"
+    ]
+
+    if (
+        not np.isfinite(eligible_values).all()
+        or not eligible_values.between(0, 100).all()
+    ):
+        raise ValueError("Invalid primary percentage values.")
+
+    combined = combined.sort_values(keys).reset_index(drop=True)
+
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    combined.to_csv(output, index=False, encoding="utf-8-sig")
+
+    print(f"Created combined Tableau export: {output}")
+    print(f"Total rows: {len(combined)}")
+    print(combined.groupby("family").size().to_string())
+
+    return combined
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
