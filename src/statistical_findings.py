@@ -242,7 +242,7 @@ def evidence_item(finding, spec, row, metric, selector, config):
 
 
 def build_evidence(config, loaded):
-    """Use predefined substantive selectors, never choose categories by extremity."""
+    """Use explicit illustrative selectors, without ranking all categories."""
     choices = {
         "F01": [("primary", "industry", "31-33"), ("primary", "industry", "62")],
         "F02": [("primary", "geography", "35"), ("primary", "geography", "47")],
@@ -290,7 +290,11 @@ def render_report(rows, excluded, config):
         values = summary(finding, code=code, regime=regime)
         r = values["mean_change_pp"]
         ids = ", ".join(v["evidence_id"] for v in values.values())
-        return (f"{r['category']} ({regime}): mean published-estimate change {display(r['value'], preserve_nonzero=True)} percentage points, "
+        change = f"mean published-estimate change {display(r['value'], preserve_nonzero=True)} percentage points"
+        original = number(r["value"], "report mean change")
+        if original != 0 and original.quantize(Decimal("0.1"), rounding=ROUND_HALF_UP) == 0:
+            change = f"near-zero mean change ({r['value']} percentage points)"
+        return (f"{r['category']} ({regime}): {change}, "
                 f"median {display(values['median_change_pp']['value'], preserve_nonzero=True)} percentage points; "
                 f"n = {r['n_eligible']}/{r['n_candidates']} matched candidates. "
                 f"Direction counts: {values['increase_pairs']['value']} increases, {values['decrease_pairs']['value']} decreases, "
@@ -302,6 +306,8 @@ def render_report(rows, excluded, config):
         "## 1. Analytical population and measurement", "",
         "The unit is a province/territory × industry segment in a Q2 survey cycle. Actual use is reported use during the preceding 12 months, not a calendar-year adoption flow. Q3 planned use and its distinct conditional populations are not analyzed here. Segment counts are not business or survey-respondent counts.", "",
         "A–D is the primary quality regime; A–E is sensitivity and contains the primary sample. Published zeros remain observed values. Unpublished or unavailable estimates are not reconstructed. Means are unweighted segment summaries, not official national, provincial, or industry-wide population rates.", "",
+        "### Illustrative case selection", "",
+        "The examples use explicit selectors with usable evidence in the verified development summaries. Manufacturing and health care and social assistance illustrate positive matched changes in two sectors with different eligible geographic samples. Ontario and Saskatchewan illustrate contrasting regional patterns; Saskatchewan also illustrates how the reported mean changes when the quality regime expands from A–D to A–E. These are selected, non-exhaustive illustrations, not a comprehensive ranking, a representative sample of industries or regions, or a formally preregistered selection procedure. The examples do not establish causal explanations.", "",
         "## 2. Annual descriptive versus matched comparisons", ""]
     if "F05" in available:
         for year in ("2024", "2025"):
@@ -328,7 +334,7 @@ def render_report(rows, excluded, config):
         lines.append("F04 is excluded; no sensitivity conclusion is issued.")
     lines += ["", "## 7. Methodological limitations", "",
         "These are descriptive associations between published aggregate estimates, not causal effects or statistically established differences. Published values and exported summary means are rounded; unchanged values do not establish true population stability. Group populations differ, including geographic support across industries. A descriptive n < 5 flag is not an inferential validity threshold, and a larger n does not establish representativeness.", "",
-        "Report values normally use one decimal; a nonzero change that would round to zero retains its source digits to avoid implying no change. This exception preserves sign and does not establish additional statistical precision.", "",
+        "Report values normally use one decimal; a nonzero mean change that would round to zero is described as a near-zero mean change, with the original source value retained in parentheses and in the evidence table. Near-zero describes magnitude, not proof of no change or statistical significance. Retaining source digits preserves traceability and does not establish additional statistical precision.", "",
         "Between-segment standard deviation is dispersion across estimates, not survey standard error. Quality bands do not provide exact variances or covariance. No p-values, confidence intervals, precision weights, or significance claims are produced. The two development cycles do not support long-term forecasting conclusions.", "",
         "All inputs retain their provisional status. Final publication requires the accepted dataset version and applicable reviews. PR approvals do not authorize dataset freeze, model selection, or final temporal evaluation. This component reads only reviewed development summaries and opens no protected 2026 observation files.", "",
         "## 8. Outstanding O1.4 dependency", "",

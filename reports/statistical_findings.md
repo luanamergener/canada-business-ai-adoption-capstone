@@ -8,6 +8,10 @@ The unit is a province/territory × industry segment in a Q2 survey cycle. Actua
 
 A–D is the primary quality regime; A–E is sensitivity and contains the primary sample. Published zeros remain observed values. Unpublished or unavailable estimates are not reconstructed. Means are unweighted segment summaries, not official national, provincial, or industry-wide population rates.
 
+### Illustrative case selection
+
+The examples use explicit selectors with usable evidence in the verified development summaries. Manufacturing and health care and social assistance illustrate positive matched changes in two sectors with different eligible geographic samples. Ontario and Saskatchewan illustrate contrasting regional patterns; Saskatchewan also illustrates how the reported mean changes when the quality regime expands from A–D to A–E. These are selected, non-exhaustive illustrations, not a comprehensive ranking, a representative sample of industries or regions, or a formally preregistered selection procedure. The examples do not establish causal explanations.
+
 ## 2. Annual descriptive versus matched comparisons
 
 The 2024 annual A–D mean is 4.9% across 194/208 eligible candidate segment-years (F05-E075).
@@ -29,7 +33,7 @@ Selected eligible industry samples, not all industries or identical geographic p
 
 Ontario (A-D): mean published-estimate change 6.5 percentage points, median 2.6 percentage points; n = 15/16 matched candidates. Direction counts: 12 increases, 3 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F02-E017, F02-E018, F02-E019, F02-E020, F02-E021, F02-E022, F02-E023, F02-E024.
 
-Saskatchewan (A-D): mean published-estimate change -0.014 percentage points, median 0.7 percentage points; n = 14/16 matched candidates. Direction counts: 8 increases, 6 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F02-E025, F02-E026, F02-E027, F02-E028, F02-E029, F02-E030, F02-E031, F02-E032.
+Saskatchewan (A-D): near-zero mean change (-0.014 percentage points), median 0.7 percentage points; n = 14/16 matched candidates. Direction counts: 8 increases, 6 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F02-E025, F02-E026, F02-E027, F02-E028, F02-E029, F02-E030, F02-E031, F02-E032.
 
 Regional summaries use different eligible industry populations; these are not official provincial rates or causal regional effects.
 
@@ -45,7 +49,7 @@ All study segments (A-D): mean published-estimate change 2.7 percentage points, 
 
 All study segments (A-E): mean published-estimate change 4.4 percentage points, median 1.8 percentage points; n = 193/208 matched candidates. Direction counts: 127 increases, 41 decreases, 25 unchanged; zero-to-zero pair count: 24. Evidence: F04-E065, F04-E066, F04-E067, F04-E068, F04-E069, F04-E070, F04-E071, F04-E072.
 
-Saskatchewan (A-D): mean published-estimate change -0.014 percentage points, median 0.7 percentage points; n = 14/16 matched candidates. Direction counts: 8 increases, 6 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F04-E041, F04-E042, F04-E043, F04-E044, F04-E045, F04-E046, F04-E047, F04-E048.
+Saskatchewan (A-D): near-zero mean change (-0.014 percentage points), median 0.7 percentage points; n = 14/16 matched candidates. Direction counts: 8 increases, 6 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F04-E041, F04-E042, F04-E043, F04-E044, F04-E045, F04-E046, F04-E047, F04-E048.
 
 Saskatchewan (A-E): mean published-estimate change 3.4 percentage points, median 1.5 percentage points; n = 16/16 matched candidates. Direction counts: 10 increases, 6 decreases, 0 unchanged; zero-to-zero pair count: 0. Evidence: F04-E049, F04-E050, F04-E051, F04-E052, F04-E053, F04-E054, F04-E055, F04-E056.
 
@@ -55,7 +59,7 @@ Interpret changes in sign or magnitude together with the reported eligible sampl
 
 These are descriptive associations between published aggregate estimates, not causal effects or statistically established differences. Published values and exported summary means are rounded; unchanged values do not establish true population stability. Group populations differ, including geographic support across industries. A descriptive n < 5 flag is not an inferential validity threshold, and a larger n does not establish representativeness.
 
-Report values normally use one decimal; a nonzero change that would round to zero retains its source digits to avoid implying no change. This exception preserves sign and does not establish additional statistical precision.
+Report values normally use one decimal; a nonzero mean change that would round to zero is described as a near-zero mean change, with the original source value retained in parentheses and in the evidence table. Near-zero describes magnitude, not proof of no change or statistical significance. Retaining source digits preserves traceability and does not establish additional statistical precision.
 
 Between-segment standard deviation is dispersion across estimates, not survey standard error. Quality bands do not provide exact variances or covariance. No p-values, confidence intervals, precision weights, or significance claims are produced. The two development cycles do not support long-term forecasting conclusions.
 

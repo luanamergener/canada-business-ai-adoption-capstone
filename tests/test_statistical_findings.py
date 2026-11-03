@@ -231,7 +231,10 @@ class EvidenceTests(unittest.TestCase):
         row["mean_change_pp"] = "-0.014"
         rows, excluded = s.build_evidence(config, loaded)
         report = s.render_report(rows, excluded, config)
-        self.assertIn("change -0.014 percentage points", report)
+        self.assertIn("near-zero mean change (-0.014 percentage points)", report)
+        self.assertIn("### Illustrative case selection", report)
+        self.assertIn("not a comprehensive ranking", report)
+        self.assertIn("not proof of no change or statistical significance", report)
         for finding in ("F01", "F02", "F03", "F04", "F05"):
             self.assertIn(finding + "-E", report)
 
