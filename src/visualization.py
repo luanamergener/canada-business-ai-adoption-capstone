@@ -896,9 +896,457 @@ def create_visualizations(bundle, output):
     print(f"Created four provisional figure files in {output}")
 
 
+# Week 4: separate Q3 populations, using 2024–2025 sources only.
+
+WEEK4_SOURCES = {
+    "planned": {2024: "33100878", 2025: "33101045"},
+    "reasons": {2024: "33100879", 2025: "33101046"},
+    "changes": {2024: "33100881", 2025: "33101048"},
+}
+
+WEEK4_POPULATIONS = {
+    "planned": "All in-scope businesses or organizations",
+    "reasons": (
+        "Businesses or organizations NOT planning to use AI "
+        "over the next 12 months"
+    ),
+    "changes": (
+        "Businesses or organizations planning to use AI "
+        "over the next 12 months"
+    ),
+}
+
+ALL_INDUSTRIES = (
+    "North American Industry Classification System (NAICS), all industries"
+)
+
+
+def normalize_week4_response(label, family):
+    """Handle known wording changes between the two source years."""
+    label = (
+        label.strip()
+        .replace("Artificial intelligence (AI)", "AI")
+        .replace("artificial intelligence (AI)", "AI")
+    )
+
+    if family == "planned":
+        if label.startswith("Yes, business plans to use "):
+            return "Plans to use AI"
+
+        if label.startswith("No, business or organization does not plan "):
+            return "Does not plan to use AI"
+
+        if label.startswith("Use of AI by ") and label.endswith(", unknown"):
+            return "Unknown plans"
+
+        # Application types have a different, conditional population.
+        if label.startswith("Type of AI"):
+            return None
+
+    elif family == "reasons":
+        if label.endswith(", other reason"):
+            return "Other reason"
+
+        if label == "Too expensive":
+            label = "AI is too expensive"
+
+        allowed = {
+            "AI is too expensive",
+            "AI is not a mature enough technology yet",
+            "Lack of knowledge on the capabilities of AI",
+            "Concerns about privacy or security",
+            "Concerns about bias",
+            "Lack of skilled workforce",
+            "Lack of required data",
+            "Laws and regulations prevent or restrict use of AI",
+            "Previous or current use of AI did not meet expectations",
+            "AI is not relevant to the goods produced or services delivered",
+        }
+
+        if label in allowed:
+            return label
+
+    elif family == "changes":
+        if label.startswith("Changes business or organization will make "):
+            endings = {
+                "other change": "Other change",
+                "unknown": "Unknown changes",
+                "none": "No changes",
+            }
+            ending = label.rsplit(", ", 1)[-1]
+
+            if ending in endings:
+                return endings[ending]
+
+        allowed = {
+            "Train current staff to use AI",
+            "Hire staff trained in AI",
+            "Purchase computing power or specialized equipment",
+            "Purchase cloud services or cloud storage",
+            "Change data collection or data management practices",
+            "Develop new workflows",
+            "Use vendors or consulting services to install or integrate AI",
+        }
+
+        if label in allowed:
+            return label
+
+    raise ValueError(f"Unexpected {family} response: {label!r}")
+
+
+def load_week4_data(raw_directory, family):
+    """Read source cells without pooling different populations."""
+    frames = []
+    response_count = {"planned": 3, "reasons": 11, "changes": 10}[family]
+
+    for year, table_id in WEEK4_SOURCES[family].items():
+        path = Path(raw_directory) / f"{table_id}.csv"
+
+        if not path.exists():
+            raise FileNotFoundError(f"Required source file not found: {path}")
+
+        data = pd.read_csv(path, encoding="utf-8-sig")
+        data.columns = data.columns.str.strip()
+
+        required = {
+            "REF_DATE", "GEO", "Business characteristics",
+            "UOM", "SCALAR_FACTOR", "VALUE", "STATUS",
+            "VECTOR", "COORDINATE",
+        }
+
+        if not required.issubset(data.columns):
+            raise ValueError(f"{table_id}: missing required columns")
+
+        response_columns = [
+            column for column in data.columns
+            if column.startswith((
+                "Use of artificial",
+                "Reasons business",
+                "Changes business",
+            ))
+        ]
+
+        if len(response_columns) != 1:
+            raise ValueError(f"{table_id}: ambiguous response column")
+
+        if set(data["REF_DATE"]) != {year}:
+            raise ValueError(f"{table_id}: unexpected reference year")
+
+        response_column = response_columns[0]
+
+        data["response"] = data[response_column].map(
+            lambda value: normalize_week4_response(value, family)
+        )
+
+        # Keep 16 industry categories plus the all-industries context.
+        industry_rows = data["Business characteristics"].str.contains(
+            r"\[\d[\d-]*\]$",
+            regex=True,
+            na=False,
+        )
+
+        data = data.loc[
+            (
+                industry_rows
+                | data["Business characteristics"].eq(ALL_INDUSTRIES)
+            )
+            & data["response"].notna()
+        ].copy()
+
+        keys = ["GEO", "Business characteristics", "response"]
+
+        if data.duplicated(keys).any():
+            raise ValueError(f"{table_id}: duplicate source cells")
+
+        expected_rows = 14 * 17 * response_count
+
+        if (
+            data["GEO"].nunique() != 14
+            or data["Business characteristics"].nunique() != 17
+            or len(data) != expected_rows
+        ):
+            raise ValueError(f"{table_id}: unexpected source grid")
+
+        if (
+            not data["UOM"].eq("Percent").all()
+            or not data["SCALAR_FACTOR"].eq("units").all()
+        ):
+            raise ValueError(f"{table_id}: unexpected units")
+
+        quality = data["STATUS"].fillna("").astype(str)
+        allowed_quality = list("ABCDEF") + ["..", "...", "x", ""]
+
+        if not quality.isin(allowed_quality).all():
+            raise ValueError(f"{table_id}: unexpected quality flag")
+
+        values = pd.to_numeric(data["VALUE"], errors="raise")
+        numeric = quality.isin(list("ABCDE"))
+
+        if (
+            not np.isfinite(values[numeric]).all()
+            or not values[numeric].between(0, 100).all()
+        ):
+            raise ValueError(f"{table_id}: invalid numeric estimates")
+
+        if values[~numeric].notna().any():
+            raise ValueError(f"{table_id}: suppressed state has a value")
+
+        data["Year"] = year
+        data["survey_cycle"] = "Q3"
+        data["family"] = family
+        data["population"] = WEEK4_POPULATIONS[family]
+        data["original_response"] = data[response_column]
+        data["quality"] = quality
+        data["published_estimate_pct"] = values
+
+        data["primary_eligible"] = (
+            numeric & quality.isin(list("ABCD"))
+        )
+        data["sensitivity_eligible"] = numeric
+
+        data["primary_estimate_pct"] = values.where(
+            data["primary_eligible"]
+        )
+
+        data["geography_scope"] = np.where(
+            data["GEO"].eq("Canada"),
+            "National context",
+            "Province/Territory",
+        )
+
+        data["industry_scope"] = np.where(
+            data["Business characteristics"].eq(ALL_INDUSTRIES),
+            "All industries",
+            "Industry",
+        )
+
+        data["source_table_id"] = table_id
+        data["source_url"] = (
+            "https://www150.statcan.gc.ca/t1/tbl1/en/"
+            f"tv.action?pid={table_id}01"
+        )
+        data["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        data["dataset_frozen"] = False
+
+        export_columns = [
+            "GEO", "Business characteristics", "Year",
+            "survey_cycle", "family", "population",
+            "response", "original_response",
+            "published_estimate_pct", "quality",
+            "primary_eligible", "sensitivity_eligible",
+            "primary_estimate_pct",
+            "geography_scope", "industry_scope",
+            "source_table_id", "source_url",
+            "VECTOR", "COORDINATE", "UOM",
+            "dataset_status", "dataset_frozen",
+        ]
+
+        frames.append(data[export_columns])
+
+    return pd.concat(frames, ignore_index=True).sort_values(
+        ["Year", "GEO", "Business characteristics", "response"]
+    )
+
+
+def plot_week4_comparison(
+    data, category, title, filename, family, figure_directory, table_directory
+):
+    """Plot published estimates directly, without averaging segments."""
+    labels = sorted(data[category].unique())
+
+    if family == "planned" and category == "response":
+        labels = [
+            "Plans to use AI",
+            "Does not plan to use AI",
+            "Unknown plans",
+        ]
+
+    positions = np.arange(len(labels))
+
+    fig, ax = plt.subplots(
+        figsize=(13.66, max(7.68, len(labels) * 0.55 + 3))
+    )
+
+    for year, offset, colour, marker in [
+        (2024, -0.14, "#6BAED6", "o"),
+        (2025, 0.14, "#08519C", "D"),
+    ]:
+        annual = (
+            data.loc[data["Year"].eq(year)]
+            .set_index(category)
+            .reindex(labels)
+        )
+
+        if annual["quality"].isna().any():
+            raise ValueError(f"{filename}: missing backing rows")
+
+        ax.scatter(
+            annual["primary_estimate_pct"],
+            positions + offset,
+            color=colour,
+            marker=marker,
+            s=48,
+            label=f"Q3 {year}",
+            zorder=3,
+        )
+
+        for position, (_, row) in zip(
+            positions + offset, annual.iterrows()
+        ):
+            if row["primary_eligible"]:
+                ax.annotate(
+                    f"{row['primary_estimate_pct']:.1f}%",
+                    (row["primary_estimate_pct"], position),
+                    xytext=(6, 0),
+                    textcoords="offset points",
+                    va="center",
+                    fontsize=9,
+                )
+            else:
+                flag = row["quality"] or "quality unknown"
+                ax.text(
+                    1,
+                    position,
+                    f"{year}: {flag} (excluded)",
+                    fontsize=8,
+                    va="center",
+                )
+
+    ax.set_yticks(
+        positions,
+        [textwrap.fill(label, 42) for label in labels],
+        fontsize=10,
+    )
+    ax.set_ylim(len(labels) - 0.55, -0.55)
+    ax.set_xlim(0, 110)
+    ax.set_xticks(range(0, 101, 20))
+    ax.set_xlabel("Published estimate (%) within the stated population")
+    ax.set_title(
+        f"{title}\nQ3 2024 and Q3 2025 | PROVISIONAL",
+        loc="left",
+        fontsize=15,
+        pad=20,
+    )
+    ax.legend(loc="lower right")
+    ax.grid(axis="x", alpha=0.2)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+    source_ids = ", ".join(WEEK4_SOURCES[family].values())
+    eligible_count = int(data["primary_eligible"].sum())
+
+    note = (
+        f"Population: {WEEK4_POPULATIONS[family]}. "
+        "Canada/all-industries context unless geography is listed. "
+        "A-D numeric estimates displayed; E (caution), F (unpublished), "
+        "and unavailable values excluded. Valid zeros retained; no imputation. "
+        "Categories are not forced to total 100%. "
+        "Independent annual survey estimates; no matched-business changes "
+        "or causal claims. Expectations cover the next 12 months from response. "
+        f"Source: Statistics Canada CSBC, tables {source_ids}. "
+        f"Eligible published cells: {eligible_count}/{len(data)}; "
+        "these are not respondent counts. Input not accepted or frozen."
+    )
+
+    fig.text(
+        0.025,
+        0.025,
+        textwrap.fill(note, 153),
+        fontsize=9,
+        va="bottom",
+    )
+    fig.subplots_adjust(
+        left=0.34, right=0.97, bottom=0.25, top=0.87
+    )
+
+    stem = Path(figure_directory) / filename
+    fig.savefig(stem.with_suffix(".png"), dpi=300)
+    fig.savefig(
+        stem.with_suffix(".svg"),
+        metadata={"Date": None, "Description": note},
+    )
+    plt.close(fig)
+
+    data.to_csv(
+        Path(table_directory) / f"{filename}.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
+
+
+def create_week4_visualizations(raw_directory, figure_directory, table_directory):
+    """Generate four charts and three separate Tableau exports."""
+    # Validate all six sources before writing outputs.
+    datasets = {
+        family: load_week4_data(raw_directory, family)
+        for family in WEEK4_SOURCES
+    }
+
+    figure_directory = Path(figure_directory)
+    table_directory = Path(table_directory)
+
+    figure_directory.mkdir(parents=True, exist_ok=True)
+    table_directory.mkdir(parents=True, exist_ok=True)
+
+    titles = {
+        "planned": "Planned AI use | Canada",
+        "reasons": "Why businesses do not plan to use AI | Canada",
+        "changes": "Intended changes among businesses planning AI use | Canada",
+    }
+
+    for family, data in datasets.items():
+        data.to_csv(
+            table_directory / f"tableau_week4_{family}_provisional.csv",
+            index=False,
+            encoding="utf-8-sig",
+        )
+
+        national = data.loc[
+            data["GEO"].eq("Canada")
+            & data["Business characteristics"].eq(ALL_INDUSTRIES)
+        ].copy()
+
+        plot_week4_comparison(
+            national,
+            "response",
+            titles[family],
+            f"week4_{family}_canada",
+            family,
+            figure_directory,
+            table_directory,
+        )
+
+        print(
+            f"{family}: exported {len(data)} rows; "
+            f"{int(data['primary_eligible'].sum())} A-D eligible."
+        )
+
+    planned = datasets["planned"]
+
+    regional = planned.loc[
+        ~planned["GEO"].eq("Canada")
+        & planned["Business characteristics"].eq(ALL_INDUSTRIES)
+        & planned["response"].eq("Plans to use AI")
+    ].copy()
+
+    plot_week4_comparison(
+        regional,
+        "GEO",
+        "Planned AI use | Provinces and territories",
+        "week4_planned_geography",
+        "planned",
+        figure_directory,
+        table_directory,
+    )
+
+    print(f"Created four Week 4 charts (PNG/SVG) in {figure_directory}")
+    print(f"Created three Tableau exports and four backing tables in {table_directory}")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Generate provisional development-only adoption heatmaps."
+        description="Generate provisional development and Week 4 visualizations."
     )
 
     parser.add_argument(
@@ -906,12 +1354,25 @@ if __name__ == "__main__":
         type=Path,
         default=Path("data/interim/development_panel_provisional_v1"),
     )
-
+    parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument("--week4", action="store_true")
+    parser.add_argument("--raw", type=Path, default=Path("data/raw"))
     parser.add_argument(
-        "--output",
+        "--tables",
         type=Path,
-        default=Path("outputs/figures"),
+        default=Path("outputs/tables/week4"),
     )
 
     args = parser.parse_args()
-    create_visualizations(args.bundle, args.output)
+
+    if args.week4:
+        create_week4_visualizations(
+            args.raw,
+            args.output or Path("outputs/figures/week4"),
+            args.tables,
+        )
+    else:
+        create_visualizations(
+            args.bundle,
+            args.output or Path("outputs/figures"),
+        )

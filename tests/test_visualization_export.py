@@ -106,6 +106,142 @@ class TableauExportTests(unittest.TestCase):
             finally:
                 os.chdir(original_directory)
 
+class Week4ExportTests(unittest.TestCase):
+    def test_week4_sources_and_response_labels(self):
+        for sources in v.WEEK4_SOURCES.values():
+            self.assertEqual(set(sources), {2024, 2025})
+
+        self.assertEqual(
+            len(set(v.WEEK4_POPULATIONS.values())), 3
+        )
+
+        self.assertEqual(
+            v.normalize_week4_response("Too expensive", "reasons"),
+            v.normalize_week4_response(
+                "Artificial intelligence (AI) is too expensive",
+                "reasons",
+            ),
+        )
+
+        # Planned application types have a conditional population.
+        self.assertIsNone(
+            v.normalize_week4_response(
+                "Type of AI application planned to use, machine learning",
+                "planned",
+            )
+        )
+
+        with self.assertRaises(ValueError):
+            v.normalize_week4_response(
+                "Unexpected response", "reasons"
+            )
+
+    def test_week4_loader_preserves_quality_and_zeros(self):
+        with tempfile.TemporaryDirectory() as directory:
+            raw = Path(directory)
+
+            for year, table_id in v.WEEK4_SOURCES["planned"].items():
+                records = []
+
+                for geo in ["Canada"] + [
+                    f"Region {i}" for i in range(13)
+                ]:
+                    for industry in [v.ALL_INDUSTRIES] + [
+                        f"Industry [{i}]" for i in range(16)
+                    ]:
+                        responses = [
+                            (
+                                "Yes, business plans to use AI for "
+                                "producing goods or delivering services "
+                                "over the next 12 months",
+                                "A",
+                                0.0,
+                            ),
+                            (
+                                "No, business or organization does not "
+                                "plan to use AI for producing goods or "
+                                "delivering services over the next 12 months",
+                                "E",
+                                20.0,
+                            ),
+                            (
+                                "Use of AI by businesses or organizations "
+                                "over the next 12 months, unknown",
+                                "F",
+                                None,
+                            ),
+                        ]
+
+                        for response, quality, value in responses:
+                            records.append({
+                                "REF_DATE": year,
+                                "GEO": geo,
+                                "Business characteristics": industry,
+                                "Use of artificial intelligence test": response,
+                                "UOM": "Percent",
+                                "SCALAR_FACTOR": "units",
+                                "VALUE": value,
+                                "STATUS": quality,
+                                "VECTOR": f"v{len(records)}",
+                                "COORDINATE": str(len(records)),
+                            })
+
+                pd.DataFrame(records).to_csv(
+                    raw / f"{table_id}.csv", index=False
+                )
+
+            actual = v.load_week4_data(raw, "planned")
+
+            self.assertEqual(len(actual), 1428)
+            self.assertEqual(set(actual["Year"]), {2024, 2025})
+            self.assertFalse(
+                actual.duplicated([
+                    "GEO", "Business characteristics",
+                    "Year", "response",
+                ]).any()
+            )
+
+            primary = actual["quality"].eq("A")
+            caution = actual["quality"].eq("E")
+            suppressed = actual["quality"].eq("F")
+
+            self.assertTrue(
+                actual["primary_eligible"].eq(primary).all()
+            )
+            self.assertTrue(
+                actual["sensitivity_eligible"].eq(
+                    primary | caution
+                ).all()
+            )
+            self.assertTrue(
+                actual.loc[
+                    primary, "primary_estimate_pct"
+                ].eq(0).all()
+            )
+            self.assertTrue(
+                actual.loc[
+                    ~primary, "primary_estimate_pct"
+                ].isna().all()
+            )
+            self.assertTrue(
+                actual.loc[
+                    caution, "published_estimate_pct"
+                ].eq(20).all()
+            )
+            self.assertTrue(
+                actual.loc[
+                    suppressed, "published_estimate_pct"
+                ].isna().all()
+            )
+
+            # Reject an unexpected year in an allowed source file.
+            source = raw / "33100878.csv"
+            invalid = pd.read_csv(source)
+            invalid.loc[0, "REF_DATE"] = 2026
+            invalid.to_csv(source, index=False)
+
+            with self.assertRaises(ValueError):
+                v.load_week4_data(raw, "planned")
 
 if __name__ == "__main__":
     unittest.main()
