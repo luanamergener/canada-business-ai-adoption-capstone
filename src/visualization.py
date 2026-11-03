@@ -1147,87 +1147,237 @@ def load_week4_data(raw_directory, family):
         ["Year", "GEO", "Business characteristics", "response"]
     )
 
-
 def plot_week4_comparison(
-    data, category, title, filename, family, figure_directory, table_directory
+    data, category, title, filename, family,
+    figure_directory, table_directory,
 ):
-    """Plot published estimates directly, without averaging segments."""
-    labels = sorted(data[category].unique())
+    """Use stacked bars, grouped bars, or dumbbells by population."""
+    colours = {2024: "#6BAED6", 2025: "#08519C"}
 
-    if family == "planned" and category == "response":
+    labels = sorted(data[category].unique())
+    planned_summary = family == "planned" and category == "response"
+    regional = category == "GEO"
+
+    if planned_summary:
         labels = [
             "Plans to use AI",
             "Does not plan to use AI",
             "Unknown plans",
         ]
 
-    positions = np.arange(len(labels))
+    annual = {}
+    for year in [2024, 2025]:
+        rows = data.loc[data["Year"].eq(year)]
 
-    fig, ax = plt.subplots(
-        figsize=(13.66, max(7.68, len(labels) * 0.55 + 3))
-    )
+        if rows.duplicated(category).any():
+            raise ValueError(f"{filename}: duplicate chart categories")
 
-    for year, offset, colour, marker in [
-        (2024, -0.14, "#6BAED6", "o"),
-        (2025, 0.14, "#08519C", "D"),
-    ]:
-        annual = (
-            data.loc[data["Year"].eq(year)]
-            .set_index(category)
-            .reindex(labels)
-        )
+        annual[year] = rows.set_index(category).reindex(labels)
 
-        if annual["quality"].isna().any():
+        if annual[year]["quality"].isna().any():
             raise ValueError(f"{filename}: missing backing rows")
 
-        ax.scatter(
-            annual["primary_estimate_pct"],
-            positions + offset,
-            color=colour,
-            marker=marker,
-            s=48,
-            label=f"Q3 {year}",
-            zorder=3,
-        )
+    fig, ax = plt.subplots(
+        figsize=(13.66, max(7.68, len(labels) * 0.58 + 3))
+    )
 
-        for position, (_, row) in zip(
-            positions + offset, annual.iterrows()
-        ):
-            if row["primary_eligible"]:
-                ax.annotate(
-                    f"{row['primary_estimate_pct']:.1f}%",
-                    (row["primary_estimate_pct"], position),
-                    xytext=(6, 0),
-                    textcoords="offset points",
-                    va="center",
-                    fontsize=9,
+    if planned_summary:
+        # Only stack complete, eligible published distributions.
+        for year, rows in annual.items():
+            if not rows["primary_eligible"].all():
+                plt.close(fig)
+                raise ValueError(
+                    f"{year}: stacked bars require all three "
+                    "categories to have A-D estimates."
+                )
+
+            total = rows["primary_estimate_pct"].sum()
+            if not np.isclose(total, 100, atol=0.2, rtol=0):
+                plt.close(fig)
+                raise ValueError(
+                    f"{year}: published categories total {total:.1f}%, "
+                    "so a 100% composition chart is inappropriate."
+                )
+
+        stack_colours = ["#08519C", "#6BAED6", "#DEEBF7"]
+
+        for position, year in enumerate([2024, 2025]):
+            left = 0.0
+
+            for label, colour in zip(labels, stack_colours):
+                value = float(
+                    annual[year].loc[label, "primary_estimate_pct"]
+                )
+
+                ax.barh(
+                    position,
+                    value,
+                    left=left,
+                    height=0.48,
+                    color=colour,
+                    edgecolor="white",
+                    label=label if position == 0 else None,
+                )
+
+                if value >= 4:
+                    ax.text(
+                        left + value / 2,
+                        position,
+                        f"{value:.1f}%",
+                        ha="center",
+                        va="center",
+                        color="white" if colour == "#08519C" else "#172A3A",
+                        fontsize=12,
+                        fontweight="bold",
+                    )
+                else:
+                    ax.annotate(
+                        f"{label}: {value:.1f}%",
+                        (left + value / 2, position),
+                        xytext=(0, 25),
+                        textcoords="offset points",
+                        ha="center",
+                        fontsize=9,
+                        arrowprops={"arrowstyle": "-", "color": "#526575"},
+                    )
+
+                left += value
+
+        ax.set_yticks([0, 1], ["Q3 2024", "Q3 2025"])
+        ax.set_ylim(1.65, -0.65)
+        ax.set_xlim(0, 101)
+        ax.set_xlabel("Published share of in-scope businesses (%)")
+        ax.legend(
+            loc="upper center",
+            bbox_to_anchor=(0.5, -0.13),
+            ncol=3,
+            frameon=False,
+        )
+        chart_note = (
+            "Published categories are stacked without rescaling; "
+            "totals may differ slightly from 100% due to rounding."
+        )
+        left_margin = 0.15
+        bottom_margin = 0.34
+
+    else:
+        positions = np.arange(len(labels))
+
+        if regional:
+            # Join only regions with eligible estimates in both years.
+            paired = (
+                annual[2024]["primary_eligible"]
+                & annual[2025]["primary_eligible"]
+            )
+
+            ax.hlines(
+                positions[paired.to_numpy()],
+                annual[2024].loc[paired, "primary_estimate_pct"],
+                annual[2025].loc[paired, "primary_estimate_pct"],
+                color="#A6B6C4",
+                linewidth=3,
+                zorder=1,
+            )
+
+        for year, offset, marker in [
+            (2024, -0.19, "o"),
+            (2025, 0.19, "D"),
+        ]:
+            rows = annual[year]
+            values = rows["primary_estimate_pct"]
+            y_positions = positions if regional else positions + offset
+
+            if regional:
+                ax.scatter(
+                    values,
+                    y_positions,
+                    color=colours[year],
+                    marker=marker,
+                    s=65,
+                    label=f"Q3 {year}",
+                    zorder=3,
                 )
             else:
-                flag = row["quality"] or "quality unknown"
-                ax.text(
-                    1,
-                    position,
-                    f"{year}: {flag} (excluded)",
-                    fontsize=8,
-                    va="center",
+                ax.barh(
+                    y_positions,
+                    values,
+                    height=0.34,
+                    color=colours[year],
+                    label=f"Q3 {year}",
+                    zorder=3,
                 )
 
-    ax.set_yticks(
-        positions,
-        [textwrap.fill(label, 42) for label in labels],
-        fontsize=10,
-    )
-    ax.set_ylim(len(labels) - 0.55, -0.55)
-    ax.set_xlim(0, 110)
-    ax.set_xticks(range(0, 101, 20))
-    ax.set_xlabel("Published estimate (%) within the stated population")
+            for position, (_, row) in zip(
+                y_positions, rows.iterrows()
+            ):
+                if row["primary_eligible"]:
+                    value = float(row["primary_estimate_pct"])
+
+                    ax.annotate(
+                        f"{value:.1f}%",
+                        (value, position),
+                        xytext=(
+                            (0, -13 if year == 2024 else 12)
+                            if regional else (5, 0)
+                        ),
+                        textcoords="offset points",
+                        ha="center" if regional else "left",
+                        va="center",
+                        fontsize=9,
+                        color="#172A3A",
+                    )
+                else:
+                    flag = row["quality"] or "quality unknown"
+                    ax.annotate(
+                        f"{year}: {flag} (excluded)",
+                        (0, position),
+                        xytext=(5, -12 if year == 2024 else 12),
+                        textcoords="offset points",
+                        fontsize=8,
+                        va="center",
+                    )
+
+        ax.set_yticks(
+            positions,
+            [textwrap.fill(label, 42) for label in labels],
+            fontsize=10,
+        )
+        ax.set_ylim(len(labels) - 0.4, -0.6)
+
+        eligible_values = data["primary_estimate_pct"].dropna()
+        maximum = (
+            float(eligible_values.max())
+            if not eligible_values.empty else 0
+        )
+
+        # Leave room for labels; preserve a zero baseline.
+        upper_limit = min(
+            110,
+            max(20, np.ceil((maximum + 5) / 10) * 10),
+        )
+        ax.set_xlim(0, upper_limit)
+        ax.set_xlabel(
+            "Published estimate (%) within the stated population"
+        )
+        ax.legend(loc="lower right", frameon=False)
+
+        chart_note = (
+            "Connecting lines compare independent annual regional "
+            "estimates; they do not track the same businesses or "
+            "establish statistically significant changes."
+            if regional else
+            "Responses can overlap. Bars are separate percentages "
+            "within the stated population and are not stacked."
+        )
+        left_margin = 0.34
+        bottom_margin = 0.27
+
     ax.set_title(
         f"{title}\nQ3 2024 and Q3 2025 | PROVISIONAL",
         loc="left",
         fontsize=15,
         pad=20,
     )
-    ax.legend(loc="lower right")
     ax.grid(axis="x", alpha=0.2)
     ax.set_axisbelow(True)
     ax.spines["top"].set_visible(False)
@@ -1239,41 +1389,52 @@ def plot_week4_comparison(
     note = (
         f"Population: {WEEK4_POPULATIONS[family]}. "
         "Canada/all-industries context unless geography is listed. "
+        f"{chart_note} "
         "A-D numeric estimates displayed; E (caution), F (unpublished), "
-        "and unavailable values excluded. Valid zeros retained; no imputation. "
-        "Categories are not forced to total 100%. "
-        "Independent annual survey estimates; no matched-business changes "
-        "or causal claims. Expectations cover the next 12 months from response. "
+        "and unavailable values excluded. Valid zeros retained; "
+        "no imputation. Descriptive comparisons; no causal conclusions. "
+        "Expectations cover the next 12 months from response. "
         f"Source: Statistics Canada CSBC, tables {source_ids}. "
-        f"Eligible published cells: {eligible_count}/{len(data)}; "
+        f"Eligible cells: {eligible_count}/{len(data)}; "
         "these are not respondent counts. Input not accepted or frozen."
     )
 
     fig.text(
         0.025,
         0.025,
-        textwrap.fill(note, 153),
+        textwrap.fill(note, 150),
         fontsize=9,
         va="bottom",
     )
     fig.subplots_adjust(
-        left=0.34, right=0.97, bottom=0.25, top=0.87
+        left=left_margin,
+        right=0.96,
+        bottom=bottom_margin,
+        top=0.86,
     )
 
     stem = Path(figure_directory) / filename
     fig.savefig(stem.with_suffix(".png"), dpi=300)
+
+    svg_path = stem.with_suffix(".svg")
     fig.savefig(
-        stem.with_suffix(".svg"),
+        svg_path,
         metadata={"Date": None, "Description": note},
     )
     plt.close(fig)
+
+    # Remove generated trailing spaces so Git's whitespace check passes.
+    svg_text = svg_path.read_text(encoding="utf-8")
+    svg_path.write_text(
+        "\n".join(line.rstrip() for line in svg_text.splitlines()) + "\n",
+        encoding="utf-8",
+    )
 
     data.to_csv(
         Path(table_directory) / f"{filename}.csv",
         index=False,
         encoding="utf-8-sig",
     )
-
 
 def create_week4_visualizations(raw_directory, figure_directory, table_directory):
     """Generate four charts and three separate Tableau exports."""
@@ -1368,11 +1529,6 @@ if __name__ == "__main__":
     if args.week4:
         create_week4_visualizations(
             args.raw,
-            args.output or Path("outputs/figures/week4"),
-            args.tables,
-        )
-    else:
-        create_visualizations(
-            args.bundle,
             args.output or Path("outputs/figures"),
+            args.tables,
         )
