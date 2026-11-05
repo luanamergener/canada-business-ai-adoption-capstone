@@ -19,6 +19,13 @@ It does not import preprocessing code, re-audit the original sources, open a
   one-to-one lineage keys and cross-file consistency. Current Q2 source status,
   DGUID, labels, unit, scalar and source fingerprint must agree with the panel.
   These are interface safeguards, not another source audit or independent review.
+- Original VALUE symbols are checked separately from STATUS flags using the
+  reviewed Q2 contract. For STATUS `F`, both an empty original VALUE and `..` are
+  permitted and remain `quality_unpublished`; neither becomes zero or an
+  available estimate. The letter `F` is not substituted as the original VALUE.
+- Lineage columns are matched by their exact fourteen names, irrespective of
+  column order, as permitted by the producer. Missing, extra or duplicate columns
+  are rejected. The panel and model-export ordered contracts are unchanged.
 - Names come from this bundle's keyed lineage: `original_geography` is checked
   against the canonical geography name; the terminal industry code is removed
   from `original_industry` after checking it. Conflicting industry labels stop
@@ -102,7 +109,7 @@ python -B -m src.transition_dataset \
   --panel-manifest data/interim/development_panel_provisional_v1/manifest.json \
   --eligibility-reference outputs/tables/transition_eligibility_preliminary.csv \
   --model-reference outputs/core/model_package/development.csv \
-  --output-root data/interim/week3_transitions_provisional_v3
+  --output-root data/interim/week3_transitions_provisional_v4
 ```
 
 The destination must not exist. All checks finish before writing; the complete
@@ -111,7 +118,7 @@ directory is renamed into place. A write failure removes the stage. Existing
 outputs and historical packages are never overwritten. Use a fresh versioned
 destination for a repeat or frozen-input run.
 
-The current results are v3; if that directory is already present, supply a new
+The current local results are v4; if that directory is already present, supply a new
 destination. The three input paths still use Carlos's **panel v1**, which is a
 separate version from this task's transition outputs. For the freeze, preserve
 the reviewed manifest configuration/scope and filename-keyed fingerprints, or
@@ -125,13 +132,17 @@ it is separate from the Week 3 panel route.
 
 ## Carlos's pinned dependency
 
-The reviewed builder fixes `transition_dataset.py` to SHA-256
+The original historical builder used transition SHA-256
 `48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda`.
-Even an API-compatible extension changes this hash. Keep the old immutable
-snapshot for historical reproduction. Coordinate any new commit/hash reference
-with Carlos and verify that a rebuild preserves the panel and lineage CSVs.
-The manifest itself may change with provenance/code fingerprints.
-This contribution does not edit his build configuration or regenerate his bundle.
+Carlos has since adopted merged PR #18 snapshot
+`62ae3f8019077c5de4001159c13eedd9b5e9d32c`, with transition SHA-256
+`581117e5f0e5b6b24c7b62684b63fae5eb24f4f534ce7cb0b2206f2c0df20467`.
+The two local reader fixes require a follow-up PR because #18 is already merged.
+They preserve all source-extraction functions/constants, and the builder can keep
+using its existing immutable snapshot. A newer consumer does not automatically
+require a newer producer pin. If adopting another dependency snapshot, coordinate
+the exact commit/hash and verify identical rebuilt panel and lineage CSVs.
+Manifest provenance may differ. This contribution changes no build configuration.
 
 The tests compare the AST of every legacy function except CLI `main`, and its
 shared constants, with the reviewed baseline. This protects implementation

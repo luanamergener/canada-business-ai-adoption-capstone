@@ -1,0 +1,33 @@
+{
+  "analytical_results_changed": false,
+  "before_merge": [
+    {
+      "item": "Submit the local reader fixes and regenerated manifest/evidence in a new follow-up PR against main; PR #18 is already merged. Use the assigned feature/predictive-modeling branch after updating it.",
+      "owner": "Luana"
+    },
+    {
+      "item": "Review the consumer-only follow-up correction. The producer may retain its existing valid immutable dependency snapshot; another pin update is not required by these fixes.",
+      "owner": "Carlos / reviewer"
+    }
+  ],
+  "commits_or_pushes": false,
+  "complete_synthetic_handoff_cases_passed": 10,
+  "confirmed_local_fixes": [
+    {
+      "item": "Separate original VALUE symbols from STATUS flags; accept F with blank or ..",
+      "status": "FIXED_AND_TESTED_LOCALLY"
+    },
+    {
+      "item": "Read exact fourteen lineage names irrespective of column order; reject malformed schemas",
+      "status": "FIXED_AND_TESTED_LOCALLY"
+    }
+  ],
+  "current_carlos_commit": "2f3b89cfe9f7f378ee4b568d1176541accae091c",
+  "current_main_commit": "f8c311c5e1e4b74fbd959bc5a3a34876cbeb22a8",
+  "freeze_handoff": "Retain the reviewed schema/lineage/manifest contract, update filename-keyed hashes if renaming, and record explicit team acceptance separately",
+  "producer_data_or_code_change_required_by_these_findings": false,
+  "producer_dependency_update_required": false,
+  "review_date": "2026-11-05",
+  "scope": "Current 2024\u20132025 development pipeline, not a new review of historical notebooks",
+  "transition_tests_passed": 42
+}

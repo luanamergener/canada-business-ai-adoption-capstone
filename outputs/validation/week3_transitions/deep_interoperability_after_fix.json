@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic producer-to-consumer interoperability and mock freeze contract, not dataset acceptance",
+  "cases": [
+    {
+      "original_value_symbol": "",
+      "carlos_accepts": true,
+      "corrected_reader_accepts": true,
+      "producer_bundle_consumed_with_208_156_193": true
+    },
+    {
+      "original_value_symbol": "..",
+      "carlos_accepts": true,
+      "corrected_reader_accepts": true,
+      "producer_bundle_consumed_with_208_156_193": true
+    },
+    {
+      "original_value_symbol": "F",
+      "carlos_accepts": false,
+      "corrected_reader_accepts": false
+    },
+    {
+      "original_value_symbol": "x",
+      "carlos_accepts": false,
+      "corrected_reader_accepts": false
+    },
+    {
+      "original_value_symbol": "...",
+      "carlos_accepts": false,
+      "corrected_reader_accepts": false
+    },
+    {
+      "original_value_symbol": "invented",
+      "carlos_accepts": false,
+      "corrected_reader_accepts": false
+    }
+  ],
+  "mock_freeze_handoff_passed": true,
+  "mock_freeze_requirements": [
+    "Preserve configuration canonical keys and years",
+    "Preserve development-only provenance and source fingerprints",
+    "Keep keyed lineage companion and original VALUE symbols",
+    "Update output_sha256 key to actual renamed panel filename",
+    "Set explicit acceptance status and dataset_frozen flag; real signoff remains external"
+  ]
+}

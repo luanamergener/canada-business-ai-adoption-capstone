@@ -1,0 +1,29 @@
+{
+  "actual_csvs_identical": true,
+  "availability": {
+    "both_numeric": 193,
+    "neither_numeric": 1,
+    "only_2024": 8,
+    "only_2025": 6
+  },
+  "commits_or_pushes": false,
+  "consumer_sha256": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
+  "current_carlos_commit": "2f3b89cfe9f7f378ee4b568d1176541accae091c",
+  "current_main_commit": "f8c311c5e1e4b74fbd959bc5a3a34876cbeb22a8",
+  "git_changes": false,
+  "producer_pin_changed_by_review": false,
+  "producer_pin_commit": "62ae3f8019077c5de4001159c13eedd9b5e9d32c",
+  "producer_transition_sha256": "581117e5f0e5b6b24c7b62684b63fae5eb24f4f534ce7cb0b2206f2c0df20467",
+  "production_code_note": "Producer implementation unchanged since 5b7cd00; current config and exact pinned files verified separately",
+  "protected_outcomes_accessed": false,
+  "review_date": "2026-11-05",
+  "source_files_read": [
+    "data/raw/33100825.csv",
+    "data/raw/33101004.csv"
+  ],
+  "transition_counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  }
+}

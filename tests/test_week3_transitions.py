@@ -137,6 +137,30 @@ class ContractTests(unittest.TestCase):
         result = self.fixture.build(self.root / "shuffled")
         self.assertEqual(result["reconciliations"]["historical_development"]["differences"], 0)
 
+    def test_lineage_columns_can_be_reordered_without_changing_transitions(self):
+        before=t.development_transition_rows(self.fixture.read()[0])
+        baseline=self.fixture.build(self.root/"baseline-order")
+        self.fixture.lineage_path.write_bytes(csv_bytes(self.fixture.lineage,tuple(reversed(t.LINEAGE_FIELDS))))
+        self.fixture.manifest["output_sha256"][self.fixture.lineage_path.name]=hashlib.sha256(self.fixture.lineage_path.read_bytes()).hexdigest()
+        self.fixture.manifest_path.write_text(json.dumps(self.fixture.manifest))
+        after=t.development_transition_rows(self.fixture.read()[0])
+        self.assertEqual(before,after)
+        result=self.fixture.build(self.root/"changed-order")
+        self.assertEqual(baseline["output_sha256"],result["output_sha256"])
+        self.assertEqual(result["reconciliations"]["week2_eligibility"]["differences"],0)
+
+    def test_lineage_column_order_flexibility_does_not_allow_schema_changes(self):
+        original=list(t.LINEAGE_FIELDS)
+        for fields in (original[:-1],original+["unexpected"],original+["GEO"]):
+            rows=[{field:row.get(field,"") for field in fields} for row in self.fixture.lineage]
+            self.fixture.lineage_path.write_bytes(csv_bytes(rows,fields))
+            self.fixture.manifest["output_sha256"][self.fixture.lineage_path.name]=hashlib.sha256(self.fixture.lineage_path.read_bytes()).hexdigest()
+            self.fixture.manifest_path.write_text(json.dumps(self.fixture.manifest))
+            with self.subTest(fields=fields),self.assertRaises(ValueError):
+                self.fixture.read()
+        with self.assertRaises(ValueError):
+            t._csv_records(csv_bytes([],tuple(reversed(t.MODEL_FIELDS))),fields=t.MODEL_FIELDS)
+
     def test_hash_mismatch_rejected(self):
         self.fixture.panel_path.write_bytes(self.fixture.panel_path.read_bytes()+b"\n")
         with self.assertRaisesRegex(ValueError, "hash mismatch"):
@@ -161,6 +185,30 @@ class ContractTests(unittest.TestCase):
         self.fixture.save()
         with self.assertRaisesRegex(ValueError, "empty"):
             self.fixture.read()
+
+    def test_f_quality_accepts_reviewed_original_value_symbols_without_imputation(self):
+        index=next(i for i,row in enumerate(self.fixture.panel) if row["actual_quality"]=="F")
+        for symbol in ("", ".."):
+            self.fixture.lineage[index]["original_nonnumeric_symbol"]=symbol
+            self.fixture.save()
+            endpoints,_,_=self.fixture.read()
+            row=t.development_transition_rows(endpoints)[index % 208]
+            self.assertEqual(row["target_flag"],"F")
+            self.assertEqual(row["target_value_state"],"quality_unpublished")
+            self.assertFalse(row["target_numeric_available"])
+            self.assertFalse(row["eligible_sensitivity"])
+            self.assertIsNone(row["next_q2_adoption_percent"])
+            self.assertIsNone(row["adoption_change_pp"])
+            result=self.fixture.build(self.root/("empty-symbol" if symbol=="" else "dot-symbol"))
+            self.assertEqual(result["counts"]["sensitivity"],193)
+
+    def test_status_letter_is_not_accepted_as_original_f_value_symbol(self):
+        index=next(i for i,row in enumerate(self.fixture.panel) if row["actual_quality"]=="F")
+        for symbol in ("F","x","...","invented"):
+            self.fixture.lineage[index]["original_nonnumeric_symbol"]=symbol
+            self.fixture.save()
+            with self.subTest(symbol=symbol),self.assertRaisesRegex(ValueError,"symbol"):
+                self.fixture.read()
 
     def test_other_unpublished_states_remain_distinct(self):
         original_panel = copy.deepcopy(self.fixture.panel)

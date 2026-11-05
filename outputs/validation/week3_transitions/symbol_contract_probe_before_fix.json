@@ -1,0 +1,27 @@
+[
+  {
+    "quality": "F",
+    "value_state": "quality_unpublished",
+    "original_value_symbol": "",
+    "carlos_accepts": true,
+    "our_reader_accepts": true
+  },
+  {
+    "quality": "F",
+    "value_state": "quality_unpublished",
+    "original_value_symbol": "..",
+    "carlos_accepts": true,
+    "our_reader_accepts": false,
+    "our_error": "Lineage nonnumeric symbol contradicts state",
+    "full_bundle_consumed": false,
+    "full_bundle_error": "Lineage nonnumeric symbol contradicts state"
+  },
+  {
+    "quality": "F",
+    "value_state": "quality_unpublished",
+    "original_value_symbol": "F",
+    "carlos_accepts": false,
+    "carlos_error": "Lineage symbol contradicts declared nonnumeric state contract",
+    "our_reader_accepts": true
+  }
+]

@@ -1,6 +1,6 @@
 {
   "commits_created": false,
-  "current_output_bundle": "data/interim/week3_transitions_provisional_v3",
+  "current_output_bundle": "data/interim/week3_transitions_provisional_v4",
   "findings": [
     {
       "effect_on_reviewed_data": "None. Valid input results were correct.",
@@ -11,19 +11,30 @@
       "effect_on_reviewed_data": "None. No result bundle was published on this failure.",
       "issue": "An eligibility reference lacking transition_id could raise KeyError before reporting its invalid schema.",
       "status": "CORRECTED_AND_REGRESSION_TESTED"
+    },
+    {
+      "effect_on_reviewed_data": "Existing published panel uses blank VALUE on F rows; all five analytical files unchanged.",
+      "issue": "Consumer confused STATUS F with its original VALUE token; rejected a valid producer bundle with VALUE .. and accepted the unsupported token F.",
+      "status": "CORRECTED_LOCALLY_NOT_UPLOADED"
+    },
+    {
+      "effect_on_reviewed_data": "No analytical output changes; invalid/missing/duplicate/extra lineage fields remain rejected.",
+      "issue": "Producer accepts reordered lineage fields, but consumer imposed an undocumented extra order restriction.",
+      "status": "CORRECTED_LOCALLY_NOT_UPLOADED"
     }
   ],
   "finish_adjustments": [
     "Summary mean exports use three decimals with ROUND_HALF_UP; pair/model data unchanged",
     "Lineage documentation corrected to fourteen columns",
     "Removed extra EOF blank line",
-    "Command and current package point to v3 only; v1/v2 archived externally",
+    "Current uncommitted review package points to v4; historical output versions and the full baseline patch are archived externally",
     "Findings document E-sample composition and n<5 caution without bias/performance claims"
   ],
   "implementation_status": "COMPLETE_FOR_PROVISIONAL_DEVELOPMENT_SCOPE",
   "pushes_performed": false,
   "remaining_process_steps": [
-    "Coordinate any transition-module hash/commit update with Carlos before shared builder integration; his configuration is unchanged here.",
+    "Submit both local reader fixes and regenerated code-fingerprinted evidence in a new follow-up PR; PR #18 is already merged.",
+    "Review the follow-up consumer correction; Carlos may retain the valid existing pinned producer snapshot. Coordinate only if deliberately adopting a different snapshot.",
     "Obtain the separate preprocessing/sample review and explicit dataset-freeze decision.",
     "Re-run and reconcile against the reviewed frozen bundle; agree which development export becomes the official Week 4 input."
   ],
@@ -38,8 +49,10 @@
     "legacy_functions_and_shared_constants_preserved": "PASS",
     "legacy_primary_exclusion_reason_categories": "PASS",
     "lineage_column_count_and_example_version": "PASS",
+    "lineage_header_order_matches_producer": "PASS",
     "no_2026_observations_future_pairs_model_fitting_or_graphics": "PASS",
     "paired_unweighted_group_summaries_with_n_and_denominators": "PASS",
+    "producer_consumer_original_symbol_contract": "PASS",
     "reconciliation_labeled_pipeline_consistency_not_independent_validation": "PASS",
     "same_bundle_lineage_labels_and_consistency": "PASS",
     "schema_grid_unique_keys_numeric_state_and_hashes": "PASS",
@@ -50,5 +63,5 @@
     "zeros_and_unpublished_states_preserved": "PASS"
   },
   "teammate_files_changed": false,
-  "verification_scope": "Current local package and explicitly versioned pre-2026 handoff/reference files; not a new live GitHub status audit."
+  "verification_scope": "Local v4 consumer package, explicitly versioned pre-2026 handoff/reference files, and current main/PR #9 configuration verified on 2026-11-05. No new review of historical notebooks."
 }

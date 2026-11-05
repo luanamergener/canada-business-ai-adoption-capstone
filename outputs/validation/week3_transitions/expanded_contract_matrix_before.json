@@ -1,0 +1,53 @@
+[
+  {
+    "case": "ordinary_lineage_order",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "reversed_lineage_columns",
+    "producer_accepted": true,
+    "consumer_accepted": false,
+    "error": "lineage: unexpected columns or column order"
+  },
+  {
+    "case": "F:''",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "F:'..'",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "..:''",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "..:'..'",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "x:''",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "x:'x'",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "...:''",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  },
+  {
+    "case": "...:'...'",
+    "producer_accepted": true,
+    "consumer_accepted": true
+  }
+]

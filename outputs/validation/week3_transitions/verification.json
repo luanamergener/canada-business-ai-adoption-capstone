@@ -1,4 +1,5 @@
 {
+  "analytical_outputs_byte_identical_to_v3": true,
   "availability": {
     "both_numeric": 193,
     "neither_numeric": 1,
@@ -6,37 +7,52 @@
     "only_2025": 6
   },
   "baseline_transition_sha256": "48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda",
+  "carlos_scoped_tests_evidence": "47 previously executed tests on producer snapshot 5b7cd002; production implementation unchanged through current PR #9 head. This review re-ran the current-configuration actual build and ten complete synthetic handoffs, not the historical 47-test suite.",
+  "carlos_scoped_tests_passed": 47,
   "counts": {
     "candidates": 208,
     "primary": 156,
     "sensitivity": 193
   },
-  "current_output_bundle": "data/interim/week3_transitions_provisional_v3",
+  "current_builder_roundtrip_and_corrected_candidate_rebuild": "Current PR #9 configuration and its existing immutable dependency snapshot reproduced identical panel and lineage CSVs; corrected local consumer passed with 208/156/193 pairs. No production pin changed.",
+  "current_carlos_commit": "2f3b89cfe9f7f378ee4b568d1176541accae091c",
+  "current_main_commit": "f8c311c5e1e4b74fbd959bc5a3a34876cbeb22a8",
+  "current_output_bundle": "data/interim/week3_transitions_provisional_v4",
   "finish_adjustments": [
     "Summary mean exports use three decimals with ROUND_HALF_UP; pair/model data unchanged",
     "Lineage documentation corrected to fourteen columns",
     "Removed extra EOF blank line",
-    "Command and current package point to v3 only; v1/v2 archived externally",
+    "Current uncommitted candidate package points to v4; historical output versions archived externally",
     "Findings document E-sample composition and n<5 caution without bias/performance claims"
+  ],
+  "fresh_execution_evidence": [
+    "validation/test_results.txt",
+    "validation/current_production_roundtrip.json",
+    "validation/expanded_contract_matrix_after.json"
   ],
   "git_checkouts_changed": false,
   "independent_arithmetic_review": "All 208 pair values, changes and masks; unrounded internal means; exact half-up exported means; all medians, counts and directions in 60 summary rows checked with independent rational arithmetic",
   "input_csv_reads": [
-    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_panel_compatibility_2026_11_01/pr_snapshot/data/interim/development_panel_provisional_v1/development_panel.csv",
-    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_panel_compatibility_2026_11_01/pr_snapshot/data/interim/development_panel_provisional_v1/source_lineage.csv",
-    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/development.csv",
-    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/transition_eligibility_preliminary.csv"
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_pr9_review_nov4/snapshot/data/interim/development_panel_provisional_v1/development_panel.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/carlos_pr9_review_nov4/snapshot/data/interim/development_panel_provisional_v1/source_lineage.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/transition_eligibility_preliminary.csv",
+    "/Users/luanamergener/Documents/Codex/2026-10-15/que/work/week3_transition_inputs/baseline/development.csv"
   ],
   "limitations": [
     "Pipeline consistency is not independent validation",
     "Dataset and new outputs remain provisional; no official model input selected",
-    "Carlos must coordinate any pinned dependency update before shared integration"
+    "Current producer may retain its existing immutable dependency snapshot. Any deliberate future dependency update requires its own review."
   ],
-  "module_sha256": "581117e5f0e5b6b24c7b62684b63fae5eb24f4f534ce7cb0b2206f2c0df20467",
+  "local_fix_uploaded": false,
+  "merged_pr18_commit": "62ae3f8019077c5de4001159c13eedd9b5e9d32c",
+  "module_sha256": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
   "old_source_mode_test": "Retained test separately read only 33100825.csv and 33101004.csv through the existing audit loader",
   "original_source_audit_repeated_by_week3_route": false,
   "paired_and_model_files_byte_identical_to_v2": true,
+  "producer_consumer_contract_checks": "Ten complete synthetic producer-consumer cases, six original-symbol agreement probes, and a mock freeze/filename interface test",
+  "producer_dependency_commit": "62ae3f8019077c5de4001159c13eedd9b5e9d32c",
   "protected_outcomes_accessed": false,
+  "published_pr18_commit": "161975d25b220e3142aa6e77cabe1aae6870376f",
   "python": "3.12.14",
   "reconciliations": {
     "historical_development": {
@@ -57,15 +73,22 @@
   "result": "PASSED",
   "review_corrections": [
     "Malformed geography/industry lists now fail with a clear validation error before panel reads",
-    "Eligibility reference schema checked before transition ID lookup"
+    "Eligibility reference schema checked before transition ID lookup",
+    "Original VALUE symbols separated from STATUS flags; F quality permits blank or .. under the reviewed Q2 contract",
+    "Lineage header order aligned with the producer name-based contract"
+  ],
+  "review_date": "2026-11-05",
+  "reviewed_but_unpublished_fixes": [
+    "Original VALUE symbols separated from STATUS flags; F permits blank or ..",
+    "Lineage accepted by exact field names without an unnecessary order restriction; duplicate/missing/extra fields still rejected"
   ],
   "standard_library_only_for_new_route": true,
   "summary_means_rounded_only_on_export": true,
   "summary_other_fields_unchanged": true,
   "tests_failed": 0,
-  "tests_run": 38,
+  "tests_run": 42,
   "tests_skipped": 0,
   "upstream_builder_config_changed": false,
-  "upstream_panel_commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5",
+  "upstream_panel_commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
   "upstream_panel_pr": 9
 }
