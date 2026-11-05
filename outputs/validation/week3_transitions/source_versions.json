@@ -24,5 +24,6 @@
     }
   ],
   "upstream_panel_pr": 9,
-  "upstream_panel_commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5"
+  "upstream_panel_commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
+  "original_panel_delivery_commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5"
 }

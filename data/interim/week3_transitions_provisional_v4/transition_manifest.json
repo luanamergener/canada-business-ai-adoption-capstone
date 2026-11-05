@@ -1,0 +1,108 @@
+{
+  "availability": {
+    "both_numeric": 193,
+    "neither_numeric": 1,
+    "only_2024": 8,
+    "only_2025": 6
+  },
+  "counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "dataset_frozen": false,
+  "future_transition_constructed": false,
+  "independent_validation": "Separate preprocessing/sample review and team freeze decision",
+  "input_boundary": "Three explicit handoff files plus two development-only reference CSVs; no source scan",
+  "inputs": {
+    "eligibility_reference": {
+      "filename": "transition_eligibility_preliminary.csv",
+      "sha256": "0e2598a0f0cd44683cc9d2a1826c06770ac2178261ade765372a50097f692d27"
+    },
+    "lineage": {
+      "filename": "source_lineage.csv",
+      "sha256": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+    },
+    "manifest": {
+      "filename": "manifest.json",
+      "sha256": "f81ae637abac706524abedc574dcc3c880dedeaa4b5532c30e09f2acea5112d1"
+    },
+    "model_reference": {
+      "filename": "development.csv",
+      "sha256": "f749370deca46f012414131cfff4c09439ac79b6b54d623d13ea75d200f7c643"
+    },
+    "panel": {
+      "filename": "development_panel.csv",
+      "sha256": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a"
+    }
+  },
+  "interpretation": "Published-estimate percentage-point change; unweighted paired segment summaries; no significance claims",
+  "label_source": "Keyed source_lineage.csv from the same checked input bundle",
+  "model_schema": [
+    "transition_id",
+    "geography_code",
+    "industry_code",
+    "predictor_year",
+    "target_year",
+    "prior_q2_adoption_percent",
+    "next_q2_adoption_percent"
+  ],
+  "models_fitted": false,
+  "models_scored": false,
+  "module_sha256": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
+  "official_model_input": false,
+  "output_sha256": {
+    "change_summary.csv": "32013da322fd4f80074b952e69d1e00acee8057df84a2a20cf5299827289a532",
+    "development.csv": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e",
+    "sensitivity_development.csv": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2",
+    "transition_findings.md": "0d9ba3b616716a14a21d22428912b031b571176f076d71bc8a48099855f9831e",
+    "transition_pairs.csv": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1"
+  },
+  "predictor_allowlist": [
+    "geography_code",
+    "industry_code",
+    "prior_q2_adoption_percent"
+  ],
+  "protected_outcomes_accessed": false,
+  "reconciliations": {
+    "historical_development": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "numeric_comparison": "Exact decimal equality; 0 and 0.0 are equivalent",
+      "pairs_compared": 156
+    },
+    "week2_eligibility": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "pairs_compared": 208
+    }
+  },
+  "schema_version": "week3-development-transitions-v1",
+  "scope": "Q2 actual use only; 2024\u21922025 development transition",
+  "small_group_convention": "n < 5; descriptive flag only; no inference implied",
+  "status": "PROVISIONAL_NOT_ACCEPTED",
+  "summary_export": {
+    "decimal_places": 3,
+    "internal_calculations_rounded": false,
+    "negative_zero_normalized": true,
+    "pair_and_model_estimates_rounded": false,
+    "rounded_fields": [
+      "mean_prior_adoption_percent",
+      "mean_next_adoption_percent",
+      "mean_change_pp"
+    ],
+    "rounding": "ROUND_HALF_UP"
+  },
+  "transition_review_status": "PENDING_REVIEW",
+  "upstream_builder_dependency": {
+    "coordination": "Keep the old pinned snapshot for reproduction; Carlos reviews any pin/commit update and rebuild.",
+    "new_module_differs_from_pin": true,
+    "reviewed_transition_sha256": "48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda"
+  },
+  "years": [
+    2024,
+    2025
+  ]
+}

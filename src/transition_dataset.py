@@ -321,6 +321,11 @@ SUMMARY_MEAN_FIELDS = ("mean_prior_adoption_percent", "mean_next_adoption_percen
 STATE_FLAGS = {"numeric": tuple("ABCDE"), "quality_unpublished": ("F",),
                "confidentiality_suppressed": ("x",), "unavailable": ("..",),
                "not_applicable": ("...",), "structurally_absent": ("",)}
+# Original VALUE symbols are distinct from STATUS quality flags. Match the
+# reviewed Q2 lineage contract, including an unavailable VALUE with STATUS F.
+STATE_SYMBOLS = {"numeric": ("",), "quality_unpublished": ("", ".."),
+                 "confidentiality_suppressed": ("", "x"), "unavailable": ("", ".."),
+                 "not_applicable": ("", "..."), "structurally_absent": ("",)}
 
 
 def _require(condition, message):
@@ -338,12 +343,13 @@ def _input_bytes(path):
     return path.read_bytes()
 
 
-def _csv_records(data, *, fields=None, label="CSV"):
+def _csv_records(data, *, fields=None, label="CSV", ordered=True):
     reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
     header = reader.fieldnames or []
     _require(bool(header) and len(header) == len(set(header)), f"{label}: duplicate/missing columns")
     if fields is not None:
-        _require(tuple(header) == tuple(fields), f"{label}: unexpected columns or column order")
+        matches = tuple(header) == tuple(fields) if ordered else set(header) == set(fields)
+        _require(matches, f"{label}: unexpected columns or column order")
     records = list(reader)
     _require(all(None not in row and all(v is not None for v in row.values()) for row in records),
              f"{label}: malformed CSV row")
@@ -430,7 +436,8 @@ def read_development_panel(*, panel_path, lineage_path, manifest_path):
         raw[role] = _input_bytes(path)
         _require(_fingerprint(raw[role]) == expected, f"{role}: manifest hash mismatch")
     panel = _csv_records(raw["panel"], fields=PANEL_FIELDS, label="panel")
-    lineage = _csv_records(raw["lineage"], fields=LINEAGE_FIELDS, label="lineage")
+    # The producer's lineage schema is name-based; it does not fix column order.
+    lineage = _csv_records(raw["lineage"], fields=LINEAGE_FIELDS, label="lineage", ordered=False)
     panel_by_key = _unique_records(panel, ("GEO", "NAICS", "Year"), "panel")
     lineage_by_key = _unique_records(lineage, ("GEO", "NAICS", "Year"), "lineage")
     expected_keys = {(g, i, y) for g in GEOGRAPHIES for i in INDUSTRIES for y in SOURCE_TABLES}
@@ -472,8 +479,7 @@ def read_development_panel(*, panel_path, lineage_path, manifest_path):
             _require(bool(origin["source_population_id"].strip()) and
                      re.fullmatch(r"\d+(?:\.\d+)+", origin["source_coordinate"]) is not None,
                      "Lineage population/coordinate missing or malformed")
-            allowed_symbols = ("",) if state == "numeric" else ("", flag)
-            _require(origin["original_nonnumeric_symbol"] in allowed_symbols,
+            _require(origin["original_nonnumeric_symbol"] in STATE_SYMBOLS[state],
                      "Lineage nonnumeric symbol contradicts state")
             quality_class, _ = _classify(str(value) if value is not None else "", flag)
         else:

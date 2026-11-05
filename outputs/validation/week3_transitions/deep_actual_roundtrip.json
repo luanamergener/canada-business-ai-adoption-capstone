@@ -1,0 +1,20 @@
+{
+  "current_carlos_commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
+  "corrected_local_transition_sha256": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
+  "current_builder_reproduces_original_csvs": true,
+  "current_builder_new_manifest_consumed_by_corrected_reader": true,
+  "transition_counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "candidate_dependency_rebuild_csvs_identical": true,
+  "candidate_test_configuration": "Temporary local hash override with explicit non-commit provenance; not production adoption or team acceptance",
+  "source_files_read": [
+    "data/raw/33100825.csv",
+    "data/raw/33101004.csv"
+  ],
+  "protected_outcomes_accessed": false,
+  "production_config_changed": false,
+  "git_changes": false
+}
