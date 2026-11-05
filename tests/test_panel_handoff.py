@@ -36,19 +36,19 @@ class Tests(unittest.TestCase):
     def test_repeatable_bundle_no_overwrite(self):
         p,l=adapt_source_rows(rows(),**config())
         with tempfile.TemporaryDirectory() as t:
-            def run(n):return write_provisional_bundle(p,l,destination=Path(t)/n,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
+            def run(n):return write_provisional_bundle(p,l,destination=Path(t).resolve()/n,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
             self.assertEqual(run('a'),run('b'))
             with self.assertRaises(ValueError):run('a')
     def test_bad_lineage_no_output(self):
         p,l=adapt_source_rows(rows(),**config())
         with tempfile.TemporaryDirectory() as t:
-            dest=Path(t)/'new'
+            dest=Path(t).resolve()/'new'
             with self.assertRaises(ValueError):write_provisional_bundle(p,l.iloc[:1],destination=dest,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
             self.assertFalse(dest.exists())
     def test_accepted_path_rejected(self):
         p,l=adapt_source_rows(rows(),**config())
         with tempfile.TemporaryDirectory() as t:
-            with self.assertRaises(ValueError):write_provisional_bundle(p,l,destination=Path(t)/'processed'/'bundle',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
+            with self.assertRaises(ValueError):write_provisional_bundle(p,l,destination=Path(t).resolve()/'processed'/'bundle',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
 
 class ProvenanceBoundaryTests(unittest.TestCase):
     def test_invalid_fingerprint_and_contract_rejected(self):
@@ -59,13 +59,13 @@ class ProvenanceBoundaryTests(unittest.TestCase):
         p,l=adapt_source_rows(rows(),**config())
         for invalid in [l.drop(columns=['source_sha256']),l.assign(Year=2025),l.assign(source_sha256='z'*64)]:
             with tempfile.TemporaryDirectory() as t:
-                dest=Path(t)/'new'
+                dest=Path(t).resolve()/'new'
                 with self.assertRaises(ValueError):write_provisional_bundle(p,invalid,destination=dest,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
                 self.assertFalse(dest.exists())
     def test_manifest_fingerprints_all_implementation_components(self):
         p,l=adapt_source_rows(rows(),**config())
         with tempfile.TemporaryDirectory() as t:
-            m=write_provisional_bundle(p,l,destination=Path(t)/'new',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
+            m=write_provisional_bundle(p,l,destination=Path(t).resolve()/'new',validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
             self.assertEqual(set(m['code_sha256']),{'panel_handoff.py','data_preprocessing.py','data_validation.py'})
             self.assertEqual(m['provenance_verification'],'Caller-supplied; not independently authenticated')
             self.assertIn('python',m['execution_environment'])
@@ -85,7 +85,7 @@ class LineageConsistencyTests(unittest.TestCase):
                             ('source_population_id','wrong'),('source_sha256','b'*64)]:
             changed=l.copy();changed.at[0,field]=value
             with tempfile.TemporaryDirectory() as t:
-                dest=Path(t)/'bundle'
+                dest=Path(t).resolve()/'bundle'
                 with self.assertRaises(ValueError):
                     write_provisional_bundle(p,changed,destination=dest,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
                 self.assertFalse(dest.exists())
@@ -101,7 +101,7 @@ class LineageConsistencyTests(unittest.TestCase):
         from panel_handoff import validate_lineage_consistency
         with self.assertRaises(ValueError):validate_lineage_consistency(p,l,{})
         with tempfile.TemporaryDirectory() as t:
-            dest=Path(t)/'bundle';dest.mkdir();old=dest/'prior';old.write_text('prior-complete-output')
+            dest=Path(t).resolve()/'bundle';dest.mkdir();old=dest/'prior';old.write_text('prior-complete-output')
             with self.assertRaises(ValueError):
                 write_provisional_bundle(p,l,destination=dest,validation_options=opts(),retained_quality=('A',),provenance={'scope':'synthetic'},lineage_contract=lineage_contract())
             self.assertEqual(old.read_text(),'prior-complete-output')
