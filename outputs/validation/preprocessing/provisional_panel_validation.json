@@ -1,0 +1,53 @@
+{
+  "status": "ACTUAL_PROVISIONAL_DEVELOPMENT_PANEL",
+  "rows": 416,
+  "unique_keys": 416,
+  "geographies": 13,
+  "industries": 16,
+  "annual": {
+    "2024": {
+      "candidate_rows": 208,
+      "numeric": 201,
+      "published_zeros": 53,
+      "states": {
+        "numeric": 201,
+        "quality_unpublished": 5,
+        "unavailable": 2
+      }
+    },
+    "2025": {
+      "candidate_rows": 208,
+      "numeric": 199,
+      "published_zeros": 37,
+      "states": {
+        "numeric": 199,
+        "quality_unpublished": 7,
+        "unavailable": 2
+      }
+    }
+  },
+  "independently_reparsed_source_rows_matched": 416,
+  "matching_panel_lineage_keys": true,
+  "repeat_run_byte_identical_files": 3,
+  "structurally_absent_rows": 0,
+  "no_AD_filtering": true,
+  "protected_outcomes_accessed": false,
+  "transitions_constructed": false,
+  "models_fitted": 0,
+  "independent_team_acceptance": false,
+  "dataset_frozen": false,
+  "builder_synthetic_tests_passed": 6,
+  "previous_framework_checks_reused": 38,
+  "outputs": {
+    "development_panel.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "source_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+  },
+  "panel_path": "data/interim/development_panel_provisional_v1/development_panel.csv",
+  "lineage_path": "data/interim/development_panel_provisional_v1/source_lineage.csv",
+  "source_terms_checked": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+  "source_sha256": {
+    "src/build_development_panel.py": "cb7b61301ee344d32e1fc14ebd1ce7b8e9d8100b0f2225f269db2a6880cf92cc",
+    "tests/test_development_panel_build.py": "5ac3f13fa6833035fcc9cb8e78729ca37b314638f6a62007f7c9c046927c111b",
+    "config/development_panel_build.json": "17d589b84fcf0bebe2eb388e3bfd6b53dd1b8b05117df77021119e9fdda0387a"
+  }
+}

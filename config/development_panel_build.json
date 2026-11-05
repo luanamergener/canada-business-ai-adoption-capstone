@@ -1,0 +1,22 @@
+{
+  "status": "PROVISIONAL_FOR_REVIEW_NOT_FROZEN",
+  "shared_main_commit": "62ae3f8019077c5de4001159c13eedd9b5e9d32c",
+  "shared_files_sha256": {
+    "data_audit.py": "74cc77c5de911ed5d0ed553434414d30f99bd8e5ade7032c0ca9c93fb7779c33",
+    "transition_dataset.py": "581117e5f0e5b6b24c7b62684b63fae5eb24f4f534ce7cb0b2206f2c0df20467",
+    "config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b"
+  },
+  "source_tables": {
+    "2024": "33100825",
+    "2025": "33101004"
+  },
+  "full_grid_rows": 416,
+  "years": [
+    2024,
+    2025
+  ],
+  "provisional_bundle_path": "data/interim/development_panel_provisional_v1",
+  "panel_file": "development_panel.csv",
+  "lineage_file": "source_lineage.csv",
+  "agreement_evidence": "User-provided WhatsApp screenshot: Luana 2026-10-31 18:54 Toronto; user acknowledged 18:56; Luana agreed 18:57. Not independent dataset acceptance."
+}

@@ -1,0 +1,9 @@
+{
+  "parent_merge": "a45184d2b4489f8ab8098167f9163a274a81cd9b",
+  "approved_W1_head": "124477407985f0c9b325607dea05f17e97ddb76c",
+  "scope": "44 owned W1 paths; not all main files",
+  "historical_manifest": "week1_base_manifest.csv",
+  "historical_manifest_sha256": "20b0b9584b6bd8739f321c06953b18ad2a23c6d00081ef91cd7009193bd67080",
+  "independent_full_source_validation": false,
+  "accepted_manifest_sha256": "d76b3ed715056ebf34a30ed33b315cd4c0d06d530d04f4291b06dade5f4df26e"
+}

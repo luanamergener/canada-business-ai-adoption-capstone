@@ -1,0 +1,47 @@
+{
+  "status": "provisional synthetic-only framework",
+  "tests_run": 27,
+  "tests_passed": 27,
+  "skips": 0,
+  "failures": 0,
+  "errors": 0,
+  "schema_approved": false,
+  "project_data_read": false,
+  "cleaned_dataset_produced": false,
+  "dataset_frozen": false,
+  "models_trained": 0,
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "source_sha256": {
+    "src/data_preprocessing.py": "6f14daf2e7db1708749db9004e4090d4c654b8ddb86cd0411452b8af9b1da1d7",
+    "src/data_validation.py": "224c53bf402c25cde8176a8ac36e324887cfd4b0531c1a50d69d1402e261ea68",
+    "tests/test_panel_contract.py": "430645db0f91663f93a047647d15d58a4c731b17fef4e5a4a07eca4b9b27297c",
+    "tests/test_state_panel.py": "ea1b779c3dafc1c6ba5e17fc8e3c19a405ef3f5a0d0e749f2b210e185f79a8cb",
+    "docs/development_panel_schema.md": "dcd0ceda697f0e8737b480871d0da3f4d31b56f2d4dc339795ae8c20a9ce764f",
+    "docs/development_panel_reproduction.md": "dff30fd54dda09f4ef959bf322ad70eb6ab3bc0260ef54c464adf90707cee38a",
+    "src/panel_handoff.py": "cc638bca8a88f3bbd62da17dbe40ec19197bbb15924e9f8ce75883d5032cfd78",
+    "tests/test_panel_handoff.py": "47faa5a53706188204bb281b034375f8d435fde182ca81a6daad042b06e65de1",
+    "docs/development_panel_dictionary.md": "56e2d016e8becf98a38fa00d8a26e837a7731c812b311f5189d05afb379e7fed",
+    "docs/development_panel_handoff.md": "7a02d0aeafc20e52132d7d6d3771dae8f516f671030fa031153f28e1180ed033",
+    "src/build_development_panel.py": "e80adf7eb7ac733e5b97bc0e695f50a0f050f91cd8212205a7b4d5817c8ab6d1"
+  },
+  "state_adapter_checks": 14,
+  "legacy_contract_checks": 13,
+  "source_callbacks_invoked": "Synthetic fixtures only",
+  "actual_source_adapter_implemented": "Configurable mechanism only; real mapping/state rules pending",
+  "existing_environment_reused": true,
+  "latest_adapter_tests": {
+    "executed": 11,
+    "passed": 11,
+    "scope": "Synthetic source-shaped fixtures; no real input IO",
+    "previous_27_checks": "Reused unchanged evidence"
+  },
+  "latest_lineage_correction": {
+    "handoff_tests_executed": 14,
+    "builder_regressions_executed": 6,
+    "actual_rows_validated": 416,
+    "historical_bundle_unchanged": true,
+    "no_raw_source_rebuild": true
+  }
+}

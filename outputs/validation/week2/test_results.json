@@ -1,0 +1,12 @@
+{
+  "tests_run": 18,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "source_files_fingerprinted": 3,
+  "scope": "Permitted development input and two label metadata files only",
+  "test_script_sha256": "1c6c4b77096660991d9fd7d75d8c09f81ec00381bcb924573419a5e5a7ed25f2",
+  "workflow_sha256": "1c02185bb174b0df0a0805fc67ac031eb54d8eca373ce81e68e7f29ab17c5ff9",
+  "held_out_values_parsed": false,
+  "independent_peer_review": false
+}

@@ -1,0 +1,121 @@
+{
+  "status": "Approved integration baseline; immutable across ordinary reruns",
+  "input_role": "Validated derived tables and code; temporal rows contain eligibility metadata only",
+  "files": [
+    {
+      "path": "src/selection_workflow.py",
+      "bytes": 18700,
+      "sha256": "c64c5d52741deddf9c15e5b0fd7b50938c014dd420a15f0638a3eee6e1112db4"
+    },
+    {
+      "path": "src/config/us03_us04.json",
+      "bytes": 1015,
+      "sha256": "512fcaf8db243fe61bf31775bd8cb5dd90335799ae17ae9db12929bd0605f71b"
+    },
+    {
+      "path": "outputs/validation/us03_us04/input_fingerprints.csv",
+      "bytes": 25999,
+      "sha256": "9113fb238ef0459ef6023e85ef6aaadc0eb3aecc59f32eb8c856a7c11efd3831"
+    },
+    {
+      "path": "outputs/tables/selection_pairs.csv",
+      "bytes": 42824,
+      "sha256": "f242f453d21c6fa287eb7ef45d43b6d703bc77dfe1bd5e7392d7d76fc39321b5"
+    },
+    {
+      "path": "outputs/tables/selection_geography.csv",
+      "bytes": 1148,
+      "sha256": "8711bdee341fcbd180815f18406fdb56c214eb1f3291d71cc849185e2ceae2de"
+    },
+    {
+      "path": "outputs/tables/selection_industry.csv",
+      "bytes": 1829,
+      "sha256": "955523982021d020774fd164e78340ac47762629b90bf47e3c769bd2619c2dfb"
+    },
+    {
+      "path": "outputs/tables/selection_counts.csv",
+      "bytes": 151,
+      "sha256": "286f66537902224e17ab0199f9ac5af3c9cae0b8a0a2eb11ebe915a766c61ad8"
+    },
+    {
+      "path": "outputs/tables/industry_eda_matched.csv",
+      "bytes": 2329,
+      "sha256": "930ab96b3a188ca243b8c71eae09b13f4e9416f7f5fdf6b10010c6ede4a44823"
+    },
+    {
+      "path": "outputs/tables/industry_eda_summary.csv",
+      "bytes": 5233,
+      "sha256": "481e17d7595a5e1fecd7fb283be5c7011f02af4d5bb0c15b53c087c8fe1fe192"
+    },
+    {
+      "path": "outputs/tables/selection_sensitivity_regimes.csv",
+      "bytes": 566,
+      "sha256": "0052c51491a54a3e876b2fcb450bacf94dccaa2d561592d71af5938dca253588"
+    },
+    {
+      "path": "outputs/tables/selection_sensitivity_observed.csv",
+      "bytes": 712,
+      "sha256": "3a6c04aead074bf0e9b6e57d8757525f123509ce8539c7bd70c1e1096e617d39"
+    },
+    {
+      "path": "outputs/tables/selection_sensitivity_quality.csv",
+      "bytes": 1128,
+      "sha256": "23a13f70df9c21ecfb481c7a929e9f9ca980960033fbc43f138788f1a4f88abe"
+    },
+    {
+      "path": "outputs/tables/selection_sensitivity_composition.csv",
+      "bytes": 9150,
+      "sha256": "92ccffdda9fc2e7dfd8123640fd76660e67617153d43acb717947ca3ee4d0704"
+    },
+    {
+      "path": "outputs/tables/selection_sensitivity_distances.csv",
+      "bytes": 165,
+      "sha256": "0661a48dc71f86b86bd65af2716afdf5ba86c04e07c6196d02b7dfbe61331a34"
+    },
+    {
+      "path": "outputs/figures/geographic_selection.png",
+      "bytes": 180683,
+      "sha256": "855d4c34c8c80a65f73d5f34d7b33ffc165202a68fa23908bb9a34f21d4cf399"
+    },
+    {
+      "path": "outputs/figures/geographic_selection.svg",
+      "bytes": 90573,
+      "sha256": "256068014cae0f6456a25ee6f7487653642906c63a6711b19b086bddcad05242"
+    },
+    {
+      "path": "outputs/figures/industry_selection.png",
+      "bytes": 265510,
+      "sha256": "d69f6b7d17c0ba8de7e139e369f97fbbc73478155f00bfb00f2dad738fce7e71"
+    },
+    {
+      "path": "outputs/figures/industry_selection.svg",
+      "bytes": 117126,
+      "sha256": "0b40f2b7c11ebdd9f51264f98deab73cd3e026f8b0056935d67c09fe828ebf77"
+    },
+    {
+      "path": "outputs/figures/industry_eda.png",
+      "bytes": 329436,
+      "sha256": "d9b74e68eb07c8ca9ad47a0f9d2ca70be40eb893416b4223125ac04b9873e31d"
+    },
+    {
+      "path": "outputs/figures/industry_eda.svg",
+      "bytes": 162180,
+      "sha256": "d845a7a7a1b8ab3c9d158faa5c393aa4354cd7f8ff07dc5a4b3191362d8cfe67"
+    },
+    {
+      "path": "outputs/figures/selection_sensitivity.png",
+      "bytes": 155523,
+      "sha256": "7431a624bb695c77df1c7594baca3852a66883f796b24b5e407137a931174c1e"
+    },
+    {
+      "path": "outputs/figures/selection_sensitivity.svg",
+      "bytes": 82108,
+      "sha256": "2a03a8487a1e3cabcde193764eff34acd92f138919c60fdc3603c3b7d6ab3cab"
+    },
+    {
+      "path": "src/week2_workflow.py",
+      "bytes": 16974,
+      "sha256": "1c02185bb174b0df0a0805fc67ac031eb54d8eca373ce81e68e7f29ab17c5ff9"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "New consistency checks on current published bundle; no raw-source rebuild",
+  "rows_checked": 416,
+  "passed": true,
+  "historical_bundle_sha256": {
+    "development_panel.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "source_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b",
+    "manifest.json": "f81ae637abac706524abedc574dcc3c880dedeaa4b5532c30e09f2acea5112d1"
+  },
+  "all_historical_bundle_bytes_unchanged": true,
+  "validator_sha256": "cc638bca8a88f3bbd62da17dbe40ec19197bbb15924e9f8ce75883d5032cfd78",
+  "builder_sha256": "e80adf7eb7ac733e5b97bc0e695f50a0f050f91cd8212205a7b4d5817c8ab6d1",
+  "lineage_contract": {
+    "dguid_by_geography": {
+      "10": "2021A000210",
+      "11": "2021A000211",
+      "12": "2021A000212",
+      "13": "2021A000213",
+      "24": "2021A000224",
+      "35": "2021A000235",
+      "46": "2021A000246",
+      "47": "2021A000247",
+      "48": "2021A000248",
+      "59": "2021A000259",
+      "60": "2021A000260",
+      "61": "2021A000261",
+      "62": "2021A000262"
+    },
+    "unit": "Percent",
+    "scalar": "0",
+    "sources_by_year": {
+      "2024": {
+        "table_id": "33100825",
+        "sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+        "population": "All in-scope establishments represented in the published domain; overall Yes response."
+      },
+      "2025": {
+        "table_id": "33101004",
+        "sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+        "population": "All in-scope establishments represented in the published domain; overall Yes response."
+      }
+    },
+    "nonnumeric_symbols_by_state": {
+      "quality_unpublished": [
+        "",
+        ".."
+      ],
+      "confidentiality_suppressed": [
+        "",
+        "x"
+      ],
+      "unavailable": [
+        "",
+        ".."
+      ],
+      "not_applicable": [
+        "",
+        "..."
+      ],
+      "structurally_absent": [
+        ""
+      ]
+    }
+  },
+  "affected_handoff_tests_executed": 14,
+  "builder_regression_tests_executed": 6,
+  "luana_compatibility_evidence": "User-provided WhatsApp screenshot November 1, 2026; reports 416 rows matched, CSVs byte-identical, 208/156/193 transition counts, 44 framework and 10 compatibility tests. Third-party-reported, not executed here.",
+  "fernando_review": {
+    "state": "APPROVED",
+    "commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5",
+    "scope": "Provisional; not freeze approval"
+  },
+  "dataset_frozen": false,
+  "protected_outcomes_accessed": false,
+  "loading_note": "Initial generic CSV read inferred numeric source_table_id; validation rerun with explicit string lineage types and integer Year. No artifact changed.",
+  "source_contract_evidence": "Pinned reviewed audit registry: table IDs, fingerprints and denominator/population; not inferred from tested lineage"
+}
