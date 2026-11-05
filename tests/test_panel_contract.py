@@ -64,7 +64,8 @@ class PanelTests(unittest.TestCase):
 
     def test_unknown_or_blank_identifier_fails(self):
         for value in ('Unknown', '', 1):
-            f = fixture(); f.at[0, 'GEO'] = value
+            f = fixture().astype({'GEO': object})
+            f.at[0, 'GEO'] = value
             with self.assertRaises(ValueError): prepare_analytical_dataset(f, contract())
 
     def test_whitespace_is_not_silently_cleaned(self):
