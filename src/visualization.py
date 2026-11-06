@@ -44,8 +44,14 @@ def read_panel_release(bundle, panel_path=None, lineage_path=None, manifest_path
     frozen = manifest.get("dataset_frozen")
     if not isinstance(status, str) or not status.strip() or type(frozen) is not bool:
         raise ValueError("Manifest requires a nonblank status and boolean dataset_frozen.")
-    if frozen and any(word in status.upper() for word in ("PROVISIONAL", "NOT_ACCEPTED")):
-        raise ValueError("Manifest frozen flag contradicts its provisional status.")
+    # Fail closed on unknown states. ACCEPTED is the supported canonical
+    # contract; confirm the final publisher's vocabulary before integration.
+    allowed_release_states = {
+        ("PROVISIONAL_NOT_ACCEPTED", False),
+        ("ACCEPTED", True),
+    }
+    if (status, frozen) not in allowed_release_states:
+        raise ValueError("Manifest release state contradicts the supported status/frozen combinations.")
     hashes = manifest.get("output_sha256", {})
     verification = {}
     contents = []
@@ -951,6 +957,30 @@ ALL_INDUSTRIES = (
 )
 
 
+WEEK4_GEOGRAPHIES = frozenset({
+    "Canada", "Newfoundland and Labrador", "Prince Edward Island",
+    "Nova Scotia", "New Brunswick", "Quebec", "Ontario", "Manitoba",
+    "Saskatchewan", "Alberta", "British Columbia", "Yukon",
+    "Northwest Territories", "Nunavut",
+})
+WEEK4_INDUSTRY_CODES = frozenset({
+    "11", "21", "23", "31-33", "41", "44-45", "48-49", "51",
+    "52", "53", "54", "56", "62", "71", "72", "81",
+})
+
+
+def validate_week4_members(data, table_id):
+    """Require the approved geography and industry-code members, not counts alone."""
+    if set(data["GEO"]) != WEEK4_GEOGRAPHIES:
+        raise ValueError(f"{table_id}: unexpected geography members")
+    industries = data["Business characteristics"].drop_duplicates()
+    codes = industries.str.extract(r"\[([\d-]+)\]$")[0]
+    if (set(codes.dropna()) != WEEK4_INDUSTRY_CODES
+            or industries.nunique() != 17
+            or set(industries[codes.isna()]) != {ALL_INDUSTRIES}):
+        raise ValueError(f"{table_id}: unexpected industry members")
+
+
 def normalize_week4_response(label, family):
     """Handle known wording changes between the two source years."""
     label = (
@@ -1082,6 +1112,8 @@ def load_week4_data(raw_directory, family):
             )
             & data["response"].notna()
         ].copy()
+
+        validate_week4_members(data, table_id)
 
         keys = ["GEO", "Business characteristics", "response"]
 

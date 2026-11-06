@@ -145,11 +145,9 @@ class Week4ExportTests(unittest.TestCase):
             for year, table_id in v.WEEK4_SOURCES["planned"].items():
                 records = []
 
-                for geo in ["Canada"] + [
-                    f"Region {i}" for i in range(13)
-                ]:
+                for geo in sorted(v.WEEK4_GEOGRAPHIES):
                     for industry in [v.ALL_INDUSTRIES] + [
-                        f"Industry [{i}]" for i in range(16)
+                        f"Industry [{code}]" for code in sorted(v.WEEK4_INDUSTRY_CODES)
                     ]:
                         responses = [
                             (
@@ -236,6 +234,19 @@ class Week4ExportTests(unittest.TestCase):
                 ].isna().all()
             )
 
+            source = raw / "33100878.csv"
+            original = source.read_bytes()
+            for column, old, new in [
+                ("GEO", "Canada", "Unexpected geography"),
+                ("Business characteristics", "Industry [11]", "Industry [99]"),
+            ]:
+                invalid = pd.read_csv(source)
+                invalid[column] = invalid[column].replace({old: new})
+                invalid.to_csv(source, index=False)
+                with self.assertRaisesRegex(ValueError, "members"):
+                    v.load_week4_data(raw, "planned")
+                source.write_bytes(original)
+
             # Reject an unexpected year in an allowed source file.
             source = raw / "33100878.csv"
             invalid = pd.read_csv(source)
@@ -260,6 +271,15 @@ class ReleaseManifestTests(unittest.TestCase):
             self.assertEqual(contents, [b"panel\n", b"lineage\n"])
             self.assertTrue(release["dataset_frozen"])
             self.assertEqual(release["status"], "ACCEPTED")
+            original_manifest = manifest.read_text()
+            for status, frozen in [("REJECTED", True), ("REJECTED", False),
+                                   ("UNKNOWN", True), ("ACCEPTED", False)]:
+                invalid = json.loads(original_manifest)
+                invalid.update(status=status, dataset_frozen=frozen)
+                manifest.write_text(json.dumps(invalid))
+                with self.assertRaisesRegex(ValueError, "release state"):
+                    v.read_panel_release(root, panel, lineage, manifest)
+            manifest.write_text(original_manifest)
             panel.write_bytes(b"changed\n")
             with self.assertRaisesRegex(ValueError, "SHA256 mismatch"):
                 v.read_panel_release(root, panel, lineage, manifest)
