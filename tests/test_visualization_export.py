@@ -1,6 +1,8 @@
 """Verify the workflow writes a fresh Tableau export."""
 
 import os
+import hashlib
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -242,6 +244,52 @@ class Week4ExportTests(unittest.TestCase):
 
             with self.assertRaises(ValueError):
                 v.load_week4_data(raw, "planned")
+
+class ReleaseManifestTests(unittest.TestCase):
+    def test_explicit_canonical_paths_and_recorded_status(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            panel, lineage = root / "cleaned.csv", root / "lineage.csv"
+            panel.write_bytes(b"panel\n")
+            lineage.write_bytes(b"lineage\n")
+            manifest = root / "release.json"
+            manifest.write_text(json.dumps({"status": "ACCEPTED", "dataset_frozen": True,
+                "output_sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                                  for p in (panel, lineage)}}))
+            contents, release = v.read_panel_release(root, panel, lineage, manifest)
+            self.assertEqual(contents, [b"panel\n", b"lineage\n"])
+            self.assertTrue(release["dataset_frozen"])
+            self.assertEqual(release["status"], "ACCEPTED")
+            panel.write_bytes(b"changed\n")
+            with self.assertRaisesRegex(ValueError, "SHA256 mismatch"):
+                v.read_panel_release(root, panel, lineage, manifest)
+
+    def test_provisional_crlf_and_frozen_exact_bytes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            paths = [root / "development_panel.csv", root / "source_lineage.csv"]
+            for path in paths:
+                path.write_bytes(b"example\r\n")
+            manifest = {"status": "PROVISIONAL_NOT_ACCEPTED", "dataset_frozen": False,
+                "output_sha256": {p.name: hashlib.sha256(b"example\n").hexdigest() for p in paths}}
+            target = root / "manifest.json"
+            target.write_text(json.dumps(manifest))
+            _, release = v.read_panel_release(root)
+            self.assertFalse(release["dataset_frozen"])
+            manifest.update(status="ACCEPTED", dataset_frozen=True)
+            target.write_text(json.dumps(manifest))
+            with self.assertRaisesRegex(ValueError, "SHA256 mismatch"):
+                v.read_panel_release(root)
+
+    def test_missing_or_contradictory_manifest_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with self.assertRaises(FileNotFoundError):
+                v.read_panel_release(root)
+            (root / "manifest.json").write_text(json.dumps({
+                "status": "PROVISIONAL_NOT_ACCEPTED", "dataset_frozen": True}))
+            with self.assertRaisesRegex(ValueError, "contradicts"):
+                v.read_panel_release(root)
 
 if __name__ == "__main__":
     unittest.main()

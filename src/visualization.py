@@ -3,6 +3,8 @@
 from pathlib import Path
 from io import BytesIO
 import argparse
+import hashlib
+import json
 import textwrap
 
 import matplotlib
@@ -31,17 +33,44 @@ SOURCE_TABLES = {
 }
 
 
-def load_panel(bundle):
-    """Load development data and join source labels without modifying inputs."""
-    panel = pd.read_csv(
-        bundle / "development_panel.csv",
-        dtype={"GEO": str, "NAICS": str},
-    )
+def read_panel_release(bundle, panel_path=None, lineage_path=None, manifest_path=None):
+    """Verify the two input files against their own release manifest."""
+    bundle = Path(bundle)
+    panel_path = Path(panel_path) if panel_path else bundle / "development_panel.csv"
+    lineage_path = Path(lineage_path) if lineage_path else bundle / "source_lineage.csv"
+    manifest_path = Path(manifest_path) if manifest_path else bundle / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
+    status = manifest.get("status")
+    frozen = manifest.get("dataset_frozen")
+    if not isinstance(status, str) or not status.strip() or type(frozen) is not bool:
+        raise ValueError("Manifest requires a nonblank status and boolean dataset_frozen.")
+    if frozen and any(word in status.upper() for word in ("PROVISIONAL", "NOT_ACCEPTED")):
+        raise ValueError("Manifest frozen flag contradicts its provisional status.")
+    hashes = manifest.get("output_sha256", {})
+    verification = {}
+    contents = []
+    for path in (panel_path, lineage_path):
+        expected = hashes.get(path.name)
+        if not isinstance(expected, str) or len(expected) != 64:
+            raise ValueError(f"Manifest has no SHA256 for {path.name}.")
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() == expected:
+            verification[path.name] = "exact"
+        elif (not frozen and hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest() == expected):
+            # Historical Git checkouts may convert LF to CRLF. Never rewrite inputs.
+            verification[path.name] = "LF-normalized provisional checkout"
+        else:
+            raise ValueError(f"SHA256 mismatch for {path.name}.")
+        contents.append(raw)
+    return contents, {"status": status, "dataset_frozen": frozen,
+                      "manifest_path": str(manifest_path), "hash_verification": verification}
 
-    lineage = pd.read_csv(
-        bundle / "source_lineage.csv",
-        dtype={"GEO": str, "NAICS": str},
-    )
+
+def load_panel(bundle, panel_path=None, lineage_path=None, manifest_path=None):
+    """Read verified input bytes; retain the recorded release status."""
+    contents, release = read_panel_release(bundle, panel_path, lineage_path, manifest_path)
+    panel = pd.read_csv(BytesIO(contents[0]), dtype={"GEO": str, "NAICS": str})
+    lineage = pd.read_csv(BytesIO(contents[1]), dtype={"GEO": str, "NAICS": str})
 
     required_panel = KEY + [
         "actual_use_pct",
@@ -129,6 +158,7 @@ def load_panel(bundle):
         if not actual.eq(expected).all():
             raise ValueError(f"Unexpected source table for {year}.")
 
+    data.attrs["release"] = release
     return data
 
 
@@ -653,8 +683,8 @@ def create_highest_segment_charts(data, output):
 
     print("Created highest-segment charts and backing tables.")
 
-def create_visualizations(bundle, output):
-    data = load_panel(bundle)
+def create_visualizations(bundle, output, **panel_options):
+    data = load_panel(bundle, **panel_options)
     output.mkdir(parents=True, exist_ok=True)
 
     plt.rcParams.update({
@@ -685,8 +715,8 @@ def create_visualizations(bundle, output):
         tableau["primary_eligible"]
     )
 
-    tableau["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
-    tableau["dataset_frozen"] = False
+    tableau["dataset_status"] = data.attrs.get("release", {}).get("status", "PROVISIONAL_NOT_ACCEPTED")
+    tableau["dataset_frozen"] = data.attrs.get("release", {}).get("dataset_frozen", False)
     tableau["survey_cycle"] = "Q2"
     tableau["unit"] = "Percent"
 
@@ -1508,12 +1538,13 @@ def export_combined_dashboard(
     bundle=Path("data/interim/development_panel_provisional_v1"),
     raw_directory=Path("data/raw"),
     output=Path("outputs/tables/tableau_dashboard_provisional.csv"),
+    **panel_options,
 ):
     """Append separate populations into one provisional Tableau source."""
     frames = []
 
     # Actual use: existing provisional Q2 development panel.
-    actual = load_panel(Path(bundle)).copy()
+    actual = load_panel(Path(bundle), **panel_options).copy()
 
     actual["family"] = "actual"
     actual["population"] = (
@@ -1558,8 +1589,8 @@ def export_combined_dashboard(
     )
 
     actual["unit"] = "Percent"
-    actual["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
-    actual["dataset_frozen"] = False
+    actual["dataset_status"] = actual.attrs["release"]["status"]
+    actual["dataset_frozen"] = actual.attrs["release"]["dataset_frozen"]
     frames.append(actual)
 
         # Official national context; separate from the 416 segment rows.
@@ -1759,7 +1790,13 @@ if __name__ == "__main__":
 
     parser.add_argument("--combined-dashboard", action="store_true")
 
+    parser.add_argument("--panel-path", type=Path)
+    parser.add_argument("--lineage-path", type=Path)
+    parser.add_argument("--manifest-path", type=Path)
+
     args = parser.parse_args()
+    panel_options = dict(panel_path=args.panel_path, lineage_path=args.lineage_path,
+                         manifest_path=args.manifest_path)
 
     if args.week4 and args.combined_dashboard:
         parser.error("Choose either --week4 or --combined-dashboard.")
@@ -1767,6 +1804,7 @@ if __name__ == "__main__":
     if args.combined_dashboard:
         export_combined_dashboard(
             bundle=args.bundle,
+            **panel_options,
             raw_directory=args.raw,
             output=args.output or Path(
                 "outputs/tables/tableau_dashboard_provisional.csv"
@@ -1782,4 +1820,5 @@ if __name__ == "__main__":
         create_visualizations(
             args.bundle,
             args.output or Path("outputs/figures"),
+            **panel_options,
         )
