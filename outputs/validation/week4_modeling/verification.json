@@ -1,0 +1,74 @@
+{
+  "additional_audit_evidence": [
+    "Named coefficients and intercept per regression fit",
+    "Inner Ridge fit IDs and numerical warnings",
+    "Unequal-region sample weights verified against independent mean-baseline calculation"
+  ],
+  "criteria_checklist": "docs/week4_criteria_review.md",
+  "demo_file_hashes_verified": 8,
+  "dependencies": {
+    "numpy": "2.1.3",
+    "python": "3.13.5",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "frozen_linear_reproduced": false,
+  "git_commits_or_pushes": false,
+  "github_actions_execution": "NOT_RUN_BY_THIS_REVIEW",
+  "independent_export_arithmetic": "100 nonempty pooled/group MAE, RMSE and defined/undefined R\u00b2 rows checked from exported predictions without importing the modeling module.",
+  "latest_independent_arithmetic_review": "100 pooled/group MAE/RMSE rows recalculated directly from exported predictions; all five analytical CSVs, including R\u00b2, remain byte-identical to the independently checked prior version.",
+  "module_sha256": "9794e9508ed7350717be92ba6389494ac19ceea2075ca3af0ff8a809bf7ec3c6",
+  "pending": [
+    "Accepted/frozen dataset and official transition handoff",
+    "Exact frozen Linear configuration or documented methodological resolution",
+    "Reviewed manifest/hash/eligibility input adapter",
+    "Existing execution-readiness requirements and real-data validation",
+    "Central-script integration and peer review"
+  ],
+  "precommit_findings": [
+    {
+      "issue": "Existing audit CI did not run the new modeling tests.",
+      "resolution": "Added a separate synthetic-only workflow; YAML structure checked locally. GitHub execution remains pending upload."
+    },
+    {
+      "issue": "Prediction aggregation did not verify the persistence formula independently of cached errors.",
+      "resolution": "Added formula validation and a regression test; generated predictions remain unchanged."
+    },
+    {
+      "issue": "Transformed coefficient units and reference categories were implicit.",
+      "resolution": "Added explicit fit metadata and interpretation notes; no coefficients or predictions changed."
+    }
+  ],
+  "protected_outcomes_accessed": false,
+  "real_data_fitted": false,
+  "review_findings": [
+    {
+      "issue": "R\u00b2 could be reported as defined for equal decimal-valued targets because of rounding in the calculated mean.",
+      "status": "CORRECTED_AND_REGRESSION_TESTED"
+    },
+    {
+      "issue": "Prediction aggregation could trust inconsistent cached errors or ignore an unknown model; matched predictor/fold/schema evidence was not fully checked.",
+      "status": "CORRECTED_AND_REGRESSION_TESTED"
+    }
+  ],
+  "status": "PASSED_SYNTHETIC_ONLY",
+  "synthetic_analytical_csvs_byte_identical_to_previous_version": [
+    "oof_predictions.csv",
+    "model_comparison.csv",
+    "group_metrics.csv",
+    "fold_metrics.csv",
+    "sample_sensitivity.csv"
+  ],
+  "synthetic_demo_cli": "PASSED",
+  "synthetic_prediction_rows": 112,
+  "synthetic_sample_counts": {
+    "primary": 12,
+    "sensitivity": 16
+  },
+  "teammate_files_changed": false,
+  "test_command": "python -B -m unittest discover -s tests -v",
+  "tests_failed": 0,
+  "tests_passed": 36,
+  "tests_skipped": 0,
+  "upload_helper": "scripts/upload_week4_draft.sh; syntax checked only, not executed"
+}

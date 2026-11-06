@@ -1,0 +1,46 @@
+{
+  "candidate_encoding": "drop_first; unknown_ignore; training_fold_numeric_standardization",
+  "clipping": false,
+  "config": {
+    "ridge_alphas": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "small_group_n": 5,
+    "tie_tolerance": 1e-10
+  },
+  "data_kind": "SYNTHETIC",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "python": "3.13.5",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "features": [
+    "geography_code",
+    "industry_code",
+    "prior_q2_adoption_percent"
+  ],
+  "frozen_linear_reproduced": false,
+  "module_sha256": "9794e9508ed7350717be92ba6389494ac19ceea2075ca3af0ff8a809bf7ec3c6",
+  "official_model_input": false,
+  "output_sha256": {
+    "findings.md": "b6e2be64bf436474cb304d5144bcfb90c4a96b4ede6c2b900244e8aeb5ef7c49",
+    "fit_evidence.json": "9384fc6c3b168a66465395c0bb2ceb1c4e00575273de7bec972dde9aed82cc03",
+    "fold_metrics.csv": "1558dd906e3d23dab1a3b18e2d0c9a2cfb03803ffa260b47b22e195fa42e55e8",
+    "group_metrics.csv": "ad6616f577b9af778fa12e0fe8a3658ad5af30c47caad3a0674f89efe869e1e2",
+    "model_comparison.csv": "035f300d2a7ea089a62bb11d9ea626c9e81bbbb6f92db5b49d701c4547fa6e81",
+    "oof_predictions.csv": "46864c9b305a089b4a07504eba4995da5d5dcc8b074502c0ba062467014d36cb",
+    "ridge_tuning.json": "64c0ada1e03b887c686cf37b6f857fc6786574e678cf1fe7ca3fbb1a452b16f5",
+    "sample_sensitivity.csv": "0943dd58de7dd673e92e157f693dcae7b5c761a6b4cf3cc923c1d23c6eb7ed74"
+  },
+  "protected_outcomes_accessed": false,
+  "real_data_fitted": false,
+  "sample_counts": {
+    "primary": 12,
+    "sensitivity": 16
+  },
+  "status": "COMPLETED_SYNTHETIC_ONLY",
+  "validation": "outer_region_holdout; inner_region_holdout_Ridge"
+}

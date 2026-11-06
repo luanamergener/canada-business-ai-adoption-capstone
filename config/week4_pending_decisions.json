@@ -1,0 +1,36 @@
+{
+  "status": "CANDIDATE_SYNTHETIC_ONLY",
+  "real_data_execution_enabled": false,
+  "frozen_linear_reference": {
+    "status": "UNRESOLVED",
+    "source_commit_or_file": null,
+    "encoding_and_transform_configuration": null,
+    "required_action": "Recover the proposal implementation or record a reviewed methodological resolution."
+  },
+  "accepted_input_adapter": {
+    "status": "PENDING_FREEZE_HANDOFF",
+    "official_development_export": null,
+    "accepted_dataset_manifest": null,
+    "required_action": "Agree and implement the accepted manifest/hash/eligibility contract after freeze."
+  },
+  "execution_arrangements": {
+    "status": "NOT_VERIFIED_BY_THIS_PACKAGE",
+    "required_action": "Satisfy the existing Core protocol; this package does not appoint an operator or approve real-data fitting."
+  },
+  "candidate_test_conventions": {
+    "categorical_coding": "drop_first",
+    "unknown_category": "reference_code_with_no_learned_effect",
+    "numeric_scaling": "training_split_standardization",
+    "linear": "OLS_with_intercept",
+    "ridge": "SVD_with_intercept",
+    "ridge_alphas": [0.1, 1.0, 10.0],
+    "inner_selection": "pooled_region_held_out_MAE",
+    "tie_rule": "smallest_alpha_within_1e-10",
+    "prediction_clipping": false,
+    "approved_frozen_linear_configuration": false
+  },
+  "interpretation_criterion": {
+    "stakeholder_tolerance": null,
+    "policy": "Report matched errors and baseline differences without an invented usefulness threshold."
+  }
+}
