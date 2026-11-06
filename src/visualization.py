@@ -1517,8 +1517,8 @@ def export_combined_dashboard(
 
     actual["family"] = "actual"
     actual["population"] = (
-        "In-scope establishments reporting AI use "
-        "during the previous 12 months"
+        "All in-scope businesses or organizations within the stated "
+        "geography and industry"
     )
     actual["survey_cycle"] = "Q2"
     actual["response"] = "Used AI during the previous 12 months"
@@ -1757,11 +1757,29 @@ if __name__ == "__main__":
         default=Path("outputs/tables/week4"),
     )
 
+    parser.add_argument("--combined-dashboard", action="store_true")
+
     args = parser.parse_args()
 
-    if args.week4:
+    if args.week4 and args.combined_dashboard:
+        parser.error("Choose either --week4 or --combined-dashboard.")
+
+    if args.combined_dashboard:
+        export_combined_dashboard(
+            bundle=args.bundle,
+            raw_directory=args.raw,
+            output=args.output or Path(
+                "outputs/tables/tableau_dashboard_provisional.csv"
+            ),
+        )
+    elif args.week4:
         create_week4_visualizations(
             args.raw,
             args.output or Path("outputs/figures"),
             args.tables,
+        )
+    else:
+        create_visualizations(
+            args.bundle,
+            args.output or Path("outputs/figures"),
         )
