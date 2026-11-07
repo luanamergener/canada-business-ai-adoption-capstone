@@ -1,0 +1,163 @@
+{
+  "code_sha256": {
+    "data_preprocessing.py": "6f14daf2e7db1708749db9004e4090d4c654b8ddb86cd0411452b8af9b1da1d7",
+    "data_validation.py": "224c53bf402c25cde8176a8ac36e324887cfd4b0531c1a50d69d1402e261ea68",
+    "panel_handoff.py": "5352c251b5f7808abed9ce5aafa6c4b47193edaadbd2ed5ac414c35eb1d28547"
+  },
+  "configuration": {
+    "geography_keys": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "24",
+      "35",
+      "46",
+      "47",
+      "48",
+      "59",
+      "60",
+      "61",
+      "62"
+    ],
+    "industry_keys": [
+      "11",
+      "21",
+      "23",
+      "31-33",
+      "41",
+      "44-45",
+      "48-49",
+      "51",
+      "52",
+      "53",
+      "54",
+      "56",
+      "62",
+      "71",
+      "72",
+      "81"
+    ],
+    "retained_quality": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "state_quality_rules": {
+      "confidentiality_suppressed": [
+        "x"
+      ],
+      "not_applicable": [
+        "..."
+      ],
+      "numeric": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "quality_unpublished": [
+        "F"
+      ],
+      "structurally_absent": [
+        ""
+      ],
+      "unavailable": [
+        ".."
+      ]
+    },
+    "years": [
+      2024,
+      2025
+    ]
+  },
+  "configuration_sha256": "b787ff719cc2bb85d5281a1c60c9a90e1c380c1cbfd96abdd6532024ee4f41c9",
+  "dataset_frozen": true,
+  "execution_environment": {
+    "pandas": "2.2.2",
+    "platform": "Darwin",
+    "python": "3.12.7"
+  },
+  "output_sha256": {
+    "cleaned_analytical_dataset.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "cleaned_analytical_dataset_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+  },
+  "provenance": {
+    "agreement_evidence": "User-provided WhatsApp screenshot: Luana 2026-10-31 18:54 Toronto; user acknowledged 18:56; Luana agreed 18:57. Not independent dataset acceptance.",
+    "build_configuration_sha256": "17d589b84fcf0bebe2eb388e3bfd6b53dd1b8b05117df77021119e9fdda0387a",
+    "builder_sha256": "cb7b61301ee344d32e1fc14ebd1ce7b8e9d8100b0f2225f269db2a6880cf92cc",
+    "limitations": "Archived snapshot fingerprints verified; original retrieval vintage not independently authenticated. Provisional, pending independent review and freeze.",
+    "no_transitions_constructed": true,
+    "protected_outcomes_accessed": false,
+    "scope": "ACTUAL_DEVELOPMENT_ONLY_2024_2025",
+    "shared_files_sha256": {
+      "config/data_audit_sources.json": "5a2719c4f82ee41a0b6b5a63920825b4ff5a1d01764fc59df0dbd0d899ca540b",
+      "data_audit.py": "74cc77c5de911ed5d0ed553434414d30f99bd8e5ade7032c0ca9c93fb7779c33",
+      "transition_dataset.py": "48093a71cb57b9000a634124b7a5527ff70021c7d7a5465ce937adcb21494dda"
+    },
+    "shared_main_commit": "ea48cb7310ef983e3baca8e7f329a0738757464b",
+    "source_attribution": "Adapted from Statistics Canada, Tables 33-10-0825-01 (2024) and 33-10-1004-01 (2025). This does not constitute an endorsement by Statistics Canada of this product.",
+    "source_integrity": "Verified through reviewed audit.load_table",
+    "source_terms": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+    "sources": [
+      {
+        "candidate_rows": 208,
+        "raw_rows_audited": 18760,
+        "source_csv_sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501",
+        "table_id": "33100825",
+        "year": 2024
+      },
+      {
+        "candidate_rows": 208,
+        "raw_rows_audited": 18760,
+        "source_csv_sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+        "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401",
+        "table_id": "33101004",
+        "year": 2025
+      }
+    ],
+    "structurally_absent_rows": 0
+  },
+  "provenance_verification": "Caller-supplied; not independently authenticated",
+  "schema_version": "proposed-development-panel-v1",
+  "status": "ACCEPTED",
+  "summary": {
+    "candidate_segment_years": 416,
+    "dataset_frozen": true,
+    "explicit_rows": 416,
+    "explicit_state_counts": {
+      "numeric": 400,
+      "quality_unpublished": 12,
+      "unavailable": 4
+    },
+    "independent_acceptance": true,
+    "numeric_outside_retained_rule": 39,
+    "numeric_rows": 400,
+    "retained_rows": 361,
+    "unrepresented_candidates": 0,
+    "valid_zero_estimates": 90
+  },
+  "proposed_dataset_version": "development-panel-v1",
+  "acceptance_record": {
+    "decision": "ACCEPTED_AND_FROZEN",
+    "dataset_frozen": true,
+    "dataset_version": "development-panel-v1",
+    "scope": "2024\u20132025 Q2 actual-use panel and keyed lineage only",
+    "accepted_artifact_commit": "d15c456720287bb024504c0949e621c087195c88",
+    "historical_manifest_sha256": "f81ae637abac706524abedc574dcc3c880dedeaa4b5532c30e09f2acea5112d1",
+    "evidence": {
+      "statistical_acceptance": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#issuecomment-6684121126",
+      "visualization_acceptance": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#pullrequestreview-5795734569",
+      "modeling_support": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/9#issuecomment-6652383327"
+    },
+    "freeze_recorded_by": "carlos-villarreal7",
+    "freeze_date": "2026-11-06",
+    "authorization": "User authorized finalization after applicable recorded acceptance; CSV bytes unchanged.",
+    "model_execution_authorized": false,
+    "temporal_evaluation_authorized": false
+  },
+  "dataset_version": "development-panel-v1"
+}
