@@ -74,7 +74,7 @@
     ]
   },
   "configuration_sha256": "b787ff719cc2bb85d5281a1c60c9a90e1c380c1cbfd96abdd6532024ee4f41c9",
-  "dataset_frozen": false,
+  "dataset_frozen": true,
   "execution_environment": {
     "pandas": "2.2.2",
     "platform": "Darwin",
@@ -123,17 +123,17 @@
   },
   "provenance_verification": "Caller-supplied; not independently authenticated",
   "schema_version": "proposed-development-panel-v1",
-  "status": "PROVISIONAL_NOT_ACCEPTED",
+  "status": "ACCEPTED",
   "summary": {
     "candidate_segment_years": 416,
-    "dataset_frozen": false,
+    "dataset_frozen": true,
     "explicit_rows": 416,
     "explicit_state_counts": {
       "numeric": 400,
       "quality_unpublished": 12,
       "unavailable": 4
     },
-    "independent_acceptance": false,
+    "independent_acceptance": true,
     "numeric_outside_retained_rule": 39,
     "numeric_rows": 400,
     "retained_rows": 361,
@@ -142,10 +142,22 @@
   },
   "proposed_dataset_version": "development-panel-v1",
   "acceptance_record": {
-    "decision": "PENDING_TEAM_DECISION",
-    "dataset_frozen": false,
+    "decision": "ACCEPTED_AND_FROZEN",
+    "dataset_frozen": true,
+    "dataset_version": "development-panel-v1",
+    "scope": "2024\u20132025 Q2 actual-use panel and keyed lineage only",
+    "accepted_artifact_commit": "d15c456720287bb024504c0949e621c087195c88",
     "historical_manifest_sha256": "f81ae637abac706524abedc574dcc3c880dedeaa4b5532c30e09f2acea5112d1",
-    "integrated_commit": "a7aaf298fc203d6c080f88c7a474827f90374d50",
-    "note": "Local canonical-path candidate only; historical build provenance retained unchanged."
-  }
+    "evidence": {
+      "statistical_acceptance": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#issuecomment-6684121126",
+      "visualization_acceptance": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#pullrequestreview-5795734569",
+      "modeling_support": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/9#issuecomment-6652383327"
+    },
+    "freeze_recorded_by": "carlos-villarreal7",
+    "freeze_date": "2026-11-06",
+    "authorization": "User authorized finalization after applicable recorded acceptance; CSV bytes unchanged.",
+    "model_execution_authorized": false,
+    "temporal_evaluation_authorized": false
+  },
+  "dataset_version": "development-panel-v1"
 }

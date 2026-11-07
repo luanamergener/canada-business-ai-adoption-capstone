@@ -2,11 +2,15 @@
 
 ## Current release
 
-Version proposed: `development-panel-v1`. Current status:
-`PROVISIONAL_NOT_ACCEPTED`, `dataset_frozen=false`. Publication and software
-approval do not establish acceptance, dataset freeze or permission to fit models.
-Angelyza accepted the unchanged panel for visualization in her PR26 review;
-remaining acceptance confirmations are requested in that discussion.
+Version: `development-panel-v1`. Release status: `ACCEPTED`,
+`dataset_frozen=true`. The freeze records the unchanged Q2 panel and lineage,
+not a modeling configuration or authorization to fit/evaluate models.
+
+Acceptance evidence: [Fernando](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#issuecomment-6684121126),
+[Angelyza](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#pullrequestreview-5795734569),
+and [Luana's recorded support](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/9#issuecomment-6652383327).
+Carlos recorded this release on November 6 under the user's finalization
+authorization. The metadata update remains subject to final independent review.
 
 Canonical paths:
 
@@ -29,8 +33,7 @@ retained. No new imputation or A–D-only panel restriction is applied.
 
 PR22 at a8ab014 supports explicit panel, lineage and manifest paths with hash
 verification. Its supported release pairs are PROVISIONAL_NOT_ACCEPTED/false
-and ACCEPTED/true. The current package uses the former. The latter may be set
-only after the applicable acceptance and freeze decisions are recorded.
+and ACCEPTED/true. The current release uses ACCEPTED/true, following the recorded acceptance evidence and authorized freeze record.
 An accepted-but-unfrozen lifecycle would require an explicitly reviewed reader
 contract adjustment; do not falsely mark a dataset frozen to satisfy a reader.
 
@@ -65,10 +68,9 @@ and 11,424 exported cells for values, flags, original responses, primary-display
 eligibility, expected members and population labels. It does not authenticate
 original retrieval vintage or independently certify every normalization label.
 
-## Remaining release steps
+## Integration and execution boundaries
 
-Record applicable acceptance and freeze decisions with links; align version,
-status, freeze and summary metadata; preserve historical provenance and CSV
-bytes; rerun affected consumer checks; obtain independent review of final
-changes before integration. No protected temporal evaluation or model fitting
-is authorized by this handoff.
+Both consumers passed the accepted manifest check with unchanged CSV hashes.
+Final metadata/documentation review and PR integration remain pending. Reproduce
+from the explicit canonical paths above. Historical files remain unchanged.
+No protected temporal evaluation or model fitting is authorized by this handoff.
