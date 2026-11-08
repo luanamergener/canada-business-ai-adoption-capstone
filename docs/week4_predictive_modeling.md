@@ -1,82 +1,65 @@
-# Week 4 predictive modeling — synthetic candidate
+# Week 4 predictive modeling
 
-Status: draft implementation, validated only with invented data. This is not the
-completed real-data Week 4 analysis and does not authorize temporal evaluation.
+## Scope and adopted specification
 
-## Scope
+Use only accepted, frozen Q2 actual-use observations for the 2024-to-2025 development transition. The target is published 2025 adoption percent; predictors are 2024 adoption percent, canonical geography code and canonical industry code. No planned-use profiles, context variables or future outcomes enter this model.
 
-`src/predictive_modeling.py` contains candidate computational components for the
-training-mean baseline, persistence, Linear Regression and Ridge Regression.
-The source-facing production entry point `run_predictive_modeling(...)` raises
-`PermissionError` before reading supplied paths. No override is implemented.
+`config/week4_model_configuration.json` is the exact current specification. Original proposal code was not located in the consulted files/history. This analysis makes no claim of reproducing that original implementation or its preliminary score. Luana requested the current reproducible development analysis on 2026-11-07; recovering the old code is not a prerequisite for this deliverable.
 
-The demo uses 12 primary and 16 sensitivity records generated in memory. These
-are synthetic examples, not the expected project counts or real-data findings.
-Every output table carries the synthetic label. The candidate coding and Ridge
-grid are test conventions, not approved replacements for the frozen Linear model.
+OLS uses an intercept, one additive slope, observed-category reference coding and no interactions or survey/quality weights. Categories are string codes sorted by the fitted encoder; the first observed code is the reference. Scaling is fitted within each training split, and coefficients for the full-development O1.4 handoff are converted back to original units. See [scikit-learn LinearRegression](https://scikit-learn.org/1.6/modules/generated/sklearn.linear_model.LinearRegression.html).
 
-| Candidate | Analytical purpose |
+## Input contract
+
+The loader reads seven explicit fixed-role files: accepted panel CSV, lineage CSV and accepted manifest, plus reconciled development CSV, sensitivity CSV, pair CSV and transition manifest. It checks the independently supplied accepted-manifest digest, chained file hashes, acceptance/freeze, schemas, unique 2024/2025 keys, full 416-row candidate panel, endpoint values/quality flags, sample membership and canonical 13-region/16-industry dimensions. Metadata-member order is immaterial; duplicate, missing, non-string and unknown members fail. Codes remain strings, including composite industry codes.
+
+The input validator does not fit models or change official-input status. The execution runner separately records the explicit request and the transition-export selection for this analysis. Upstream acceptance/transition records are never rewritten. The model output manifest records that upstream `official_model_input` was false while these reconciled files were selected for this run. This is transparent provenance, not a claim of group merge/acceptance.
+
+A–D primary eligibility is required at both endpoints; A–E sensitivity is fitted separately. Published zeros are retained, and unpublished observations are excluded without imputation. Actual counts are derived and reconciled: 208 candidates, 156 primary and 193 sensitivity.
+
+## Predictive evaluation
+
+Four models use exactly matched outer region-held-out folds:
+
+| Model | Training rule |
 | --- | --- |
-| Training mean | Checks performance against a training-fold-only constant prediction without using segment predictors. |
-| Persistence | Tests whether a model adds value beyond repeating the prior published Q2 rate. |
-| Linear Regression | Tests incremental predictive structure in prior adoption, geography and industry using the reviewed Core specification. Exact proposal reproduction remains pending. |
-| Ridge Regression | Compares coefficient shrinkage in the same predictor set, with training-only tuning; improvement over Linear or persistence is not assumed. |
+| Training mean | Mean 2025 target in the training fold only. |
+| Persistence | Use the segment's published 2024 adoption as the prediction. |
+| Linear | OLS with the three Core predictors and intercept. |
+| Ridge | SVD solver; alpha from 0.1, 1 or 10 selected by pooled inner region-held-out MAE; smallest alpha within 1e-10 of best. |
 
-## Implemented components
+All preprocessing is fitted inside its training split, including inner Ridge tuning. The outer target never enters preprocessing, tuning or fitting. An unseen geography uses the training reference code and has no learned regional effect. Thus regional holdout performance depends on this declared convention and is not temporal forecasting validation. A fold's missing industry is treated the same way and recorded. Fit warnings, ranks, coefficient names/scales, references and train/held-out IDs are retained.
 
-- Seven-column development-record validation, canonical string identifiers,
-  published-zero preservation and matched sample consistency.
-- Leave-one-region-out predictions with training-only preprocessing. Ridge
-  selection uses nested region folds, pooled inner MAE and a deterministic tie
-  rule. Inner memberships and warnings are retained.
-- Matched overall and group MAE/RMSE, meaningful R², persistence gains, regional
-  improvement counts, small-group flags and province/territory reporting.
-- Residuals, training/validation gaps, out-of-range predictions without clipping,
-  rank/conditioning diagnostics and named coefficients/intercepts.
-- Common/additional-pair sensitivity summaries, prediction-integrity checks and
-  staged synthetic output publication with hashes.
+MAE/RMSE pool segment-level errors; they are not averages of region scores. R-squared is undefined for fewer than two observations or a constant target. Group metrics include sample sizes; n < 5 is a descriptive warning. Matched improvements against persistence are reported without a usefulness/significance threshold. A–D/A–E differences include sample-composition and refitting effects.
 
-Fit coefficients describe the transformed design. The prior-rate coefficient is
-per training standard deviation; the training mean/scale and categorical
-references are recorded. They must not be interpreted as unstandardized causal
-or association effects. Persistence is independently checked to equal the prior
-published rate before any summary is accepted.
+Raw predictions, residuals and metrics are never clipped. A 1e-10 percentage-point band distinguishes numerical boundary effects from materially outside-range predictions. It is not survey uncertainty or a substantive tolerance.
 
-The separate `.github/workflows/week4-synthetic-tests.yml` installs the scoped
-dependencies and runs the synthetic tests/CLI. It does not fit project data or
-certify the accepted dataset/execution environment. The existing audit workflow
-is unchanged. See `docs/week4_criteria_review.md` for the draft/final scope map.
+## O1.4 full-development Linear fits
 
-## Reproduce from the repository root
+Fit once on all primary pairs and once on all sensitivity pairs using the same OLS family and transformation as the evaluation. These fits provide descriptive adjusted coefficients and pairwise within-dimension contrasts; they are not averaged cross-validation coefficients. Their fitted residuals and training metrics are explicitly separated from held-out performance.
 
-Use the reviewed environment recorded in
-`outputs/validation/week4_modeling/verification.json` and the separate
-`requirements_week4_synthetic.txt`. No root requirements file is replaced.
+Export all 13 regions and 16 industries with support, and all 198 pairwise contrasts per sample. Empty/non-estimable comparisons have empty estimates. Test estimability through the design row space, not the fact that a numerical solver returned a coefficient. Original-unit coefficients reconstruct the raw fitted values. Intercept interpretation is the reference region and industry at 0% prior adoption. Reference zero coefficients are coding identities.
+
+Residual exports include leverage, internally studentized residuals and Cook's distance. Full diagnostics include rank, singular values, condition numbers, residual degrees of freedom and coding-dependent individual-column VIFs. Conventional 2p/n and 4/n flags prompt inspection only; no row is automatically removed. Perfect numerical fits/unit leverage/no residual degrees of freedom have undefined influence statistics. See [OLS influence diagnostics](https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.OLSInfluence.html) and [VIF definition](https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.variance_inflation_factor.html).
+
+No survey-design standard errors, p-values, confidence intervals or causal claims are manufactured. Aggregate segment dependence, sparse groups and weak common support remain interpretation limitations.
+
+## Reproduction, tests and publication
+
+See `docs/fernando_linear_handoff.md` for the complete development CLI. Install `requirements_week4.txt` for figure rendering; the historical `requirements_week4_synthetic.txt` supplies numerical/unit-test dependencies. Run:
 
 ```bash
-python -B -m unittest discover -s tests -p 'test_predictive_modeling.py' -v
-python -B -m src.predictive_modeling --synthetic-demo --output-dir outputs/model_results/week4_synthetic_demo_reproduced
+python -B -m unittest discover -s tests -p 'test*model*.py' -v
+python -B -m src.predictive_modeling --synthetic-demo --output-dir /tmp/week4-fresh-synthetic
 ```
 
-The output destination must not exist. Choose another fresh directory on repeated
-runs. The committed synthetic example is
-`outputs/model_results/week4_synthetic_demo/`; validation evidence is in
-`outputs/validation/week4_modeling/`. No source dataset path is accepted by the
-synthetic CLI. The library computations are not an OS isolation mechanism.
+Output directories must be fresh. All files are staged, the hash manifest is written last and the complete directory is renamed into place. A render/export failure leaves no partial published bundle. Exact PNG/SVG bytes can vary by rendering environment; numeric values, input/configuration/module hashes and environment versions are recorded.
 
-## Remaining work
+The existing separate workflow runs unit tests and an invented-data CLI without accessing accepted project files. New handoff tests cover mathematical coefficient recovery, contrast direction, non-estimability, leverage/influence, sample support, raw outside-range predictions, configuration restrictions and validation-before-fit.
 
-1. Obtain the accepted/frozen dataset and official development-transition export.
-2. Recover the exact proposal Linear configuration or record a reviewed
-   methodological resolution. Review the candidate preprocessing/Ridge choices.
-3. Implement and review the accepted manifest/hash/eligibility input adapter.
-4. Satisfy the existing execution arrangements before any real-data fitting.
-5. Validate real-data results and integrate the central script through review.
+Assigned branch remains `feature/predictive-modeling`. No Git operation is run by the analysis. Local completion is distinct from peer review, PR acceptance and shared `main.py` integration. The sealed 2025-to-2026 evaluation remains separate work.
 
-These pending decisions are documented in `config/week4_pending_decisions.json`;
-that file is a checklist, not execution approval. No source files, original
-preprocessing code, existing loader gate, central script or 2026 observations are
-modified or accessed by this candidate.
+## Visual review and presentation
 
-Assigned branch: `feature/predictive-modeling`. Scheduled reviewer: Carlos.
-Keep this contribution Draft while the listed real-data work is incomplete.
+The development diagnostic panels use 11-pt minimum text at 11 x 8 inches and 300 dpi, also exported as SVG. scripts/render_handoff_charts.py verifies result hashes before rendering two coefficient views and a matched predictive comparison, with 11-pt minimum text and bounding-box checks. scripts/build_handoff_summary_pdf.py combines these with the diagnostic panels in a six-page landscape PDF; its minimum effective figure text remains above 8.5 pt. Presentation generation does not refit models. Both scripts record their source/output hashes separately from the analytical model manifest.
+
+The additional independent reviewer now recomputes all 1,396 held-out predictions and 936 inner Ridge fits using manual NumPy designs/normal equations, alongside the full-fit and statsmodels diagnostics checks. The malformed-configuration settings guard is regression-tested. These review refinements leave all ten analytical CSVs byte-identical.

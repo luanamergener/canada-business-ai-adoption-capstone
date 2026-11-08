@@ -1,10 +1,13 @@
-name: Week 4 synthetic modeling tests
+name: Week 4 modeling unit tests
 
 on:
   pull_request:
     paths:
       - "src/predictive_modeling.py"
       - "tests/test_predictive_modeling.py"
+      - "tests/test_model_inputs.py"
+      - "tests/test_model_handoff.py"
+      - "config/week4_model_configuration.json"
       - "requirements_week4_synthetic.txt"
       - ".github/workflows/week4-synthetic-tests.yml"
   push:
@@ -13,6 +16,9 @@ on:
     paths:
       - "src/predictive_modeling.py"
       - "tests/test_predictive_modeling.py"
+      - "tests/test_model_inputs.py"
+      - "tests/test_model_handoff.py"
+      - "config/week4_model_configuration.json"
       - "requirements_week4_synthetic.txt"
       - ".github/workflows/week4-synthetic-tests.yml"
   workflow_dispatch:
@@ -36,6 +42,6 @@ jobs:
       - name: Install synthetic-model dependencies
         run: python -m pip install -r requirements_week4_synthetic.txt
       - name: Run synthetic regression tests
-        run: python -B -m unittest discover -s tests -p 'test_predictive_modeling.py' -v
+        run: python -B -m unittest discover -s tests -p 'test*model*.py' -v
       - name: Exercise the synthetic-only CLI
         run: python -B -m src.predictive_modeling --synthetic-demo --output-dir "$RUNNER_TEMP/week4-synthetic-demo"

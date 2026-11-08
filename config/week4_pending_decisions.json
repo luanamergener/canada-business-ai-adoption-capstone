@@ -1,36 +1,47 @@
 {
-  "status": "CANDIDATE_SYNTHETIC_ONLY",
-  "real_data_execution_enabled": false,
-  "frozen_linear_reference": {
-    "status": "UNRESOLVED",
-    "source_commit_or_file": null,
-    "encoding_and_transform_configuration": null,
-    "required_action": "Recover the proposal implementation or record a reviewed methodological resolution."
+  "status": "DEVELOPMENT_MODELS_AND_FERNANDO_HANDOFF_COMPLETED_LOCALLY",
+  "real_data_execution_enabled": true,
+  "development_configuration": "config/week4_model_configuration.json",
+  "proposal_reference": {
+    "original_implementation_found": false,
+    "blocking": false,
+    "resolution": "Use the explicit documented current OLS configuration; do not claim exact reproduction of the preliminary proposal metrics."
   },
   "accepted_input_adapter": {
-    "status": "PENDING_FREEZE_HANDOFF",
-    "official_development_export": null,
-    "accepted_dataset_manifest": null,
-    "required_action": "Agree and implement the accepted manifest/hash/eligibility contract after freeze."
+    "status": "USED_ON_ACCEPTED_FROZEN_INPUTS",
+    "dataset_version": "development-panel-v1",
+    "expected_acceptance_sha256": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0",
+    "transition_exports_selected_for_this_run": true,
+    "upstream_records_changed": false
   },
-  "execution_arrangements": {
-    "status": "NOT_VERIFIED_BY_THIS_PACKAGE",
-    "required_action": "Satisfy the existing Core protocol; this package does not appoint an operator or approve real-data fitting."
+  "fernando_handoff": {
+    "status": "GENERATED_PENDING_PEER_REVIEW",
+    "primary_sample": "A-D at both endpoints; n=156",
+    "sensitivity_sample": "A-E at both endpoints; n=193",
+    "scope": "Full-development OLS, all supported region/industry contrasts controlling for 2024 actual adoption",
+    "outputs": "outputs/model_results/development/"
   },
-  "candidate_test_conventions": {
-    "categorical_coding": "drop_first",
-    "unknown_category": "reference_code_with_no_learned_effect",
-    "numeric_scaling": "training_split_standardization",
-    "linear": "OLS_with_intercept",
-    "ridge": "SVD_with_intercept",
-    "ridge_alphas": [0.1, 1.0, 10.0],
-    "inner_selection": "pooled_region_held_out_MAE",
-    "tie_rule": "smallest_alpha_within_1e-10",
-    "prediction_clipping": false,
-    "approved_frozen_linear_configuration": false
+  "completed": [
+    "Seven-input acceptance/hash/eligibility checks",
+    "Four models with matched outer regional holdouts and nested Ridge tuning",
+    "Two full-development OLS fits with original-unit coefficients",
+    "All within-dimension contrasts with estimability and sample support",
+    "Sample membership/exclusion reasons and residual/collinearity/influence diagnostics",
+    "Reproducible configuration and input/output/module hashes"
+  ],
+  "remaining_team_integration": [
+    "Peer review of the current contribution and results",
+    "Update the existing Draft PR when Luana chooses",
+    "Shared main.py, report and dashboard integration"
+  ],
+  "temporal_evaluation": {
+    "performed": false,
+    "protected_outcomes_accessed": false,
+    "note": "A later temporal evaluation is separate work; no 2026 file is opened here."
   },
-  "interpretation_criterion": {
-    "stakeholder_tolerance": null,
-    "policy": "Report matched errors and baseline differences without an invented usefulness threshold."
+  "git_actions": {
+    "commit": false,
+    "push": false,
+    "merge": false
   }
 }

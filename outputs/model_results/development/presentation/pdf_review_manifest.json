@@ -1,0 +1,78 @@
+{
+  "schema": "week4-visual-summary-pdf-v1",
+  "pages": 6,
+  "pdf_sha256": "5fdd6b362993429581879380748e9d4006863023c964b4005b638ebc95570d1e",
+  "source_model_manifest_sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+  "presentation_manifest_sha256": "ea2163dbe0239ddfa16bbacc9efbfca3d8cb70f67b49377ab05e864a6422af31",
+  "script_sha256": "e495d139031054c5aecf3340b53e0256b8f6bcf8503e98265bd770e75a79c06c",
+  "layout": [
+    {
+      "page": 1,
+      "body_font_pt": 11,
+      "footer_font_pt": 9
+    },
+    {
+      "page": 2,
+      "image": "linear_coefficients_geography_code.png",
+      "image_sha256": "267cd3321fdab8c76fab3f512a6c787b7e6fbf4cb820f61933f5035972f0ff32",
+      "effective_minimum_figure_font_pt": 8.75925925925926,
+      "bounds_points": [
+        80.66666666666663,
+        45.0,
+        711.3333333333334,
+        561.0
+      ]
+    },
+    {
+      "page": 3,
+      "image": "linear_coefficients_industry_code.png",
+      "image_sha256": "36462cfe1de439c9cfc71ea5283255a9008fd792d47202965cbc067ae31ebb5b",
+      "effective_minimum_figure_font_pt": 8.75925925925926,
+      "bounds_points": [
+        80.66666666666663,
+        45.0,
+        711.3333333333334,
+        561.0
+      ]
+    },
+    {
+      "page": 4,
+      "image": "model_comparison.png",
+      "image_sha256": "b2e131ebfca29a8c8629984d558723278a3a6b40078dd029d8a0adcb713b0a0f",
+      "effective_minimum_figure_font_pt": 9.854166666666666,
+      "bounds_points": [
+        41.25,
+        45.0,
+        750.75,
+        561.0
+      ]
+    },
+    {
+      "page": 5,
+      "image": "linear_diagnostics_primary_AD.png",
+      "image_sha256": "ebed15dc65da7367933bb7cf697c15968907de11b453d7a2c562da72df66609f",
+      "effective_minimum_figure_font_pt": 9.854166666666666,
+      "bounds_points": [
+        41.25,
+        45.0,
+        750.75,
+        561.0
+      ]
+    },
+    {
+      "page": 6,
+      "image": "linear_diagnostics_sensitivity_AE.png",
+      "image_sha256": "fe5458e4235d7a1c536b31edd3bc9ccf255b04f074a4ac5174de44571b090b2f",
+      "effective_minimum_figure_font_pt": 9.854166666666666,
+      "bounds_points": [
+        41.25,
+        45.0,
+        750.75,
+        561.0
+      ]
+    }
+  ],
+  "analytical_values_changed": false,
+  "svg_export_format_only_fix": true,
+  "pdf_bytes_and_all_embedded_pngs_unchanged": true
+}

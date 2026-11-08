@@ -77,13 +77,15 @@ class ContractTests(unittest.TestCase):
             with self.subTest(alphas=alphas):
                 with self.assertRaises(ValueError): modeling.CandidateConfig(ridge_alphas=alphas)
         for kwargs in ({"tie_tolerance": float("inf")}, {"tie_tolerance": -1},
-                       {"small_group_n": True}, {"small_group_n": 1}):
+                       {"small_group_n": True}, {"small_group_n": 1},
+                       {"range_tolerance_pp": float("nan")}, {"range_tolerance_pp": -1},
+                       {"range_tolerance_pp": True}, {"range_tolerance_pp": 1}):
             with self.assertRaises(ValueError): modeling.CandidateConfig(**kwargs)
 
-    def test_real_runner_rejects_before_file_access(self):
+    def test_real_runner_rejects_incomplete_specification_before_file_access(self):
         with mock.patch.object(Path, "open", side_effect=AssertionError("Unexpected file access")), \
              mock.patch.object(Path, "read_bytes", side_effect=AssertionError("Unexpected file access")):
-            with self.assertRaises(PermissionError):
+            with self.assertRaises(ValueError):
                 modeling.run_predictive_modeling(development_csv="do_not_read", sensitivity_csv="do_not_read",
                     transition_manifest="do_not_read", acceptance_manifest="do_not_read", config={}, output_dir="unused")
 
@@ -94,6 +96,20 @@ class ContractTests(unittest.TestCase):
 
 
 class ArithmeticTests(unittest.TestCase):
+    def test_numerical_boundary_diagnostics_do_not_clip_predictions(self):
+        tolerance = 1e-10
+        for prediction in (-1e-12, 0., 1e-12):
+            flags = modeling.range_diagnostics(prediction, tolerance)
+            self.assertFalse(flags["prediction_below_zero"])
+            self.assertTrue(flags["prediction_near_zero"])
+        for prediction in (100 - 1e-12, 100., 100 + 1e-12):
+            flags = modeling.range_diagnostics(prediction, tolerance)
+            self.assertFalse(flags["prediction_above_100"])
+            self.assertTrue(flags["prediction_near_100"])
+        self.assertTrue(modeling.range_diagnostics(-1e-4, tolerance)["prediction_below_zero"])
+        self.assertTrue(modeling.range_diagnostics(100 + 1e-4, tolerance)["prediction_above_100"])
+        self.assertTrue(modeling.range_diagnostics(-1e-12, 0.)["prediction_below_zero"])
+
     def test_known_errors_and_negative_r2(self):
         result = modeling.metrics([0., 2.], [1., 4.])
         self.assertEqual(result["n"], 2)
@@ -319,6 +335,31 @@ class EvaluationTests(unittest.TestCase):
         predictions[0]["unexpected_field"] = "extra"
         with self.assertRaises(ValueError): modeling.summarize_predictions(predictions, self.config)
         with self.assertRaises(ValueError): modeling.summarize_predictions([], self.config)
+
+    def test_near_boundary_sign_variation_keeps_diagnostic_counts_stable(self):
+        versions = []
+        for prediction in (-1e-12, 1e-12):
+            rows = copy.deepcopy(self.result["predictions"])
+            row = next(r for r in rows if r["model"] == "linear")
+            row["predicted_percent"] = prediction
+            residual = row["observed_percent"] - prediction
+            row.update(residual_pp=residual, absolute_error_pp=abs(residual), squared_error_pp2=residual * residual,
+                       **modeling.range_diagnostics(prediction, self.config.range_tolerance_pp))
+            table = modeling.summarize_predictions(rows, self.config)
+            versions.append(next(r for r in table if r["model"] == "linear" and r["group_type"] == "overall"))
+            self.assertEqual(row["predicted_percent"], prediction)
+        for field in ("predictions_below_zero", "predictions_above_100", "predictions_near_zero", "predictions_near_100"):
+            self.assertEqual(versions[0][field], versions[1][field])
+        self.assertNotEqual(-1e-12, 1e-12)
+
+    def test_range_convention_must_match_predictions_and_config(self):
+        changed_config = modeling.CandidateConfig(range_tolerance_pp=0.)
+        with self.assertRaisesRegex(ValueError, "configuration range tolerance"):
+            modeling.summarize_predictions(self.result["predictions"], changed_config)
+        rows = copy.deepcopy(self.result["predictions"])
+        rows[0]["range_tolerance_pp"] = 1e-9
+        with self.assertRaisesRegex(ValueError, "Inconsistent range tolerances"):
+            modeling.summarize_predictions(rows, self.config)
 
     def test_missing_model_and_mismatched_predictor_are_rejected(self):
         predictions = [r for r in self.result["predictions"] if r["model"] != "linear"]

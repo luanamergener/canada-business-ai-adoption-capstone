@@ -1,0 +1,2 @@
+-r requirements_week4_synthetic.txt
+matplotlib==3.10.0
