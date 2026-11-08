@@ -1,0 +1,144 @@
+{
+  "dataset_frozen_in_source": true,
+  "dataset_version": "development-panel-v1",
+  "independent_model_reproduction": false,
+  "model_specification": {
+    "categorical_encoding": "drop_first_observed_code_sorted",
+    "execution_basis": "Luana explicitly requested implementation and execution of the accepted-development handoff for Fernando on 2026-11-07. This selects the reconciled 2024-to-2025 transition exports for this analysis without altering shared acceptance records.",
+    "interactions": false,
+    "intercept": true,
+    "linear_estimator": "ordinary_least_squares",
+    "numeric_scaling": "training_fit_standardization",
+    "prediction_clipping": false,
+    "predictors": [
+      "geography_code",
+      "industry_code",
+      "prior_q2_adoption_percent"
+    ],
+    "proposal_implementation_reproduced": false,
+    "proposal_note": "The original proposal Linear code was not located in the consulted files and Git history. This documented current specification is used for the requested reproducible analysis; exact reproduction of the preliminary proposal metrics is not claimed.",
+    "sample_weights": null,
+    "schema": "week4-adopted-development-v1",
+    "scope": "ACTUAL_DEVELOPMENT_ONLY_2024_2025",
+    "settings": {
+      "range_tolerance_pp": 1e-10,
+      "ridge_alphas": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "small_group_n": 5,
+      "tie_tolerance": 1e-10
+    },
+    "temporal_outcome_access": false
+  },
+  "models_fitted_or_scored": false,
+  "operational_authorization_verified": false,
+  "output_sha256": {
+    "docs/o1_4_evidence_package.md": "6954842aac35ed38df0ece1142afe5bb8e45a680709f014a2b710367d18a5454",
+    "outputs/analysis/o1_4_adjusted_associations.csv": "6bd95f7f76299f2270215e50cdc20642d5b1ddf4b0b535477277102a75e64433",
+    "outputs/analysis/o1_4_diagnostic_summary.csv": "947e744ebd658e5ea505124f537b54000bad9104950a05785821812404886ba1",
+    "outputs/analysis/o1_4_sensitivity.csv": "6dfdc8ab74338f4efcd4ea870f93e2885b3c06721cdb84a1f28434c5175ff0f9"
+  },
+  "pending": [
+    "PR25 exact transition-manifest/archive availability",
+    "PR25 execution-readiness evidence",
+    "Peer review and report integration"
+  ],
+  "population_counts": {
+    "primary_AD": 156,
+    "sensitivity_AE": 193
+  },
+  "population_definition": "Matched GEO x NAICS 2024-to-2025 aggregate Q2 actual-use estimates; A-D primary/A-E sensitivity at both endpoints",
+  "processor_sha256": "bf732f2025b39dda344a796eceb50940108f33499f65056cedc471e9b1ff2fb6",
+  "protected_outcomes_accessed": false,
+  "reconciliation_tolerance": {
+    "absolute": 1e-09,
+    "purpose": "Allow floating-point export arithmetic differences; not sampling uncertainty or a substantive threshold",
+    "relative": 1e-09
+  },
+  "schema": "o1-4-evidence-v1",
+  "source_commit": "c31b5be1dce53448431a602132520f420c551b38",
+  "source_contract_sha256": "290a79addd006bef6cdb4501820501753757576912f0f3c612f41745bf9516ea",
+  "source_files": [
+    {
+      "git_blob_sha": "0d1534960d85742bb42c6870847c0c426d107b07",
+      "path": "outputs/model_results/development/linear_coefficients.csv",
+      "sha256": "475fa32f751f297b289ccedb9ad01cf2adab848b607aa2a32e7443cda87598e2"
+    },
+    {
+      "git_blob_sha": "dbe2e98fc4049bdb792acad17e6723ba72e987c4",
+      "path": "outputs/model_results/development/linear_contrasts.csv",
+      "sha256": "0b77de500eef390bb8569ebfff787b8be292b6e2387f8c4af9f578514bc5065a"
+    },
+    {
+      "git_blob_sha": "3aec389de385d2f4a2f1941abbbced43d87ae981",
+      "path": "outputs/model_results/development/linear_group_support.csv",
+      "sha256": "7f2782a7c669c3ff2ae16ca802a816a883cc8672c5fe3c78482e16b52187d391"
+    },
+    {
+      "git_blob_sha": "99d95ecfd55fb433b5c7ae0b41c563c598a4a6fc",
+      "path": "outputs/model_results/development/sample_membership.csv",
+      "sha256": "620bf18ac56217708af7a57a0597dd3caf8aa65dfaf0c1b8e15db1012ef9e768"
+    },
+    {
+      "git_blob_sha": "735ea69e4dec7187ba4827b00d664c8b1377323e",
+      "path": "outputs/model_results/development/linear_residuals.csv",
+      "sha256": "46f9c648bedbfd2b409ad44e28e3b123012a414827565bfbe639bed09d7629c9"
+    },
+    {
+      "git_blob_sha": "5d55e2c7f2fe102726b7cf4e497057aacf99cede",
+      "path": "outputs/model_results/development/linear_diagnostics.json",
+      "sha256": "3b8cf7697e371ac1035343787b9711e366cf3fb9e7073fe90dd51172d0510482"
+    },
+    {
+      "git_blob_sha": "d282fd107fb8f0c41c6b690fe963d1b0d559d874",
+      "path": "outputs/model_results/development/model_configuration.json",
+      "sha256": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9"
+    },
+    {
+      "git_blob_sha": "722420c34c34c26985b1c51aed21003b79406bdc",
+      "path": "outputs/model_results/development/manifest.json",
+      "sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6"
+    },
+    {
+      "git_blob_sha": "d64350087b7f719bab61c395e06b237f73b2f3d5",
+      "path": "docs/fernando_linear_handoff.md",
+      "sha256": "ae629d4e1071ab2fd0b232c6cd9f66484c02d40d20370df607ce1e3b9ea4cae7"
+    }
+  ],
+  "source_pr": 25,
+  "source_repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "source_status": "COMPLETED_DEVELOPMENT_HANDOFF_PENDING_PEER_REVIEW",
+  "upstream_input_sha256": {
+    "acceptance": {
+      "filename": "cleaned_analytical_dataset_manifest.json",
+      "sha256": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0"
+    },
+    "lineage": {
+      "filename": "cleaned_analytical_dataset_lineage.csv",
+      "sha256": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+    },
+    "pairs": {
+      "filename": "transition_pairs.csv",
+      "sha256": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1"
+    },
+    "panel": {
+      "filename": "cleaned_analytical_dataset.csv",
+      "sha256": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a"
+    },
+    "primary": {
+      "filename": "development.csv",
+      "sha256": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e"
+    },
+    "sensitivity": {
+      "filename": "sensitivity_development.csv",
+      "sha256": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2"
+    },
+    "transitions": {
+      "filename": "transition_manifest.json",
+      "sha256": "e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238"
+    }
+  },
+  "validation": "Pinned bytes, table keys, eligibility, units, all contrasts, support and exported diagnostic consistency"
+}

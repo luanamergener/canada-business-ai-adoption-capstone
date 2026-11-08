@@ -25,3 +25,12 @@
 /docs/statistical_findings.md text eol=lf
 /reports/statistical_findings.md text eol=lf
 /outputs/analysis/statistical_findings.csv -text
+
+# O1.4: preserve pinned handoff bytes and deterministic evidence exports.
+/data/reference/o1_4/** -text
+/config/o1_4_sources.json text eol=lf
+/src/o1_4_evidence.py text eol=lf
+/tests/test_o1_4_evidence.py text eol=lf
+/docs/o1_4_evidence_package.md text eol=lf
+/outputs/analysis/o1_4_*.csv -text
+/outputs/analysis/o1_4_provenance.json text eol=lf

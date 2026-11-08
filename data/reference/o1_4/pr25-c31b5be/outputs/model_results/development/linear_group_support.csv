@@ -1,0 +1,59 @@
+sample,dimension,code,label,candidate_segments,included_segments,excluded_segments,small_group,prior_min_percent,prior_max_percent
+primary_AD,geography_code,10,Newfoundland and Labrador,16,12,4,False,0.0,8.5
+primary_AD,geography_code,11,Prince Edward Island,16,9,7,False,0.0,6.2
+primary_AD,geography_code,12,Nova Scotia,16,9,7,False,0.0,8.7
+primary_AD,geography_code,13,New Brunswick,16,11,5,False,0.0,6.4
+primary_AD,geography_code,24,Quebec,16,13,3,False,0.0,20.9
+primary_AD,geography_code,35,Ontario,16,15,1,False,0.2,17.2
+primary_AD,geography_code,46,Manitoba,16,13,3,False,0.0,11.8
+primary_AD,geography_code,47,Saskatchewan,16,14,2,False,0.0,20.9
+primary_AD,geography_code,48,Alberta,16,15,1,False,0.3,13.6
+primary_AD,geography_code,59,British Columbia,16,14,2,False,0.1,9.5
+primary_AD,geography_code,60,Yukon,16,11,5,False,0.0,4.4
+primary_AD,geography_code,61,Northwest Territories,16,10,6,False,0.0,10.0
+primary_AD,geography_code,62,Nunavut,16,10,6,False,0.0,4.5
+primary_AD,industry_code,11,"Agriculture, forestry, fishing and hunting",13,13,0,False,0.0,1.9
+primary_AD,industry_code,21,"Mining, quarrying, and oil and gas extraction",13,9,4,False,0.0,10.0
+primary_AD,industry_code,23,Construction,13,13,0,False,0.0,4.4
+primary_AD,industry_code,31-33,Manufacturing,13,11,2,False,0.0,11.2
+primary_AD,industry_code,41,Wholesale trade,13,9,4,False,0.0,20.3
+primary_AD,industry_code,44-45,Retail trade,13,12,1,False,0.0,11.7
+primary_AD,industry_code,48-49,Transportation and warehousing,13,12,1,False,0.0,3.3
+primary_AD,industry_code,51,Information and cultural industries,13,4,9,True,0.0,16.3
+primary_AD,industry_code,52,Finance and insurance,13,3,10,True,1.9,14.3
+primary_AD,industry_code,53,Real estate and rental and leasing,13,8,5,False,0.0,20.9
+primary_AD,industry_code,54,"Professional, scientific and technical services",13,6,7,False,0.0,14.3
+primary_AD,industry_code,56,"Administrative and support, waste management and remediation services",13,10,3,False,0.0,17.2
+primary_AD,industry_code,62,Health care and social assistance,13,12,1,False,0.0,11.8
+primary_AD,industry_code,71,"Arts, entertainment and recreation",13,10,3,False,0.0,20.9
+primary_AD,industry_code,72,Accommodation and food services,13,12,1,False,0.0,6.7
+primary_AD,industry_code,81,Other services (except public administration),13,12,1,False,0.0,13.1
+sensitivity_AE,geography_code,10,Newfoundland and Labrador,16,16,0,False,0.0,14.4
+sensitivity_AE,geography_code,11,Prince Edward Island,16,14,2,False,0.0,16.5
+sensitivity_AE,geography_code,12,Nova Scotia,16,16,0,False,0.0,20.2
+sensitivity_AE,geography_code,13,New Brunswick,16,16,0,False,0.0,46.6
+sensitivity_AE,geography_code,24,Quebec,16,16,0,False,0.0,26.9
+sensitivity_AE,geography_code,35,Ontario,16,16,0,False,0.2,17.2
+sensitivity_AE,geography_code,46,Manitoba,16,16,0,False,0.0,11.8
+sensitivity_AE,geography_code,47,Saskatchewan,16,16,0,False,0.0,20.9
+sensitivity_AE,geography_code,48,Alberta,16,16,0,False,0.3,13.6
+sensitivity_AE,geography_code,59,British Columbia,16,16,0,False,0.1,36.2
+sensitivity_AE,geography_code,60,Yukon,16,12,4,False,0.0,4.4
+sensitivity_AE,geography_code,61,Northwest Territories,16,11,5,False,0.0,10.4
+sensitivity_AE,geography_code,62,Nunavut,16,12,4,False,0.0,24.8
+sensitivity_AE,industry_code,11,"Agriculture, forestry, fishing and hunting",13,13,0,False,0.0,1.9
+sensitivity_AE,industry_code,21,"Mining, quarrying, and oil and gas extraction",13,11,2,False,0.0,13.0
+sensitivity_AE,industry_code,23,Construction,13,13,0,False,0.0,4.4
+sensitivity_AE,industry_code,31-33,Manufacturing,13,11,2,False,0.0,11.2
+sensitivity_AE,industry_code,41,Wholesale trade,13,12,1,False,0.0,20.3
+sensitivity_AE,industry_code,44-45,Retail trade,13,13,0,False,0.0,11.7
+sensitivity_AE,industry_code,48-49,Transportation and warehousing,13,13,0,False,0.0,17.9
+sensitivity_AE,industry_code,51,Information and cultural industries,13,10,3,False,0.0,46.6
+sensitivity_AE,industry_code,52,Finance and insurance,13,12,1,False,0.0,24.8
+sensitivity_AE,industry_code,53,Real estate and rental and leasing,13,12,1,False,0.0,20.9
+sensitivity_AE,industry_code,54,"Professional, scientific and technical services",13,11,2,False,0.0,26.9
+sensitivity_AE,industry_code,56,"Administrative and support, waste management and remediation services",13,13,0,False,0.0,17.2
+sensitivity_AE,industry_code,62,Health care and social assistance,13,12,1,False,0.0,11.8
+sensitivity_AE,industry_code,71,"Arts, entertainment and recreation",13,12,1,False,0.0,30.2
+sensitivity_AE,industry_code,72,Accommodation and food services,13,13,0,False,0.0,6.7
+sensitivity_AE,industry_code,81,Other services (except public administration),13,12,1,False,0.0,13.1
