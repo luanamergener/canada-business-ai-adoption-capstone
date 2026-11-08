@@ -1,0 +1,106 @@
+{
+  "scope": "Ten synthetic complete producer/consumer cases; not real data or freeze acceptance",
+  "cases_passed": 10,
+  "cases": [
+    {
+      "case": "ordinary_order",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "reordered_lineage",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=F,token=''",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=F,token='..'",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=..,token=''",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=..,token='..'",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=x,token=''",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=x,token='x'",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=...,token=''",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    },
+    {
+      "case": "flag=...,token='...'",
+      "producer_accepted": true,
+      "full_consumer_passed": true,
+      "counts": {
+        "candidates": 208,
+        "primary": 156,
+        "sensitivity": 193
+      }
+    }
+  ]
+}

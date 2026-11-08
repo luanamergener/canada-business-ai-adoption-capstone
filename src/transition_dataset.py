@@ -1,4 +1,11 @@
-"""Week 2 preliminary eligibility for the 2024 to 2025 Q2 actual-use transition.
+"""Week 2 eligibility and Week 3 development transitions for Q2 actual AI use.
+
+Week 3: --panel, --lineage, --panel-manifest, --eligibility-reference,
+--model-reference and --output-root read the explicit 2024–2025 handoff and
+development-only references. No source discovery, 2026 file read, model fit,
+or implicit dataset acceptance. See docs/week3_transition_dataset.md when integrated.
+
+Legacy Week 2 source mode remains available and unchanged below:
 
 Use the published data_audit.load_table interface and its pinned source registry.
 Only tables 33100825 (2024) and 33101004 (2025) are requested. No coverage matrix,
@@ -19,12 +26,16 @@ import csv
 import hashlib
 import importlib
 import importlib.util
+import io
 import json
 import math
 import re
+import shutil
+import tempfile
 from collections import Counter
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 
 SOURCE_TABLES = {"2024": "33100825", "2025": "33101004"}
@@ -294,18 +305,474 @@ def build_transition_eligibility(*, source_root, tables_dir=None, audit_src_dir=
     return paths + [manifest_path]
 
 
+# Week 3 reads the handoff files, never the preprocessing implementation.
+# Keep the Week 2 source-facing functions above compatible with Carlos's builder.
+PANEL_TO_TRANSITION = {"GEO": "geography_code", "NAICS": "industry_code"}
+PANEL_FIELDS = ("GEO", "NAICS", "Year", "actual_use_pct", "actual_quality",
+                "actual_value_state", "source_row_present")
+LINEAGE_FIELDS = ("GEO", "NAICS", "Year", "source_table_id", "source_coordinate",
+                  "source_dguid", "original_geography", "original_industry",
+                  "original_status", "original_nonnumeric_symbol", "source_sha256",
+                  "source_population_id", "source_unit", "source_scalar")
+MODEL_FIELDS = ("transition_id", "geography_code", "industry_code", "predictor_year",
+                "target_year", "prior_q2_adoption_percent", "next_q2_adoption_percent")
+MODEL_PREDICTORS = ("geography_code", "industry_code", "prior_q2_adoption_percent")
+SUMMARY_MEAN_FIELDS = ("mean_prior_adoption_percent", "mean_next_adoption_percent", "mean_change_pp")
+STATE_FLAGS = {"numeric": tuple("ABCDE"), "quality_unpublished": ("F",),
+               "confidentiality_suppressed": ("x",), "unavailable": ("..",),
+               "not_applicable": ("...",), "structurally_absent": ("",)}
+# Original VALUE symbols are distinct from STATUS quality flags. Match the
+# reviewed Q2 lineage contract, including an unavailable VALUE with STATUS F.
+STATE_SYMBOLS = {"numeric": ("",), "quality_unpublished": ("", ".."),
+                 "confidentiality_suppressed": ("", "x"), "unavailable": ("", ".."),
+                 "not_applicable": ("", "..."), "structurally_absent": ("",)}
+
+
+def _require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def _fingerprint(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _input_bytes(path):
+    path = Path(path)
+    _require(path.is_file() and not path.is_symlink(), f"Regular input file required: {path}")
+    return path.read_bytes()
+
+
+def _csv_records(data, *, fields=None, label="CSV", ordered=True):
+    reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
+    header = reader.fieldnames or []
+    _require(bool(header) and len(header) == len(set(header)), f"{label}: duplicate/missing columns")
+    if fields is not None:
+        matches = tuple(header) == tuple(fields) if ordered else set(header) == set(fields)
+        _require(matches, f"{label}: unexpected columns or column order")
+    records = list(reader)
+    _require(all(None not in row and all(v is not None for v in row.values()) for row in records),
+             f"{label}: malformed CSV row")
+    return records
+
+
+def _decimal_rate(token):
+    try:
+        number = Decimal(token)
+    except (InvalidOperation, TypeError, ValueError) as exc:
+        raise ValueError("Invalid numeric estimate") from exc
+    _require(number.is_finite() and 0 <= number <= 100, "Estimate must be finite and within 0–100")
+    return number
+
+
+def _decimal_text(number):
+    if number is None:
+        return ""
+    if number == 0:
+        return "0"
+    return format(number.normalize(), "f")
+
+
+def _unique_records(records, fields, label):
+    result = {}
+    for row in records:
+        key = tuple(row[field] for field in fields)
+        _require(key not in result, f"{label}: duplicate key {key}")
+        result[key] = row
+    return result
+
+
+def read_development_panel(*, panel_path, lineage_path, manifest_path):
+    """Validate the handoff contract, not the original source audit or acceptance.
+
+    Hash and parse the same bytes. Open only the three supplied handoff paths;
+    never scan directories, import Carlos's modules, or follow source pointers.
+    """
+    paths = {role: Path(path) for role, path in
+             (("panel", panel_path), ("lineage", lineage_path), ("manifest", manifest_path))}
+    _require(len({p.resolve() for p in paths.values()}) == 3, "Distinct handoff files required")
+    manifest_bytes = _input_bytes(paths["manifest"])
+    manifest = json.loads(manifest_bytes)
+    _require(isinstance(manifest, dict), "Panel manifest must be an object")
+    config = manifest.get("configuration", {})
+    _require(isinstance(config, dict), "Panel configuration must be an object")
+    _require(config.get("years") == [2024, 2025], "Only the 2024–2025 development panel is permitted")
+    for field, expected_keys in (("geography_keys", GEOGRAPHIES), ("industry_keys", INDUSTRIES)):
+        keys = config.get(field)
+        _require(isinstance(keys, list) and len(keys) == len(expected_keys) and
+                 all(isinstance(key, str) for key in keys) and set(keys) == set(expected_keys),
+                 f"Panel {field} must list each canonical string code exactly once")
+    _require(type(manifest.get("dataset_frozen")) is bool and
+             isinstance(manifest.get("status"), str) and bool(manifest["status"]),
+             "Explicit input freeze status required")
+    _require(not (manifest["status"] == "PROVISIONAL_NOT_ACCEPTED" and manifest["dataset_frozen"]),
+             "Contradictory provisional/frozen status")
+    provenance = manifest.get("provenance", {})
+    _require(isinstance(provenance, dict), "Panel provenance must be an object")
+    _require(provenance.get("scope") == "ACTUAL_DEVELOPMENT_ONLY_2024_2025" and
+             provenance.get("protected_outcomes_accessed") is False,
+             "Explicit development-only handoff scope required")
+    sources = provenance.get("sources", [])
+    _require(isinstance(sources, list) and len(sources) == 2 and
+             all(isinstance(source, dict) for source in sources),
+             "Exactly two development source references required")
+    source_by_year = {}
+    for source in sources:
+        year = str(source.get("year"))
+        _require(year in SOURCE_TABLES and year not in source_by_year and
+                 source.get("source_table_id", source.get("table_id")) == SOURCE_TABLES[year] and
+                 isinstance(source.get("source_csv_sha256"), str) and
+                 re.fullmatch(r"[0-9a-f]{64}", source.get("source_csv_sha256", "")) is not None,
+                 "Unexpected development source identity/fingerprint")
+        source_by_year[year] = source
+    _require(set(source_by_year) == set(SOURCE_TABLES), "Both development cycles required")
+    raw = {"manifest": manifest_bytes}
+    _require(isinstance(manifest.get("output_sha256"), dict), "Panel output fingerprints must be an object")
+    for role in ("panel", "lineage"):
+        path = paths[role]
+        expected = manifest.get("output_sha256", {}).get(path.name)
+        _require(isinstance(expected, str) and re.fullmatch(r"[0-9a-f]{64}", expected) is not None,
+                 f"Manifest lacks fingerprint for {role}")
+        raw[role] = _input_bytes(path)
+        _require(_fingerprint(raw[role]) == expected, f"{role}: manifest hash mismatch")
+    panel = _csv_records(raw["panel"], fields=PANEL_FIELDS, label="panel")
+    # The producer's lineage schema is name-based; it does not fix column order.
+    lineage = _csv_records(raw["lineage"], fields=LINEAGE_FIELDS, label="lineage", ordered=False)
+    panel_by_key = _unique_records(panel, ("GEO", "NAICS", "Year"), "panel")
+    lineage_by_key = _unique_records(lineage, ("GEO", "NAICS", "Year"), "lineage")
+    expected_keys = {(g, i, y) for g in GEOGRAPHIES for i in INDUSTRIES for y in SOURCE_TABLES}
+    _require(set(panel_by_key) == expected_keys and set(lineage_by_key) == expected_keys,
+             "Panel and lineage must each contain the same complete 416-key development grid")
+    labels = {}
+    for origin in lineage:
+        industry = origin["NAICS"]
+        match = re.fullmatch(r"(.+?)\s*\[([0-9-]+)\]", origin["original_industry"].strip())
+        if origin["original_industry"]:
+            _require(match is not None and match[2] == industry, "Lineage industry label/code mismatch")
+            label = match[1].strip()
+            _require(bool(label), "Blank lineage industry display label")
+            _require(industry not in labels or labels[industry] == label,
+                     "Review inconsistent industry labels before combining years")
+            labels[industry] = label
+    _require(set(labels) == set(INDUSTRIES), "A lineage display label is required for each industry")
+    endpoints = {year: {} for year in SOURCE_TABLES}
+    for key, row in panel_by_key.items():
+        geo, industry, year = key
+        origin = lineage_by_key[key]
+        state, flag = row["actual_value_state"], row["actual_quality"]
+        _require(state in STATE_FLAGS and flag in STATE_FLAGS[state], "Panel state/quality contradiction")
+        _require(row["source_row_present"] in ("True", "False"), "Explicit source-presence boolean required")
+        present = row["source_row_present"] == "True"
+        _require(present == (state != "structurally_absent"), "Source presence/state contradiction")
+        value = _decimal_rate(row["actual_use_pct"]) if state == "numeric" else None
+        _require(state == "numeric" or row["actual_use_pct"] == "", "Unpublished estimate must be empty")
+        if present:
+            _require(origin["source_table_id"] == SOURCE_TABLES[year] and
+                     origin["source_sha256"] == source_by_year[year]["source_csv_sha256"],
+                     "Lineage source year/table/fingerprint mismatch")
+            _require(origin["source_dguid"] == "2021A0002" + geo and
+                     origin["original_geography"] == GEOGRAPHIES[geo], "Lineage geography mismatch")
+            _require(bool(origin["original_industry"]) and origin["original_status"] == flag,
+                     "Lineage status/label disagrees with current Q2 panel contract")
+            _require(origin["source_unit"] == "Percent" and origin["source_scalar"] == "0",
+                     "Lineage unit/scalar mismatch")
+            _require(bool(origin["source_population_id"].strip()) and
+                     re.fullmatch(r"\d+(?:\.\d+)+", origin["source_coordinate"]) is not None,
+                     "Lineage population/coordinate missing or malformed")
+            _require(origin["original_nonnumeric_symbol"] in STATE_SYMBOLS[state],
+                     "Lineage nonnumeric symbol contradicts state")
+            quality_class, _ = _classify(str(value) if value is not None else "", flag)
+        else:
+            # Missing candidates can carry display labels, but cannot claim an observed source row.
+            evidence = set(LINEAGE_FIELDS) - {"GEO", "NAICS", "Year", "original_geography", "original_industry"}
+            _require(all(origin[field] == "" for field in evidence), "Absent candidate claims source evidence")
+            _require(origin["original_geography"] in ("", GEOGRAPHIES[geo]), "Absent geography label mismatch")
+            quality_class = "structurally_absent"
+        mapped = {target: row[source] for source, target in PANEL_TO_TRANSITION.items()}
+        endpoints[year][mapped["geography_code"], mapped["industry_code"]] = {
+            "geography": GEOGRAPHIES[geo], "industry": labels[industry], "flag": flag,
+            "class": quality_class, "value": float(value) if value is not None else None,
+            "decimal_value": value, "state": state, "source_row_present": present,
+            "source_table": origin["source_table_id"], "source_coordinate": origin["source_coordinate"],
+            "source_dguid": origin["source_dguid"], "source_sha256": origin["source_sha256"],
+            "source_population_id": origin["source_population_id"],
+        }
+    evidence = {role: {"filename": paths[role].name, "sha256": _fingerprint(data)}
+                for role, data in raw.items()}
+    return endpoints, manifest, evidence
+
+
+def development_transition_rows(endpoints):
+    """Extend the unchanged eligibility calculation with published-value changes."""
+    rows = build_eligibility(endpoints["2024"], endpoints["2025"])
+    for row in rows:
+        key = row["geography_code"], row["industry_code"]
+        p, t = endpoints["2024"][key], endpoints["2025"][key]
+        prior, target = p["decimal_value"], t["decimal_value"]
+        comparable = prior is not None and target is not None
+        change = target - prior if comparable else None
+        row.update(prior_q2_adoption_percent=prior, next_q2_adoption_percent=target,
+                   adoption_change_pp=change, both_numeric=comparable,
+                   change_direction=("not_comparable" if change is None else
+                                     "increase" if change > 0 else "decrease" if change < 0 else "no_change"),
+                   zero_to_zero=comparable and prior == target == 0)
+        for endpoint, record in (("predictor", p), ("target", t)):
+            row.update({f"{endpoint}_value_state": record["state"],
+                        f"{endpoint}_source_row_present": record["source_row_present"],
+                        f"{endpoint}_source_sha256": record["source_sha256"],
+                        f"{endpoint}_source_population_id": record["source_population_id"]})
+    return rows
+
+
+def compare_eligibility_reference(rows, data):
+    """Pipeline consistency only: the earlier path shares extraction logic."""
+    reference = _csv_records(data, label="Week 2 eligibility reference")
+    fields = tuple(reference[0]) if reference else ()
+    # Use every legacy eligibility field, not just aggregate counts or masks.
+    legacy_fields = ("transition_id", "transition", "role", "geography_code", "geography",
+                     "industry_code", "industry", "predictor_year", "target_year", "eligible_primary",
+                     "eligible_sensitivity", "exclusion_reason") + tuple(
+        f"{endpoint}_{field}" for endpoint in ("predictor", "target") for field in
+        ("flag", "class", "numeric_available", "source_table", "source_coordinate", "source_dguid"))
+    _require(set(fields) == set(legacy_fields), "Unexpected Week 2 reference schema")
+    new = _unique_records(rows, ("transition_id",), "new transitions")
+    old = _unique_records(reference, ("transition_id",), "Week 2 reference")
+    _require(new.keys() == old.keys(), "Week 2 reference transition IDs differ")
+    for identifier in new:
+        _require(all(str(new[identifier][field]) == old[identifier][field] for field in legacy_fields),
+                 f"Week 2 pipeline consistency mismatch: {identifier}")
+    return {"kind": "pipeline consistency check", "pairs_compared": len(new), "differences": 0,
+            "independent_validation": False}
+
+
+def model_development_rows(rows, *, sample="primary"):
+    _require(sample in ("primary", "sensitivity"), "Unknown development sample")
+    result = []
+    for row in rows:
+        if row[f"eligible_{sample}"]:
+            _require(row["both_numeric"], "Eligible pair lacks published numeric endpoints")
+            result.append({field: row[field] for field in MODEL_FIELDS})
+    return result
+
+
+def compare_model_reference(rows, data):
+    reference = _csv_records(data, fields=MODEL_FIELDS, label="Historical development reference")
+    new = _unique_records(model_development_rows(rows), ("transition_id",), "new model input")
+    old = _unique_records(reference, ("transition_id",), "historical model input")
+    _require(new.keys() == old.keys(), "Historical model reference transition IDs differ")
+    for identifier, row in new.items():
+        prior = old[identifier]
+        _require(all(str(row[field]) == prior[field] for field in MODEL_FIELDS[:-2]),
+                 f"Model identity mismatch: {identifier}")
+        _require(all(row[field] == _decimal_rate(prior[field]) for field in MODEL_FIELDS[-2:]),
+                 f"Model numeric-value mismatch: {identifier}")
+    return {"kind": "pipeline consistency check", "pairs_compared": len(new), "differences": 0,
+            "numeric_comparison": "Exact decimal equality; 0 and 0.0 are equivalent",
+            "independent_validation": False}
+
+
+def summarize_development_changes(rows):
+    """Unweighted paired segment summaries; no national estimate or inference."""
+    groups = [("overall", "all", "All study segments", rows)]
+    groups += [("geography", g, label, [r for r in rows if r["geography_code"] == g])
+               for g, label in GEOGRAPHIES.items()]
+    groups += [("industry", i, next(r["industry"] for r in rows if r["industry_code"] == i),
+                [r for r in rows if r["industry_code"] == i]) for i in INDUSTRIES]
+    result = []
+    for sample in ("primary", "sensitivity"):
+        for dimension, code, label, subset in groups:
+            selected = [r for r in subset if r[f"eligible_{sample}"]]
+            n = len(selected)
+            changes = [r["adoption_change_pp"] for r in selected]
+            directions = Counter(r["change_direction"] for r in selected)
+            result.append({"transition": "2024_2025", "sample": sample,
+                "quality_rule": "A-D at both endpoints" if sample == "primary" else "A-E at both endpoints",
+                "dimension": dimension, "code": code, "category": label,
+                "candidate_pairs": len(subset), "n_pairs": n,
+                "denominator_basis": "Same paired segments with eligible published estimates at both endpoints",
+                "small_group": n < 5, "small_group_threshold": 5,
+                "mean_prior_adoption_percent": mean(r["prior_q2_adoption_percent"] for r in selected) if n else None,
+                "mean_next_adoption_percent": mean(r["next_q2_adoption_percent"] for r in selected) if n else None,
+                "mean_change_pp": mean(changes) if n else None,
+                "median_change_pp": median(changes) if n else None,
+                "increase_pairs": directions["increase"], "decrease_pairs": directions["decrease"],
+                "no_change_pairs": directions["no_change"],
+                "zero_to_zero_pairs": sum(r["zero_to_zero"] for r in selected)})
+    return result
+
+
+def _summary_mean_text(number):
+    rounded = number.quantize(Decimal("0.001"), rounding=ROUND_HALF_UP)
+    return format(abs(rounded) if rounded == 0 else rounded, ".3f")
+
+
+def _week3_csv(path, rows, fields=None, *, rounded_fields=()):
+    fields = tuple(fields or rows[0])
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({k: (_summary_mean_text(v) if k in rounded_fields else _decimal_text(v))
+                             if isinstance(v, Decimal) else "" if v is None else v
+                             for k, v in row.items()})
+
+
+def _week3_findings(rows, upstream):
+    primary = [r for r in rows if r["eligible_primary"]]
+    sensitivity = [r for r in rows if r["eligible_sensitivity"]]
+    additional = [r for r in sensitivity if not r["eligible_primary"]]
+    def displayed_mean(records, field, *, signed=False):
+        if not records:
+            return "not available"
+        value = mean(r[field] for r in records)
+        return format(value, "+.1f" if signed else ".1f")
+    finance_primary = [r for r in primary if r["industry_code"] == "52"]
+    finance_sensitivity = [r for r in sensitivity if r["industry_code"] == "52"]
+    numeric = sum(r["both_numeric"] for r in rows)
+    zero = sum(r["change_direction"] == "no_change" for r in primary)
+    zero_to_zero = sum(r["zero_to_zero"] for r in primary)
+    under_one = sum(r["both_numeric"] and abs(r["adoption_change_pp"]) < 1 for r in primary)
+    relation = ("coincides with" if all(r["both_numeric"] == r["eligible_sensitivity"] for r in rows)
+                else "differs from")
+    return ("# Week 3 development transitions: preliminary findings\n\n"
+        f"Input status: `{upstream['status']}`; `dataset_frozen={str(upstream['dataset_frozen']).lower()}`. "
+        "Outputs await review; input freeze status is not transition acceptance or training permission.\n\n"
+        f"The 208 candidate 2024→2025 Q2 actual-use pairs contain {len(primary)} primary A–D pairs "
+        f"and {len(sensitivity)} A–E sensitivity pairs. {numeric} pairs have both estimates numeric; "
+        f"numeric availability {relation} sensitivity eligibility in this input. "
+        "They remain distinct definitions. Both earlier references pass pairwise pipeline consistency checks; "
+        "shared extraction logic means these checks are not independent validation.\n\n"
+        f"Among the {len(primary)} primary pairs, {zero} have no change in the published estimate, "
+        f"including {zero_to_zero} zero-to-zero pairs. {under_one} have absolute change below 1 p.p., "
+        f"including those {zero} unchanged pairs. Differences describe published percentages, "
+        "not statistical significance or population stability; rounded estimates may hide change.\n\n"
+        f"Including E-quality pairs changes the mean change from {displayed_mean(primary, 'adoption_change_pp', signed=True)} "
+        f"to {displayed_mean(sensitivity, 'adoption_change_pp', signed=True)} p.p. The {len(additional)} additional pairs "
+        f"have mean published adoption of {displayed_mean(additional, 'prior_q2_adoption_percent')}% in 2024 and "
+        f"{displayed_mean(additional, 'next_q2_adoption_percent')}% in 2025, compared with "
+        f"{displayed_mean(primary, 'prior_q2_adoption_percent')}% and {displayed_mean(primary, 'next_q2_adoption_percent')}% "
+        f"in the primary sample. Finance and insurance changes from n={len(finance_primary)} "
+        f"({displayed_mean(finance_primary, 'adoption_change_pp', signed=True)} p.p.) to n={len(finance_sensitivity)} "
+        f"({displayed_mean(finance_sensitivity, 'adoption_change_pp', signed=True)} p.p.). "
+        "These descriptive differences reflect sample composition, not evidence of bias or improved prediction; "
+        "primary industry summaries with n < 5 require particular caution.\n\n"
+        "Summary tables use the same paired sample for both years, with n, candidate denominators, "
+        "mean and median changes. Only exported summary means are rounded to three decimal places "
+        "(ROUND_HALF_UP); internal calculations, paired changes and model estimates are not rounded. "
+        "`n < 5` is a descriptive review flag, not an inferential cutoff. "
+        "Segment averages are unweighted, are not national business-adoption estimates, and support "
+        "no causal or long-term trend claims. EDA and graphics remain with their assigned owners.\n\n"
+        "No 2026 observation file is opened and no 2025→2026 pair is constructed. Q3 and contextual "
+        "sources are excluded. No model is fitted or scored. The development exports retain the existing "
+        "seven-column model schema; eligibility flags and changes remain in the master table and are "
+        "not predictors. Re-run from the reviewed frozen bundle before agreeing on an official model input.\n")
+
+
+def build_development_transitions(*, panel_path, lineage_path, manifest_path,
+                                 eligibility_reference_path, model_reference_path, output_dir):
+    """Week 3 entry point: validate and reconcile fully before publishing a new bundle.
+
+    Never overwrite an existing bundle or the historical Week 2/model package.
+    Future accepted handoffs must retain this reviewed contract or receive an
+    explicit adapter review; no 'latest' discovery or silent format conversion.
+    """
+    requested_destination = Path(output_dir)
+    _require(not requested_destination.exists() and not requested_destination.is_symlink(),
+             "New output directory required; refusing overwrite")
+    # Resolve system aliases such as macOS /var -> /private/var before staging.
+    destination = requested_destination.resolve()
+    _require("processed" not in destination.parts and "model_package" not in destination.parts,
+             "Do not replace accepted data or the historical model package")
+    input_paths = [Path(p).resolve() for p in (panel_path, lineage_path, manifest_path,
+                                             eligibility_reference_path, model_reference_path)]
+    _require(all(not p.is_relative_to(destination) for p in input_paths), "Output directory cannot contain an input")
+    endpoints, upstream, inputs = read_development_panel(panel_path=panel_path,
+        lineage_path=lineage_path, manifest_path=manifest_path)
+    rows = development_transition_rows(endpoints)
+    counts = check_controls(rows)
+    for role, path in (("eligibility_reference", eligibility_reference_path),
+                       ("model_reference", model_reference_path)):
+        data = _input_bytes(path)
+        inputs[role] = {"filename": Path(path).name, "sha256": _fingerprint(data)}
+        if role == "eligibility_reference":
+            eligibility_check = compare_eligibility_reference(rows, data)
+        else:
+            model_check = compare_model_reference(rows, data)
+    summaries = summarize_development_changes(rows)
+    prior_pinned_hash = upstream.get("provenance", {}).get("shared_files_sha256", {}).get("transition_dataset.py")
+    module_hash = _fingerprint(Path(__file__).read_bytes())
+    result = {"schema_version": "week3-development-transitions-v1", "status": upstream["status"],
+        "dataset_frozen": upstream["dataset_frozen"], "transition_review_status": "PENDING_REVIEW",
+        "official_model_input": False, "models_fitted": False, "models_scored": False,
+        "scope": "Q2 actual use only; 2024→2025 development transition", "years": [2024, 2025],
+        "protected_outcomes_accessed": False, "future_transition_constructed": False,
+        "inputs": inputs, "module_sha256": module_hash, "counts": counts,
+        "availability": dict(Counter(
+            "both_numeric" if r["both_numeric"] else "only_2024" if r["predictor_numeric_available"]
+            else "only_2025" if r["target_numeric_available"] else "neither_numeric" for r in rows)),
+        "reconciliations": {"week2_eligibility": eligibility_check, "historical_development": model_check},
+        "independent_validation": "Separate preprocessing/sample review and team freeze decision",
+        "model_schema": list(MODEL_FIELDS), "predictor_allowlist": list(MODEL_PREDICTORS),
+        "summary_export": {"rounded_fields": list(SUMMARY_MEAN_FIELDS), "decimal_places": 3,
+            "rounding": "ROUND_HALF_UP", "negative_zero_normalized": True,
+            "internal_calculations_rounded": False, "pair_and_model_estimates_rounded": False},
+        "small_group_convention": "n < 5; descriptive flag only; no inference implied",
+        "label_source": "Keyed source_lineage.csv from the same checked input bundle",
+        "input_boundary": "Three explicit handoff files plus two development-only reference CSVs; no source scan",
+        "upstream_builder_dependency": {"reviewed_transition_sha256": prior_pinned_hash,
+            "new_module_differs_from_pin": module_hash != prior_pinned_hash,
+            "coordination": "Keep the old pinned snapshot for reproduction; Carlos reviews any pin/commit update and rebuild."},
+        "interpretation": "Published-estimate percentage-point change; unweighted paired segment summaries; no significance claims",
+    }
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    stage = Path(tempfile.mkdtemp(prefix=".week3-transition-stage-", dir=destination.parent))
+    try:
+        _week3_csv(stage / "transition_pairs.csv", rows)
+        _week3_csv(stage / "change_summary.csv", summaries, rounded_fields=SUMMARY_MEAN_FIELDS)
+        for sample, name in (("primary", "development.csv"), ("sensitivity", "sensitivity_development.csv")):
+            _week3_csv(stage / name, model_development_rows(rows, sample=sample), MODEL_FIELDS)
+        (stage / "transition_findings.md").write_text(_week3_findings(rows, upstream), encoding="utf-8")
+        result["output_sha256"] = {name: _fingerprint((stage / name).read_bytes()) for name in
+            ("transition_pairs.csv", "change_summary.csv", "development.csv", "sensitivity_development.csv", "transition_findings.md")}
+        (stage / "transition_manifest.json").write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        _require(not destination.exists(), "Destination appeared during staging; refusing overwrite")
+        stage.rename(destination)
+    finally:
+        if stage.exists():
+            shutil.rmtree(stage)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source-root", required=True, type=Path,
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--source-root", type=Path,
                         help="Package/repository root containing data/raw and the two original CSVs")
-    parser.add_argument("--output-root", type=Path, default=ROOT / "outputs/tables")
+    mode.add_argument("--panel", type=Path, help="Explicit Week 3 development panel CSV")
+    parser.add_argument("--lineage", type=Path)
+    parser.add_argument("--panel-manifest", type=Path)
+    parser.add_argument("--eligibility-reference", type=Path)
+    parser.add_argument("--model-reference", type=Path)
+    parser.add_argument("--output-root", type=Path)
     parser.add_argument("--audit-src-dir", type=Path,
                         help="Explicit src folder containing the published data_audit.py and config")
     args = parser.parse_args()
+    week3_args = (args.lineage, args.panel_manifest, args.eligibility_reference, args.model_reference)
+    if args.panel and (not all(week3_args) or args.output_root is None or args.audit_src_dir is not None):
+        parser.error("Week 3 requires --lineage, --panel-manifest, --eligibility-reference, --model-reference, --output-root; no --audit-src-dir")
+    if args.source_root and any(week3_args):
+        parser.error("Week 3 handoff arguments cannot be mixed with the legacy source mode")
     try:
+        if args.panel:
+            result = build_development_transitions(panel_path=args.panel, lineage_path=args.lineage,
+                manifest_path=args.panel_manifest, eligibility_reference_path=args.eligibility_reference,
+                model_reference_path=args.model_reference, output_dir=args.output_root)
+            print(json.dumps({"counts": result["counts"], "status": result["status"],
+                              "dataset_frozen": result["dataset_frozen"], "output_dir": str(args.output_root)}, sort_keys=True))
+            return
         paths = build_transition_eligibility(source_root=args.source_root, tables_dir=args.output_root,
                                               audit_src_dir=args.audit_src_dir)
-    except (ValueError, FileNotFoundError) as exc:
+    except (ValueError, OSError) as exc:
         parser.exit(1, f"Transition assessment stopped: {exc}\n")
     print(f"Saved {len(paths)} outputs for 2024 to 2025. No models fitted.")
     for path in paths:

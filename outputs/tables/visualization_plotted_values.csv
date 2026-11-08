@@ -1,0 +1,155 @@
+figure,variant,category,series,value,unit,denominator,source_table,source_column,source_key
+geographic_selection,report,Alberta,2025,15,retained domain pairs,16,selection_geography,retained_pairs,2025|Alberta
+geographic_selection,report,Alberta,2026,14,retained domain pairs,16,selection_geography,retained_pairs,2026|Alberta
+geographic_selection,report,Ontario,2025,15,retained domain pairs,16,selection_geography,retained_pairs,2025|Ontario
+geographic_selection,report,Ontario,2026,13,retained domain pairs,16,selection_geography,retained_pairs,2026|Ontario
+geographic_selection,report,British Columbia,2025,14,retained domain pairs,16,selection_geography,retained_pairs,2025|British Columbia
+geographic_selection,report,British Columbia,2026,13,retained domain pairs,16,selection_geography,retained_pairs,2026|British Columbia
+geographic_selection,report,Saskatchewan,2025,14,retained domain pairs,16,selection_geography,retained_pairs,2025|Saskatchewan
+geographic_selection,report,Saskatchewan,2026,14,retained domain pairs,16,selection_geography,retained_pairs,2026|Saskatchewan
+geographic_selection,report,Manitoba,2025,13,retained domain pairs,16,selection_geography,retained_pairs,2025|Manitoba
+geographic_selection,report,Manitoba,2026,12,retained domain pairs,16,selection_geography,retained_pairs,2026|Manitoba
+geographic_selection,report,Quebec,2025,13,retained domain pairs,16,selection_geography,retained_pairs,2025|Quebec
+geographic_selection,report,Quebec,2026,12,retained domain pairs,16,selection_geography,retained_pairs,2026|Quebec
+geographic_selection,report,Newfoundland and Labrador,2025,12,retained domain pairs,16,selection_geography,retained_pairs,2025|Newfoundland and Labrador
+geographic_selection,report,Newfoundland and Labrador,2026,11,retained domain pairs,16,selection_geography,retained_pairs,2026|Newfoundland and Labrador
+geographic_selection,report,New Brunswick,2025,11,retained domain pairs,16,selection_geography,retained_pairs,2025|New Brunswick
+geographic_selection,report,New Brunswick,2026,12,retained domain pairs,16,selection_geography,retained_pairs,2026|New Brunswick
+geographic_selection,report,Yukon,2025,11,retained domain pairs,16,selection_geography,retained_pairs,2025|Yukon
+geographic_selection,report,Yukon,2026,7,retained domain pairs,16,selection_geography,retained_pairs,2026|Yukon
+geographic_selection,report,Northwest Territories,2025,10,retained domain pairs,16,selection_geography,retained_pairs,2025|Northwest Territories
+geographic_selection,report,Northwest Territories,2026,10,retained domain pairs,16,selection_geography,retained_pairs,2026|Northwest Territories
+geographic_selection,report,Nunavut,2025,10,retained domain pairs,16,selection_geography,retained_pairs,2025|Nunavut
+geographic_selection,report,Nunavut,2026,9,retained domain pairs,16,selection_geography,retained_pairs,2026|Nunavut
+geographic_selection,report,Nova Scotia,2025,9,retained domain pairs,16,selection_geography,retained_pairs,2025|Nova Scotia
+geographic_selection,report,Nova Scotia,2026,10,retained domain pairs,16,selection_geography,retained_pairs,2026|Nova Scotia
+geographic_selection,report,Prince Edward Island,2025,9,retained domain pairs,16,selection_geography,retained_pairs,2025|Prince Edward Island
+geographic_selection,report,Prince Edward Island,2026,9,retained domain pairs,16,selection_geography,retained_pairs,2026|Prince Edward Island
+industry_selection,report,11,2025,13,retained domain pairs,13,selection_industry,retained_pairs,2025|11
+industry_selection,report,11,2026,12,retained domain pairs,13,selection_industry,retained_pairs,2026|11
+industry_selection,report,23,2025,13,retained domain pairs,13,selection_industry,retained_pairs,2025|23
+industry_selection,report,23,2026,12,retained domain pairs,13,selection_industry,retained_pairs,2026|23
+industry_selection,report,44-45,2025,12,retained domain pairs,13,selection_industry,retained_pairs,2025|44-45
+industry_selection,report,44-45,2026,11,retained domain pairs,13,selection_industry,retained_pairs,2026|44-45
+industry_selection,report,48-49,2025,12,retained domain pairs,13,selection_industry,retained_pairs,2025|48-49
+industry_selection,report,48-49,2026,11,retained domain pairs,13,selection_industry,retained_pairs,2026|48-49
+industry_selection,report,62,2025,12,retained domain pairs,13,selection_industry,retained_pairs,2025|62
+industry_selection,report,62,2026,10,retained domain pairs,13,selection_industry,retained_pairs,2026|62
+industry_selection,report,72,2025,12,retained domain pairs,13,selection_industry,retained_pairs,2025|72
+industry_selection,report,72,2026,12,retained domain pairs,13,selection_industry,retained_pairs,2026|72
+industry_selection,report,81,2025,12,retained domain pairs,13,selection_industry,retained_pairs,2025|81
+industry_selection,report,81,2026,11,retained domain pairs,13,selection_industry,retained_pairs,2026|81
+industry_selection,report,31-33,2025,11,retained domain pairs,13,selection_industry,retained_pairs,2025|31-33
+industry_selection,report,31-33,2026,11,retained domain pairs,13,selection_industry,retained_pairs,2026|31-33
+industry_selection,report,56,2025,10,retained domain pairs,13,selection_industry,retained_pairs,2025|56
+industry_selection,report,56,2026,11,retained domain pairs,13,selection_industry,retained_pairs,2026|56
+industry_selection,report,71,2025,10,retained domain pairs,13,selection_industry,retained_pairs,2025|71
+industry_selection,report,71,2026,8,retained domain pairs,13,selection_industry,retained_pairs,2026|71
+industry_selection,report,21,2025,9,retained domain pairs,13,selection_industry,retained_pairs,2025|21
+industry_selection,report,21,2026,10,retained domain pairs,13,selection_industry,retained_pairs,2026|21
+industry_selection,report,41,2025,9,retained domain pairs,13,selection_industry,retained_pairs,2025|41
+industry_selection,report,41,2026,8,retained domain pairs,13,selection_industry,retained_pairs,2026|41
+industry_selection,report,53,2025,8,retained domain pairs,13,selection_industry,retained_pairs,2025|53
+industry_selection,report,53,2026,7,retained domain pairs,13,selection_industry,retained_pairs,2026|53
+industry_selection,report,54,2025,6,retained domain pairs,13,selection_industry,retained_pairs,2025|54
+industry_selection,report,54,2026,6,retained domain pairs,13,selection_industry,retained_pairs,2026|54
+industry_selection,report,51,2025,4,retained domain pairs,13,selection_industry,retained_pairs,2025|51
+industry_selection,report,51,2026,5,retained domain pairs,13,selection_industry,retained_pairs,2026|51
+industry_selection,report,52,2025,3,retained domain pairs,13,selection_industry,retained_pairs,2025|52
+industry_selection,report,52,2026,1,retained domain pairs,13,selection_industry,retained_pairs,2026|52
+industry_eda,report,54,2024,8,mean domain percentage,6,industry_eda_matched,mean_2024_pct,54
+industry_eda,report,54,2025,21.8666666667,mean domain percentage,6,industry_eda_matched,mean_2025_pct,54
+industry_eda,report,54,matched coverage,6,retained domain pairs,13,industry_eda_matched,matched_AD_n,54
+industry_eda,report,52,2024,6.83333333333,mean domain percentage,3,industry_eda_matched,mean_2024_pct,52
+industry_eda,report,52,2025,19.4,mean domain percentage,3,industry_eda_matched,mean_2025_pct,52
+industry_eda,report,52,matched coverage,3,retained domain pairs,13,industry_eda_matched,matched_AD_n,52
+industry_eda,report,51,2024,7.475,mean domain percentage,4,industry_eda_matched,mean_2024_pct,51
+industry_eda,report,51,2025,16.8,mean domain percentage,4,industry_eda_matched,mean_2025_pct,51
+industry_eda,report,51,matched coverage,4,retained domain pairs,13,industry_eda_matched,matched_AD_n,51
+industry_eda,report,62,2024,4.95,mean domain percentage,12,industry_eda_matched,mean_2024_pct,62
+industry_eda,report,62,2025,11.5833333333,mean domain percentage,12,industry_eda_matched,mean_2025_pct,62
+industry_eda,report,62,matched coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,62
+industry_eda,report,71,2024,6.79,mean domain percentage,10,industry_eda_matched,mean_2024_pct,71
+industry_eda,report,71,2025,9.62,mean domain percentage,10,industry_eda_matched,mean_2025_pct,71
+industry_eda,report,71,matched coverage,10,retained domain pairs,13,industry_eda_matched,matched_AD_n,71
+industry_eda,report,53,2024,6.1,mean domain percentage,8,industry_eda_matched,mean_2024_pct,53
+industry_eda,report,53,2025,8.575,mean domain percentage,8,industry_eda_matched,mean_2025_pct,53
+industry_eda,report,53,matched coverage,8,retained domain pairs,13,industry_eda_matched,matched_AD_n,53
+industry_eda,report,31-33,2024,2.22727272727,mean domain percentage,11,industry_eda_matched,mean_2024_pct,31-33
+industry_eda,report,31-33,2025,7.9,mean domain percentage,11,industry_eda_matched,mean_2025_pct,31-33
+industry_eda,report,31-33,matched coverage,11,retained domain pairs,13,industry_eda_matched,matched_AD_n,31-33
+industry_eda,report,56,2024,5.48,mean domain percentage,10,industry_eda_matched,mean_2024_pct,56
+industry_eda,report,56,2025,6.15,mean domain percentage,10,industry_eda_matched,mean_2025_pct,56
+industry_eda,report,56,matched coverage,10,retained domain pairs,13,industry_eda_matched,matched_AD_n,56
+industry_eda,report,41,2024,6.24444444444,mean domain percentage,9,industry_eda_matched,mean_2024_pct,41
+industry_eda,report,41,2025,5.55555555556,mean domain percentage,9,industry_eda_matched,mean_2025_pct,41
+industry_eda,report,41,matched coverage,9,retained domain pairs,13,industry_eda_matched,matched_AD_n,41
+industry_eda,report,81,2024,4.35,mean domain percentage,12,industry_eda_matched,mean_2024_pct,81
+industry_eda,report,81,2025,4.29166666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,81
+industry_eda,report,81,matched coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,81
+industry_eda,report,44-45,2024,2.63333333333,mean domain percentage,12,industry_eda_matched,mean_2024_pct,44-45
+industry_eda,report,44-45,2025,3.66666666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,44-45
+industry_eda,report,44-45,matched coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,44-45
+industry_eda,report,21,2024,1.98888888889,mean domain percentage,9,industry_eda_matched,mean_2024_pct,21
+industry_eda,report,21,2025,3.08888888889,mean domain percentage,9,industry_eda_matched,mean_2025_pct,21
+industry_eda,report,21,matched coverage,9,retained domain pairs,13,industry_eda_matched,matched_AD_n,21
+industry_eda,report,23,2024,1.2,mean domain percentage,13,industry_eda_matched,mean_2024_pct,23
+industry_eda,report,23,2025,3.04615384615,mean domain percentage,13,industry_eda_matched,mean_2025_pct,23
+industry_eda,report,23,matched coverage,13,retained domain pairs,13,industry_eda_matched,matched_AD_n,23
+industry_eda,report,72,2024,1.78333333333,mean domain percentage,12,industry_eda_matched,mean_2024_pct,72
+industry_eda,report,72,2025,2.46666666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,72
+industry_eda,report,72,matched coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,72
+industry_eda,report,48-49,2024,1.26666666667,mean domain percentage,12,industry_eda_matched,mean_2024_pct,48-49
+industry_eda,report,48-49,2025,2.18333333333,mean domain percentage,12,industry_eda_matched,mean_2025_pct,48-49
+industry_eda,report,48-49,matched coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,48-49
+industry_eda,report,11,2024,0.323076923077,mean domain percentage,13,industry_eda_matched,mean_2024_pct,11
+industry_eda,report,11,2025,1.26153846154,mean domain percentage,13,industry_eda_matched,mean_2025_pct,11
+industry_eda,report,11,matched coverage,13,retained domain pairs,13,industry_eda_matched,matched_AD_n,11
+industry_eda,presentation,11,coverage,13,retained domain pairs,13,industry_eda_matched,matched_AD_n,11
+industry_eda,presentation,11,2025 mean,1.26153846154,mean domain percentage,13,industry_eda_matched,mean_2025_pct,11
+industry_eda,presentation,21,coverage,9,retained domain pairs,13,industry_eda_matched,matched_AD_n,21
+industry_eda,presentation,21,2025 mean,3.08888888889,mean domain percentage,9,industry_eda_matched,mean_2025_pct,21
+industry_eda,presentation,23,coverage,13,retained domain pairs,13,industry_eda_matched,matched_AD_n,23
+industry_eda,presentation,23,2025 mean,3.04615384615,mean domain percentage,13,industry_eda_matched,mean_2025_pct,23
+industry_eda,presentation,31-33,coverage,11,retained domain pairs,13,industry_eda_matched,matched_AD_n,31-33
+industry_eda,presentation,31-33,2025 mean,7.9,mean domain percentage,11,industry_eda_matched,mean_2025_pct,31-33
+industry_eda,presentation,41,coverage,9,retained domain pairs,13,industry_eda_matched,matched_AD_n,41
+industry_eda,presentation,41,2025 mean,5.55555555556,mean domain percentage,9,industry_eda_matched,mean_2025_pct,41
+industry_eda,presentation,44-45,coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,44-45
+industry_eda,presentation,44-45,2025 mean,3.66666666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,44-45
+industry_eda,presentation,48-49,coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,48-49
+industry_eda,presentation,48-49,2025 mean,2.18333333333,mean domain percentage,12,industry_eda_matched,mean_2025_pct,48-49
+industry_eda,presentation,51,coverage,4,retained domain pairs,13,industry_eda_matched,matched_AD_n,51
+industry_eda,presentation,51,2025 mean,16.8,mean domain percentage,4,industry_eda_matched,mean_2025_pct,51
+industry_eda,presentation,52,coverage,3,retained domain pairs,13,industry_eda_matched,matched_AD_n,52
+industry_eda,presentation,52,2025 mean,19.4,mean domain percentage,3,industry_eda_matched,mean_2025_pct,52
+industry_eda,presentation,53,coverage,8,retained domain pairs,13,industry_eda_matched,matched_AD_n,53
+industry_eda,presentation,53,2025 mean,8.575,mean domain percentage,8,industry_eda_matched,mean_2025_pct,53
+industry_eda,presentation,54,coverage,6,retained domain pairs,13,industry_eda_matched,matched_AD_n,54
+industry_eda,presentation,54,2025 mean,21.8666666667,mean domain percentage,6,industry_eda_matched,mean_2025_pct,54
+industry_eda,presentation,56,coverage,10,retained domain pairs,13,industry_eda_matched,matched_AD_n,56
+industry_eda,presentation,56,2025 mean,6.15,mean domain percentage,10,industry_eda_matched,mean_2025_pct,56
+industry_eda,presentation,62,coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,62
+industry_eda,presentation,62,2025 mean,11.5833333333,mean domain percentage,12,industry_eda_matched,mean_2025_pct,62
+industry_eda,presentation,71,coverage,10,retained domain pairs,13,industry_eda_matched,matched_AD_n,71
+industry_eda,presentation,71,2025 mean,9.62,mean domain percentage,10,industry_eda_matched,mean_2025_pct,71
+industry_eda,presentation,72,coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,72
+industry_eda,presentation,72,2025 mean,2.46666666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,72
+industry_eda,presentation,81,coverage,12,retained domain pairs,13,industry_eda_matched,matched_AD_n,81
+industry_eda,presentation,81,2025 mean,4.29166666667,mean domain percentage,12,industry_eda_matched,mean_2025_pct,81
+selection_sensitivity,report,A-C,retained,132,retained domain pairs,208,selection_sensitivity_regimes,retained_n,A-C
+selection_sensitivity,report,A-C,GEO,0.0407925407925,total variation distance,1,selection_sensitivity_distances,total_variation,A-C|GEO
+selection_sensitivity,report,A-C,NAICS,0.166666666667,total variation distance,1,selection_sensitivity_distances,total_variation,A-C|NAICS
+selection_sensitivity,report,A-D,retained,156,retained domain pairs,208,selection_sensitivity_regimes,retained_n,A-D
+selection_sensitivity,report,A-D,GEO,0.0769230769231,total variation distance,1,selection_sensitivity_distances,total_variation,A-D|GEO
+selection_sensitivity,report,A-D,NAICS,0.125,total variation distance,1,selection_sensitivity_distances,total_variation,A-D|NAICS
+selection_sensitivity,report,A-E,retained,193,retained domain pairs,208,selection_sensitivity_regimes,retained_n,A-E
+selection_sensitivity,report,A-E,GEO,0.0538062973296,total variation distance,1,selection_sensitivity_distances,total_variation,A-E|GEO
+selection_sensitivity,report,A-E,NAICS,0.0291450777202,total variation distance,1,selection_sensitivity_distances,total_variation,A-E|NAICS
+selection_sensitivity,presentation,A-C,retained,132,domain pairs,208,selection_sensitivity_regimes,retained_n,A-C
+selection_sensitivity,presentation,A-C,excluded,76,domain pairs,208,selection_sensitivity_regimes,excluded_n,A-C
+selection_sensitivity,presentation,A-D,retained,156,domain pairs,208,selection_sensitivity_regimes,retained_n,A-D
+selection_sensitivity,presentation,A-D,excluded,52,domain pairs,208,selection_sensitivity_regimes,excluded_n,A-D
+selection_sensitivity,presentation,A-E,retained,193,domain pairs,208,selection_sensitivity_regimes,retained_n,A-E
+selection_sensitivity,presentation,A-E,excluded,15,domain pairs,208,selection_sensitivity_regimes,excluded_n,A-E
+selection_sensitivity,presentation,A-E,additional E,37,domain pairs,208,selection_sensitivity_regimes,retained_n[A-E]-retained_n[A-D],A-E minus A-D

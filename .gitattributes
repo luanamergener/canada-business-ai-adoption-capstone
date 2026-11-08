@@ -16,3 +16,12 @@
 /src/config/data_audit_sources.json text eol=lf
 /docs/visual_standards.md text eol=lf
 /validation_inputs/w1_01_2024_2025.json text eol=lf
+
+# Statistical findings: preserve reviewed snapshot bytes and deterministic exports.
+/data/reference/statistical_findings/** -text
+/config/statistical_findings_sources.json text eol=lf
+/src/statistical_findings.py text eol=lf
+/tests/test_statistical_findings.py text eol=lf
+/docs/statistical_findings.md text eol=lf
+/reports/statistical_findings.md text eol=lf
+/outputs/analysis/statistical_findings.csv -text

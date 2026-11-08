@@ -1,0 +1,52 @@
+{
+  "status": "PASSED_SCOPED_PANEL_CHECKS",
+  "dataset_status": "PROVISIONAL_NOT_ACCEPTED",
+  "dataset_frozen": false,
+  "panel_rows": 416,
+  "lineage_rows": 416,
+  "years": [
+    2024,
+    2025
+  ],
+  "geographies": 13,
+  "industry_categories": 16,
+  "panel_sha256": "b622aa18f1b357d80390faa59443fdbdfb6596cf8e7a9a4d4760bb53e778fb7b",
+  "lineage_sha256": "a24b56cdf53655273389719d9998f65686b2d2e45265961e6de628a0610ba6f8",
+  "scope": "Panel structure, values and internal lineage consistency. No source-archive reparse or independent provenance authentication.",
+  "limitations": [
+    "Industry count checked; exact industry-code mapping needs reviewed contract.",
+    "Quality bands are not exact uncertainty variances.",
+    "No transition eligibility, training or dataset-freeze approval.",
+    "Source SHA-256 format checked; raw-source bytes not authenticated."
+  ],
+  "annual_samples": {
+    "primary_AD": [
+      {
+        "Year": 2024,
+        "candidate_n": 208,
+        "eligible_n": 194,
+        "published_zero_n": 53
+      },
+      {
+        "Year": 2025,
+        "candidate_n": 208,
+        "eligible_n": 167,
+        "published_zero_n": 37
+      }
+    ],
+    "sensitivity_AE": [
+      {
+        "Year": 2024,
+        "candidate_n": 208,
+        "eligible_n": 201,
+        "published_zero_n": 53
+      },
+      {
+        "Year": 2025,
+        "candidate_n": 208,
+        "eligible_n": 199,
+        "published_zero_n": 37
+      }
+    ]
+  }
+}

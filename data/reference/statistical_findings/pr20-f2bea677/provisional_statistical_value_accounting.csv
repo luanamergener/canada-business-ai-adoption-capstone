@@ -1,0 +1,15 @@
+﻿Year,actual_value_state,actual_quality,segment_year_n
+2024,numeric,A,118
+2024,numeric,B,34
+2024,numeric,C,29
+2024,numeric,D,13
+2024,numeric,E,7
+2024,quality_unpublished,F,5
+2024,unavailable,..,2
+2025,numeric,A,86
+2025,numeric,B,35
+2025,numeric,C,25
+2025,numeric,D,21
+2025,numeric,E,32
+2025,quality_unpublished,F,7
+2025,unavailable,..,2

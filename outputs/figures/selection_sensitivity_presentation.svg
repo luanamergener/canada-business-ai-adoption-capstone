@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="1152pt" height="648pt" viewBox="0 0 1152 648" version="1.1" role="img" aria-labelledby="chart-title chart-description">
+ <title id="chart-title">The retained sample ranges from 132 to 193 domains</title>
+ <desc id="chart-description">Three 100% stacked bars show retained and excluded shares of 208 candidates. A-E separates the 37 additional E-quality pairs with a hatch. A-D is the primary rule; larger samples are not claimed to be more precise or more representative.</desc><metadata>
+  <rdf:RDF>
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:title>The retained sample ranges from 132 to 193 domains</dc:title>
+    <dc:description>Three 100% stacked bars show retained and excluded shares of 208 candidates. A-E separates the 37 additional E-quality pairs with a hatch. A-D is the primary rule; larger samples are not claimed to be more precise or more representative.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>DAMO 699 Group 3</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648  L 1152 648  L 1152 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 195.84 505.44  L 990.72 505.44  L 990.72 162  L 195.84 162  z " style="fill: #ffffff" />
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 195.84 505.44  L 195.84 162  " clip-path="url(#p4b6d2a854c)" style="fill: none; stroke: #dee5eb; stroke-width: 0.7; stroke-linecap: square" />
+     </g>
+     <g id="line2d_2" />
+     <g id="text_1">
+      <text style="fill: #5b6770; font: 15px 'DejaVu Sans'; text-anchor: middle" x="195.84" y="524.837656" transform="rotate(-0 195.84 524.837656)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 394.56 505.44  L 394.56 162  " clip-path="url(#p4b6d2a854c)" style="fill: none; stroke: #dee5eb; stroke-width: 0.7; stroke-linecap: square" />
+     </g>
+     <g id="line2d_4" />
+     <g id="text_2">
+      <text style="fill: #5b6770; font: 15px 'DejaVu Sans'; text-anchor: middle" x="394.56" y="524.837656" transform="rotate(-0 394.56 524.837656)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 593.28 505.44  L 593.28 162  " clip-path="url(#p4b6d2a854c)" style="fill: none; stroke: #dee5eb; stroke-width: 0.7; stroke-linecap: square" />
+     </g>
+     <g id="line2d_6" />
+     <g id="text_3">
+      <text style="fill: #5b6770; font: 15px 'DejaVu Sans'; text-anchor: middle" x="593.28" y="524.837656" transform="rotate(-0 593.28 524.837656)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 792 505.44  L 792 162  " clip-path="url(#p4b6d2a854c)" style="fill: none; stroke: #dee5eb; stroke-width: 0.7; stroke-linecap: square" />
+     </g>
+     <g id="line2d_8" />
+     <g id="text_4">
+      <text style="fill: #5b6770; font: 15px 'DejaVu Sans'; text-anchor: middle" x="792" y="524.837656" transform="rotate(-0 792 524.837656)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 990.72 505.44  L 990.72 162  " clip-path="url(#p4b6d2a854c)" style="fill: none; stroke: #dee5eb; stroke-width: 0.7; stroke-linecap: square" />
+     </g>
+     <g id="line2d_10" />
+     <g id="text_5">
+      <text style="fill: #5b6770; font: 15px 'DejaVu Sans'; text-anchor: middle" x="990.72" y="524.837656" transform="rotate(-0 990.72 524.837656)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #172b3a; font: 16px 'DejaVu Sans'; text-anchor: middle" x="593.28" y="553.114688" transform="rotate(-0 593.28 553.114688)">Candidate domain pairs (%) • denominator = 208</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11" />
+     <g id="text_7">
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(156.7225 229.02425)">A–C</text>
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(127.895 246.94075)">Stricter</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12" />
+     <g id="text_8">
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(155.575 334.698096)">A–D</text>
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(125.0125 352.614596)">Primary</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13" />
+     <g id="text_9">
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(157.785 440.371942)">A–E</text>
+      <text style="fill: #172b3a; font: 16px 'DejaVu Sans'" transform="translate(38.515 458.288442)">Caution sensitivity</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 195.84 203.2128  L 700.283077 203.2128  L 700.283077 258.1632  L 195.84 258.1632  z " clip-path="url(#p4b6d2a854c)" style="fill: #206095" />
+   </g>
+   <g id="patch_4">
+    <path d="M 700.283077 203.2128  L 990.72 203.2128  L 990.72 258.1632  L 700.283077 258.1632  z " clip-path="url(#p4b6d2a854c)" style="fill: #dde4ea" />
+   </g>
+   <g id="patch_5">
+    <path d="M 195.84 308.886646  L 792 308.886646  L 792 363.837046  L 195.84 363.837046  z " clip-path="url(#p4b6d2a854c)" style="fill: #206095" />
+   </g>
+   <g id="patch_6">
+    <path d="M 792 308.886646  L 990.72 308.886646  L 990.72 363.837046  L 792 363.837046  z " clip-path="url(#p4b6d2a854c)" style="fill: #dde4ea" />
+   </g>
+   <g id="patch_7">
+    <path d="M 195.84 414.560492  L 792 414.560492  L 792 469.510892  L 195.84 469.510892  z " clip-path="url(#p4b6d2a854c)" style="fill: #206095" />
+   </g>
+   <g id="patch_8">
+    <path d="M 792 414.560492  L 933.396923 414.560492  L 933.396923 469.510892  L 792 469.510892  z " clip-path="url(#p4b6d2a854c)" style="fill: url(#hda143ebc31); stroke: #a65a00; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_9">
+    <path d="M 933.396923 414.560492  L 990.72 414.560492  L 990.72 469.510892  L 933.396923 469.510892  z " clip-path="url(#p4b6d2a854c)" style="fill: #dde4ea" />
+   </g>
+   <g id="patch_10">
+    <path d="M 195.84 505.44  L 990.72 505.44  " style="fill: none; stroke: #dee5eb; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffffff; font: 700 19px 'DejaVu Sans'; text-anchor: middle" x="448.061538" y="235.930813" transform="rotate(-0 448.061538 235.930813)">132 retained</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #172b3a; font: 17px 'DejaVu Sans'; text-anchor: middle" x="845.501538" y="235.378938" transform="rotate(-0 845.501538 235.378938)">76</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 225.576844)">132/208</text>
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 245.732906)">63.5%</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 700 19px 'DejaVu Sans'; text-anchor: middle" x="493.92" y="341.604659" transform="rotate(-0 493.92 341.604659)">156 retained</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #172b3a; font: 17px 'DejaVu Sans'; text-anchor: middle" x="891.36" y="341.052784" transform="rotate(-0 891.36 341.052784)">52</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 331.25069)">156/208</text>
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 351.406752)">75.0%</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 700 19px 'DejaVu Sans'; text-anchor: middle" x="493.92" y="447.278505" transform="rotate(-0 493.92 447.278505)">156 retained</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #172b3a; font: 700 17px 'DejaVu Sans'; text-anchor: middle" x="862.698462" y="446.72663" transform="rotate(-0 862.698462 446.72663)">+37 E</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #172b3a; font: 17px 'DejaVu Sans'; text-anchor: middle" x="962.058462" y="446.72663" transform="rotate(-0 962.058462 446.72663)">15</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 436.924536)">193/208</text>
+    <text style="fill: #172b3a; font: 700 18px 'DejaVu Sans'" transform="translate(1018.5408 457.080599)">92.8%</text>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="fill: #172b3a; font: 700 26px 'DejaVu Sans'; text-anchor: start" x="40.32" y="48.915938" transform="rotate(-0 40.32 48.915938)">The retained sample ranges from 132 to 193 domains</text>
+  </g>
+  <g id="text_21">
+   <text style="fill: #5b6770; font: 16px 'DejaVu Sans'; text-anchor: start" x="40.32" y="82.1415" transform="rotate(-0 40.32 82.1415)">2024–25 • Primary A–D retains 156 of 208 candidate domains</text>
+  </g>
+  <g id="text_22">
+   <text style="fill: #5b6770; font: 11.5px 'DejaVu Sans'" transform="translate(40.32 608.303234)">A–E adds 37 caution-quality pairs; more coverage does not mean greater precision.</text>
+   <text style="fill: #5b6770; font: 11.5px 'DejaVu Sans'" transform="translate(40.32 622.928359)">Nine excluded 2025 outcomes remain unknown. No imputation, model fitting or 2026 outcome analysis.</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_11">
+    <path d="M 208.44 146.357812  L 236.44 146.357812  L 236.44 136.557812  L 208.44 136.557812  z " style="fill: #206095; stroke: #206095; stroke-linejoin: miter" />
+   </g>
+   <g id="text_23">
+    <text style="fill: #172b3a; font: 14px 'DejaVu Sans'; text-anchor: start" x="247.64" y="146.357812" transform="rotate(-0 247.64 146.357812)">Retained under row’s A–C/A–D rule</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 519.24 146.357812  L 547.24 146.357812  L 547.24 136.557812  L 519.24 136.557812  z " style="fill: url(#hda143ebc31); stroke: #a65a00; stroke-linejoin: miter" />
+   </g>
+   <g id="text_24">
+    <text style="fill: #172b3a; font: 14px 'DejaVu Sans'; text-anchor: start" x="558.44" y="146.357812" transform="rotate(-0 558.44 146.357812)">Additional E-quality pairs</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 761.81625 146.357812  L 789.81625 146.357812  L 789.81625 136.557812  L 761.81625 136.557812  z " style="fill: #dde4ea; stroke: #dde4ea; stroke-linejoin: miter" />
+   </g>
+   <g id="text_25">
+    <text style="fill: #172b3a; font: 14px 'DejaVu Sans'; text-anchor: start" x="801.01625" y="146.357812" transform="rotate(-0 801.01625 146.357812)">Excluded</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4b6d2a854c">
+   <rect x="195.84" y="162" width="794.88" height="343.44" />
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="hda143ebc31" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#e7c179" />
+   <path d="M -36 36  L 36 -36  M -32 40  L 40 -32  M -28 44  L 44 -28  M -24 48  L 48 -24  M -20 52  L 52 -20  M -16 56  L 56 -16  M -12 60  L 60 -12  M -8 64  L 64 -8  M -4 68  L 68 -4  M 0 72  L 72 0  M 4 76  L 76 4  M 8 80  L 80 8  M 12 84  L 84 12  M 16 88  L 88 16  M 20 92  L 92 20  M 24 96  L 96 24  M 28 100  L 100 28  M 32 104  L 104 32  M 36 108  L 108 36  " style="fill: #a65a00; stroke: #a65a00; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter" />
+  </pattern>
+ </defs>
+</svg>

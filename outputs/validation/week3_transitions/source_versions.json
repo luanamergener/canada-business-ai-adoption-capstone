@@ -1,0 +1,29 @@
+{
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "retrieved_ref": "main",
+  "files": [
+    {
+      "path": "src/transition_dataset.py",
+      "git_blob_sha": "9feace959b2d99c9b986ff5372b22915e9a1c5cb"
+    },
+    {
+      "path": "outputs/tables/transition_eligibility_preliminary.csv",
+      "git_blob_sha": "e4e0bd3d9152e709f915956a7de277187ab6d14d"
+    },
+    {
+      "path": "outputs/core/model_package/development.csv",
+      "git_blob_sha": "464d1810ad0cbc13c8b2b49b6b246d42e9e9bcc0"
+    },
+    {
+      "path": "tests/test_transition_dataset.py",
+      "git_blob_sha": "a95651b36b073fc40420be0fdb8d9f5cb68f26a6"
+    },
+    {
+      "path": "src/core_model_data.py",
+      "git_blob_sha": "c2aea71666df2d313f9a5debf81edf4ab48a8840"
+    }
+  ],
+  "upstream_panel_pr": 9,
+  "upstream_panel_commit": "5b7cd0024035b6191c014e511932f79216e6dbf4",
+  "original_panel_delivery_commit": "67eac7e6b63716ff826a53a5bc3f5bad0ee7e6a5"
+}

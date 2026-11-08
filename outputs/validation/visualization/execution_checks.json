@@ -1,0 +1,161 @@
+{
+  "frozen_inputs_verified": 23,
+  "recomputed_W2_tables": 7,
+  "reconciled_W1_group_tables": 2,
+  "development_flags_reconciled_by_key": true,
+  "development_candidates": 208,
+  "primary_retained": 156,
+  "unknown_2025_excluded_outcomes": 9,
+  "temporal_source": "Inherited eligibility metadata only; availability not recomputed from outcomes",
+  "temporal_numeric_outcome_files_opened": false,
+  "models_fitted": false,
+  "permitted_source_reads": [
+    {
+      "path": "data_cleaned/predictive_development_2024_2025.csv",
+      "columns": [
+        "target_year",
+        "GEO",
+        "NAICS",
+        "segment_id",
+        "predictor_year",
+        "target_actual",
+        "lag_actual",
+        "target_quality",
+        "lag_actual_quality",
+        "core_numeric",
+        "core_AD"
+      ],
+      "sha256": "aa45e26e4bdf5262cbc1f938787758e48eb680312878f28d5259872265bb532b"
+    },
+    {
+      "path": "data_raw/33100825_MetaData.csv",
+      "operation": "industry label metadata only",
+      "sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4"
+    },
+    {
+      "path": "data_raw/33101004_MetaData.csv",
+      "operation": "industry label metadata only",
+      "sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf"
+    }
+  ],
+  "local_table_reads": {
+    "metadata_pairs_columns": [
+      "target_year",
+      "predictor_year",
+      "GEO",
+      "NAICS",
+      "target_quality",
+      "lag_actual_quality",
+      "core_numeric",
+      "core_AD"
+    ],
+    "W2_summary_tables": [
+      "industry_eda_summary",
+      "industry_eda_matched",
+      "selection_sensitivity_regimes",
+      "selection_sensitivity_observed",
+      "selection_sensitivity_quality",
+      "selection_sensitivity_composition",
+      "selection_sensitivity_distances",
+      "selection_geography",
+      "selection_industry"
+    ]
+  },
+  "figures": [
+    {
+      "figure": "geographic_selection",
+      "variant": "report",
+      "png": "outputs/figures/geographic_selection_report.png",
+      "svg": "outputs/figures/geographic_selection_report.svg",
+      "width_inches": 6.5,
+      "height_inches": 8.2,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "All 13 geographies are shown. Dots and count columns compare eligible pairs out of 16 for development versus inherited temporal metadata. No 2026 adoption values or predictive results appear.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    },
+    {
+      "figure": "industry_selection",
+      "variant": "report",
+      "png": "outputs/figures/industry_selection_report.png",
+      "svg": "outputs/figures/industry_selection_report.svg",
+      "width_inches": 6.5,
+      "height_inches": 9.7,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "All 16 industries are shown. Dots and count columns compare eligible pairs out of 13 for development versus inherited temporal metadata. No 2026 adoption values or predictive results appear.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    },
+    {
+      "figure": "industry_eda",
+      "variant": "report",
+      "png": "outputs/figures/industry_eda_report.png",
+      "svg": "outputs/figures/industry_eda_report.svg",
+      "width_inches": 6.5,
+      "height_inches": 9.7,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "All 16 industries are sorted by observed 2025 matched-domain mean. Hollow and filled dots show 2024 and 2025 means; the adjacent n/13 column shows unequal coverage. No significance or national ranking is claimed.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    },
+    {
+      "figure": "industry_eda",
+      "variant": "presentation",
+      "png": "outputs/figures/industry_eda_presentation.png",
+      "svg": "outputs/figures/industry_eda_presentation.svg",
+      "width_inches": 16.0,
+      "height_inches": 9.0,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "A descriptive scatterplot of all 16 industries compares retained geographical-domain count with the 2025 matched mean. Labels identify the three highest means with n=3, 4 and 6. No fitted correlation, significance or causal effect is shown.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    },
+    {
+      "figure": "selection_sensitivity",
+      "variant": "report",
+      "png": "outputs/figures/selection_sensitivity_report.png",
+      "svg": "outputs/figures/selection_sensitivity_report.svg",
+      "width_inches": 6.5,
+      "height_inches": 5.5,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "Aligned dot panels compare retained sample size and geographical/industry total variation for A-C, A-D and A-E. Counts are 132, 156 and 193 of 208; all six composition distances are shown. Nine excluded 2025 outcomes remain unknown.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    },
+    {
+      "figure": "selection_sensitivity",
+      "variant": "presentation",
+      "png": "outputs/figures/selection_sensitivity_presentation.png",
+      "svg": "outputs/figures/selection_sensitivity_presentation.svg",
+      "width_inches": 16.0,
+      "height_inches": 9.0,
+      "png_dpi": 300,
+      "text_outside_canvas": [],
+      "text_overlap_candidates": [],
+      "alt_text": "Three 100% stacked bars show retained and excluded shares of 208 candidates. A-E separates the 37 additional E-quality pairs with a hatch. A-D is the primary rule; larger samples are not claimed to be more precise or more representative.",
+      "visual_inspection": "Pending separate contact-sheet/full-size review"
+    }
+  ],
+  "plotted_mark_records": 154,
+  "runtime": {
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.2"
+  },
+  "script_sha256": "0ce4d8ca3c0d5bdf3cc9453838bc1f3c6a809f5b126f0e0d2cfc765c007fa0f2",
+  "validation": {
+    "passed": true,
+    "plotted_values_checked": 154,
+    "deterministic_exports": 12,
+    "fresh_environment_install": false,
+    "independent_acceptance": false,
+    "held_out_outcomes_accessed": false,
+    "renderer_sha256": "0ce4d8ca3c0d5bdf3cc9453838bc1f3c6a809f5b126f0e0d2cfc765c007fa0f2",
+    "validator_sha256": "cd75d32bccbf4e84ab6ed8bb28f455528585c84a1758c5b30de93066cd8c77bc"
+  }
+}

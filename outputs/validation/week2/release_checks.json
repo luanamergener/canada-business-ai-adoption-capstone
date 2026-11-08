@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "new_code_syntax_files": 6,
+  "notebooks": 2,
+  "executed_code_cells": 7,
+  "notebook_errors": 0,
+  "relative_links_checked": 20,
+  "links": [
+    {
+      "file": "docs/W2-04_selection_sensitivity_findings.md",
+      "target": "visualization_audit.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2-04_selection_sensitivity_findings.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2-04_selection_sensitivity_findings.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_sprint_alignment_and_integration.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_sprint_alignment_and_integration.md",
+      "target": "../outputs/validation/week2/new_file_inventory.csv",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_input_reconciliation.md",
+      "target": "../outputs/validation/week2/team_input_reconciliation.json",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_reproducibility_and_acceptance.md",
+      "target": "visualization_audit.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_reproducibility_and_acceptance.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2_reproducibility_and_acceptance.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2-03_industry_findings.md",
+      "target": "visualization_audit.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2-03_industry_findings.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "docs/W2-03_industry_findings.md",
+      "target": "W2_input_reconciliation.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/industry_eda.ipynb",
+      "target": "../docs/W2-03_industry_findings.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/industry_eda.ipynb",
+      "target": "../docs/US-04_measurement_note.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/industry_eda.ipynb",
+      "target": "../docs/W2_reproducibility_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/industry_eda.ipynb",
+      "target": "../docs/W2_sprint_alignment_and_integration.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/selection_sensitivity.ipynb",
+      "target": "../docs/W2-04_selection_sensitivity_findings.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/selection_sensitivity.ipynb",
+      "target": "../docs/US-04_measurement_note.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/selection_sensitivity.ipynb",
+      "target": "../docs/W2_reproducibility_and_acceptance.md",
+      "exists": true
+    },
+    {
+      "file": "notebooks/selection_sensitivity.ipynb",
+      "target": "../docs/W2_sprint_alignment_and_integration.md",
+      "exists": true
+    }
+  ],
+  "inherited_week1_files_unchanged": 40,
+  "deterministic_analytical_files": 19,
+  "analytical_sha256": {
+    "outputs/tables/industry_eda_summary.csv": "481e17d7595a5e1fecd7fb283be5c7011f02af4d5bb0c15b53c087c8fe1fe192",
+    "outputs/tables/industry_eda_matched.csv": "930ab96b3a188ca243b8c71eae09b13f4e9416f7f5fdf6b10010c6ede4a44823",
+    "outputs/tables/selection_sensitivity_observed.csv": "3a6c04aead074bf0e9b6e57d8757525f123509ce8539c7bd70c1e1096e617d39",
+    "outputs/tables/selection_sensitivity_composition.csv": "92ccffdda9fc2e7dfd8123640fd76660e67617153d43acb717947ca3ee4d0704",
+    "outputs/tables/selection_sensitivity_distances.csv": "0661a48dc71f86b86bd65af2716afdf5ba86c04e07c6196d02b7dfbe61331a34",
+    "outputs/tables/selection_sensitivity_quality.csv": "23a13f70df9c21ecfb481c7a929e9f9ca980960033fbc43f138788f1a4f88abe",
+    "outputs/tables/selection_sensitivity_regimes.csv": "0052c51491a54a3e876b2fcb450bacf94dccaa2d561592d71af5938dca253588",
+    "outputs/figures/industry_eda.png": "d9b74e68eb07c8ca9ad47a0f9d2ca70be40eb893416b4223125ac04b9873e31d",
+    "outputs/figures/industry_eda.svg": "d845a7a7a1b8ab3c9d158faa5c393aa4354cd7f8ff07dc5a4b3191362d8cfe67",
+    "outputs/figures/selection_sensitivity_report.png": "b20689c15d4741a250de043979f2fde106d79005a4e6f8f820d8c77606e7d75d",
+    "outputs/figures/selection_sensitivity_presentation.svg": "2b081461e602079a9f3d136e38c134651334de69df0030d8cb3b73478e954a74",
+    "outputs/figures/industry_eda_presentation.png": "25a1b3a22e8d78e1d58880a47c807e09bb620c12b58542d72d53bb4ece63fdf6",
+    "outputs/figures/industry_eda_report.svg": "1b152a569615c86996cdf2b306fd5b2f0f5fb57c65cd85e3c6fb12a0626a9b86",
+    "outputs/figures/selection_sensitivity.png": "7431a624bb695c77df1c7594baca3852a66883f796b24b5e407137a931174c1e",
+    "outputs/figures/selection_sensitivity.svg": "2a03a8487a1e3cabcde193764eff34acd92f138919c60fdc3603c3b7d6ab3cab",
+    "outputs/figures/industry_eda_report.png": "5bea0268c9d581fd89ac3ba6ed93911c2023ff52d9754602e5922695ab20da79",
+    "outputs/figures/industry_eda_presentation.svg": "845669685608aa649d08b6fcd60ad7a1fe4d8d25997e61fa38741eb29d5d61dc",
+    "outputs/figures/selection_sensitivity_presentation.png": "a7d169b240134e6a03764fbd792b87e869000999cafaa86e4d93e9afd9c11684",
+    "outputs/figures/selection_sensitivity_report.svg": "35f682cd0bf6ea592a6db069457d29c158d25d6641b6e34d4e27f9209fce66a2"
+  },
+  "figures": {
+    "industry_eda": {
+      "width": 2550,
+      "height": 1870,
+      "visually_reviewed": true
+    },
+    "selection_sensitivity": {
+      "width": 2210,
+      "height": 935,
+      "visually_reviewed": true
+    }
+  },
+  "test_record": {
+    "tests_run": 18,
+    "failures": 0,
+    "errors": 0,
+    "passed": true,
+    "source_files_fingerprinted": 3,
+    "scope": "Permitted development input and two label metadata files only",
+    "test_script_sha256": "1c6c4b77096660991d9fd7d75d8c09f81ec00381bcb924573419a5e5a7ed25f2",
+    "workflow_sha256": "1c02185bb174b0df0a0805fc67ac031eb54d8eca373ce81e68e7f29ab17c5ff9",
+    "held_out_values_parsed": false,
+    "independent_peer_review": false
+  },
+  "observed_primary_mean_gap_pp": 15.0660554561,
+  "parsed_2026_files": false,
+  "raw_datasets_in_new_files": false,
+  "credential_pattern_scan": "Passed; reviewed source/output allowlist also required",
+  "independent_peer_approval": false,
+  "publication": "Not performed"
+}
