@@ -117,6 +117,7 @@
       "status": "SHARED_REVIEW_AND_SYNTHETIC_EXECUTION_VERIFIED"
     }
   ],
+  "review_base_commit": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
   "review_evidence_sha256": {
     "outputs/validation/week4_modeling/artifact_validation.json": "1c28bc0d29f3b2cef8fa3aee9e8696a7a6193c6d9972d22dd5f544ab1a4b0458",
     "outputs/validation/week4_modeling/execution_review.json": "cc5dba0a716a84660c051ac7c7d7a03c42ac9a8375afa5526b8fae6796210e60",
@@ -124,7 +125,6 @@
     "outputs/validation/week4_modeling/integration_review/development_review/integration_manifest.json": "5770030d1d67e0c08263d8681557c1aa7e5fc1c805313521447f750d4152043c",
     "outputs/validation/week4_modeling/integration_review/synthetic_reproduction.json": "50ace4daa421a031c9fcc9c31e3df88e3b221e2b699bcc2487eaad59743c9b08"
   },
-  "reviewed_git_HEAD": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
   "schema": "week4-consolidated-eight-item-review-v1",
   "status": "LOCAL_CHECKS_PASSED_WITH_DOCUMENTED_SCOPE_LIMITS",
   "tests": {
