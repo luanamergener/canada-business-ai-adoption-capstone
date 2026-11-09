@@ -134,7 +134,7 @@ The development comparison uses matched outer regional holdouts with training-on
 
 Held-out Linear predictions below zero number 52/156 in A-D and 43/193 in A-E; Ridge has 3/156 and 7/193. These are the model_comparison.csv prediction counts, not the O1.4 full-fit outside-range counts of 19/156 and 17/193. See [prediction-range limitations](week4_predictive_modeling.md#prediction-range-limitations-by-evaluation-type) for the distinction and the lower-prior-adoption pattern. Ridge's smaller number of negative predictions and lower RMSE do not override persistence's better primary MAE or independently determine model selection.
 
-Synthetic byte identity was verified only across repetitions within the original environment. The reviewer-supplied Linux observation (maximum numeric difference 1.6e-14, matching flags/counts) is recorded separately from the verifier's tolerances and is not a general cross-platform guarantee. See [repeatability within and between environments](week4_predictive_modeling.md#repeatability-within-and-between-environments).
+Synthetic byte identity was verified only across repetitions within the original environment. The separate assistant-run Linux reproduction (maximum numeric difference 1.6e-14, matching flags/counts) is recorded separately from the verifier's tolerances and is not a general cross-platform guarantee or a review by a team member. See [repeatability within and between environments](week4_predictive_modeling.md#repeatability-within-and-between-environments).
 
 ## Review clarifications for Fernando
 

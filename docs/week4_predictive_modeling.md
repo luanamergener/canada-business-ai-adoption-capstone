@@ -161,7 +161,7 @@ Ridge produces fewer negative predictions and has the lowest primary RMSE, while
 
 ### Repeatability within and between environments
 
-The two recorded synthetic repetitions were byte-identical within the original macOS environment. This is not a cross-platform byte-identity guarantee. A reviewer-supplied Linux reproduction of commit 85bc3f3 reported maximum absolute numeric differences of 1.6e-14 from the committed synthetic outputs, with the same flags and counts. That is one external observation, not a bound promised for every environment; Linux execution was not repeated in this session.
+The two recorded synthetic repetitions were byte-identical within the original macOS environment. This is not a cross-platform byte-identity guarantee. A separate assistant-run Linux reproduction of commit 85bc3f3 observed maximum absolute numeric differences of 1.6e-14 from the committed synthetic outputs, with the same flags and counts. It was not a review by a team member. This is one observed comparison, not a bound promised for every environment; the Linux reproduction was not independently repeated by the author.
 
 The artifact verifier uses relative and absolute numeric tolerances of 1e-8. The separate range-classification band is 1e-10 percentage points, with exact convention/Boolean checks. These tolerances have different purposes and are not interchangeable. Input/source artifacts referenced by SHA-256 still require exact bytes; .gitattributes preserves the exact transition manifest and its supplementary findings across line-ending conversions.
 

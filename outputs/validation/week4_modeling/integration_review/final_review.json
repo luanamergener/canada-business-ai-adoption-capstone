@@ -5,8 +5,8 @@
     "README.md": "c5a129cdc5a7c9c3e6e53d82e9a3b9c53ee4f50b9750962612818f14b5cfae9f",
     "config/week4_pending_decisions.json": "47259e4983831d5b9cac6d4c205a98c22c76e744efc3b3c8eff4cea948d42676",
     "data/reference/week4_modeling/transition_findings.md": "dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1",
-    "docs/fernando_linear_handoff.md": "4b14203be054990419f1670c185b2b38bcdcc28a2a0d458aa08f7b1292e65d74",
-    "docs/week4_predictive_modeling.md": "5d2532403c9d4e4c4637a5d02420c07a5f3fbcdbaf1dbea0334eeb939c74730e",
+    "docs/fernando_linear_handoff.md": "c97f93dde75418374aea102612cb0cd388700a2989d67583421f55307a1e8e1f",
+    "docs/week4_predictive_modeling.md": "cbc140b67db6151bcdf6e7419bcc4fba96c37258f84ab50d39ad01340736b18a",
     "scripts/verify_development_handoff.py": "28d6e8e118aab3ae49d8d2200c2f5801ddef5deab7d1b49eb3c6fdb5b63b5efd",
     "src/main.py": "8ccd36b41b5cab0bb4ecc363f4ca2d0356f348a4a73962cf35000bd0f0aaa215",
     "tests/test_model_handoff.py": "312e52e238cd0205294579ffda5068acc0ea6b9b3f9310430eca713e8d337c4f",
@@ -48,10 +48,12 @@
   },
   "external_review_observations": {
     "Linux": {
+      "independent_team_member_review": false,
+      "producer_type": "ASSISTANT_RUN_REPRODUCTION",
       "reported_flags_and_counts_match": true,
       "reported_maximum_absolute_numeric_difference": 1.6e-14,
       "reviewed_commit": "85bc3f3",
-      "source": "Reviewer feedback supplied in the project discussion; not rerun on Linux by this session",
+      "source": "Separate assistant-run Linux reproduction; not a review by a team member and not independently repeated on Linux by the author.",
       "universal_numeric_bound_claimed": false
     }
   },
@@ -116,9 +118,21 @@
       "status": "SHARED_REVIEW_AND_SYNTHETIC_EXECUTION_VERIFIED"
     }
   ],
+  "pr_metadata_followup": {
+    "CI": {
+      "audit-tests": "success",
+      "synthetic-modeling": "success"
+    },
+    "checked_head": "f88a47e1f832f322d838de02112212722111c25a",
+    "comment_status": "Publication tool call was rejected; text left for manual posting.",
+    "findings_followup_comment_posted": false,
+    "local_source_changes_committed_or_pushed": false,
+    "title": "Week 4: Development model comparison (A\u2013D/A\u2013E), O1.4 handoff and shared entry point",
+    "title_and_body_updated": true
+  },
   "remote_PR25_head_at_check": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
   "remote_PR25_is_draft": true,
-  "remote_PR25_title_body_need_manual_update": true,
+  "remote_PR25_title_body_need_manual_update": false,
   "review_evidence_sha256": {
     "outputs/validation/week4_modeling/artifact_validation.json": "1c28bc0d29f3b2cef8fa3aee9e8696a7a6193c6d9972d22dd5f544ab1a4b0458",
     "outputs/validation/week4_modeling/execution_review.json": "cc5dba0a716a84660c051ac7c7d7a03c42ac9a8375afa5526b8fae6796210e60",
