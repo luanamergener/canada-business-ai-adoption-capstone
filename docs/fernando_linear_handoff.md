@@ -70,6 +70,35 @@ python -m pip install -r requirements_week4.txt
 python -B -m unittest discover -s tests -p 'test*model*.py' -v
 ~~~
 
+### From a GitHub checkout
+
+The exact transition manifest used in the development run is committed at:
+
+- data/reference/week4_modeling/transition_manifest.json
+- SHA-256: e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238
+
+The three existing CSVs under data/interim/week3_transitions_provisional_v4/ are byte-identical to the input exports recorded by that manifest. Their historical directory name is retained; no historical file or manifest is overwritten. The accepted panel and lineage remain the canonical data/processed/ files. The transition manifest is preserved byte for byte, including its original review/official-input fields; publishing it does not manufacture an additional approval record.
+
+Run from the repository root:
+
+~~~bash
+python -B -m src.predictive_modeling \
+  --development-config config/week4_model_configuration.json \
+  --panel-path data/processed/cleaned_analytical_dataset.csv \
+  --lineage-path data/processed/cleaned_analytical_dataset_lineage.csv \
+  --acceptance-manifest data/processed/cleaned_analytical_dataset_manifest.json \
+  --development-csv data/interim/week3_transitions_provisional_v4/development.csv \
+  --sensitivity-csv data/interim/week3_transitions_provisional_v4/sensitivity_development.csv \
+  --transition-pairs-csv data/interim/week3_transitions_provisional_v4/transition_pairs.csv \
+  --transition-manifest data/reference/week4_modeling/transition_manifest.json \
+  --expected-acceptance-sha256 16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0 \
+  --output-dir outputs/model_results/development_reproduced
+~~~
+
+Use a fresh destination on repeated runs. Reproduced outputs are local verification artifacts; they do not replace canonical files or need to be committed as another copy. This path uses only already published 2024-2025 inputs plus the exact transition manifest above; it does not require the downloadable archive or any 2026 files.
+
+### From the shareable archive
+
 The shareable archive includes the exact seven checked input files under inputs/ so the command below can run from its top-level folder. These copies are for reproducing this handoff, not replacement canonical files to commit to the repository. The frozen originals and their acceptance records remain unchanged. The archive also includes src/predictive_modeling.py, the adopted configuration, dependency files, tests, presentation scripts and this guide.
 
 ~~~bash
