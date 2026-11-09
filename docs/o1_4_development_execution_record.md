@@ -78,3 +78,10 @@ To adopt and complete this record, record the actual decision reference/date and
 See [nested comparison methodology](o1_4_nested_model_comparison.md) for commands and dependencies. Safe now: python -B -m src.o1_4_nested_models --check-reference. The --execute route remains locked. Future output tables have eight model rows and ten comparison rows, separate populations, n, predictor blocks, R2/adjusted R2, comparison type, decimal delta R2 and percentage points of variance explained. Actual results/provenance require authorized execution and reconciliation; none is produced by this record.
 
 Recommended displays after validation: side-by-side M0–M3 R2 by population; separate joint/conditional/sequential incremental-variation bars; primary/sensitivity paired comparisons. Label variance-explained units explicitly, not AI-adoption percentage points. Conditional gains are not additive; sequential gains depend on order. No causal, significance, population-weighted or future-prediction claim is supported by R2 alone.
+
+
+## Recorded reporting acceptance
+
+[Angelyza's review and acceptance](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830557362) records her agreement to use the existing O1.4 development results for reporting with the documented execution limitation retained.
+
+The historical source pin remains c31b5be1dce53448431a602132520f420c551b38. This reporting acceptance does not retrospectively establish W1-02 compliance, represent additional members' approval, or authorize further model fitting or protected 2026 evaluation. Historical execution records and analytical outputs remain unchanged.
