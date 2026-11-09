@@ -35,22 +35,22 @@
   "models_fitted_or_scored": false,
   "operational_authorization_verified": false,
   "output_sha256": {
-    "docs/o1_4_evidence_package.md": "6954842aac35ed38df0ece1142afe5bb8e45a680709f014a2b710367d18a5454",
+    "docs/o1_4_evidence_package.md": "0a548a81bd00adc91a36808a54f4dd52ea3014ee73c4e6be76f70fd6fdebde62",
     "outputs/analysis/o1_4_adjusted_associations.csv": "6bd95f7f76299f2270215e50cdc20642d5b1ddf4b0b535477277102a75e64433",
     "outputs/analysis/o1_4_diagnostic_summary.csv": "947e744ebd658e5ea505124f537b54000bad9104950a05785821812404886ba1",
     "outputs/analysis/o1_4_sensitivity.csv": "6dfdc8ab74338f4efcd4ea870f93e2885b3c06721cdb84a1f28434c5175ff0f9"
   },
   "pending": [
-    "PR25 exact transition-manifest/archive availability",
-    "PR25 execution-readiness evidence",
-    "Peer review and report integration"
+    "PR25 operational execution decision/evidence",
+    "Independent peer review of O1.4 nested comparison and documented execution departure",
+    "Report integration"
   ],
   "population_counts": {
     "primary_AD": 156,
     "sensitivity_AE": 193
   },
   "population_definition": "Matched GEO x NAICS 2024-to-2025 aggregate Q2 actual-use estimates; A-D primary/A-E sensitivity at both endpoints",
-  "processor_sha256": "bf732f2025b39dda344a796eceb50940108f33499f65056cedc471e9b1ff2fb6",
+  "processor_sha256": "a3ff3a99210b41401f2989b3a490a09504e396559ab1d5e3a9ce8f1e90b943e7",
   "protected_outcomes_accessed": false,
   "reconciliation_tolerance": {
     "absolute": 1e-09,
