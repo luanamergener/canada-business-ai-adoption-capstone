@@ -1,4 +1,4 @@
-"""Create provisional 2024–2025 actual AI-use heatmaps."""
+"""Create release-aware 2024–2025 actual AI-use visualizations."""
 
 from pathlib import Path
 from io import BytesIO
@@ -33,12 +33,19 @@ SOURCE_TABLES = {
 }
 
 
-def read_panel_release(bundle, panel_path=None, lineage_path=None, manifest_path=None):
+def read_panel_release(bundle=None, panel_path=None, lineage_path=None, manifest_path=None):
     """Verify the two input files against their own release manifest."""
-    bundle = Path(bundle)
-    panel_path = Path(panel_path) if panel_path else bundle / "development_panel.csv"
-    lineage_path = Path(lineage_path) if lineage_path else bundle / "source_lineage.csv"
-    manifest_path = Path(manifest_path) if manifest_path else bundle / "manifest.json"
+    if bundle is None:
+        base = Path("data/processed")
+        defaults = (base / "cleaned_analytical_dataset.csv",
+                    base / "cleaned_analytical_dataset_lineage.csv",
+                    base / "cleaned_analytical_dataset_manifest.json")
+    else:
+        base = Path(bundle)
+        defaults = (base / "development_panel.csv", base / "source_lineage.csv", base / "manifest.json")
+    panel_path = Path(panel_path) if panel_path else defaults[0]
+    lineage_path = Path(lineage_path) if lineage_path else defaults[1]
+    manifest_path = Path(manifest_path) if manifest_path else defaults[2]
     manifest = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
     status = manifest.get("status")
     frozen = manifest.get("dataset_frozen")
@@ -69,10 +76,11 @@ def read_panel_release(bundle, panel_path=None, lineage_path=None, manifest_path
             raise ValueError(f"SHA256 mismatch for {path.name}.")
         contents.append(raw)
     return contents, {"status": status, "dataset_frozen": frozen,
+                      "dataset_version": manifest.get("dataset_version", manifest.get("proposed_dataset_version", "unspecified")),
                       "manifest_path": str(manifest_path), "hash_verification": verification}
 
 
-def load_panel(bundle, panel_path=None, lineage_path=None, manifest_path=None):
+def load_panel(bundle=None, panel_path=None, lineage_path=None, manifest_path=None):
     """Read verified input bytes; retain the recorded release status."""
     contents, release = read_panel_release(bundle, panel_path, lineage_path, manifest_path)
     panel = pd.read_csv(BytesIO(contents[0]), dtype={"GEO": str, "NAICS": str})
@@ -179,7 +187,36 @@ def cell_label(row):
     return STATE_LABELS[row["actual_value_state"]]
 
 
-def create_distribution_chart(data, output):
+def q2_release_metadata(data):
+    """Read Q2 lifecycle metadata carried by the verified panel loader."""
+    release = data.attrs.get("release", {})
+    return {
+        "dataset_status": release.get("status", "PROVISIONAL_NOT_ACCEPTED"),
+        "dataset_frozen": release.get("dataset_frozen", False),
+        "dataset_version": release.get("dataset_version", "unspecified"),
+    }
+
+
+def q2_release_label(data):
+    metadata = q2_release_metadata(data)
+    return "Accepted" if metadata["dataset_status"] == "ACCEPTED" else "Provisional"
+
+
+def q2_release_note(data):
+    metadata = q2_release_metadata(data)
+    if metadata["dataset_status"] == "ACCEPTED":
+        return f"ACCEPTED — frozen Q2 input; version: {metadata['dataset_version']}. "
+    return "PROVISIONAL — input not accepted or frozen. "
+
+
+def add_q2_release_metadata(frame, data):
+    for column, value in q2_release_metadata(data).items():
+        frame[column] = value
+
+
+def create_distribution_chart(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
+    table_output.mkdir(parents=True, exist_ok=True)
     """Compare annual A–D segment-rate distributions."""
     eligible = data.loc[
         data["actual_value_state"].eq("numeric")
@@ -202,9 +239,9 @@ def create_distribution_chart(data, output):
         .reset_index()
     )
     summary["candidate_segment_years"] = 208
-    summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    add_q2_release_metadata(summary, data)
     summary.to_csv(
-        output / "provisional_adoption_distribution_summary.csv",
+        table_output / "provisional_adoption_distribution_summary.csv",
         index=False,
     )
 
@@ -230,13 +267,14 @@ def create_distribution_chart(data, output):
     ax.set_ylabel("Published segment AI-use estimate (%)")
     ax.set_xlabel("Q2 survey cycle")
     ax.set_title(
-        "Provisional Distribution of Actual AI Use\n"
+        f"{q2_release_label(data)} Distribution of Actual AI Use\n"
         "Across Province/Territory × Industry Segments"
     )
     ax.grid(axis="y", alpha=0.25)
 
     note = (
-        "PROVISIONAL — input not accepted or frozen. Population: "
+        q2_release_note(data)
+        + "Population: "
         "published estimates for each segment’s in-scope establishments. "
         "A–D numeric estimates only; valid zeros retained. "
         "208 candidate segments per year. Boxes show the middle 50% "
@@ -263,14 +301,16 @@ def create_distribution_chart(data, output):
         stem.with_suffix(".svg"),
         metadata={
             "Date": None,
-            "Title": "Provisional actual AI-use distributions, 2024–2025",
+            "Title": f"{q2_release_label(data)} actual AI-use distributions, 2024–2025",
             "Description": note,
         },
     )
     plt.close(fig)
     print("Created distribution chart and backing summary table.")
 
-def create_group_comparisons(data, output):
+def create_group_comparisons(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
+    table_output.mkdir(parents=True, exist_ok=True)
     """Display annual unweighted means, retaining group sample counts."""
     eligible = (
         data["actual_value_state"].eq("numeric")
@@ -296,9 +336,9 @@ def create_group_comparisons(data, output):
         if not summary["candidate_n"].eq(denominator).all():
             raise ValueError(f"Unexpected {name} candidate counts.")
 
-        summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        add_q2_release_metadata(summary, data)
         summary.to_csv(
-            output / f"provisional_{name}_comparison.csv",
+            table_output / f"provisional_{name}_comparison.csv",
             index=False,
         )
 
@@ -356,7 +396,7 @@ def create_group_comparisons(data, output):
         ax.set_xlim(0, 30)
         ax.set_xlabel("Unweighted mean of eligible segment estimates (%)")
         ax.set_title(
-            f"Provisional Actual AI Use by {name.title()}\n"
+            f"{q2_release_label(data)} Actual AI Use by {name.title()}\n"
             "Annual A–D Segment Means, Q2 2024–2025"
         )
         ax.legend(title="Q2 survey cycle", loc="lower right")
@@ -364,7 +404,8 @@ def create_group_comparisons(data, output):
         ax.set_axisbelow(True)
 
         note = (
-            "PROVISIONAL — input not accepted or frozen. "
+            q2_release_note(data)
+                + ""
             "Measure: reported AI use during the previous 12 months "
             "among each segment’s in-scope establishments. "
             f"Each dot averages eligible {'geographic' if key == 'NAICS' else 'industry'} "
@@ -394,7 +435,7 @@ def create_group_comparisons(data, output):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Provisional actual AI use by {name}",
+                "Title": f"{q2_release_label(data)} actual AI use by {name}",
                 "Description": note,
             },
         )
@@ -402,10 +443,10 @@ def create_group_comparisons(data, output):
 
     print("Created industry/geographic comparisons and backing tables.")
 
-def create_quality_composition(data, output):
-    """Show quality and availability for all development candidate rows."""
-    table_output = Path("outputs/tables")
+def create_quality_composition(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
     table_output.mkdir(parents=True, exist_ok=True)
+    """Show quality and availability for all development candidate rows."""
 
     categories = [
         "A–D numeric",
@@ -461,7 +502,7 @@ def create_quality_composition(data, output):
     ).reset_index()
     backing["candidate_n"] = 208
     backing["percentage"] = backing["segment_year_count"] / 208 * 100
-    backing["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    add_q2_release_metadata(backing, data)
     backing.to_csv(
         table_output / "provisional_quality_composition.csv",
         index=False,
@@ -517,7 +558,7 @@ def create_quality_composition(data, output):
     ax.set_xlim(0, 208)
     ax.set_xlabel("Candidate segment-years (208 per Q2 survey cycle)")
     ax.set_title(
-        "Provisional Quality and Availability of Actual AI-Use Estimates\n"
+        f"{q2_release_label(data)} Quality and Availability of Actual AI-Use Estimates\n"
         "Province/Territory × Industry, Q2 2024–2025"
     )
     ax.legend(
@@ -528,7 +569,8 @@ def create_quality_composition(data, output):
     )
 
     note = (
-        "PROVISIONAL — input not accepted or frozen. "
+        q2_release_note(data)
+                + ""
         "Each year contains 208 candidate province/territory × industry "
         "segment estimates, not 208 businesses. A–D numeric: primary "
         "and sensitivity; E numeric: use with caution, sensitivity only; "
@@ -554,17 +596,17 @@ def create_quality_composition(data, output):
         stem.with_suffix(".svg"),
         metadata={
             "Date": None,
-            "Title": "Provisional quality composition, Q2 2024–2025",
+            "Title": f"{q2_release_label(data)} quality composition, Q2 2024–2025",
             "Description": note,
         },
     )
     plt.close(fig)
     print("Created quality-composition chart and backing table.")
 
-def create_highest_segment_charts(data, output):
-    """Show highest A–D published estimates; include cutoff ties."""
-    table_output = Path("outputs/tables")
+def create_highest_segment_charts(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
     table_output.mkdir(parents=True, exist_ok=True)
+    """Show highest A–D published estimates; include cutoff ties."""
 
     eligible = data.loc[
         data["actual_value_state"].eq("numeric")
@@ -591,14 +633,14 @@ def create_highest_segment_charts(data, output):
         ).astype(int)
         selected["eligible_n"] = len(annual)
         selected["candidate_n"] = 208
-        selected["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        add_q2_release_metadata(selected, data)
 
         columns = [
             "GEO", "NAICS", "Year",
             "original_geography", "original_industry",
             "actual_use_pct", "actual_quality",
             "estimate_rank", "eligible_n", "candidate_n",
-            "source_table_id", "dataset_status",
+            "source_table_id", "dataset_status", "dataset_frozen", "dataset_version",
         ]
         selected[columns].to_csv(
             table_output / f"provisional_highest_segments_{year}.csv",
@@ -641,14 +683,15 @@ def create_highest_segment_charts(data, output):
         ax.set_xlim(0, 100)
         ax.set_xlabel("Published segment AI-use estimate (%)")
         ax.set_title(
-            f"Provisional Highest Eligible Actual AI-Use Estimates, Q2 {year}\n"
+            f"{q2_release_label(data)} Highest Eligible Actual AI-Use Estimates, Q2 {year}\n"
             f"Top 10 Including Cutoff Ties — {len(selected)} Segments Shown"
         )
         ax.grid(axis="x", alpha=0.25)
         ax.set_axisbelow(True)
 
         note = (
-            "PROVISIONAL — input not accepted or frozen. "
+            q2_release_note(data)
+                + ""
             "Measure: reported AI use during the previous 12 months among "
             "each segment’s in-scope establishments. "
             f"Selection: highest estimates among {len(annual)}/208 "
@@ -681,7 +724,7 @@ def create_highest_segment_charts(data, output):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Highest eligible segment estimates, Q2 {year}",
+                "Title": f"{q2_release_label(data)} highest eligible segment estimates, Q2 {year}",
                 "Description": note,
             },
         )
@@ -689,8 +732,12 @@ def create_highest_segment_charts(data, output):
 
     print("Created highest-segment charts and backing tables.")
 
-def create_visualizations(bundle, output, **panel_options):
+def create_visualizations(bundle=None, output=Path("outputs/figures"), table_directory=None, **panel_options):
     data = load_panel(bundle, **panel_options)
+    output = Path(output)
+    table_output = (Path(table_directory) if table_directory is not None else
+                    Path("outputs/tables") if output == Path("outputs/figures") else output)
+    table_output.mkdir(parents=True, exist_ok=True)
     output.mkdir(parents=True, exist_ok=True)
 
     plt.rcParams.update({
@@ -698,10 +745,10 @@ def create_visualizations(bundle, output, **panel_options):
         "font.size": 9,
         "svg.hashsalt": "development-adoption-v1",
     })
-    create_distribution_chart(data, output)
-    create_group_comparisons(data, output)
-    create_quality_composition(data, output)
-    create_highest_segment_charts(data, output)
+    create_distribution_chart(data, output, table_output)
+    create_group_comparisons(data, output, table_output)
+    create_quality_composition(data, output, table_output)
+    create_highest_segment_charts(data, output, table_output)
     geos = sorted(data["GEO"].unique())
     industries = sorted(data["NAICS"].unique())
 
@@ -746,8 +793,6 @@ def create_visualizations(bundle, output, **panel_options):
         "dataset_frozen",
     ]
 
-    table_output = Path("outputs/tables")
-    table_output.mkdir(parents=True, exist_ok=True)
     export_path = table_output / "tableau_actual_use_provisional.csv"
 
 
@@ -757,7 +802,7 @@ def create_visualizations(bundle, output, **panel_options):
         encoding="utf-8-sig",
     )
 
-    print(f"Exported {len(tableau)} provisional Tableau rows.")
+    print(f"Exported {len(tableau)} {q2_release_label(data).lower()} Tableau rows.")
 
     if len(geos) != 13 or len(industries) != 16:
         raise ValueError("Expected 13 geographies and 16 industries.")
@@ -850,7 +895,7 @@ def create_visualizations(bundle, output, **panel_options):
         ax.tick_params(which="minor", bottom=False, left=False)
 
         ax.set_title(
-            f"Provisional Q2 Actual AI Use, {year}\n"
+            f"{q2_release_label(data)} Q2 Actual AI Use, {year}\n"
             "Province/Territory × Industry",
             fontsize=11,
             pad=12,
@@ -870,7 +915,8 @@ def create_visualizations(bundle, output, **panel_options):
 
         paragraphs = [
             (
-                "PROVISIONAL — input not accepted or frozen. "
+                q2_release_note(data)
+                + ""
                 f"Q2 {year}: A–D numeric estimates displayed for "
                 f"{n}/208 candidate segment-years."
             ),
@@ -921,7 +967,7 @@ def create_visualizations(bundle, output, **panel_options):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Provisional Q2 actual AI use, {year}",
+                "Title": f"{q2_release_label(data)} Q2 actual AI use, {year}",
                 "Description": note,
             },
         )
@@ -929,7 +975,7 @@ def create_visualizations(bundle, output, **panel_options):
         plt.close(fig)
         print(f"{year}: displayed {n}/208 A–D estimates.")
 
-    print(f"Created four provisional figure files in {output}")
+    print(f"Created four {q2_release_label(data).lower()} figure files in {output}")
 
 
 # Week 4: separate Q3 populations, using 2024–2025 sources only.
@@ -1567,16 +1613,16 @@ def create_week4_visualizations(raw_directory, figure_directory, table_directory
     print(f"Created three Tableau exports and four backing tables in {table_directory}")
 
 def export_combined_dashboard(
-    bundle=Path("data/interim/development_panel_provisional_v1"),
+    bundle=None,
     raw_directory=Path("data/raw"),
     output=Path("outputs/tables/tableau_dashboard_provisional.csv"),
     **panel_options,
 ):
-    """Append separate populations into one provisional Tableau source."""
+    """Append populations with their own release scope; national context is not panel-frozen."""
     frames = []
 
-    # Actual use: existing provisional Q2 development panel.
-    actual = load_panel(Path(bundle), **panel_options).copy()
+    # Actual use: verified canonical Q2 panel unless an explicit bundle is selected.
+    actual = load_panel(bundle, **panel_options).copy()
 
     actual["family"] = "actual"
     actual["population"] = (
@@ -1623,9 +1669,11 @@ def export_combined_dashboard(
     actual["unit"] = "Percent"
     actual["dataset_status"] = actual.attrs["release"]["status"]
     actual["dataset_frozen"] = actual.attrs["release"]["dataset_frozen"]
+    actual["dataset_version"] = actual.attrs["release"].get("dataset_version", "unspecified")
+    actual["release_scope"] = "Q2 province/territory x industry development panel"
     frames.append(actual)
 
-        # Official national context; separate from the 416 segment rows.
+    # Official national context; separate from the 416 segment rows.
     for year, table_id in [
         (2024, "33100825"),
         (2025, "33101004"),
@@ -1700,8 +1748,10 @@ def export_combined_dashboard(
                 f"tv.action?pid={table_id}01"
             ),
             "unit": "Percent",
-            "dataset_status": "PROVISIONAL_NOT_ACCEPTED",
+            "dataset_status": "PUBLISHED_CONTEXT_NOT_FROZEN",
             "dataset_frozen": False,
+            "dataset_version": "not_part_of_development_panel",
+            "release_scope": "Separate national Q2 context; outside panel acceptance",
         }]))
 
     # Planned use, reasons, and intended changes retain separate populations.
@@ -1721,6 +1771,8 @@ def export_combined_dashboard(
             "": "quality_unknown",
         })
 
+        data["dataset_version"] = "unspecified"
+        data["release_scope"] = "Separate Q3 population; outside Q2 panel acceptance"
         frames.append(data)
 
     columns = [
@@ -1745,6 +1797,8 @@ def export_combined_dashboard(
         "unit",
         "dataset_status",
         "dataset_frozen",
+        "dataset_version",
+        "release_scope",
     ]
 
     combined = pd.concat(
@@ -1803,13 +1857,14 @@ def export_combined_dashboard(
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Generate provisional development and Week 4 visualizations."
+        description="Generate release-aware Q2 and separate provisional Q3 visualizations."
     )
 
     parser.add_argument(
         "--bundle",
         type=Path,
-        default=Path("data/interim/development_panel_provisional_v1"),
+        default=None,
+        help="Explicit historical bundle; omitted uses canonical data/processed files.",
     )
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--week4", action="store_true")
@@ -1817,7 +1872,8 @@ if __name__ == "__main__":
     parser.add_argument(
         "--tables",
         type=Path,
-        default=Path("outputs/tables/week4"),
+        default=None,
+        help="Backing-table destination. Custom Q2 --output also contains tables unless overridden.",
     )
 
     parser.add_argument("--combined-dashboard", action="store_true")
@@ -1846,11 +1902,12 @@ if __name__ == "__main__":
         create_week4_visualizations(
             args.raw,
             args.output or Path("outputs/figures"),
-            args.tables,
+            args.tables or Path("outputs/tables/week4"),
         )
     else:
         create_visualizations(
             args.bundle,
             args.output or Path("outputs/figures"),
+            table_directory=args.tables,
             **panel_options,
         )
