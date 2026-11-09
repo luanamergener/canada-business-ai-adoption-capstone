@@ -1,0 +1,78 @@
+{
+  "schema": "week4-recorded-execution-review-v1",
+  "reviewed_commit": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
+  "scope": "Read-only verification of existing 2024-to-2025 development artifacts; no model fitting or temporal evaluation",
+  "item_5_closure": "PARTIALLY_OPEN_OPERATIONAL_EVIDENCE_NOT_VERIFIED",
+  "analytical_consistency": "PASSED",
+  "models": [
+    "linear",
+    "persistence",
+    "ridge",
+    "training_mean"
+  ],
+  "sample_sizes": {
+    "primary_AD": 156,
+    "sensitivity_AE": 193
+  },
+  "held_out_prediction_rows_checked": 1396,
+  "outer_model_fold_records_checked": 104,
+  "regression_training_scaling_and_category_records_checked": 52,
+  "ridge_outer_selections_checked": 26,
+  "ridge_inner_membership_records_checked": 936,
+  "pooled_and_group_MAE_RMSE_rows_checked": 272,
+  "seven_input_hashes": "MATCH",
+  "recorded_output_hashes_checked": 20,
+  "configuration_and_module_hashes": "MATCH",
+  "prediction_reconstruction": "Raw predictions reconstructed from recorded baselines or fitted coefficients; no refitting",
+  "operational_readiness": {
+    "status": "NOT_VERIFIED",
+    "request_record": "execution_basis records Luana request dated 2026-11-07",
+    "independent_operational_signoff": "Not established in reviewed handoff and linked comments",
+    "OS_identity_mount_ACL_evidence": "Not established for the recorded run",
+    "denied_file_network_checks": "Not established for the recorded run",
+    "custodian_operator_acceptance": "Pending in existing protocol; no role assigned by this review",
+    "applicable_protocol": "docs/W1-02_reviewer_evaluation_protocol.md",
+    "closure_needed": "Locate execution-specific evidence or obtain a documented team/reviewer resolution of the applicable execution arrangement; do not infer readiness from hashes, tests or freeze."
+  },
+  "review_boundaries": {
+    "new_model_fitting_performed": false,
+    "actual_2026_outcomes_opened": false,
+    "OS_isolation_established": false,
+    "past_run_boundary_independently_verified": false,
+    "original_outputs_or_approvals_changed": false,
+    "commit_or_push_performed": false
+  },
+  "recorded_run_only": {
+    "protected_outcomes_accessed": false,
+    "note": "Copied claim from the historical result manifest, not independent OS-level verification"
+  },
+  "evidence_links": [
+    "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/6#issuecomment-6431305693",
+    "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#pullrequestreview-5812368272",
+    "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#issuecomment-6722008628"
+  ],
+  "recorded_input_separation": {
+    "mechanism": "Seven explicitly supplied development-only files; adapter year/transition validation; no directory scan or mixed-year source loader",
+    "panel_years": [
+      2024,
+      2025
+    ],
+    "transition_years": [
+      2024,
+      2025
+    ],
+    "modeling_input_identity_evidence": "Seven input hashes in the unchanged original model-result manifest",
+    "outcome_2026_file_supplied_as_model_input": false,
+    "dedicated_VM_or_model_specific_OS_denial_established_by_this_work": false,
+    "denied_file_network_checks_recorded_for_original_run": false,
+    "limit": "Supports the supplied model inputs and development-only design; does not establish inaccessibility of other computer files, original protocol compliance or absence of prior human exposure."
+  },
+  "execution_disposition": {
+    "decision": "Preserve completed execution and original results; document the implemented boundary and limitation",
+    "user_instruction": "Do not rerun or change the completed modeling for this clarification",
+    "historical_results_relabelled": false,
+    "independent_retrospective_approval_claimed": false,
+    "protocol_overridden": false,
+    "future_execution": "Establish and document the applicable agreed controls before further project-data fitting."
+  }
+}

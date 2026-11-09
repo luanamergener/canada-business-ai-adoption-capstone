@@ -17,6 +17,51 @@ m = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = m
 spec.loader.exec_module(m)
 
+review_spec = importlib.util.spec_from_file_location("week4_artifact_review", ROOT / "scripts/verify_development_handoff.py")
+review = importlib.util.module_from_spec(review_spec)
+review_spec.loader.exec_module(review)
+
+
+class ArtifactArithmeticTests(unittest.TestCase):
+    def test_metric_direction_and_negative_r_squared(self):
+        result = review.artifact_metrics([0., 2.], [1., 4.])
+        self.assertEqual(result["mae_pp"], 1.5)
+        self.assertAlmostEqual(result["rmse_pp"], (2.5) ** .5)
+        self.assertEqual(result["r2"], -1.5)
+
+    def test_undefined_metrics_remain_distinct_from_zero(self):
+        for observed, predicted, expected in (([], [], "empty_group"), ([1.], [1.], "fewer_than_two_observations"),
+                                              ([.1] * 3, [0.] * 3, "constant_target")):
+            result = review.artifact_metrics(observed, predicted)
+            self.assertIsNone(result["r2"])
+            self.assertEqual(result["r2_status"], expected)
+
+    def test_invalid_metric_inputs_cannot_pass_validation(self):
+        for observed, predicted in (([1.], []), ([float("nan")], [0.]), ([0.], [float("inf")])):
+            with self.assertRaises(ValueError): review.artifact_metrics(observed, predicted)
+
+    def test_cached_residual_and_range_flags_are_independently_checked(self):
+        row = dict(observed_percent="0", predicted_percent="-1e-12", residual_pp="1e-12",
+                   absolute_error_pp="1e-12", squared_error_pp2="1e-24", range_tolerance_pp="1e-10",
+                   prediction_below_zero="False", prediction_above_100="False",
+                   prediction_near_zero="True", prediction_near_100="False")
+        review.check_artifact_errors(row, "predicted_percent")
+        with self.assertRaisesRegex(ValueError, "Residual"):
+            review.check_artifact_errors(dict(row, residual_pp="1"), "predicted_percent")
+        with self.assertRaisesRegex(ValueError, "prediction_below_zero"):
+            review.check_artifact_errors(dict(row, prediction_below_zero="True"), "predicted_percent")
+        self.assertEqual(row["predicted_percent"], "-1e-12")
+
+    def test_range_convention_requires_exact_configuration_match(self):
+        row = dict(observed_percent="1", predicted_percent="1", residual_pp="0",
+                   absolute_error_pp="0", squared_error_pp2="0", range_tolerance_pp="0",
+                   prediction_below_zero="False", prediction_above_100="False",
+                   prediction_near_zero="False", prediction_near_100="False")
+        with self.assertRaisesRegex(ValueError, "Range convention"):
+            review.check_artifact_errors(row, "predicted_percent", expected_tolerance=1e-10)
+        with self.assertRaisesRegex(ValueError, "Missing cached"):
+            review.check_artifact_errors({k: v for k, v in row.items() if k != "absolute_error_pp"}, "predicted_percent")
+
 
 def known_rows():
     rows = []
@@ -223,6 +268,41 @@ class DevelopmentExportTests(unittest.TestCase):
             self.assertEqual(len(list(csv.DictReader(stream))), 416)
         with self.assertRaises(ValueError):
             self.run_bundle(output, render_figures=False)
+        with mock.patch.object(review, "manual_predictions", side_effect=AssertionError("Refitting forbidden")), \
+             mock.patch.object(np.linalg, "lstsq", side_effect=AssertionError("Refitting forbidden")), \
+             mock.patch.object(np.linalg, "solve", side_effect=AssertionError("Refitting forbidden")):
+            report = review.verify_recorded_artifacts(output)
+        self.assertEqual(report["mode"], "ARTIFACTS_ONLY_NO_REFIT")
+        self.assertFalse(report["new_model_fitting_performed"])
+        self.assertEqual(report["prediction_rows_checked"], 4 * (206 + 207))
+        # Updating a co-located hash must not conceal inconsistent arithmetic.
+        for filename, field, message in (("oof_predictions.csv", "residual_pp", "Residual"),
+                                          ("model_comparison.csv", "mae_reduction_vs_persistence_pp", "Baseline improvement"),
+                                          ("group_metrics.csv", "drop_row", "Metric coverage"),
+                                          ("group_metrics.csv", "duplicate_row", "Duplicate metric"),
+                                          ("linear_contrasts.csv", "drop_row", "Contrast coverage"),
+                                          ("linear_coefficients.csv", "drop_row", "Coefficient coverage"),
+                                          ("oof_predictions.csv", "range_tolerance_pp", "Range convention")):
+            original_file = (output / filename).read_bytes()
+            original_manifest = (output / "manifest.json").read_bytes()
+            rows = review.read_csv(output / filename)
+            if field == "drop_row":
+                rows = rows[1:]
+            elif field == "duplicate_row":
+                rows += rows[:1]
+            elif field == "range_tolerance_pp":
+                rows[0][field] = "0"
+            else:
+                rows[0][field] = str(float(rows[0][field]) + 1)
+            with (output / filename).open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+                writer.writeheader(); writer.writerows(rows)
+            changed_manifest = json.loads(original_manifest)
+            changed_manifest["output_sha256"][filename] = hashlib.sha256((output / filename).read_bytes()).hexdigest()
+            (output / "manifest.json").write_text(json.dumps(changed_manifest))
+            with self.assertRaisesRegex(ValueError, message): review.verify_recorded_artifacts(output)
+            (output / filename).write_bytes(original_file)
+            (output / "manifest.json").write_bytes(original_manifest)
 
     def test_render_failure_never_publishes_partial_result(self):
         output = self.root / "failed"

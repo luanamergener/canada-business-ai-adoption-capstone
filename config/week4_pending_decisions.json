@@ -1,6 +1,7 @@
 {
   "status": "DEVELOPMENT_MODELS_AND_FERNANDO_HANDOFF_COMPLETED_LOCALLY",
   "real_data_execution_enabled": true,
+  "execution_scope_note": "The legacy src.predictive_modeling entry point implements project-data fitting; this flag is not operational readiness or authorization. The shared src.main entry point only verifies recorded project-data results and fits invented synthetic data.",
   "development_configuration": "config/week4_model_configuration.json",
   "proposal_reference": {
     "original_implementation_found": false,
@@ -32,8 +33,20 @@
   "remaining_team_integration": [
     "Peer review of the current contribution and results",
     "Update the existing Draft PR when Luana chooses",
-    "Shared main.py, report and dashboard integration"
+    "Broader team-module integration, report and dashboard integration",
+    "Resolve documented operational evidence for the recorded project-data execution; no automatic readiness approval"
   ],
+  "shared_entry_point": {
+    "module": "src.main",
+    "modes": ["synthetic-demo", "verify-development"],
+    "scope": "Synthetic end-to-end execution and no-refit verification of the existing accepted development handoff",
+    "project_data_fitting_enabled_by_shared_entry": false,
+    "all_team_modules_integrated": false,
+    "new_full_project_data_reproduction_performed": false,
+    "historical_reproduction_evidence": "outputs/validation/week4_modeling/archive_reproduction.json",
+    "new_integration_evidence": "outputs/validation/week4_modeling/integration_review/"
+  },
+  "current_consolidated_review": "outputs/validation/week4_modeling/integration_review/final_review.json",
   "temporal_evaluation": {
     "performed": false,
     "protected_outcomes_accessed": false,

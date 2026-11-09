@@ -233,6 +233,99 @@ class InputValidationTests(unittest.TestCase):
         self.fixture.paths["transition_manifest"].write_text('[]')
         with self.assertRaisesRegex(ValueError, "must be an object"): self.fixture.load()
 
+    def test_release_and_freeze_records_cannot_contradict_acceptance(self):
+        cases = (("accepted", "dataset_frozen", False),
+                 ("accepted", "dataset_frozen", "true"),
+                 ("record", "decision", "PENDING"),
+                 ("record", "dataset_frozen", False),
+                 ("transitions", "status", "PROVISIONAL_NOT_ACCEPTED"),
+                 ("transitions", "dataset_frozen", False))
+        for owner, field, value in cases:
+            target = {"accepted": self.fixture.accepted,
+                      "record": self.fixture.accepted["acceptance_record"],
+                      "transitions": self.fixture.transitions}[owner]
+            original = target[field]
+            with self.subTest(owner=owner, field=field, value=value):
+                target[field] = value
+                self.fixture.refresh()
+                with self.assertRaises(ValueError): self.fixture.load()
+            target[field] = original
+            self.fixture.refresh()
+
+    def test_lineage_and_pair_key_coverage_survives_updated_hashes(self):
+        for role in ("lineage_path", "transition_pairs_csv"):
+            original = self.fixture.rows(role)
+            for defect, rows in (("missing", original[:-1]),
+                                 ("duplicate", original[:-1] + original[:1])):
+                with self.subTest(role=role, defect=defect):
+                    self.fixture.write_rows(role, rows)
+                    self.fixture.refresh()
+                    with self.assertRaises(ValueError): self.fixture.load()
+            self.fixture.write_rows(role, original)
+            self.fixture.refresh()
+
+    def test_eligible_pairs_cannot_be_silently_omitted_from_exports(self):
+        original_primary = self.fixture.rows("development_csv")
+        original_sensitivity = self.fixture.rows("sensitivity_csv")
+        primary_ids = {row["transition_id"] for row in original_primary}
+        cases = (("development_csv", original_primary[1:]),
+                 ("sensitivity_csv", [row for row in original_sensitivity
+                                       if row["transition_id"] in primary_ids]))
+        for role, rows in cases:
+            original = self.fixture.rows(role)
+            with self.subTest(role=role):
+                self.fixture.write_rows(role, rows)
+                # Even a matching hash and an adjusted count cannot justify
+                # dropping a pair that the accepted panel makes eligible.
+                key = "primary" if role == "development_csv" else "sensitivity"
+                self.fixture.transitions["counts"][key] = len(rows)
+                self.fixture.refresh()
+                with self.assertRaisesRegex(ValueError, "membership"): self.fixture.load()
+            self.fixture.write_rows(role, original)
+            self.fixture.transitions["counts"][key] = len(original)
+            self.fixture.refresh()
+
+    def test_zero_and_decimal_equivalence_preserve_source_values(self):
+        rows = self.fixture.rows("development_csv")
+        row = next(row for row in rows if row["prior_q2_adoption_percent"] == "0")
+        identifier = row["transition_id"]
+        row["prior_q2_adoption_percent"] = "0.0"
+        self.fixture.write_rows("development_csv", rows)
+        self.fixture.refresh()
+        result = self.fixture.load()
+        primary = next(row for row in result["primary_rows"] if row["transition_id"] == identifier)
+        sensitivity = next(row for row in result["sensitivity_rows"] if row["transition_id"] == identifier)
+        self.assertEqual(primary["prior_q2_adoption_percent"], "0.0")
+        self.assertEqual(sensitivity["prior_q2_adoption_percent"], "0")
+        unpublished = next(row for row in result["pair_rows"] if row["target_flag"] == "F")
+        self.assertEqual(unpublished["next_q2_adoption_percent"], "")
+        self.assertEqual(unpublished["eligible_sensitivity"], "False")
+
+    def test_manifest_counts_must_match_computed_membership(self):
+        for field in ("candidates", "primary", "sensitivity"):
+            original = self.fixture.transitions["counts"][field]
+            with self.subTest(field=field):
+                self.fixture.transitions["counts"][field] = original - 1
+                self.fixture.refresh()
+                with self.assertRaisesRegex(ValueError, "count evidence"): self.fixture.load()
+            self.fixture.transitions["counts"][field] = original
+            self.fixture.refresh()
+
+    def test_missing_files_and_symlinks_fail_before_manifest_reads(self):
+        path = self.fixture.paths["development_csv"]
+        saved = path.with_name("saved_development.csv")
+        digest = self.fixture.digest("acceptance_manifest")
+        path.rename(saved)
+        with mock.patch.object(Path, "read_bytes", side_effect=AssertionError("Unexpected input read")):
+            with self.assertRaisesRegex(ValueError, "exact reviewed regular file"):
+                m.load_accepted_development_inputs(**self.fixture.paths, expected_acceptance_sha256=digest)
+            try:
+                path.symlink_to(saved)
+            except (OSError, NotImplementedError):
+                self.skipTest("This environment cannot create a symlink for the rejection test")
+            with self.assertRaisesRegex(ValueError, "exact reviewed regular file"):
+                m.load_accepted_development_inputs(**self.fixture.paths, expected_acceptance_sha256=digest)
+
 
 class AcceptedIntegrationTests(unittest.TestCase):
     @unittest.skipUnless(os.environ.get("DAMO_WEEK4_ACCEPTED_ROOT"), "Explicit accepted handoff integration inputs not supplied")
@@ -240,14 +333,39 @@ class AcceptedIntegrationTests(unittest.TestCase):
         root = Path(os.environ["DAMO_WEEK4_ACCEPTED_ROOT"])
         canonical = root / "data/processed"
         transitions = root / "development_transitions"
-        result = m.load_accepted_development_inputs(
-            panel_path=canonical / "cleaned_analytical_dataset.csv", lineage_path=canonical / "cleaned_analytical_dataset_lineage.csv",
-            acceptance_manifest=canonical / "cleaned_analytical_dataset_manifest.json",
-            development_csv=transitions / "development.csv", sensitivity_csv=transitions / "sensitivity_development.csv",
-            transition_pairs_csv=transitions / "transition_pairs.csv", transition_manifest=transitions / "transition_manifest.json",
-            expected_acceptance_sha256=os.environ["DAMO_WEEK4_ACCEPTED_MANIFEST_SHA256"])
+        paths = {"panel_path": canonical / "cleaned_analytical_dataset.csv",
+                 "lineage_path": canonical / "cleaned_analytical_dataset_lineage.csv",
+                 "acceptance_manifest": canonical / "cleaned_analytical_dataset_manifest.json",
+                 "development_csv": transitions / "development.csv",
+                 "sensitivity_csv": transitions / "sensitivity_development.csv",
+                 "transition_pairs_csv": transitions / "transition_pairs.csv",
+                 "transition_manifest": transitions / "transition_manifest.json"}
+        before = {role: path.read_bytes() for role, path in paths.items()}
+        original_read = Path.read_bytes
+        opened = []
+        def tracked_read(path):
+            opened.append(path.resolve())
+            return original_read(path)
+        with mock.patch.object(Path, "read_bytes", tracked_read), \
+             mock.patch.object(m, "evaluate_candidate", side_effect=AssertionError("Fitting forbidden")), \
+             mock.patch.object(m, "build_candidate_pipeline", side_effect=AssertionError("Fitting forbidden")), \
+             mock.patch.object(m, "fit_linear_handoff", side_effect=AssertionError("Fitting forbidden")):
+            result = m.load_accepted_development_inputs(**paths,
+                expected_acceptance_sha256=os.environ["DAMO_WEEK4_ACCEPTED_MANIFEST_SHA256"])
+        self.assertEqual(len(opened), 7)
+        self.assertEqual(set(opened), {path.resolve() for path in paths.values()})
         self.assertEqual(result["evidence"]["counts"], {"candidates": 208, "primary": 156, "sensitivity": 193})
         self.assertFalse(result["evidence"]["models_fitted"])
+        self.assertFalse(result["evidence"]["execution_authorized_by_validation"])
+        self.assertFalse(result["evidence"]["official_model_input"])
+        self.assertEqual(len(result["evidence"]["input_sha256"]), 7)
+        recorded_hashes = {item["filename"]: item["sha256"]
+                           for item in result["evidence"]["input_sha256"].values()}
+        expected_hashes = {path.name: hashlib.sha256(before[role]).hexdigest()
+                           for role, path in paths.items()}
+        self.assertEqual(recorded_hashes, expected_hashes)
+        for role, path in paths.items():
+            self.assertEqual(path.read_bytes(), before[role])
 
 
 if __name__ == "__main__": unittest.main()
