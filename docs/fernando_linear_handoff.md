@@ -130,6 +130,12 @@ No causal claims, unsupported p-values or survey-design confidence intervals are
 
 The development comparison uses matched outer regional holdouts with training-only preprocessing and nested Ridge tuning. Raw predictions outside 0–100 are retained and flagged. The primary comparison against persistence and the A–E sensitivity results are both reported, without selecting favorable metrics or outcomes.
 
+### Prediction-range and repeatability context
+
+Held-out Linear predictions below zero number 52/156 in A-D and 43/193 in A-E; Ridge has 3/156 and 7/193. These are the model_comparison.csv prediction counts, not the O1.4 full-fit outside-range counts of 19/156 and 17/193. See [prediction-range limitations](week4_predictive_modeling.md#prediction-range-limitations-by-evaluation-type) for the distinction and the lower-prior-adoption pattern. Ridge's smaller number of negative predictions and lower RMSE do not override persistence's better primary MAE or independently determine model selection.
+
+Synthetic byte identity was verified only across repetitions within the original environment. The reviewer-supplied Linux observation (maximum numeric difference 1.6e-14, matching flags/counts) is recorded separately from the verifier's tolerances and is not a general cross-platform guarantee. See [repeatability within and between environments](week4_predictive_modeling.md#repeatability-within-and-between-environments).
+
 ## Review clarifications for Fernando
 
 1. **Exact transition manifest.** It is committed at [data/reference/week4_modeling/transition_manifest.json](../data/reference/week4_modeling/transition_manifest.json), introduced by commit d1b48267dc53905eb57962ba8b104f3492c0e9d8. Its SHA-256 is e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238. The [immutable GitHub link](https://github.com/luanamergener/canada-business-ai-adoption-capstone/blob/d1b48267dc53905eb57962ba8b104f3492c0e9d8/data/reference/week4_modeling/transition_manifest.json) identifies the exact bytes; the input inventory and reproduction command below identify the matching CSVs. No new archive is required.
@@ -182,6 +188,10 @@ The exact transition manifest used in the development run is committed at:
 
 - data/reference/week4_modeling/transition_manifest.json
 - SHA-256: e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238
+
+The supplementary [transition_findings.md](../data/reference/week4_modeling/transition_findings.md) is included byte for byte with SHA-256 dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1, matching the exact transition manifest. It is provenance/context, not an eighth modeling input. Its historical preliminary heading is preserved intentionally to keep the recorded bytes.
+
+The reference manifest's four CSV outputs resolve to the historical v4 folder and match their hashes: transition_pairs.csv, development.csv, sensitivity_development.csv and change_summary.csv. The v4 folder's original manifest still says PROVISIONAL_NOT_ACCEPTED. It belongs to the earlier export and is not the accepted-run manifest passed to the modeling command. Its local transition_findings.md also describes that earlier status and has different bytes. Use the explicitly linked data/reference manifest and supplementary findings for the accepted-run record; do not substitute or overwrite the historical v4 manifest/findings.
 
 The three existing CSVs under data/interim/week3_transitions_provisional_v4/ are byte-identical to the input exports recorded by that manifest. Their historical directory name is retained; no historical file or manifest is overwritten. The accepted panel and lineage remain the canonical data/processed/ files. The transition manifest is preserved byte for byte, including its original review/official-input fields; publishing it does not manufacture an additional approval record.
 

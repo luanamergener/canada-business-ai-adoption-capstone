@@ -85,7 +85,7 @@ The recorded development run has real_data_fitted=true and status=COMPLETED_DEVE
 | --- | --- | --- |
 | Accepted inputs | Accepted release manifest, exact transition manifest and seven hashes in the result manifest. | File identity, release state and sample consistency are checked. Official transition-export selection remains a separate review record. |
 | Model specification | Adopted configuration, generated configuration copy, configuration_sha256 and module_sha256. | Identifies the current implementation; does not establish exact proposal reproduction. |
-| Request to execute | execution_basis in the configuration/result manifest records Luana's 2026-11-07 request. | Records the user's request, not independent operational signoff or a team readiness decision. |
+| Request to execute | execution_basis in the configuration/result manifest records Luana's 2026-11-07 request. | Records Luana's request, not independent operational signoff or a team readiness decision. |
 | Four-method evaluation | oof_predictions.csv, fold_metrics.csv, fit_evidence.json and ridge_tuning.json. | Separate A-D/A-E evaluations contain 1,396 matched held-out predictions, with training-only transformations and nested Ridge membership evidence. |
 | Reproduction | Manifest: Python 3.13.5, NumPy 2.1.3, SciPy 1.15.3 and scikit-learn 1.6.1; pinned requirements and explicit CLI supplied. | Records software/procedure. Synthetic CI does not reproduce or approve project-data execution. |
 | Operational boundary | W1-02 protocol and review comments below. | NOT_VERIFIED for this run: no linked OS identity/mount/ACL evidence, denied-file/network results or independent readiness signoff is established in this handoff. |
@@ -94,7 +94,7 @@ The recorded development run has real_data_fitted=true and status=COMPLETED_DEVE
 
 The [W1-02 protocol](W1-02_reviewer_evaluation_protocol.md) requires accepted custody/operator roles, independently approved fingerprints, OS identity and mount/ACL evidence, denied-file/network checks under the actual model-running identity and independent signoff before readiness can be claimed. It also places development reproduction after readiness approval; this contribution cannot treat those requirements as temporal-only. The [PR #6 clarification](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/6#issuecomment-6431305693) left training/selection blocked pending controls. The [dataset-freeze review](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/26#pullrequestreview-5812368272) kept execution separate from dataset acceptance. [Fernando's PR #25 question](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#issuecomment-6722008628) asks where execution authorization and operational checks are recorded.
 
-The adapter, tests, hashes and user request do not establish that those operational requirements were met. The result manifest's protected_outcomes_accessed=false is a recorded claim, not an independently verified OS access boundary. Checking artifacts now cannot retrospectively prove the environment of the earlier execution. Existing result manifests remain unchanged; no historical approval is added.
+The adapter, tests, hashes and Luana's request do not establish that those operational requirements were met. The result manifest's protected_outcomes_accessed=false is a recorded claim, not an independently verified OS access boundary. Checking artifacts now cannot retrospectively prove the environment of the earlier execution. Existing result manifests remain unchanged; no historical approval is added.
 
 ### Separation used in the recorded development run
 
@@ -102,7 +102,7 @@ The implemented separation was an explicit input boundary: the model received th
 
 This work did not establish a dedicated VM or model-specific OS access restriction, nor record denied-file/network checks for the original execution. Consequently, the evidence supports the input selection and development-only model design; it does not establish that other files on the computer were inaccessible or that the earlier operational protocol was fulfilled. No broader claim about prior human exposure to published data is made.
 
-The disposition is to preserve the completed execution and its original outputs and document this limitation. The user has instructed that the models are not to be rerun or changed for this clarification. That instruction is not a retrospective independent signoff or a revision of the team's protocol. Future project-data execution must establish and document the agreed controls before fitting, rather than discovering their evidence requirements afterwards.
+The completed development run and its original outputs are retained. This documentation clarifies the execution boundary and its limitation; it does not change model parameters, rerun the models or establish retrospective operational approval. The applicable controls must be agreed and documented before any future project-data fitting.
 
 To close item 5 fully, the team/reviewer must locate execution-specific evidence and accepted responsibilities, or record an explicit agreed revision of the applicable development-execution arrangement. Until then, operational readiness remains unverified. No custodian/operator is assigned here and the existing protocol is not overridden. The protocol's four-member approval before the temporal test remains a separate future requirement.
 
@@ -145,13 +145,33 @@ Within the primary sample, persistence has the lowest MAE; Ridge has the lowest 
 
 A-D and A-E are different samples with separate fits; their differences do not establish selection bias, causal effects or temporal improvement. Negative R-squared values are valid; undefined values are not replaced by zero. Sparse groups (n < 5), survey-estimate uncertainty, region/industry dependence, unknown-region reference coding and raw predictions outside 0-100 limit interpretation. Influence flags prompt inspection rather than automatic exclusion, and reference-zero coefficients are coding identities. O1.4 coefficients describe adjusted aggregate associations, not business-level causal effects or validated significance. No 2026 predictive performance is claimed, and item 5's operational limitation remains separate from this numerical review.
 
+### Prediction-range limitations by evaluation type
+
+Held-out predictions below zero are counted separately from full-development O1.4 fitted values:
+
+| Evaluation | Model | Primary A-D | Sensitivity A-E |
+| --- | --- | ---: | ---: |
+| Held-out development predictions | Linear | 52/156 below zero | 43/193 below zero |
+| Held-out development predictions | Ridge | 3/156 below zero | 7/193 below zero |
+| O1.4 full-development fitted values | Linear | 19/156 outside 0-100 | 17/193 outside 0-100 |
+
+The first two rows come from predictions_below_zero in model_comparison.csv and reconcile to oof_predictions.csv. None of these held-out Linear/Ridge predictions exceeds 100. The O1.4 counts describe a different fit and must not be substituted for held-out counts. Linear's negative held-out predictions are concentrated among lower prior-adoption segments: median 2024 adoption among those predictions is 0.15% in A-D and 0% in A-E, compared with 3.45% and 4.05% among its other held-out predictions. This is a descriptive pattern, not a causal explanation.
+
+Ridge produces fewer negative predictions and has the lowest primary RMSE, while persistence retains the lowest primary MAE. Range violations, MAE and RMSE must be interpreted together; none alone selects the final temporal model. No prediction is clipped, no model is reconfigured and no 2026 result is used for this comparison.
+
+### Repeatability within and between environments
+
+The two recorded synthetic repetitions were byte-identical within the original macOS environment. This is not a cross-platform byte-identity guarantee. A reviewer-supplied Linux reproduction of commit 85bc3f3 reported maximum absolute numeric differences of 1.6e-14 from the committed synthetic outputs, with the same flags and counts. That is one external observation, not a bound promised for every environment; Linux execution was not repeated in this session.
+
+The artifact verifier uses relative and absolute numeric tolerances of 1e-8. The separate range-classification band is 1e-10 percentage points, with exact convention/Boolean checks. These tolerances have different purposes and are not interchangeable. Input/source artifacts referenced by SHA-256 still require exact bytes; .gitattributes preserves the exact transition manifest and its supplementary findings across line-ending conversions.
+
 ## Tableau data handoff
 
 The [Tableau handoff for Model Evaluation](fernando_linear_handoff.md#tableau-handoff-model-evaluation-page) documents the existing result files, exact row grains/keys, field types, labels, sample filters and metric aggregation rules. Use the 8-row model comparison, 1,396-row held-out predictions and 264-row group metrics from outputs/model_results/development/, with the original manifest as provenance. The 104-row fold table, 416-row candidate-membership table and 58-row group-support/label table are supporting sources; no duplicate analytical export is required.
 
 Source acceptance/freeze and result review status are different. Keep A-D/A-E separate, preserve composite string codes, avoid joins that multiply rows, and do not average precomputed RMSE/R-squared or display an unchanged global metric as a filtered score. Predictive displays use held-out rows, not full-fit O1.4 residuals. Retain undefined values, support warnings, raw outside-range predictions and the documented execution limitation. No 2026 temporal outcome is part of this handoff.
 
-Data-level handoff checks do not establish that the Tableau workbook has been imported or rendered correctly. The guide specifies workbook acceptance checks for the visualization owner. Existing result bytes/hashes are preserved; publication of the pending documentation/review changes remains a separate user-controlled Git action.
+Data-level handoff checks do not establish that the Tableau workbook has been imported or rendered correctly. The guide specifies workbook acceptance checks for the visualization owner. Existing result bytes/hashes are preserved; publication of the documentation/review changes requires a separate commit and push by Luana.
 
 The [combined-filter calculations](fernando_linear_handoff.md#combined-filters-and-prediction-level-calculations) define prediction-level n, MAE, RMSE, R-squared and matched persistence improvements. The precomputed group table has only one grouping dimension per row, so arbitrary region/industry intersections require those calculations. Keep the active selection's support, empty/constant-outcome cases and baseline IDs explicit. These are evaluations of saved held-out predictions, not refits on a filtered population.
 

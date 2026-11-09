@@ -1,10 +1,12 @@
 {
   "code_and_document_sha256": {
+    ".gitattributes": "f80e641921513c0c27a11f2fd64c5d2db85a5f6ea4a2db9d6aa1a15e681cf475",
     ".github/workflows/week4-synthetic-tests.yml": "4d9725d6f7906e715210971d5a552517f49865117a090af509ef93150f5d0482",
     "README.md": "c5a129cdc5a7c9c3e6e53d82e9a3b9c53ee4f50b9750962612818f14b5cfae9f",
     "config/week4_pending_decisions.json": "47259e4983831d5b9cac6d4c205a98c22c76e744efc3b3c8eff4cea948d42676",
-    "docs/fernando_linear_handoff.md": "53bbf8db010a464e9342451d419e3238356cc91caa036648740f678b9a5e8f40",
-    "docs/week4_predictive_modeling.md": "010f1763bb1ef60a411b79bc819251277fd50f95ac9f0c88b75e9dcda5151669",
+    "data/reference/week4_modeling/transition_findings.md": "dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1",
+    "docs/fernando_linear_handoff.md": "4b14203be054990419f1670c185b2b38bcdcc28a2a0d458aa08f7b1292e65d74",
+    "docs/week4_predictive_modeling.md": "5d2532403c9d4e4c4637a5d02420c07a5f3fbcdbaf1dbea0334eeb939c74730e",
     "scripts/verify_development_handoff.py": "28d6e8e118aab3ae49d8d2200c2f5801ddef5deab7d1b49eb3c6fdb5b63b5efd",
     "src/main.py": "8ccd36b41b5cab0bb4ecc363f4ca2d0356f348a4a73962cf35000bd0f0aaa215",
     "tests/test_model_handoff.py": "312e52e238cd0205294579ffda5068acc0ea6b9b3f9310430eca713e8d337c4f",
@@ -20,9 +22,38 @@
     "model_and_Carlos_builder_dependencies_unchanged": true,
     "new_project_data_models_fitted": false,
     "seven_input_hashes_match_original_run": true,
-    "synthetic_repeatability": "Five CSVs and integration manifests byte-identical",
+    "synthetic_repeatability": "Five CSVs and integration manifests byte-identical in repeated runs within the original macOS environment only; no cross-platform byte-identity guarantee.",
     "twenty_original_output_hashes_unchanged": true,
     "visual_artifacts": "Unchanged; no new visual rendering claimed"
+  },
+  "documentation_followup": {
+    "base_commit": "85bc3f391e013648e0b0fd493065f73b77f72c19",
+    "exact_supplementary_findings_sha256": "dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1",
+    "full_fit_OLS_outside_range_counts": {
+      "primary_AD": 19,
+      "sensitivity_AE": 17
+    },
+    "held_out_negative_predictions": {
+      "primary_AD": {
+        "linear": 52,
+        "ridge": 3
+      },
+      "sensitivity_AE": {
+        "linear": 43,
+        "ridge": 7
+      }
+    },
+    "historical_provisional_manifest_and_findings_preserved": true,
+    "models_or_original_analytical_outputs_changed": false
+  },
+  "external_review_observations": {
+    "Linux": {
+      "reported_flags_and_counts_match": true,
+      "reported_maximum_absolute_numeric_difference": 1.6e-14,
+      "reviewed_commit": "85bc3f3",
+      "source": "Reviewer feedback supplied in the project discussion; not rerun on Linux by this session",
+      "universal_numeric_bound_claimed": false
+    }
   },
   "git_publication_performed": false,
   "historical_records_preserved": [

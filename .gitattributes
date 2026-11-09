@@ -41,5 +41,6 @@
 /outputs/model_results/development/presentation/Linear_Handoff_Visual_Summary.pdf binary
 
 /data/reference/week4_modeling/transition_manifest.json -text
+/data/reference/week4_modeling/transition_findings.md -text
 
 /docs/fernando_linear_handoff.md text eol=lf
