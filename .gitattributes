@@ -44,3 +44,4 @@
 /data/reference/week4_modeling/transition_findings.md -text
 
 /docs/fernando_linear_handoff.md text eol=lf
+/outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json -text
