@@ -57,7 +57,6 @@
       "universal_numeric_bound_claimed": false
     }
   },
-  "git_publication_performed": false,
   "historical_records_preserved": [
     "src/predictive_modeling.py",
     "src/transition_dataset.py",
@@ -118,21 +117,6 @@
       "status": "SHARED_REVIEW_AND_SYNTHETIC_EXECUTION_VERIFIED"
     }
   ],
-  "pr_metadata_followup": {
-    "CI": {
-      "audit-tests": "success",
-      "synthetic-modeling": "success"
-    },
-    "checked_head": "f88a47e1f832f322d838de02112212722111c25a",
-    "comment_status": "Publication tool call was rejected; text left for manual posting.",
-    "findings_followup_comment_posted": false,
-    "local_source_changes_committed_or_pushed": false,
-    "title": "Week 4: Development model comparison (A\u2013D/A\u2013E), O1.4 handoff and shared entry point",
-    "title_and_body_updated": true
-  },
-  "remote_PR25_head_at_check": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
-  "remote_PR25_is_draft": true,
-  "remote_PR25_title_body_need_manual_update": false,
   "review_evidence_sha256": {
     "outputs/validation/week4_modeling/artifact_validation.json": "1c28bc0d29f3b2cef8fa3aee9e8696a7a6193c6d9972d22dd5f544ab1a4b0458",
     "outputs/validation/week4_modeling/execution_review.json": "cc5dba0a716a84660c051ac7c7d7a03c42ac9a8375afa5526b8fae6796210e60",
