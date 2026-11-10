@@ -1,0 +1,1373 @@
+{
+  "absent_geographies": {
+    "primary": [
+      "11",
+      "12",
+      "13",
+      "46",
+      "47",
+      "48",
+      "59",
+      "61",
+      "62"
+    ],
+    "sensitivity": [
+      "11",
+      "12",
+      "13",
+      "46",
+      "47",
+      "48",
+      "59",
+      "61",
+      "62"
+    ]
+  },
+  "data_kind": "SYNTHETIC",
+  "fits": [
+    {
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": -2.6645352591003757e-15,
+        "category__geography_code_60": -5.032395227476763e-15,
+        "category__industry_code_31-33": 0.4999999999999802,
+        "category__industry_code_54": -3.00000000000003,
+        "prior__prior_q2_adoption_percent": 8.916277250063521
+      },
+      "condition_number": 32.47807075671494,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "intercept": 11.50000000000002,
+      "max_absolute_coefficient": 8.916277250063521,
+      "model": "linear",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 7.666666666666667,
+      "prior_training_scale": 5.94418483337567,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "24",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_geographies": [
+        "24",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": 0.29414953771613295,
+        "category__geography_code_60": 0.6177140292038734,
+        "category__industry_code_31-33": 2.572109084088631,
+        "category__industry_code_54": 0.3983791529741212,
+        "prior__prior_q2_adoption_percent": 7.425698714300232
+      },
+      "condition_number": 32.47807075671494,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "intercept": 9.372549398672414,
+      "max_absolute_coefficient": 7.425698714300232,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 7.666666666666667,
+      "prior_training_scale": 5.94418483337567,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "24",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "24",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": -8.881784197001252e-16,
+        "category__geography_code_60": -1.441424733224797e-15,
+        "category__industry_code_31-33": 0.5000000000000008,
+        "category__industry_code_54": -3.0000000000000027,
+        "prior__prior_q2_adoption_percent": 8.79709548026443
+      },
+      "condition_number": 21.320188249018162,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "intercept": 10.833333333333334,
+      "max_absolute_coefficient": 8.79709548026443,
+      "model": "linear",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 7.222222222222222,
+      "prior_training_scale": 5.864730320176288,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": 0.49823947570329113,
+        "category__geography_code_60": 0.7677788641985124,
+        "category__industry_code_31-33": 2.109078199645027,
+        "category__industry_code_54": -0.26724586769143854,
+        "prior__prior_q2_adoption_percent": 7.571994216517411
+      },
+      "condition_number": 21.320188249018162,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "intercept": 8.964049776048203,
+      "max_absolute_coefficient": 7.571994216517411,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 7.222222222222222,
+      "prior_training_scale": 5.864730320176288,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 2.6645352591003757e-15,
+        "category__geography_code_60": 9.279177941494192e-15,
+        "category__industry_code_31-33": 0.5000000000000119,
+        "category__industry_code_54": -2.999999999999979,
+        "prior__prior_q2_adoption_percent": 8.389808632435477
+      },
+      "condition_number": 19.87305215972746,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "intercept": 10.166666666666652,
+      "max_absolute_coefficient": 8.389808632435477,
+      "model": "linear",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 6.777777777777778,
+      "prior_training_scale": 5.593205754956986,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "24",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 0.23920051552511332,
+        "category__geography_code_60": 0.7835878956857223,
+        "category__industry_code_31-33": 1.9965119907032234,
+        "category__industry_code_54": -0.3698584456891878,
+        "prior__prior_q2_adoption_percent": 7.209921264224878
+      },
+      "condition_number": 19.87305215972746,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "intercept": 8.45018601459171,
+      "max_absolute_coefficient": 7.209921264224878,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 6.777777777777778,
+      "prior_training_scale": 5.593205754956986,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "24",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": -3.1086244689504383e-15,
+        "category__geography_code_35": -4.295307532419073e-15,
+        "category__industry_code_31-33": 0.4999999999999885,
+        "category__industry_code_54": -3.0000000000000213,
+        "prior__prior_q2_adoption_percent": 7.648529270389184
+      },
+      "condition_number": 27.50672566703864,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "intercept": 9.500000000000012,
+      "max_absolute_coefficient": 7.648529270389184,
+      "model": "linear",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 6.333333333333333,
+      "prior_training_scale": 5.0990195135927845,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "24",
+        "35"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 0.3072482416140989,
+        "category__geography_code_35": 0.6452213073896059,
+        "category__industry_code_31-33": 2.185600431287859,
+        "category__industry_code_54": 0.06590265375246838,
+        "prior__prior_q2_adoption_percent": 6.312947545859154
+      },
+      "condition_number": 27.50672566703864,
+      "condition_status": "finite",
+      "design_rank": 6,
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "intercept": 7.598675788651988,
+      "max_absolute_coefficient": 6.312947545859154,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 6,
+      "prior_training_mean": 6.333333333333333,
+      "prior_training_scale": 5.0990195135927845,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_primary",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "24",
+        "35"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "unknown_geography_rows": 3,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": -1.7763568394002505e-15,
+        "category__geography_code_60": -1.3753511707172032e-14,
+        "category__industry_code_31-33": 0.49999999999997,
+        "category__industry_code_52": -4.500000000000059,
+        "category__industry_code_54": -3.0000000000000444,
+        "prior__prior_q2_adoption_percent": 10.738365797457286
+      },
+      "condition_number": 49.96727788913234,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "intercept": 15.750000000000039,
+      "max_absolute_coefficient": 10.738365797457286,
+      "model": "linear",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 10.5,
+      "prior_training_scale": 7.158910531638177,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "24",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_geographies": [
+        "24",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": 0.370549514665132,
+        "category__geography_code_60": 0.7688902429301433,
+        "category__industry_code_31-33": 2.728481993709921,
+        "category__industry_code_52": 0.5239610032043813,
+        "category__industry_code_54": 0.6584795629732813,
+        "prior__prior_q2_adoption_percent": 8.789713947040092
+      },
+      "condition_number": 49.96727788913234,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "10",
+      "held_out_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025"
+      ],
+      "intercept": 12.642456107496345,
+      "max_absolute_coefficient": 8.789713947040092,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 10.5,
+      "prior_training_scale": 7.158910531638177,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "24",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "24",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": -5.329070518200751e-15,
+        "category__geography_code_60": -1.1217823172195937e-14,
+        "category__industry_code_31-33": 0.4999999999999874,
+        "category__industry_code_52": -4.500000000000028,
+        "category__industry_code_54": -3.00000000000002,
+        "prior__prior_q2_adoption_percent": 10.659502802663926
+      },
+      "condition_number": 32.51593907880569,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "intercept": 15.000000000000021,
+      "max_absolute_coefficient": 10.659502802663926,
+      "model": "linear",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 10.0,
+      "prior_training_scale": 7.106335201775948,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_35": 0.6821039385619033,
+        "category__geography_code_60": 1.0442084985392048,
+        "category__industry_code_31-33": 2.396867406723714,
+        "category__industry_code_52": -0.047279857942490115,
+        "category__industry_code_54": 0.20705183890673973,
+        "prior__prior_q2_adoption_percent": 8.9011246087822
+      },
+      "condition_number": 32.51593907880569,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "24",
+      "held_out_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025"
+      ],
+      "intercept": 12.035402674044306,
+      "max_absolute_coefficient": 8.9011246087822,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 10.0,
+      "prior_training_scale": 7.106335201775948,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "35",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 8.881784197001252e-16,
+        "category__geography_code_60": -5.91921585476649e-16,
+        "category__industry_code_31-33": 0.500000000000003,
+        "category__industry_code_52": -4.499999999999997,
+        "category__industry_code_54": -2.999999999999998,
+        "prior__prior_q2_adoption_percent": 10.310795313650646
+      },
+      "condition_number": 30.767539034812987,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "intercept": 14.249999999999998,
+      "max_absolute_coefficient": 10.310795313650646,
+      "model": "linear",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 9.5,
+      "prior_training_scale": 6.87386354243376,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "24",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 0.33753613532459603,
+        "category__geography_code_60": 1.0818465875788355,
+        "category__industry_code_31-33": 2.2948430318104918,
+        "category__industry_code_52": -0.08284015025209192,
+        "category__industry_code_54": 0.13825950529533002,
+        "prior__prior_q2_adoption_percent": 8.562730082299684
+      },
+      "condition_number": 30.767539034812987,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "35",
+      "held_out_transition_ids": [
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "intercept": 11.439306828985423,
+      "max_absolute_coefficient": 8.562730082299684,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 9.5,
+      "prior_training_scale": 6.87386354243376,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "24",
+        "60"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "model": "training_mean",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "model": "persistence",
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 4.440892098500626e-15,
+        "category__geography_code_35": 3.1840099829682e-15,
+        "category__industry_code_31-33": 0.5000000000000103,
+        "category__industry_code_52": -4.4999999999999805,
+        "category__industry_code_54": -2.9999999999999836,
+        "prior__prior_q2_adoption_percent": 9.663074045043835
+      },
+      "condition_number": 43.73163142566364,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "intercept": 13.499999999999986,
+      "max_absolute_coefficient": 9.663074045043835,
+      "model": "linear",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 9.0,
+      "prior_training_scale": 6.442049363362563,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": null,
+      "training_geographies": [
+        "10",
+        "24",
+        "35"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    },
+    {
+      "coefficient_scale": "transformed_design; prior coefficient is per training-standard-deviation",
+      "coefficients": {
+        "category__geography_code_24": 0.40358695348033563,
+        "category__geography_code_35": 0.837442928471694,
+        "category__industry_code_31-33": 2.387663749942335,
+        "category__industry_code_52": 0.4180016490787535,
+        "category__industry_code_54": 0.43509076402667246,
+        "prior__prior_q2_adoption_percent": 7.753210946596351
+      },
+      "condition_number": 43.73163142566364,
+      "condition_status": "finite",
+      "design_rank": 7,
+      "held_out_geography": "60",
+      "held_out_transition_ids": [
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ],
+      "intercept": 10.526134331920716,
+      "max_absolute_coefficient": 7.753210946596351,
+      "model": "ridge",
+      "n_design_columns_with_intercept": 7,
+      "prior_training_mean": 9.0,
+      "prior_training_scale": 6.442049363362563,
+      "rank_deficient": false,
+      "reference_categories": {
+        "geography_code": "10",
+        "industry_code": "11"
+      },
+      "sample": "synthetic_sensitivity",
+      "selected_alpha": 0.1,
+      "training_geographies": [
+        "10",
+        "24",
+        "35"
+      ],
+      "training_industries": [
+        "11",
+        "31-33",
+        "52",
+        "54"
+      ],
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ],
+      "unknown_geography_rows": 4,
+      "unknown_industry_rows": 0,
+      "warnings": []
+    }
+  ]
+}
