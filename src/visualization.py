@@ -1902,7 +1902,7 @@ if __name__ == "__main__":
         create_week4_visualizations(
             args.raw,
             args.output or Path("outputs/figures"),
-            args.tables or Path("outputs/tables/week4"),
+            args.tables or Path("outputs/tables"),
         )
     else:
         create_visualizations(
