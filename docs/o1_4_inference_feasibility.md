@@ -21,15 +21,19 @@ pages6–7 discuss uncertainty, diagnostics, quality sensitivity, aggregate-doma
 limitations and separate temporal evaluation. No proposal wording was recreated
 from memory. This assessment does not amend its scope or invent academic approval.
 
-Current baseline main is `aa2086808e303eb89cfec4a51cd7306f0ce89edc`.
+The original assessment baseline is `aa2086808e303eb89cfec4a51cd7306f0ce89edc`.
+The publication branch was subsequently reconciled with main
+`01e6e19e42063b01fa698816c43867de501ce5fa`, which includes PR35 and its follow-up.
+That synchronization did not change the accepted O1.4 implementation or inputs.
 Work is isolated on `codex/o1-4-inference-feasibility`. The current user explicitly
 authorized temporary diagnostic fits of the existing accepted development
 observations/specifications. These are covariance/reconciliation calculations,
 not refits of the frozen predictive artifact for improvement. Existing execution
 departures remain as documented in `o1_4_development_execution_record.md` and
 `o1_4_nested_model_comparison.md`; no OS isolation, independent signoff or survey
-validity is created by this assessment. No2026 outcomes, predictions or scoring
-inputs are needed or read. PR35 results and receipts are untouched.
+validity is created by this assessment. No private2026 observed outcomes are
+accessed and no temporal prediction/scoring is executed. Public PR35 artifacts
+are hashed only to verify preservation; their results and receipts are untouched.
 
 ## Data, design and reconciliation
 
@@ -247,12 +251,21 @@ python -B -m src.main verify-closure --profile integrated --output-dir <fresh-ex
 
 Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 before deterministic executions.
 Two complete real-development diagnostic executions were compared byte for byte.
+Their source-module hash, seven accepted input bindings and dependency versions
+were checked against the final branch. The verified outputs were reused without
+repeating diagnostic fits during publication. The saved executions are diagnostic
+reconciliations, not training or performance improvement of the frozen model.
 Focused tests independently check SciPy simple-regression standard errors,
 F=t² for one restriction, HC3 against exact leave-one-observation perturbations,
 affine scaling, singularity/non-nesting failures, Holm arithmetic, deterministic
 serialization and read-only accepted-membership/design/M3 replay. Real diagnostic
 executions are recorded separately; CI tests fit invented data only. Actual test
 counts, hashes and preservation evidence are in `validation_evidence.json`.
+Final-state verification includes the11 focused tests, the complete safe suite,
+and integrated saved-artifact verification. Explicit skips remain limitations,
+not passed source-access or operational-isolation checks. There is no automatic
+link from this assessment to predictive model selection, temporal execution or
+dashboard production; only its tests join the existing safe runner.
 
 Implementation references: [SciPy Pearson documentation](https://docs.scipy.org/doc/scipy-1.15.3/reference/generated/scipy.stats.pearsonr.html),
 [HC3 definition](https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.HC3_se.html),

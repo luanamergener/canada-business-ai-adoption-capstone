@@ -1,0 +1,1135 @@
+{
+  "M3_quality_sensitivity": [
+    {
+      "code": "",
+      "difference_AE_minus_AD": -0.28536425126536424,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.3135870908506895,
+      "primary_estimate": -1.810288205632317,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.2813705745072603,
+      "sensitivity_estimate": -2.0956524568976813,
+      "term": "intercept"
+    },
+    {
+      "code": "",
+      "difference_AE_minus_AD": 0.10205551399069812,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 0.1344276121670262,
+      "primary_estimate": 0.3457959092259306,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 0.11438280127172273,
+      "sensitivity_estimate": 0.44785142321662874,
+      "term": "prior_q2_adoption_percent"
+    },
+    {
+      "code": "11",
+      "difference_AE_minus_AD": 0.6856557416908489,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.345869406358045,
+      "primary_estimate": 2.477728007887231,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.9607464329621753,
+      "sensitivity_estimate": 3.1633837495780797,
+      "term": "geography_code"
+    },
+    {
+      "code": "12",
+      "difference_AE_minus_AD": 2.1450413426298085,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.3982138259274672,
+      "primary_estimate": 3.156535031681875,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.8763641130447015,
+      "sensitivity_estimate": 5.301576374311684,
+      "term": "geography_code"
+    },
+    {
+      "code": "13",
+      "difference_AE_minus_AD": 0.8254525165204387,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.5258900148050552,
+      "primary_estimate": 2.698671650634111,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.6411730990836795,
+      "sensitivity_estimate": 3.52412416715455,
+      "term": "geography_code"
+    },
+    {
+      "code": "24",
+      "difference_AE_minus_AD": 1.4599844710395793,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.268404445322362,
+      "primary_estimate": 6.90570469845769,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.6240619704971047,
+      "sensitivity_estimate": 8.36568916949727,
+      "term": "geography_code"
+    },
+    {
+      "code": "35",
+      "difference_AE_minus_AD": -1.5088019501611232,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.9822826123793496,
+      "primary_estimate": 7.0460738867312775,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.776654597736414,
+      "sensitivity_estimate": 5.537271936570154,
+      "term": "geography_code"
+    },
+    {
+      "code": "46",
+      "difference_AE_minus_AD": 0.2934031888437092,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.1544049331301665,
+      "primary_estimate": 5.101611379505856,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.8557863911082304,
+      "sensitivity_estimate": 5.395014568349565,
+      "term": "geography_code"
+    },
+    {
+      "code": "47",
+      "difference_AE_minus_AD": 0.5893011436666025,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.9682069284930848,
+      "primary_estimate": 2.317182370155472,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.457938368138569,
+      "sensitivity_estimate": 2.9064835138220744,
+      "term": "geography_code"
+    },
+    {
+      "code": "48",
+      "difference_AE_minus_AD": -1.4217399962387258,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.316923640358325,
+      "primary_estimate": 6.147470145588564,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.1629762486286013,
+      "sensitivity_estimate": 4.725730149349838,
+      "term": "geography_code"
+    },
+    {
+      "code": "59",
+      "difference_AE_minus_AD": -0.7308916351870094,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.797099588451005,
+      "primary_estimate": 5.228210002001972,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.6200092193318787,
+      "sensitivity_estimate": 4.497318366814962,
+      "term": "geography_code"
+    },
+    {
+      "code": "60",
+      "difference_AE_minus_AD": -0.5330496276843493,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.3948168021244203,
+      "primary_estimate": 1.5092647195115099,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.4575125619790223,
+      "sensitivity_estimate": 0.9762150918271606,
+      "term": "geography_code"
+    },
+    {
+      "code": "61",
+      "difference_AE_minus_AD": -0.5175138405298512,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.7246550446678668,
+      "primary_estimate": -2.1686064034852777,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.6173607096331961,
+      "sensitivity_estimate": -2.686120244015129,
+      "term": "geography_code"
+    },
+    {
+      "code": "62",
+      "difference_AE_minus_AD": 1.9942607530989152,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.7394300826282012,
+      "primary_estimate": -1.9384416341991297,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 3.066466467998458,
+      "sensitivity_estimate": 0.05581911889978551,
+      "term": "geography_code"
+    },
+    {
+      "code": "21",
+      "difference_AE_minus_AD": 0.008704767955045378,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.3646466322383313,
+      "primary_estimate": 1.078386125792114,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.4944633638361,
+      "sensitivity_estimate": 1.0870908937471593,
+      "term": "industry_code"
+    },
+    {
+      "code": "23",
+      "difference_AE_minus_AD": -0.08949483534569014,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.4971116118435035,
+      "primary_estimate": 1.481378971909571,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.4749067937829403,
+      "sensitivity_estimate": 1.3918841365638808,
+      "term": "industry_code"
+    },
+    {
+      "code": "31-33",
+      "difference_AE_minus_AD": -0.3357289913414645,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.7990153458683806,
+      "primary_estimate": 5.381856813406841,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.9588608628754127,
+      "sensitivity_estimate": 5.046127822065377,
+      "term": "industry_code"
+    },
+    {
+      "code": "41",
+      "difference_AE_minus_AD": 2.613205709047789,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.3535358357115594,
+      "primary_estimate": 1.8827475459235634,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.729966686449949,
+      "sensitivity_estimate": 4.495953254971353,
+      "term": "industry_code"
+    },
+    {
+      "code": "44-45",
+      "difference_AE_minus_AD": 1.2421147398467718,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.3434969081150883,
+      "primary_estimate": 1.566052657455371,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.062423675471344,
+      "sensitivity_estimate": 2.808167397302143,
+      "term": "industry_code"
+    },
+    {
+      "code": "48-49",
+      "difference_AE_minus_AD": -0.484405559556809,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.4882912242713813,
+      "primary_estimate": 0.6118743187136939,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.4857175543401382,
+      "sensitivity_estimate": 0.1274687591568849,
+      "term": "industry_code"
+    },
+    {
+      "code": "51",
+      "difference_AE_minus_AD": 7.526673903300054,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 5.006877980000982,
+      "primary_estimate": 12.632392592099436,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 4.299204622420615,
+      "sensitivity_estimate": 20.15906649539949,
+      "term": "industry_code"
+    },
+    {
+      "code": "52",
+      "difference_AE_minus_AD": 8.687550685236182,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 5.055416679878457,
+      "primary_estimate": 13.972211734546995,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 3.8553992229483725,
+      "sensitivity_estimate": 22.659762419783178,
+      "term": "industry_code"
+    },
+    {
+      "code": "53",
+      "difference_AE_minus_AD": 3.1801035413717402,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.285308970578694,
+      "primary_estimate": 4.545368570938255,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.5513460659677594,
+      "sensitivity_estimate": 7.725472112309995,
+      "term": "industry_code"
+    },
+    {
+      "code": "54",
+      "difference_AE_minus_AD": 1.1249035299396581,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 4.9334870881675155,
+      "primary_estimate": 16.96526403507522,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 3.2057934439032256,
+      "sensitivity_estimate": 18.090167565014877,
+      "term": "industry_code"
+    },
+    {
+      "code": "56",
+      "difference_AE_minus_AD": 0.6671669000005154,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.7097371193781967,
+      "primary_estimate": 2.563751901235484,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.9505923351558259,
+      "sensitivity_estimate": 3.2309188012359993,
+      "term": "industry_code"
+    },
+    {
+      "code": "62",
+      "difference_AE_minus_AD": -0.5376565209363591,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.88537922095476,
+      "primary_estimate": 8.600920193717325,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.945682337316287,
+      "sensitivity_estimate": 8.063263672780966,
+      "term": "industry_code"
+    },
+    {
+      "code": "71",
+      "difference_AE_minus_AD": -1.4953456518190782,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.8068868693157936,
+      "primary_estimate": 5.557989398973353,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.5780290610803034,
+      "sensitivity_estimate": 4.062643747154275,
+      "term": "industry_code"
+    },
+    {
+      "code": "72",
+      "difference_AE_minus_AD": 1.6462623042872708,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.5105292753428312,
+      "primary_estimate": 0.2919650434568837,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 2.3049664887310133,
+      "sensitivity_estimate": 1.9382273477441545,
+      "term": "industry_code"
+    },
+    {
+      "code": "81",
+      "difference_AE_minus_AD": -0.47512856361239475,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 1.4125293895647337,
+      "primary_estimate": 1.2102418123364818,
+      "role": "coefficient",
+      "sensitivity_HC3_se": 1.3919361927498533,
+      "sensitivity_estimate": 0.735113248724087,
+      "term": "industry_code"
+    },
+    {
+      "code": "35 minus 47",
+      "difference_AE_minus_AD": -2.098103093827725,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 2.5013805977122594,
+      "primary_estimate": 4.728891516575805,
+      "role": "prespecified_adjusted_contrast",
+      "sensitivity_HC3_se": 2.7532153471416567,
+      "sensitivity_estimate": 2.63078842274808,
+      "term": "geography_code"
+    },
+    {
+      "code": "31-33 minus 62",
+      "difference_AE_minus_AD": 0.20192752959489457,
+      "interpretation": "Different overlapping quality populations; difference is descriptive, not a test of effect change",
+      "primary_HC3_se": 3.0945032830459938,
+      "primary_estimate": -3.219063380310484,
+      "role": "prespecified_adjusted_contrast",
+      "sensitivity_HC3_se": 3.3192446826485575,
+      "sensitivity_estimate": -3.017135850715589,
+      "term": "industry_code"
+    }
+  ],
+  "cross_domain_independence_established": false,
+  "diagnostic_deletions_applied_to_official_models": false,
+  "diagnostics": {
+    "primary_AD": {
+      "M0": {
+        "HC3_available": true,
+        "condition_original_units": 7.59611682148848,
+        "condition_standardized_prior": 1.0000000000000002,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 0,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 2,
+            "counts": {
+              "10": 12,
+              "11": 9,
+              "12": 9,
+              "13": 11,
+              "24": 13,
+              "35": 15,
+              "46": 13,
+              "47": 14,
+              "48": 15,
+              "59": 14,
+              "60": 11,
+              "61": 10,
+              "62": 10
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 2,
+            "counts": {
+              "11": 13,
+              "21": 9,
+              "23": 13,
+              "31-33": 11,
+              "41": 9,
+              "44-45": 12,
+              "48-49": 12,
+              "51": 4,
+              "52": 3,
+              "53": 8,
+              "54": 6,
+              "56": 10,
+              "62": 12,
+              "71": 10,
+              "72": 12,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": [
+              "51",
+              "52"
+            ]
+          }
+        },
+        "high_cook_4_n": 14,
+        "high_leverage_2p_n": 11,
+        "koenker_LM_descriptive_only": 17.44846022859715,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.8158731953037248,
+          0.9617437162163108
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 2.0000000000000004,
+        "max_cooks_distance": 0.321550442229585,
+        "max_leverage": 0.09354221425415007,
+        "max_vif": 1.0000000000000002,
+        "n": 156,
+        "parameters": 2,
+        "rank": 2,
+        "residual_df": 154,
+        "residual_excess_kurtosis": 3.4460258425407524,
+        "residual_quantiles_pp": [
+          -16.43036227339337,
+          -3.1883754155867283,
+          -1.6563019182786718,
+          2.358236794634734,
+          26.397740080183077
+        ],
+        "residual_skew": 1.421937945430015,
+        "squared_residual_auxiliary_r2": 0.1118491040294689
+      },
+      "M1": {
+        "HC3_available": true,
+        "condition_original_units": 80.76203340759442,
+        "condition_standardized_prior": 14.057590067907709,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 16,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 1,
+            "counts": {
+              "10": 12,
+              "11": 9,
+              "12": 9,
+              "13": 11,
+              "24": 13,
+              "35": 15,
+              "46": 13,
+              "47": 14,
+              "48": 15,
+              "59": 14,
+              "60": 11,
+              "61": 10,
+              "62": 10
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 14,
+            "counts": {
+              "11": 13,
+              "21": 9,
+              "23": 13,
+              "31-33": 11,
+              "41": 9,
+              "44-45": 12,
+              "48-49": 12,
+              "51": 4,
+              "52": 3,
+              "53": 8,
+              "54": 6,
+              "56": 10,
+              "62": 12,
+              "71": 10,
+              "72": 12,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": [
+              "51",
+              "52"
+            ]
+          }
+        },
+        "high_cook_4_n": 10,
+        "high_leverage_2p_n": 0,
+        "koenker_LM_descriptive_only": 28.71746660619318,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.6501663332940462,
+          0.7672985615073648
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 14.000000000000016,
+        "max_cooks_distance": 0.08707121242092253,
+        "max_leverage": 0.1515415444474654,
+        "max_vif": 2.1230858588300863,
+        "n": 156,
+        "parameters": 14,
+        "rank": 14,
+        "residual_df": 142,
+        "residual_excess_kurtosis": 2.91412154129792,
+        "residual_quantiles_pp": [
+          -12.900371957175482,
+          -3.9122362132214894,
+          -0.2277368699798995,
+          2.136363147163148,
+          23.199836775308913
+        ],
+        "residual_skew": 1.2501656258713285,
+        "squared_residual_auxiliary_r2": 0.18408632439867423
+      },
+      "M2": {
+        "HC3_available": true,
+        "condition_original_units": 89.88758092251231,
+        "condition_standardized_prior": 15.586269900143447,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 0,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 12,
+            "counts": {
+              "10": 12,
+              "11": 9,
+              "12": 9,
+              "13": 11,
+              "24": 13,
+              "35": 15,
+              "46": 13,
+              "47": 14,
+              "48": 15,
+              "59": 14,
+              "60": 11,
+              "61": 10,
+              "62": 10
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 1,
+            "counts": {
+              "11": 13,
+              "21": 9,
+              "23": 13,
+              "31-33": 11,
+              "41": 9,
+              "44-45": 12,
+              "48-49": 12,
+              "51": 4,
+              "52": 3,
+              "53": 8,
+              "54": 6,
+              "56": 10,
+              "62": 12,
+              "71": 10,
+              "72": 12,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": [
+              "51",
+              "52"
+            ]
+          }
+        },
+        "high_cook_4_n": 14,
+        "high_leverage_2p_n": 7,
+        "koenker_LM_descriptive_only": 44.312081079249495,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.5450844641577648,
+          0.6584119659399924
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 17.0,
+        "max_cooks_distance": 0.14196552340465649,
+        "max_leverage": 0.3551308210390917,
+        "max_vif": 1.8678643401425683,
+        "n": 156,
+        "parameters": 17,
+        "rank": 17,
+        "residual_df": 139,
+        "residual_excess_kurtosis": 1.6134184964899525,
+        "residual_quantiles_pp": [
+          -12.609286137572195,
+          -2.332546766789676,
+          -0.9733229407134052,
+          2.764374778880456,
+          19.46799852513247
+        ],
+        "residual_skew": 0.7251790091009566,
+        "squared_residual_auxiliary_r2": 0.28405180179006084
+      },
+      "M3": {
+        "HC3_available": true,
+        "condition_original_units": 91.69172284364005,
+        "condition_standardized_prior": 16.473721785016338,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 19,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 12,
+            "counts": {
+              "10": 12,
+              "11": 9,
+              "12": 9,
+              "13": 11,
+              "24": 13,
+              "35": 15,
+              "46": 13,
+              "47": 14,
+              "48": 15,
+              "59": 14,
+              "60": 11,
+              "61": 10,
+              "62": 10
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 13,
+            "counts": {
+              "11": 13,
+              "21": 9,
+              "23": 13,
+              "31-33": 11,
+              "41": 9,
+              "44-45": 12,
+              "48-49": 12,
+              "51": 4,
+              "52": 3,
+              "53": 8,
+              "54": 6,
+              "56": 10,
+              "62": 12,
+              "71": 10,
+              "72": 12,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": [
+              "51",
+              "52"
+            ]
+          }
+        },
+        "high_cook_4_n": 15,
+        "high_leverage_2p_n": 3,
+        "koenker_LM_descriptive_only": 52.959354655247274,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.30653178292930783,
+          0.38798349232989604
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 28.99999999999999,
+        "max_cooks_distance": 0.08752852529177456,
+        "max_leverage": 0.40832652072135106,
+        "max_vif": 2.174857174474397,
+        "n": 156,
+        "parameters": 29,
+        "rank": 29,
+        "residual_df": 127,
+        "residual_excess_kurtosis": 1.190740732045814,
+        "residual_quantiles_pp": [
+          -9.912294633173008,
+          -3.1893438855626224,
+          -0.19391948047174168,
+          2.4033628142668593,
+          16.463759138351588
+        ],
+        "residual_skew": 0.6621675239099248,
+        "squared_residual_auxiliary_r2": 0.3394830426618415
+      }
+    },
+    "sensitivity_AE": {
+      "M0": {
+        "HC3_available": true,
+        "condition_original_units": 11.400008885550962,
+        "condition_standardized_prior": 1.0000000000000002,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 0,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 2,
+            "counts": {
+              "10": 16,
+              "11": 14,
+              "12": 16,
+              "13": 16,
+              "24": 16,
+              "35": 16,
+              "46": 16,
+              "47": 16,
+              "48": 16,
+              "59": 16,
+              "60": 12,
+              "61": 11,
+              "62": 12
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 2,
+            "counts": {
+              "11": 13,
+              "21": 11,
+              "23": 13,
+              "31-33": 11,
+              "41": 12,
+              "44-45": 13,
+              "48-49": 13,
+              "51": 10,
+              "52": 12,
+              "53": 12,
+              "54": 11,
+              "56": 13,
+              "62": 12,
+              "71": 12,
+              "72": 13,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": []
+          }
+        },
+        "high_cook_4_n": 12,
+        "high_leverage_2p_n": 12,
+        "koenker_LM_descriptive_only": 8.549938695517719,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.9761624347639751,
+          1.0427160515497251
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 1.9999999999999982,
+        "max_cooks_distance": 0.09780158460025933,
+        "max_leverage": 0.17214882521954836,
+        "max_vif": 0.9999999999999999,
+        "n": 193,
+        "parameters": 2,
+        "rank": 2,
+        "residual_df": 191,
+        "residual_excess_kurtosis": 2.5390824182397314,
+        "residual_quantiles_pp": [
+          -20.65873064033525,
+          -4.377234607903978,
+          -2.5983632089046793,
+          3.5046551626668503,
+          40.06994388959427
+        ],
+        "residual_skew": 1.1358331273641287,
+        "squared_residual_auxiliary_r2": 0.04430020049491046
+      },
+      "M1": {
+        "HC3_available": true,
+        "condition_original_units": 118.31734434127863,
+        "condition_standardized_prior": 13.480232339638178,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 8,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 1,
+            "counts": {
+              "10": 16,
+              "11": 14,
+              "12": 16,
+              "13": 16,
+              "24": 16,
+              "35": 16,
+              "46": 16,
+              "47": 16,
+              "48": 16,
+              "59": 16,
+              "60": 12,
+              "61": 11,
+              "62": 12
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 14,
+            "counts": {
+              "11": 13,
+              "21": 11,
+              "23": 13,
+              "31-33": 11,
+              "41": 12,
+              "44-45": 13,
+              "48-49": 13,
+              "51": 10,
+              "52": 12,
+              "53": 12,
+              "54": 11,
+              "56": 13,
+              "62": 12,
+              "71": 12,
+              "72": 13,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": []
+          }
+        },
+        "high_cook_4_n": 14,
+        "high_leverage_2p_n": 2,
+        "koenker_LM_descriptive_only": 16.80535601879939,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.9168512379717593,
+          0.9866937080762436
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 13.999999999999993,
+        "max_cooks_distance": 0.08850539577030044,
+        "max_leverage": 0.2205600278214529,
+        "max_vif": 1.874332497096897,
+        "n": 193,
+        "parameters": 14,
+        "rank": 14,
+        "residual_df": 179,
+        "residual_excess_kurtosis": 2.3923975899273318,
+        "residual_quantiles_pp": [
+          -19.693542353046997,
+          -4.814468020004879,
+          -2.1033979404735828,
+          3.316839451387652,
+          37.02638487157156
+        ],
+        "residual_skew": 1.1133684648972781,
+        "squared_residual_auxiliary_r2": 0.08707438351709529
+      },
+      "M2": {
+        "HC3_available": true,
+        "condition_original_units": 148.52823669148037,
+        "condition_standardized_prior": 16.86309980362419,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 0,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 12,
+            "counts": {
+              "10": 16,
+              "11": 14,
+              "12": 16,
+              "13": 16,
+              "24": 16,
+              "35": 16,
+              "46": 16,
+              "47": 16,
+              "48": 16,
+              "59": 16,
+              "60": 12,
+              "61": 11,
+              "62": 12
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 1,
+            "counts": {
+              "11": 13,
+              "21": 11,
+              "23": 13,
+              "31-33": 11,
+              "41": 12,
+              "44-45": 13,
+              "48-49": 13,
+              "51": 10,
+              "52": 12,
+              "53": 12,
+              "54": 11,
+              "56": 13,
+              "62": 12,
+              "71": 12,
+              "72": 13,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": []
+          }
+        },
+        "high_cook_4_n": 18,
+        "high_leverage_2p_n": 1,
+        "koenker_LM_descriptive_only": 29.111064243518225,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.49626636376951044,
+          0.5876820823935591
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 17.000000000000014,
+        "max_cooks_distance": 0.09652003338459463,
+        "max_leverage": 0.23645763340336845,
+        "max_vif": 2.0635278218331963,
+        "n": 193,
+        "parameters": 17,
+        "rank": 17,
+        "residual_df": 176,
+        "residual_excess_kurtosis": 1.7392138132518067,
+        "residual_quantiles_pp": [
+          -20.286012970371672,
+          -3.6329631948826004,
+          -1.0321390831270851,
+          2.9607084652733793,
+          25.933576972035297
+        ],
+        "residual_skew": 0.698414715985924,
+        "squared_residual_auxiliary_r2": 0.15083452975916178
+      },
+      "M3": {
+        "HC3_available": true,
+        "condition_original_units": 149.85555824110065,
+        "condition_standardized_prior": 17.594788762047067,
+        "dependence_note": "Fixed-effect orthogonality and near-zero group residual means do not establish independent errors.",
+        "fitted_above_100": 0,
+        "fitted_below_zero": 17,
+        "group_support_and_dependence": {
+          "geography_code": {
+            "cluster_score_rank": 12,
+            "counts": {
+              "10": 16,
+              "11": 14,
+              "12": 16,
+              "13": 16,
+              "24": 16,
+              "35": 16,
+              "46": 16,
+              "47": 16,
+              "48": 16,
+              "59": 16,
+              "60": 12,
+              "61": 11,
+              "62": 12
+            },
+            "groups": 13,
+            "max_rank_under_residual_orthogonality": 12,
+            "small_support_lt5": []
+          },
+          "industry_code": {
+            "cluster_score_rank": 13,
+            "counts": {
+              "11": 13,
+              "21": 11,
+              "23": 13,
+              "31-33": 11,
+              "41": 12,
+              "44-45": 13,
+              "48-49": 13,
+              "51": 10,
+              "52": 12,
+              "53": 12,
+              "54": 11,
+              "56": 13,
+              "62": 12,
+              "71": 12,
+              "72": 13,
+              "81": 12
+            },
+            "groups": 16,
+            "max_rank_under_residual_orthogonality": 15,
+            "small_support_lt5": []
+          }
+        },
+        "high_cook_4_n": 15,
+        "high_leverage_2p_n": 0,
+        "koenker_LM_descriptive_only": 48.144873891323556,
+        "leave_one_domain_definition": "Exact deletion identity with same columns; influence sensitivity only, no data-driven exclusions",
+        "leave_one_domain_prior_slope_range": [
+          0.3923091431223698,
+          0.4764091000970312
+        ],
+        "leverage_one_limitation": null,
+        "leverage_sum": 28.999999999999996,
+        "max_cooks_distance": 0.08572685895785097,
+        "max_leverage": 0.28624877148074446,
+        "max_vif": 2.1076596210858165,
+        "n": 193,
+        "parameters": 29,
+        "rank": 29,
+        "residual_df": 164,
+        "residual_excess_kurtosis": 1.5650244185179272,
+        "residual_quantiles_pp": [
+          -18.119233157401595,
+          -3.3765158899008316,
+          -0.6912625035048148,
+          2.7495246348323046,
+          21.36776092384263
+        ],
+        "residual_skew": 0.6508802877247182,
+        "squared_residual_auxiliary_r2": 0.24945530513639147
+      }
+    }
+  },
+  "frozen_models_modified": false,
+  "limitations": [
+    "Published values are survey estimates at both endpoints; exact joint sampling covariance unavailable",
+    "Quality inclusion is not random domain sampling; HC3 ignores measurement error and cross-domain dependence",
+    "Small-support categories and bounded outcomes limit conventional linear-model approximation",
+    "Cross-sectional business survey documentation does not prove independent aggregate-domain errors or independent annual estimates"
+  ],
+  "mode": "AUTHORIZED_DIAGNOSTIC_REFIT_OF_EXISTING_OLS_NOT_FROZEN_PREDICTIVE_EXECUTION",
+  "multiplicity": {
+    "coefficients": "Holm across240 nonintercept rows, including planned contrasts, models, populations and covariance variants; intercepts unadjusted",
+    "limitation": "Holm cannot repair invalid marginal p values, dependence/measurement assumptions, or provide simultaneous confidence intervals. All intervals are pointwise.",
+    "nested": "Holm across12 nested tests; Pearson separately across2 tests"
+  },
+  "numerical_tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-08
+  },
+  "private_2026_outcomes_accessed": false,
+  "quality_regime_overlap": {
+    "additional_AE_domains": 37,
+    "common_domains": 156,
+    "primary_subset_of_sensitivity": true
+  },
+  "reconciliation": [
+    {
+      "historical_r2_abs_error": 9.992007221626409e-16,
+      "historical_sse_abs_error": 1.8189894035458565e-12,
+      "model": "M0",
+      "n": 156,
+      "p": 2,
+      "r2": 0.2774088315855815,
+      "sample": "primary_AD",
+      "sse": 6801.505126247508
+    },
+    {
+      "historical_r2_abs_error": 7.771561172376096e-16,
+      "historical_sse_abs_error": 9.094947017729282e-13,
+      "model": "M1",
+      "n": 156,
+      "p": 14,
+      "r2": 0.4009739534247072,
+      "sample": "primary_AD",
+      "sse": 5638.428622754718
+    },
+    {
+      "historical_r2_abs_error": 5.551115123125783e-16,
+      "historical_sse_abs_error": 0.0,
+      "model": "M2",
+      "n": 156,
+      "p": 17,
+      "r2": 0.5211267497582904,
+      "sample": "primary_AD",
+      "sse": 4507.471179711145
+    },
+    {
+      "historical_r2_abs_error": 5.551115123125783e-16,
+      "historical_sse_abs_error": 9.094947017729282e-13,
+      "max_coefficient_abs_error": 7.105427357601002e-14,
+      "max_fitted_abs_error_pp": 8.881784197001252e-14,
+      "model": "M3",
+      "n": 156,
+      "p": 29,
+      "r2": 0.6465391958893226,
+      "sample": "primary_AD",
+      "sse": 3327.006440393644
+    },
+    {
+      "historical_r2_abs_error": 0.0,
+      "historical_sse_abs_error": 0.0,
+      "model": "M0",
+      "n": 193,
+      "p": 2,
+      "r2": 0.4014929098390053,
+      "sample": "sensitivity_AE",
+      "sse": 15268.92917662242
+    },
+    {
+      "historical_r2_abs_error": 1.1102230246251565e-16,
+      "historical_sse_abs_error": 1.8189894035458565e-12,
+      "model": "M1",
+      "n": 193,
+      "p": 14,
+      "r2": 0.44613626394231687,
+      "sample": "sensitivity_AE",
+      "sse": 14130.001629704006
+    },
+    {
+      "historical_r2_abs_error": 1.1102230246251565e-16,
+      "historical_sse_abs_error": 0.0,
+      "model": "M2",
+      "n": 193,
+      "p": 17,
+      "r2": 0.6652201467063411,
+      "sample": "sensitivity_AE",
+      "sse": 8540.80085889358
+    },
+    {
+      "historical_r2_abs_error": 0.0,
+      "historical_sse_abs_error": 0.0,
+      "max_coefficient_abs_error": 6.572520305780927e-14,
+      "max_fitted_abs_error_pp": 5.471179065352771e-13,
+      "model": "M3",
+      "n": 193,
+      "p": 29,
+      "r2": 0.7180061724305067,
+      "sample": "sensitivity_AE",
+      "sse": 7194.1399729200375
+    }
+  ],
+  "reference_categories": {
+    "geography_code": "10",
+    "industry_code": "11"
+  },
+  "survey_inference_established": false
+}
