@@ -29,7 +29,7 @@ From repository root in the existing project environment:
 
 ```powershell
 python -B -m unittest discover -s tests -p "test_temporal*.py" -v
-python -B -m src.temporal_handoff prepare-features --result-dir outputs/model_results/development --feature-path outputs/core/model_package/temporal_test_features.csv --package-manifest outputs/core/model_package/package_manifest.json --panel-path data/processed/cleaned_analytical_dataset.csv --output-dir outputs/validation/temporal_bound_freeze_draft
+python -B -m src.temporal_handoff prepare-features --result-dir outputs/model_results/development --feature-path outputs/model_results/core_handoff/model_package/temporal_test_features.csv --package-manifest outputs/model_results/core_handoff/model_package/package_manifest.json --panel-path data/processed/cleaned_analytical_dataset.csv --output-dir outputs/validation/temporal_bound_freeze_draft
 ```
 
 Choose a fresh output directory. Output contains `temporal_bound_freeze.json`

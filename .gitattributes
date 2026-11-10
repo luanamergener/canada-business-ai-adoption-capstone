@@ -10,7 +10,7 @@
 /src/core_runtime.py -text
 /src/core_isolation_check.py -text
 /config/W1-02_dependency.json -text
-/outputs/core/** -text
+/outputs/model_results/core_handoff/** -text
 
 # Keep pinned coverage dependencies and references consistent across platforms.
 /src/__init__.py text eol=lf
@@ -130,3 +130,9 @@
 /src/statistical_analysis.py text eol=lf
 /tests/test_output_layout.py text eol=lf
 /data/reference/output_layout/analysis_migration.json text eol=lf
+
+# Keep the original core preparation source and the layout receipt stable.
+/data/reference/output_layout/legacy_sources/core_transitions.py -text
+/data/reference/output_layout/core_migration.json text eol=lf
+/tests/test_core_output_layout.py text eol=lf
+/scripts/reconcile_temporal_metadata.py text eol=lf

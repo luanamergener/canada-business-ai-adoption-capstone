@@ -105,7 +105,7 @@ def write_csv(path,rows):
 
 
 def run(root,output):
-    root=Path(root);core=root/'outputs/core'
+    root=Path(root);core=root/'outputs/model_results/core_handoff'
     # Explicit metadata-only files; no raw directories, coverage data or labels.
     manifest_raw=(core/'core_manifest.json').read_bytes();manifest=json.loads(manifest_raw)
     audit_raw=pinned(core,'transition_eligibility.csv',manifest['output_hashes']['transition_eligibility.csv'])

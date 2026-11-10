@@ -33,7 +33,7 @@ INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_
 COMPLETE_SUITES=INTEGRATED_SUITES+(
     'test_data_audit.py','test_audit_diagnostics.py','test_data_quality.py',
     'test_coverage_matrix.py','test_coverage_visualization.py',
-    'test_core_transitions.py','test_core_isolation.py',
+    'test_core_transitions.py','test_core_isolation.py','test_core_output_layout.py',
     'test_transition_dataset.py','test_panel_contract.py')
 SUITES=COMPLETE_SUITES
 
@@ -119,6 +119,8 @@ def run(output_dir, suites=DEVELOPMENT_SUITES):
     if "test_o1_4_evidence.py" in suites:
         tested_paths += ["src/o1_4_evidence.py","src/o1_4_nested_models.py","src/provenance_reconciliation.py",
                          "src/temporal_evaluation.py","src/temporal_handoff.py","src/temporal_candidate_validation.py"]
+    if "test_core_output_layout.py" in suites:
+        tested_paths += ["src/core_transitions.py", "src/core_runtime.py"]
     tested_paths += ["tests/" + name for name in suites]
     report["tested_file_sha256"] = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
                                    for name in tested_paths}
