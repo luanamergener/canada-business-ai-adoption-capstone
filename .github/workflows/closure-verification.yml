@@ -1,0 +1,97 @@
+name: Safe technical closure verification
+
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "scripts/run_closure_tests.py"
+      - "scripts/verify_development_handoff.py"
+      - "config/**"
+      - "requirements*.txt"
+      - "data/processed/**"
+      - "data/reference/statistical_findings/**"
+      - "data/reference/o1_4/**"
+      - "data/reference/week4_modeling/**"
+      - "data/reference/technical_closure/**"
+      - "data/interim/development_panel_provisional_v1/**"
+      - "data/interim/week3_transitions_provisional_v*/**"
+      - "outputs/analysis/**"
+      - "outputs/model_results/development/**"
+      - "outputs/validation/technical_closure/temporal_candidate/**"
+      - "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json"
+      - "outputs/tables/tableau_actual_use_provisional.csv"
+      - "reports/statistical_findings.md"
+      - "docs/o1_4_evidence_package.md"
+      - ".gitattributes"
+      - ".github/workflows/closure-verification.yml"
+  push:
+    branches:
+      - main
+      - "codex/phase2-*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  saved-development-and-synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      CLOSURE_PROFILE: ${{ startsWith(github.ref, 'refs/heads/codex/phase2-validation') && 'integrated' || 'development' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Explicitly omit raw archives, coverage value files, outputs/core,
+          # restricted labels and actual temporal predictions/scoring outputs.
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitattributes
+            /requirements*.txt
+            /src/
+            /tests/
+            /scripts/run_closure_tests.py
+            /scripts/verify_development_handoff.py
+            /config/
+            /data/processed/
+            /data/reference/statistical_findings/
+            /data/reference/o1_4/
+            /data/reference/week4_modeling/
+            /data/reference/technical_closure/
+            /data/interim/development_panel_provisional_v1/
+            /data/interim/week3_transitions_provisional_v3/
+            /data/interim/week3_transitions_provisional_v4/
+            /outputs/analysis/
+            /outputs/model_results/development/
+            /outputs/validation/technical_closure/temporal_candidate/
+            /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json
+            /outputs/tables/tableau_actual_use_provisional.csv
+            /reports/statistical_findings.md
+            /docs/o1_4_evidence_package.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements_closure.lock.txt
+      - name: Install pinned verification environment
+        run: python -m pip install -r requirements_closure.lock.txt
+      - name: Run reviewed synthetic and saved-development tests
+        run: python -B scripts/run_closure_tests.py --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-tests"
+      - name: Verify integrated saved artifacts without refitting
+        env:
+          MPLCONFIGDIR: ${{ runner.temp }}/closure-matplotlib
+        run: python -B -m src.main verify-closure --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-artifacts"
+      - name: Retain executed test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: safe-closure-verification
+          path: |
+            ${{ runner.temp }}/closure-tests/*.log
+            ${{ runner.temp }}/closure-tests/test_results.json
+            ${{ runner.temp }}/closure-artifacts/*.json
+          if-no-files-found: warn

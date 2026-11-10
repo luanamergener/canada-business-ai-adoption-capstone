@@ -195,10 +195,16 @@ def main(argv=None):
     verify.add_argument("--expected-acceptance-sha256", default=ACCEPTANCE_SHA256)
     for role, path in INPUTS.items():
         verify.add_argument("--" + role.replace("_", "-"), type=Path, default=ROOT / path)
+    closure=commands.add_parser("verify-closure",help="Explicit saved-development or integrated verification; no refitting")
+    closure.add_argument("--output-dir",type=Path,required=True)
+    closure.add_argument("--profile",choices=("development","integrated"),default="development")
     args = parser.parse_args(argv)
     try:
         if args.command == "synthetic-demo":
             report = synthetic_demo(args.output_dir)
+        elif args.command == "verify-closure":
+            from .closure_verification import verify_closure
+            report=verify_closure(args.output_dir,args.profile)
         else:
             report = verify_development(inputs={role: getattr(args, role) for role in INPUTS},
                                         config_path=args.config, result_dir=args.result_dir, output_dir=args.output_dir,
