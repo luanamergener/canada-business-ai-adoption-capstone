@@ -1,0 +1,655 @@
+{
+  "release_status": "Local archival identity verified; team acceptance pending",
+  "sources": [
+    {
+      "table_id": "33100825",
+      "family": "actual",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082501",
+      "denominator": "All in-scope establishments represented in the published domain; overall Yes response.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months"
+      ],
+      "metadata_sha256": "5149be30cae313fbb8805e0e5ba3864ed6ff9f0d447e8a54f0e95d03d76d88e4",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2024"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "99cfef49149b1fe74dcd6a7726c2afab0845707277a9dc8f82144c42068a740a",
+      "zip_sha256": "dbc548919b2af3875b8eb17bb5dd8c7a9604e5aefec8df0bed55fdd274eb06eb",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101004",
+      "family": "actual",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401",
+      "denominator": "All in-scope establishments represented in the published domain; overall Yes response.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months"
+      ],
+      "metadata_sha256": "640050666eb06c45ca688ee1634c55f55cf2200bc222ecb9a546675d7f870eaf",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "d706484f14d3357fb495efa06a3b37314bc134736146ff7e534c3d66b016cef6",
+      "zip_sha256": "26323f10dee73a106bfcaee64de19caf99e08f2441777737b3011ace4d894d51",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101167",
+      "family": "actual",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701",
+      "denominator": "All in-scope establishments represented in the published domain; overall Yes response.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the last 12 months"
+      ],
+      "metadata_sha256": "f5d60c4d7fe6844901f1907bb5fba09ae0246db0e68673203163f08ae952cfc7",
+      "access": "metadata_only",
+      "reference_years": [
+        "2026"
+      ]
+    },
+    {
+      "table_id": "33100878",
+      "family": "planned",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087801",
+      "denominator": "All in-scope establishments represented in the published domain; overall planned-use Yes response. Application-type subrows are not the overall rate.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months"
+      ],
+      "metadata_sha256": "c2a593d50ca276be042ecf57938088c53a3bf03d13ad7df06cb8732b28d1cbfc",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2024"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "b745ec74c95600d970d8e5c4d7441792a560e02d75d4ed9769c98f4b5eaeea20",
+      "zip_sha256": "215b6e4e17244a290be1eef6220d086cc181b9380c552adc96b73f2ecdea07e4",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101045",
+      "family": "planned",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104501",
+      "denominator": "All in-scope establishments represented in the published domain; overall planned-use Yes response. Application-type subrows are not the overall rate.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months"
+      ],
+      "metadata_sha256": "0e36a990b4110d6a22236622d60adce3a1b7f9c410cd647c083030e3e45419cb",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "99f7da9826ff20d5393e08d676938f6d0e11bd7ebd5d4189442d1aed75e16eed",
+      "zip_sha256": "f8d2efd70cd3acaa47a8296824f63c0c058a8b464cb4b64e95bbcaf2ea2eedbf",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101207",
+      "family": "planned",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120701",
+      "denominator": "All in-scope establishments represented in the published domain; overall planned-use Yes response. Application-type subrows are not the overall rate.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Use of artificial intelligence (AI) by businesses or organizations in producing goods or delivering services over the next 12 months"
+      ],
+      "metadata_sha256": "b6ec67988e4f3fac7780a3a291cf7d6c91a7a2cb97734ea04ff6528e8ccfb4fe",
+      "access": "metadata_only",
+      "reference_years": [
+        "2026"
+      ]
+    },
+    {
+      "table_id": "33100879",
+      "family": "reasons",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310087901",
+      "denominator": "Conditional on establishments selecting No (no plans) to AI planning; overall unknown responses excluded; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months "
+      ],
+      "metadata_sha256": "f1af94ce501da644efe9fd25824593d1f3ea1a67c32130cb175df6b6ce4e3512",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2024"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months ",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "0c89bf6803b2e5701769b0660bf8048e101b677b87bb401054e69ca858f83b40",
+      "zip_sha256": "185d91607ce09e0552dfff2594e21529a08f2cff7d96db562e89ea0a32963461",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months ",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101046",
+      "family": "reasons",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104601",
+      "denominator": "Conditional on establishments selecting No (no plans) to AI planning; overall unknown responses excluded; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months"
+      ],
+      "metadata_sha256": "d231da7d69350433906bdbedf66e27b21beef524d00540254efbc858187d40dd",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "122343ba84c496d48e360c5b0feae234093cd25c3f8bfa2e9372c04eab1205da",
+      "zip_sha256": "8bb7ce7a73a7f760b0ff05c49cda78a65c37caa25ab96deec5034f758e41664b",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101208",
+      "family": "reasons",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120801",
+      "denominator": "Conditional on establishments selecting No (no plans) to AI planning; overall unknown responses excluded; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Reasons business or organization does not plan to use artificial intelligence (AI) in producing goods or delivering services over the next 12 months "
+      ],
+      "metadata_sha256": "faed64e18e26bcceec70d486a1366d51990889ed026e48a215fa46936326c698",
+      "access": "metadata_only",
+      "reference_years": [
+        "2026"
+      ]
+    },
+    {
+      "table_id": "33100881",
+      "family": "changes",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310088101",
+      "denominator": "Conditional on establishments planning AI use; intended changes, not realized changes; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services"
+      ],
+      "metadata_sha256": "ed2d60c031c24708cfcadf475973c50dd1044cad8c0ee5eb0590f2f217373ccc",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2024"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "daebfa058dc1e46572c8bc8f1a83ea7d235d54702aee111338aaa1e947d4acf0",
+      "zip_sha256": "e137d23c241a44eb0a283ee602055ff647b16e3edd79962ba19aa030a33a9850",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101048",
+      "family": "changes",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310104801",
+      "denominator": "Conditional on establishments planning AI use; intended changes, not realized changes; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services"
+      ],
+      "metadata_sha256": "809bba49a947a6c4ce8f08c6e2b2cfc69f6143b3f68aed15944bd4d49cf3b0c3",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "1edc472496ba796cc585d1d69edb73f140794e498e25c571c07e42a3a09d9f66",
+      "zip_sha256": "f2d17ec0e9c7b34e78c1008adc6aec1639023370c2cb46ac269b2f216828014e",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Business characteristics",
+        "Changes business or organization will make when using artificial intelligence (AI) to produce goods or deliver services",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101210",
+      "family": "changes",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310121001",
+      "denominator": "Conditional on establishments planning AI use; intended changes, not realized changes; multiple responses need not sum to 100%.",
+      "dimensions": [
+        "Geography",
+        "Business characteristics",
+        "Changes businesses or organizations will make when using artificial intelligence (AI) to produce goods or deliver services"
+      ],
+      "metadata_sha256": "ecdbff86501cc3273269087699b8b67875b43ca7838717413ec1b79c0a57abb5",
+      "access": "metadata_only",
+      "reference_years": [
+        "2026"
+      ]
+    },
+    {
+      "table_id": "33100761",
+      "family": "counts",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310076101",
+      "denominator": "Count of statistical locations with employees by source geography/NAICS; no survey respondent denominator.",
+      "dimensions": [
+        "Geography",
+        "Employment size",
+        "North American Industry Classification System (NAICS)"
+      ],
+      "metadata_sha256": "9051d09d4574cc9c181ee9deb66ca574c85addcdb45e115f227cd9092eff1594",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2024"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Employment size",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "ac01655db32ce98d66b149561c01cc149fb8a7f8b3fea976afe2afa9c4021d9d",
+      "zip_sha256": "71cdfa7dc47364360694b489bda725de57fbf07962213232ce73e8d62df6690d",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Employment size",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101014",
+      "family": "counts",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310101401",
+      "denominator": "Count of statistical locations with employees by source geography/NAICS; no survey respondent denominator.",
+      "dimensions": [
+        "Geography",
+        "Employment size",
+        "North American Industry Classification System (NAICS)"
+      ],
+      "metadata_sha256": "b357c1d1608c4f7724c04b03ae0cb35757802ab62440942ac5d354872ba682e8",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Employment size",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "b068bfc133559fb90d9e568c15792d528592de97fc5711a116695f0d5869efd3",
+      "zip_sha256": "5e96ccae40980e6ccf2d1b3cc4661aca1112cb803c7d2e07a370d5ef1189b802",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Employment size",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "33101174",
+      "family": "counts",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310117401",
+      "denominator": "Count of statistical locations with employees by source geography/NAICS; no survey respondent denominator.",
+      "dimensions": [
+        "Geography",
+        "Employment size",
+        "North American Industry Classification System (NAICS)"
+      ],
+      "metadata_sha256": "a8e23f8df9f8d094651fa19b78bf5f5f8b6613cc5f2ec9d02e2dcf7007fd9c50",
+      "access": "metadata_only",
+      "reference_years": [
+        "2026"
+      ]
+    },
+    {
+      "table_id": "36100711",
+      "family": "gdp",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071101",
+      "denominator": "Economic-account industry output; no CSBC respondent denominator.",
+      "dimensions": [
+        "Geography",
+        "Prices",
+        "North American Industry Classification System (NAICS)"
+      ],
+      "metadata_sha256": "fbab51fc068d7eff522491ee7e71ec74a7def3d61f6a5ac73c48591e52d327f9",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "1997",
+        "1998",
+        "1999",
+        "2000",
+        "2001",
+        "2002",
+        "2003",
+        "2004",
+        "2005",
+        "2006",
+        "2007",
+        "2008",
+        "2009",
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Prices",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "4eb6c107cf7355fb29488bf7a3ef565f6506779b37922e062fe4fe85f75f0c39",
+      "zip_sha256": "8c5826a9ea2593212d3348a57aee8b2e59f908d0616717696dc121f9d707207f",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Prices",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    },
+    {
+      "table_id": "36100713",
+      "family": "productivity",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610071301",
+      "denominator": "Labour productivity is real GDP per hour worked in the defined economic-account population.",
+      "dimensions": [
+        "Geography",
+        "Labour productivity and related measures",
+        "North American Industry Classification System (NAICS)"
+      ],
+      "metadata_sha256": "ec658c61047ce3f02d9b4fbdedb4553ce190b4f3e46c936fc4d680c46fd8a7bc",
+      "access": "pre2026_observations",
+      "reference_years": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "columns": [
+        "REF_DATE",
+        "GEO",
+        "DGUID",
+        "Labour productivity and related measures",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "UOM_ID",
+        "SCALAR_FACTOR",
+        "SCALAR_ID",
+        "VECTOR",
+        "COORDINATE",
+        "VALUE",
+        "STATUS",
+        "SYMBOL",
+        "TERMINATED",
+        "DECIMALS"
+      ],
+      "csv_sha256": "4d8e6bdfd94d6ad465efa16df934e95121955b6f8c8839c538945a4bbf0b941c",
+      "zip_sha256": "25a908343b50a3186a569c226ee20654e3e7a50098fd23b3fce9075c2fafe79f",
+      "keys": [
+        "REF_DATE",
+        "GEO",
+        "Labour productivity and related measures",
+        "North American Industry Classification System (NAICS)",
+        "UOM",
+        "SCALAR_FACTOR"
+      ]
+    }
+  ]
+}
