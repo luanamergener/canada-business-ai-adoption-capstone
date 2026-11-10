@@ -25,6 +25,7 @@ on:
       - "outputs/tables/tableau_actual_use_provisional.csv"
       - "reports/statistical_findings.md"
       - "docs/o1_4_evidence_package.md"
+      - "docs/visual_standards.md"
       - ".gitattributes"
       - ".github/workflows/closure-verification.yml"
   push:
@@ -77,6 +78,7 @@ jobs:
             /outputs/tables/tableau_actual_use_provisional.csv
             /reports/statistical_findings.md
             /docs/o1_4_evidence_package.md
+            /docs/visual_standards.md
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
