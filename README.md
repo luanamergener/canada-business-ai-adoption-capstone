@@ -222,3 +222,11 @@ bytes and historical hashes are preserved; basename-only entries in the old
 Q2 manifest refer to the relocated CSV and SVG. New default coverage runs write
 paths relative to the new manifest directory. Passing `--output-dir` explicitly
 still produces a self-contained bundle. This cleanup does not rerun source data.
+
+
+### Analysis output paths
+
+Saved analysis CSVs now live in `outputs/tables`; analysis JSON records live in
+`outputs/validation`. See [the migration guide](docs/analysis_output_layout.md)
+for the exact mapping and historical-path interpretation. Saved results are
+unchanged; this layout change performs no fitting or scoring.

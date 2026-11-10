@@ -1,0 +1,94 @@
+{
+  "schema": "analysis-output-layout-migration-v1",
+  "operation": "physical path changes only; no fitting or scoring",
+  "outputs": {
+    "outputs/analysis/o1_4_adjusted_associations.csv": {
+      "new_path": "outputs/tables/o1_4_adjusted_associations.csv",
+      "sha256": "6bd95f7f76299f2270215e50cdc20642d5b1ddf4b0b535477277102a75e64433"
+    },
+    "outputs/analysis/o1_4_diagnostic_summary.csv": {
+      "new_path": "outputs/tables/o1_4_diagnostic_summary.csv",
+      "sha256": "947e744ebd658e5ea505124f537b54000bad9104950a05785821812404886ba1"
+    },
+    "outputs/analysis/o1_4_incremental_r2.csv": {
+      "new_path": "outputs/tables/o1_4_incremental_r2.csv",
+      "sha256": "1139897d5519f708db82d69b3d686ca31136838ce1ee19248c892c9782808724"
+    },
+    "outputs/analysis/o1_4_nested_model_metrics.csv": {
+      "new_path": "outputs/tables/o1_4_nested_model_metrics.csv",
+      "sha256": "86d02ba620086b160a79cdc0938eb0938381ca7d043b3ac1ce1dbec18887bd6c"
+    },
+    "outputs/analysis/o1_4_nested_provenance.json": {
+      "new_path": "outputs/validation/o1_4_nested_provenance.json",
+      "sha256": "229656f17faa00cd41db8630786d69e7254f7695ac744b4928820dc971ae4892"
+    },
+    "outputs/analysis/o1_4_provenance.json": {
+      "new_path": "outputs/validation/o1_4_provenance.json",
+      "sha256": "6e6dc5fb419afbc24b87443a07d6e081cd18a498c244ad36f707d689a764b4eb"
+    },
+    "outputs/analysis/o1_4_sensitivity.csv": {
+      "new_path": "outputs/tables/o1_4_sensitivity.csv",
+      "sha256": "6dfdc8ab74338f4efcd4ea870f93e2885b3c06721cdb84a1f28434c5175ff0f9"
+    },
+    "outputs/analysis/provisional_descriptive_geography_primary_AD.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_geography_primary_AD.csv",
+      "sha256": "13ca626badd53157ab215c95a73eb111d921bab7a3fcb08ed41369ba408ec102"
+    },
+    "outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_geography_sensitivity_AE.csv",
+      "sha256": "a61e25cfb0e7e03a7f15e7efeba17de00778b6ba47ed416dad0e61430a26abe6"
+    },
+    "outputs/analysis/provisional_descriptive_industry_primary_AD.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_industry_primary_AD.csv",
+      "sha256": "77aaf1bac7aa688268b8da6de849a624401aae3d925aaad1c29d3e971ab5252f"
+    },
+    "outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_industry_sensitivity_AE.csv",
+      "sha256": "c6a88f3d3e1668b5cb94312bf21551457dde96ee39494bf2aa8721ac8b6f631b"
+    },
+    "outputs/analysis/provisional_descriptive_year_primary_AD.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_year_primary_AD.csv",
+      "sha256": "21aa99bd3281330c95f886cc81570c01f0da2ed4190369cb173f43d25f8f4dc3"
+    },
+    "outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv": {
+      "new_path": "outputs/tables/provisional_descriptive_year_sensitivity_AE.csv",
+      "sha256": "e66967cb0f1ecd50769b2e9eee8c2a508c431ab336bc8e8f683b986246d13924"
+    },
+    "outputs/analysis/provisional_statistical_value_accounting.csv": {
+      "new_path": "outputs/tables/provisional_statistical_value_accounting.csv",
+      "sha256": "7498c726f9424471e90e75a57f11af4905d256dce0ac2debf0282138b4d4b1de"
+    },
+    "outputs/analysis/provisional_validation_summary.csv": {
+      "new_path": "outputs/tables/provisional_validation_summary.csv",
+      "sha256": "9af0ef26620a648ae89446afcb4bc5278c91a9bdfea7f2bca9557bd4b9a2913e"
+    },
+    "outputs/analysis/statistical_findings.csv": {
+      "new_path": "outputs/tables/statistical_findings.csv",
+      "sha256": "e03945fc8884358c6061f8bb5ea63a202c99364790d26c89ecd88dff30cbec23"
+    },
+    "outputs/analysis/statistical_panel_checks.json": {
+      "new_path": "outputs/validation/statistical_panel_checks.json",
+      "sha256": "6b4ec885a448de1318d260508bebb5211b8ff171e92457c8c0e720ad03211500"
+    }
+  },
+  "original_processor_snapshots": {
+    "src/o1_4_evidence.py": {
+      "archive": "data/reference/output_layout/legacy_sources/o1_4_evidence.py",
+      "sha256": "a3ff3a99210b41401f2989b3a490a09504e396559ab1d5e3a9ce8f1e90b943e7"
+    },
+    "src/o1_4_nested_models.py": {
+      "archive": "data/reference/output_layout/legacy_sources/o1_4_nested_models.py",
+      "sha256": "784e3eb54803e4efc22d71503d37f887ae5f5635ae421c856d3c31f8bd7bca73"
+    }
+  },
+  "routing_source_sha256": {
+    "src/output_layout.py": "1905992373d8b97b4e56c4a01352c1948eb53fd58f67d364a781b69cb4359a03",
+    "src/o1_4_evidence.py": "c35241fa6382c00e832e1d46e6ecb68bfde35d2cf16fcafacffd9204fe947624",
+    "src/o1_4_nested_models.py": "77c3d27eb1c1cbd829b3626d72a71b2658c29b51deec00a80061e61d1de3c5b5",
+    "src/closure_verification.py": "c18da90c17a348c8cf00cd034cf0f2f4369ca2d2339991ecacbaa21d407a3ab4",
+    "src/provenance_reconciliation.py": "d80f738cb93599d1b5fe12737e4819f413b00e97a7490f2f56c8d5ffd103c7b7",
+    "src/statistical_findings.py": "c99296a9fdda7981023c9b193ac04cc7309ff53742de3bd84c598a649f3bffac",
+    "src/statistical_analysis.py": "ae9cb15af1a791d8010f3fba0bd732d76e674fb2d4d75e652f9cfa98970caf6e"
+  },
+  "historical_records_rewritten": false
+}

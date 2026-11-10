@@ -25,7 +25,7 @@ DEVELOPMENT_SUITES=(
     'test_predictive_modeling.py','test_model_inputs.py','test_model_handoff.py','test_model_integration.py',
     'test_statistical_findings.py','test_week3_transitions.py','test_state_panel.py',
     'test_panel_handoff.py','test_development_panel_build.py','test_visualization_export.py',
-    'test_development_closure.py')
+    'test_development_closure.py','test_output_layout.py')
 INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_models.py',
     'test_temporal_evaluation.py','test_temporal_handoff.py','test_temporal_candidate_validation.py',
     'test_temporal_preparation.py',
@@ -114,7 +114,7 @@ def run(output_dir, suites=DEVELOPMENT_SUITES):
     tested_paths = ["scripts/run_closure_tests.py", "src/main.py", "src/closure_verification.py",
                     "src/predictive_modeling.py",
                     "src/core_model_data.py", "src/transition_dataset.py", "src/statistical_analysis.py",
-                    "src/statistical_findings.py",
+                    "src/statistical_findings.py", "src/output_layout.py",
                     "src/panel_handoff.py", "src/build_development_panel.py", "src/visualization.py"]
     if "test_o1_4_evidence.py" in suites:
         tested_paths += ["src/o1_4_evidence.py","src/o1_4_nested_models.py","src/provenance_reconciliation.py",
