@@ -47,3 +47,4 @@
 /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json -text
 /docs/temporal_review/evidence/** -text
 /scripts/reconcile_temporal_metadata.py text eol=lf
+/docs/temporal_review/source_confirmation/** -text
