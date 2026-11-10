@@ -1,0 +1,32 @@
+{
+  "custodian_test_eligibility_reference": null,
+  "freeze_sha256": "ecdfa22019d7abdd5a9bc5e28f5da5c4ee3713080f64260c22b8e9dd29e53041",
+  "label_sha256": null,
+  "member_approval_links": {
+    "Angelyza Antonio": null,
+    "Carlos Villarreal": null,
+    "Fernando Vera": null,
+    "Luana Mergener": null
+  },
+  "models": [
+    "linear",
+    "persistence",
+    "training_mean"
+  ],
+  "note": "Reviewer must review/adopt this contract. Filling fields is not evidence or permission. Separate phase-specific records required.",
+  "phase": "PREDICT_ONLY_OR_SCORE_ONCE",
+  "prediction_sha256": null,
+  "readiness_signoff_reference": null,
+  "runtime_identity": {
+    "host": null,
+    "user": null
+  },
+  "sample": "primary_AD",
+  "schema": "temporal-execution-record-v1",
+  "scoring_receipt_path": null,
+  "status": "DRAFT_NOT_AUTHORIZED",
+  "years": [
+    2025,
+    2026
+  ]
+}

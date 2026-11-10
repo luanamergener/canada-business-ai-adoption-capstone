@@ -16,6 +16,9 @@ on:
       - "data/reference/o1_4/**"
       - "data/reference/week4_modeling/**"
       - "data/reference/technical_closure/**"
+      - "data/reference/temporal_preparation/**"
+      - "docs/temporal_review/evidence/temporal_id_mapping_METADATA_ONLY.csv"
+      - "docs/temporal_review/source_confirmation/source_reconciliation.json"
       - "data/interim/development_panel_provisional_v1/**"
       - "data/interim/week3_transitions_provisional_v*/**"
       - "outputs/analysis/**"
@@ -33,6 +36,14 @@ on:
       - main
       - "codex/phase2-*"
   workflow_dispatch:
+    inputs:
+      test_profile:
+        description: Safe test profile; complete also verifies integrated saved artifacts
+        type: choice
+        options:
+          - development
+          - complete
+        default: development
 
 permissions:
   contents: read
@@ -45,8 +56,8 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
       PYTHONDONTWRITEBYTECODE: "1"
-      CLOSURE_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation')) && 'integrated' || 'development' }}
-      CLOSURE_TEST_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation')) && 'complete' || 'development' }}
+      CLOSURE_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation') || inputs.test_profile == 'complete') && 'integrated' || 'development' }}
+      CLOSURE_TEST_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation') || inputs.test_profile == 'complete') && 'complete' || 'development' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,6 +79,9 @@ jobs:
             /data/reference/o1_4/
             /data/reference/week4_modeling/
             /data/reference/technical_closure/
+            /data/reference/temporal_preparation/
+            /docs/temporal_review/evidence/temporal_id_mapping_METADATA_ONLY.csv
+            /docs/temporal_review/source_confirmation/source_reconciliation.json
             /data/interim/development_panel_provisional_v1/
             /data/interim/week3_transitions_provisional_v3/
             /data/interim/week3_transitions_provisional_v4/

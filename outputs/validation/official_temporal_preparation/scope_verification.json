@@ -1,0 +1,12 @@
+{
+  "changed_tracked_paths": [
+    ".gitattributes",
+    ".github/workflows/closure-verification.yml",
+    "scripts/run_closure_tests.py",
+    "src/core_isolation_check.py",
+    "src/core_runtime.py"
+  ],
+  "dashboard_paths_changed": [],
+  "original_worktree_preserved": true,
+  "verification": "Changes are limited to preparation, runtime transfer/checker, safe CI and new evidence. Existing protected and visualization paths are unchanged."
+}

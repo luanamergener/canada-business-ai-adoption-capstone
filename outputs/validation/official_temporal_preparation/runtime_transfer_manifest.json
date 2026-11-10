@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "task": "FROZEN_TEMPORAL_PREDICTION_TRANSFER",
+  "isolation_established": false,
+  "execution_authorized": false,
+  "freeze_sha256": "ecdfa22019d7abdd5a9bc5e28f5da5c4ee3713080f64260c22b8e9dd29e53041",
+  "status": "TRANSFER_BUNDLE_ONLY_NOT_AN_ISOLATED_ENVIRONMENT",
+  "files": {
+    "model_package/development.csv": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e",
+    "model_package/temporal_test_features.csv": "e337d75b364c2b8130928584cb497463a8dd8a9d0bd1991a342ce3f609dcb2fd",
+    "model_package/package_manifest.json": "721f756abe185a6ed793324e7f15640e7087dee2593c5a54d667cabb2c03253f",
+    "frozen_model/linear_coefficients.csv": "475fa32f751f297b289ccedb9ad01cf2adab848b607aa2a32e7443cda87598e2",
+    "frozen_model/linear_residuals.csv": "46f9c648bedbfd2b409ad44e28e3b123012a414827565bfbe639bed09d7629c9",
+    "frozen_model/manifest.json": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+    "frozen_model/model_configuration.json": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9",
+    "src/__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+    "src/core_model_data.py": "87dc8c36268cf0b8fbe97eb92ee6de57c80b1aeed14c11c98d1392fb531c7175",
+    "src/temporal_evaluation.py": "3921dcb07b4f08cb3492909bd7cab19eccebc352f22c713861ea73de5b8da616",
+    "src/temporal_handoff.py": "19c8800e18f9efe52d107ab8fc086c553c3753ff284051aaf82030209ed27f86",
+    "temporal_bound_freeze.json": "ecdfa22019d7abdd5a9bc5e28f5da5c4ee3713080f64260c22b8e9dd29e53041",
+    "isolation_check.py": "59c83d36692ba9e31f836a86ffc3b9cd93b322f27cbf43b8123eddb30fddcbff",
+    "policy.template.json": "42f7541fdbce623e30f80c72a09d7b27b361fb422cf1e0bb9c3893b9280e8b0c"
+  }
+}

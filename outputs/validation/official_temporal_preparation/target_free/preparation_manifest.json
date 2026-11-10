@@ -1,0 +1,49 @@
+{
+  "accepted_input_sha256": {
+    "cleaned_analytical_dataset.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "cleaned_analytical_dataset_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b",
+    "cleaned_analytical_dataset_manifest.json": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0"
+  },
+  "counts": {
+    "already_ineligible_2025": 41,
+    "candidate_domains": 208,
+    "eligible_2025": 167,
+    "excluded_from_eligible_2025": 21,
+    "exclusion_quality_counts": {
+      "E": 11,
+      "F": 10
+    },
+    "expected_prediction_rows": 438,
+    "metadata_domains_observed": 167,
+    "retained": 146
+  },
+  "custody_attestation_created": false,
+  "eligibility_evidence_kind": "ARCHIVED_METADATA_ONLY",
+  "freeze_or_execution_authorization_created": false,
+  "frozen_adapter_compatible": true,
+  "frozen_cohort_ids_match": true,
+  "historical_counts_match": true,
+  "historical_expectation": {
+    "eligible_2025": 167,
+    "excluded": 21,
+    "prediction_rows": 438,
+    "retained": 146
+  },
+  "ids_added": [],
+  "ids_removed": [],
+  "limitation": "Archived metadata is not independent authentication of current private outcome bytes. Any count/ID drift requires review before the fixed frozen adapter can execute.",
+  "metadata_input_sha256": "e45e63d25f641edd04ae25506b6f925357c07b606a3bb8f94ca31f706e9a40f1",
+  "mode": "TARGET_FREE_PREPARATION_NO_PREDICTION",
+  "official_metadata_sha256": "a2744c1b601cf4b73fbd467d5fd85558451546bcc03f850bc3bb58c8f54c80a0",
+  "outcomes_read": false,
+  "outcomes_read_in_separate_source_preparation": false,
+  "output_sha256": {
+    "eligibility_mapping.csv": "65593fc8de27ceac3c22fffbc7ade83f03826558928e291560847193faba7bec",
+    "exclusions.csv": "697bc8cc305fad417ab367907a1d6454ed9051012af5863b4cd0edb9681d245a",
+    "model_package/development.csv": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e",
+    "model_package/package_manifest.json": "721f756abe185a6ed793324e7f15640e7087dee2593c5a54d667cabb2c03253f",
+    "model_package/temporal_test_features.csv": "e337d75b364c2b8130928584cb497463a8dd8a9d0bd1991a342ce3f609dcb2fd"
+  },
+  "predictions_or_scores_generated": false,
+  "schema": "official-temporal-preparation-v1"
+}

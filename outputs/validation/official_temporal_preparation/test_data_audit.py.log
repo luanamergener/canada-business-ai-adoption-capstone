@@ -1,0 +1,59 @@
+test_bad_input_hash_returns_failure (test_data_audit.AuditTests.test_bad_input_hash_returns_failure) ... ok
+test_blank_key (test_data_audit.AuditTests.test_blank_key) ... ok
+test_codes_stay_strings (test_data_audit.AuditTests.test_codes_stay_strings) ... ok
+test_complete_synthetic_reader (test_data_audit.AuditTests.test_complete_synthetic_reader) ... ok
+test_disallowed_path_rejected_before_io (test_data_audit.AuditTests.test_disallowed_path_rejected_before_io) ... ok
+test_duplicate_headers (test_data_audit.AuditTests.test_duplicate_headers) ... ok
+test_duplicate_keys (test_data_audit.AuditTests.test_duplicate_keys) ... ok
+test_empty_correct_schema (test_data_audit.AuditTests.test_empty_correct_schema) ... ok
+test_f_numeric_rejected (test_data_audit.AuditTests.test_f_numeric_rejected) ... ok
+test_fraction_units_cannot_be_inferred (test_data_audit.AuditTests.test_fraction_units_cannot_be_inferred) ... ok
+test_missing_inputs_return_incomplete_not_pass (test_data_audit.AuditTests.test_missing_inputs_return_incomplete_not_pass) ... ok
+test_missing_not_imputed (test_data_audit.AuditTests.test_missing_not_imputed) ... ok
+test_missing_required (test_data_audit.AuditTests.test_missing_required) ... ok
+test_out_of_range (test_data_audit.AuditTests.test_out_of_range) ... ok
+test_repeat_outputs_are_deterministic (test_data_audit.AuditTests.test_repeat_outputs_are_deterministic) ... ok
+test_response_grain_permits_repeated_segment (test_data_audit.AuditTests.test_response_grain_permits_repeated_segment) ... ok
+test_source_symbols_and_null_distinct (test_data_audit.AuditTests.test_source_symbols_and_null_distinct) ... ok
+test_symlink_input_rejected (test_data_audit.AuditTests.test_symlink_input_rejected) ... skipped 'Windows symlink privilege unavailable; symlink rejection was not tested'
+test_unknown_codes (test_data_audit.AuditTests.test_unknown_codes) ... ok
+test_valid_zero_and_no_mutation (test_data_audit.AuditTests.test_valid_zero_and_no_mutation) ... ok
+test_wrong_hash_rejected_before_parsing (test_data_audit.AuditTests.test_wrong_hash_rejected_before_parsing) ... ok
+test_wrong_year (test_data_audit.AuditTests.test_wrong_year) ... ok
+test_metadata_definitions_only (test_data_audit.MetadataTests.test_metadata_definitions_only) ... ok
+test_metadata_dimensions_rejected (test_data_audit.MetadataTests.test_metadata_dimensions_rejected) ... ok
+test_metadata_hash_rejected (test_data_audit.MetadataTests.test_metadata_hash_rejected) ... ok
+test_metadata_symlink_rejected (test_data_audit.MetadataTests.test_metadata_symlink_rejected) ... skipped 'Windows symlink privilege unavailable; symlink rejection was not tested'
+test_metadata_title_rejected (test_data_audit.MetadataTests.test_metadata_title_rejected) ... ok
+test_null_eligibility_fails_cleanly (test_data_audit.MetadataTests.test_null_eligibility_fails_cleanly) ... ok
+test_unknown_metadata_rejected_before_io (test_data_audit.MetadataTests.test_unknown_metadata_rejected_before_io) ... ok
+test_all_protected_ids_rejected_before_registry_or_io (test_data_audit.SharedInterfaceTests.test_all_protected_ids_rejected_before_registry_or_io) ... ok
+test_csv_integrity_still_mandatory_without_zip (test_data_audit.SharedInterfaceTests.test_csv_integrity_still_mandatory_without_zip) ... ok
+test_csv_only_audit_reports_archive_not_checked (test_data_audit.SharedInterfaceTests.test_csv_only_audit_reports_archive_not_checked) ... ok
+test_explicit_archive_verification_needs_archive (test_data_audit.SharedInterfaceTests.test_explicit_archive_verification_needs_archive) ... ok
+test_layout_traversal_rejected_before_io (test_data_audit.SharedInterfaceTests.test_layout_traversal_rejected_before_io) ... ok
+test_main_caller_writes_agreed_inventory_and_retains_blocked_scope (test_data_audit.SharedInterfaceTests.test_main_caller_writes_agreed_inventory_and_retains_blocked_scope) ... ok
+test_no_silent_layout_fallback (test_data_audit.SharedInterfaceTests.test_no_silent_layout_fallback) ... ok
+test_public_loader_archive_layout_explicit (test_data_audit.SharedInterfaceTests.test_public_loader_archive_layout_explicit) ... ok
+test_public_loader_team_layout_without_zip (test_data_audit.SharedInterfaceTests.test_public_loader_team_layout_without_zip) ... ok
+test_registry_cannot_enable_protected_source (test_data_audit.SharedInterfaceTests.test_registry_cannot_enable_protected_source) ... ok
+test_registry_fixed_seventeen_sources (test_data_audit.SharedInterfaceTests.test_registry_fixed_seventeen_sources) ... ok
+test_schema_integrity_still_mandatory_without_zip (test_data_audit.SharedInterfaceTests.test_schema_integrity_still_mandatory_without_zip) ... ok
+test_symlink_parent_in_team_layout_rejected (test_data_audit.SharedInterfaceTests.test_symlink_parent_in_team_layout_rejected) ... skipped 'Windows symlink privilege unavailable; symlink rejection was not tested'
+test_source_2026_rejected_before_io (test_data_audit.SourceTests.test_source_2026_rejected_before_io) ... ok
+test_source_contract_cannot_expand_year_access (test_data_audit.SourceTests.test_source_contract_cannot_expand_year_access) ... ok
+test_source_duplicate_key (test_data_audit.SourceTests.test_source_duplicate_key) ... ok
+test_source_hash_rejected_before_parsing (test_data_audit.SourceTests.test_source_hash_rejected_before_parsing) ... ok
+test_source_malformed_row (test_data_audit.SourceTests.test_source_malformed_row) ... ok
+test_source_manifest_requires_unique_complete_scope (test_data_audit.SourceTests.test_source_manifest_requires_unique_complete_scope) ... ok
+test_source_missing_distinct_from_zero (test_data_audit.SourceTests.test_source_missing_distinct_from_zero) ... ok
+test_source_nonfinite_rejected (test_data_audit.SourceTests.test_source_nonfinite_rejected) ... ok
+test_source_response_grain (test_data_audit.SourceTests.test_source_response_grain) ... ok
+test_source_suppressed_numeric_rejected (test_data_audit.SourceTests.test_source_suppressed_numeric_rejected) ... ok
+test_source_unexpected_year_rejected (test_data_audit.SourceTests.test_source_unexpected_year_rejected) ... ok
+test_source_wrong_unit_rejected (test_data_audit.SourceTests.test_source_wrong_unit_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 0.144s
+
+OK (skipped=3)

@@ -1,0 +1,66 @@
+[
+  {
+    "blocker": "Current raw version still unverified",
+    "evidence": "Official WDS responses and HEAD 200; raw source bytes not yet read",
+    "owner": "Statistics Canada / trusted custodian",
+    "required_action": "Authorized private acquisition",
+    "requirement": "Official observed-use source/period/dimensions",
+    "status": "PASS_METADATA_ONLY"
+  },
+  {
+    "blocker": "Custody acceptance/source access not evidenced",
+    "evidence": "assigned_roles.json false; user confirms no later verified approvals",
+    "owner": "Carlos Villarreal",
+    "required_action": "Verify real external preparation record and controlled private storage",
+    "requirement": "Custody and source-preparation access",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "No authorized current raw observation acquisition",
+    "evidence": "Archived metadata reproduces 167/146/21; current raw pipeline tested with invented data",
+    "owner": "Carlos Villarreal",
+    "required_action": "Run private acquisition/preparation; review versions, missingness and exact IDs",
+    "requirement": "Actual current eligibility/label mapping",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "None for saved integrity",
+    "evidence": "93 hashes and four runtime modules unchanged; saved no-refit verifier passed",
+    "owner": "Luana Mergener",
+    "required_action": "Review new feature/packet bytes before execution",
+    "requirement": "Frozen development model integrity",
+    "status": "PASS"
+  },
+  {
+    "blocker": "No actual runtime signoff",
+    "evidence": "Role assignment explicitly false; transfer is not OS isolation",
+    "owner": "Fernando Vera",
+    "required_action": "Verify identity, mounts, denied access/network and pinned schema-2 manifest",
+    "requirement": "Independent operational readiness",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "No four decisions for same packet/runtime",
+    "evidence": "Member decisions null; new packet is DRAFT_NOT_AUTHORIZED",
+    "owner": "Carlos, Fernando, Angelyza, Luana",
+    "required_action": "Record four explicit verified decisions; resolve prior preparer exposure disclosure",
+    "requirement": "Four exact-packet freeze decisions",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "No prediction authorization",
+    "evidence": "No approved phase-specific record verified",
+    "owner": "Designated execution approvers / Luana",
+    "required_action": "Approve exact freeze/runtime then execute existing predict adapter",
+    "requirement": "PREDICT_ONLY authorization",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "No scoring authorization or frozen actual predictions",
+    "evidence": "No approved phase-specific record/one-time receipt verified",
+    "owner": "Designated execution approvers / Carlos",
+    "required_action": "Freeze predictions, approve exact labels and receipt, execute existing score adapter",
+    "requirement": "SCORE_ONCE authorization",
+    "status": "BLOCKED"
+  }
+]
