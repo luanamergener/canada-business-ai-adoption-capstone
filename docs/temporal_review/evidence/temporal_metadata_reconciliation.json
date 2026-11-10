@@ -1,0 +1,36 @@
+{
+  "all_candidate_domains": 208,
+  "already_ineligible_2025": 41,
+  "custodian_confirmation_established": false,
+  "eligible_2025_predictor_domains": 167,
+  "exact_146_id_mapping": "MATCH",
+  "excluded_2026_flags": {
+    "E": 11,
+    "F": 10
+  },
+  "excluded_from_eligible_2025": 21,
+  "input_sha256": {
+    "core_manifest.json": "2cc90dade21bdd69ca1f2a6041257929a408047fd3e01521db88bbb156955f69",
+    "package_manifest.json": "8df9eeaa31a4b9b0ba33bf26895fd073e88c36b208b6e1b2d892f7994f300fe3",
+    "temporal_test_features.csv": "60768a051d082b26ba3046908dbfc5d17aa708e8950a71e3485e27a4285c615a",
+    "transition_eligibility.csv": "9c2e1c5670df5e4cb5a4018de37e01d693dad47bb8f0c37612440868e9aa9d1d"
+  },
+  "limitations": "Checks metadata against co-located historical manifests; not independent source authentication or confirmation of current private label bytes.",
+  "operational_readiness_established": false,
+  "outcome_values_exported": false,
+  "output_sha256": {
+    "temporal_21_exclusions_METADATA_ONLY.csv": "79b589780613d4bd8f29ccd66f9dcb97e5446ecf68efc1597a7849c017c851b4",
+    "temporal_id_mapping_METADATA_ONLY.csv": "e45e63d25f641edd04ae25506b6f925357c07b606a3bb8f94ca31f706e9a40f1"
+  },
+  "private_labels_read": false,
+  "raw_2026_sources_read": false,
+  "retained_2026_flags": {
+    "A": 36,
+    "B": 37,
+    "C": 40,
+    "D": 33
+  },
+  "retained_primary_pairs": 146,
+  "script_sha256": "0c87e62cbf3dfc07d9b0e98a99288ffe268f5295bd1a7ba7cbbe0684a7a3d608",
+  "status": "ARCHIVED_METADATA_RECONCILED_CUSTODIAN_CONFIRMATION_PENDING"
+}
