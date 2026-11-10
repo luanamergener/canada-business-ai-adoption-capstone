@@ -1,0 +1,5 @@
+# Python 3.13 closure verification. No model specification changes.
+-r requirements_week4_synthetic.txt
+matplotlib==3.10.0
+pandas==2.2.3
+Pillow==11.0.0

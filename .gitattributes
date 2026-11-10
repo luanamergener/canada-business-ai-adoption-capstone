@@ -70,3 +70,28 @@
 /outputs/validation/integration_closure/** -text whitespace=cr-at-eol
 # Retain original runner log whitespace as evidence rather than editing logs.
 /outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
+# Phase 2 saved-development verification; preserve canonical Git bytes.
+/data/processed/cleaned_analytical_dataset* -text
+/data/interim/development_panel_provisional_v1/** -text
+/data/interim/week3_transitions_provisional_v3/** -text
+/data/interim/week3_transitions_provisional_v4/** -text
+/src/main.py text eol=lf
+/src/closure_verification.py text eol=lf
+/tests/test_development_closure.py text eol=lf
+/scripts/run_closure_tests.py text eol=lf
+/config/development_verification_sources.json text eol=lf
+/config/technical_closure_sources.json text eol=lf
+/requirements_closure*.txt text eol=lf
+/data/reference/technical_closure/** -text
+/outputs/validation/phase2/** -text
+
+# Keep preserved analysis exports at their recorded LF bytes.
+/outputs/analysis/provisional_descriptive_geography_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_statistical_value_accounting.csv text eol=lf
+/outputs/analysis/provisional_validation_summary.csv text eol=lf
+/outputs/analysis/statistical_panel_checks.json text eol=lf
