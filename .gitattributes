@@ -84,3 +84,11 @@
 /docs/temporal_review/evidence/** -text
 /scripts/reconcile_temporal_metadata.py text eol=lf
 /docs/temporal_review/source_confirmation/** -text
+
+# Phase 2 temporal hardening: exact runtime bytes and unapproved metadata.
+/src/temporal_evaluation.py text eol=lf
+/src/temporal_handoff.py text eol=lf
+/src/temporal_candidate_validation.py text eol=lf
+/tests/test_temporal*.py text eol=lf
+/outputs/validation/technical_closure/temporal_candidate/** -text
+/.github/workflows/temporal-synthetic-tests.yml text eol=lf
