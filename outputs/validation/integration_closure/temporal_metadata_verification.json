@@ -1,0 +1,23 @@
+{
+  "scope": "Archived metadata and unapproved packet ID sets only; not source authentication or custody acceptance",
+  "eligible_2025_metadata": 167,
+  "retained_ids": 146,
+  "exclusions": 21,
+  "excluded_flags": {
+    "E": 11,
+    "F": 10
+  },
+  "expected_prediction_rows": 438,
+  "prediction_rows_generated": 0,
+  "protected_outcomes_accessed": false,
+  "private_labels_opened": false,
+  "actual_2026_source_opened": false,
+  "original_packet_sha256": "0f61f6b17703924d2dc86075cfb7c3d2aa24c6ced734793df67376f17db688f5",
+  "candidate_packet_sha256": "12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040",
+  "four_freeze_decisions": {
+    "Angelyza Antonio": null,
+    "Carlos Villarreal": null,
+    "Fernando Vera": null,
+    "Luana Mergener": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "attempts": [
+    {
+      "attempt": "Initial external runner reuse",
+      "result": "Failed: runner assumed unmerged closure modules and pinned shared-code path beneath main",
+      "resolution": "Used a separately recorded external allowlisted harness with explicit pinned shared-code dependency; no repository code changed"
+    },
+    {
+      "attempt": "Expanded safe suite before final checkout references",
+      "result": "453 tests; coverage visualization had 1 failure and 5 errors caused by sparse-excluded dependency_manifest.json and validation_inputs/w1_01_2024_2025.json",
+      "resolution": "Materialized only those safe reference files; actual final-main suite passed all applicable tests"
+    }
+  ],
+  "remaining_limitations": [
+    "19 final-main tests explicitly skipped; no raw-source or protected-year integration was enabled",
+    "Main has no integrated verify-closure profile until PR31 and its companion PRs are reviewed and merged",
+    "Local pinned environment reused; no fresh local dependency installation claimed",
+    "Previous validation branch CI is historical evidence, not actual-main verification",
+    "Readiness ZIP and actual runtime were not inspected or independently signed"
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "initial_main": "9efcff3374b11d88f21929f44495488a99d7c4ca",
+  "initial_open_prs": [
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    25
+  ],
+  "initial_audit": [
+    {
+      "number": 25,
+      "head": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "base": "main",
+      "author": "luanamergener",
+      "draft": false,
+      "files": [
+        ".gitattributes",
+        ".github/workflows/week4-synthetic-tests.yml",
+        "README.md",
+        "config/week4_model_configuration.json",
+        "config/week4_pending_decisions.json",
+        "data/reference/week4_modeling/transition_findings.md",
+        "data/reference/week4_modeling/transition_manifest.json",
+        "docs/fernando_linear_handoff.md",
+        "docs/week4_criteria_review.md",
+        "docs/week4_predictive_modeling.md",
+        "outputs/model_results/development/accepted_input_verification.json",
+        "outputs/model_results/development/findings.md",
+        "outputs/model_results/development/fit_evidence.json",
+        "outputs/model_results/development/fold_metrics.csv",
+        "outputs/model_results/development/group_metrics.csv",
+        "outputs/model_results/development/linear_coefficients.csv",
+        "outputs/model_results/development/linear_contrasts.csv",
+        "outputs/model_results/development/linear_diagnostics.json",
+        "outputs/model_results/development/linear_diagnostics_primary_AD.png",
+        "outputs/model_results/development/linear_diagnostics_primary_AD.svg",
+        "outputs/model_results/development/linear_diagnostics_sensitivity_AE.png",
+        "outputs/model_results/development/linear_diagnostics_sensitivity_AE.svg",
+        "outputs/model_results/development/linear_group_support.csv",
+        "outputs/model_results/development/linear_residuals.csv",
+        "outputs/model_results/development/manifest.json",
+        "outputs/model_results/development/model_comparison.csv",
+        "outputs/model_results/development/model_configuration.json",
+        "outputs/model_results/development/oof_predictions.csv",
+        "outputs/model_results/development/presentation/Linear_Handoff_Visual_Summary.pdf",
+        "outputs/model_results/development/presentation/linear_coefficients_geography_code.png",
+        "outputs/model_results/development/presentation/linear_coefficients_geography_code.svg",
+        "outputs/model_results/development/presentation/linear_coefficients_industry_code.png",
+        "outputs/model_results/development/presentation/linear_coefficients_industry_code.svg",
+        "outputs/model_results/development/presentation/model_comparison.png",
+        "outputs/model_results/development/presentation/model_comparison.svg",
+        "outputs/model_results/development/presentation/pdf_review_manifest.json",
+        "outputs/model_results/development/presentation/presentation_manifest.json",
+        "outputs/model_results/development/ridge_tuning.json",
+        "outputs/model_results/development/sample_membership.csv",
+        "outputs/model_results/development/sample_sensitivity.csv",
+        "outputs/model_results/week4_synthetic_demo/findings.md",
+        "outputs/model_results/week4_synthetic_demo/fit_evidence.json",
+        "outputs/model_results/week4_synthetic_demo/fold_metrics.csv",
+        "outputs/model_results/week4_synthetic_demo/group_metrics.csv",
+        "outputs/model_results/week4_synthetic_demo/manifest.json",
+        "outputs/model_results/week4_synthetic_demo/model_comparison.csv",
+        "outputs/model_results/week4_synthetic_demo/oof_predictions.csv",
+        "outputs/model_results/week4_synthetic_demo/ridge_tuning.json",
+        "outputs/model_results/week4_synthetic_demo/sample_sensitivity.csv",
+        "outputs/validation/week4_modeling/accepted_input_verification.json",
+        "outputs/validation/week4_modeling/archive_reproduction.json",
+        "outputs/validation/week4_modeling/artifact_validation.json",
+        "outputs/validation/week4_modeling/execution_review.json",
+        "outputs/validation/week4_modeling/independent_development_review.json",
+        "outputs/validation/week4_modeling/integration_review/current_ci_style_test_results.txt",
+        "outputs/validation/week4_modeling/integration_review/development_review/accepted_input_verification.json",
+        "outputs/validation/week4_modeling/integration_review/development_review/artifact_validation.json",
+        "outputs/validation/week4_modeling/integration_review/development_review/integration_manifest.json",
+        "outputs/validation/week4_modeling/integration_review/final_review.json",
+        "outputs/validation/week4_modeling/integration_review/synthetic_reproduction.json",
+        "outputs/validation/week4_modeling/review_findings.json",
+        "outputs/validation/week4_modeling/synthetic_test_results.txt",
+        "outputs/validation/week4_modeling/test_results.txt",
+        "outputs/validation/week4_modeling/verification.json",
+        "requirements_week4.txt",
+        "requirements_week4_presentation.txt",
+        "requirements_week4_synthetic.txt",
+        "scripts/build_handoff_summary_pdf.py",
+        "scripts/render_handoff_charts.py",
+        "scripts/verify_development_handoff.py",
+        "src/main.py",
+        "src/predictive_modeling.py",
+        "tests/test_model_handoff.py",
+        "tests/test_model_inputs.py",
+        "tests/test_model_integration.py",
+        "tests/test_predictive_modeling.py"
+      ],
+      "reviews": [
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5830609225",
+          "body": "Thanks, Luana. Your update addresses the technical items raised in my earlier review, including the near-zero diagnostic tolerance, accepted-input handoff, model specifications, validation and Tableau outputs. My earlier 36-test verification applied to 823a9e2; it should not be read as verification of the latest implementation.\n\nFrom my side, I agree to accept the existing 2024→2025 development results for model comparison and O1.4 interpretation, with the documented operational limitation retained. This does not retrospectively establish W1-02 compliance or verify OS-level isolation.\n\nI am not requesting further implementation changes for this acceptance decision. Full shared-pipeline integration remains a separate project task. Any procedure changes for future development runs should be agreed before another run, and the protected 2026 evaluation remains subject to its existing controls and four-member freeze approval.\n\nThis records my agreement on using the existing results; final technical review of the latest commit remains separate."
+        },
+        {
+          "author": "carlos-villarreal7",
+          "state": "COMMENTED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5831588291",
+          "body": "I recalculated MAE and RMSE from the 1,396 saved predictions at `d9ea55c` and confirmed matched samples, regional folds, and range flags. Could we link the team’s decision on using these existing development results with the W1-02 limitation retained before moving the PR out of Draft?"
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5832061058",
+          "body": "All 95 tests passed, including accepted-input integration, and saved-artifact verification passed without refitting project-data models. The review and decision links are recorded, with the W1-02 limitation retained."
+        }
+      ],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "head_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42578815726/job/129032472311"
+        },
+        {
+          "name": "synthetic-modeling",
+          "head_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42578815649/job/129032471437"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "head": "5bc89225dee82686b2623a54bd22cf4e77823423",
+      "base": "main",
+      "author": "fervera",
+      "draft": false,
+      "files": [
+        ".gitattributes",
+        "config/o1_4_development_execution.json",
+        "config/o1_4_sources.json",
+        "data/reference/o1_4/pr25-c31b5be/docs/fernando_linear_handoff.md",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_coefficients.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_contrasts.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_diagnostics.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_group_support.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_residuals.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/manifest.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/model_configuration.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/sample_membership.csv",
+        "docs/o1_4_development_execution_record.md",
+        "docs/o1_4_evidence_package.md",
+        "docs/o1_4_nested_model_comparison.md",
+        "outputs/analysis/o1_4_adjusted_associations.csv",
+        "outputs/analysis/o1_4_diagnostic_summary.csv",
+        "outputs/analysis/o1_4_incremental_r2.csv",
+        "outputs/analysis/o1_4_nested_model_metrics.csv",
+        "outputs/analysis/o1_4_nested_provenance.json",
+        "outputs/analysis/o1_4_provenance.json",
+        "outputs/analysis/o1_4_sensitivity.csv",
+        "src/o1_4_evidence.py",
+        "src/o1_4_nested_models.py",
+        "tests/test_o1_4_evidence.py",
+        "tests/test_o1_4_nested_models.py"
+      ],
+      "reviews": [
+        {
+          "author": "antonioangelyza",
+          "state": "COMMENTED",
+          "commit": "9c7c99a16ac1051ec592876f5d85689a6cdc25dd",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5819205014",
+          "body": "Thanks, Fernando. I reviewed `9c7c99a`: all 54 tests passed, the five generated evidence artifacts matched the committed outputs, and all nine source snapshots matched PR25 commit `c31b5be` exactly.\n\nThe coefficient/contrast traceability, sensitivity comparisons, reference-category identities, and interpretation limits are clearly documented.\n\nBefore approval, please address the remaining O1.4 model-comparison requirement: compare the prior-adoption-only regression with models adding industry and geography, using the same eligible sample. Report R² and the additional variation explained by those variables. The full model’s R² alone does not show their added contribution.\n\nPlease include this evidence and its interpretation, or identify the separate deliverable that will complete it. I am holding approval pending clarification and review of this remaining requirement. PR25’s upstream provenance and execution questions also remain separate."
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "COMMENTED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830491025",
+          "body": "Reviewed commit 7e62c7b. All 71 tests passed, the nine pinned source snapshots remain unchanged, and the nested-model metrics, R² increments, sample sizes, design ranks and provenance checks matched. The previously missing O1.4 comparison is now included.\n\nThe technical review is complete. Approval remains pending resolution of the documented execution departure: the new fits proceeded without independent readiness signoff or an adopted team exception under the unchanged W1-02 procedure.\n\nThe team’s decision on accepting these existing development-only results with that limitation should be recorded and linked in the documentation before approval. This would not retrospectively establish procedural compliance or authorize further model runs or protected temporal evaluation."
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830557362",
+          "body": "From my side, I agree to accept the existing O1.4 development-only results at 7e62c7b for project reporting, with the documented execution limitation retained. My technical review passed all 71 tests, and the previously missing model comparisons are included. I am not requesting additional changes. This agreement does not establish W1-02 compliance or authorize further model runs or protected 2026 evaluation."
+        },
+        {
+          "author": "carlos-villarreal7",
+          "state": "COMMENTED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5831589123",
+          "body": "I verified all nine pinned snapshots against `c31b5be` and checked the nested-model R² calculations at `7e62c7b`. I recommend keeping the historical pin and linking the recorded decision on using these O1.4 results for reporting."
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "5bc89225dee82686b2623a54bd22cf4e77823423",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5832195380",
+          "body": "Thanks, Carlos. The historical source pin remains unchanged at c31b5be, and [my reporting acceptance](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830557362) is linked in the execution documentation at 5bc8922.\n\nAll 71 tests passed for the reviewed analytical commit 7e62c7b. I approve merging PR #27 for reporting the existing O1.4 results, with the documented execution limitation retained. No further changes requested."
+        }
+      ],
+      "checks": []
+    },
+    {
+      "number": 28,
+      "head": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "base": "feature/predictive-modeling",
+      "author": "antonioangelyza",
+      "draft": false,
+      "files": [
+        ".gitattributes",
+        "INSTALL_METADATA_REVIEW.md",
+        "INSTALL_TEMPORAL_ADAPTER.md",
+        "INSTALL_TEMPORAL_PREPARATION.md",
+        "docs/temporal_evaluation_implementation.md",
+        "docs/temporal_file_handoff.md",
+        "docs/temporal_review/README.md",
+        "docs/temporal_review/assigned_roles.json",
+        "docs/temporal_review/evidence/temporal_21_exclusions_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_id_mapping_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_metadata_reconciliation.json",
+        "docs/temporal_review/source_confirmation/source_reconciliation.json",
+        "docs/temporal_review/source_confirmation/temporal_21_exclusions.csv",
+        "docs/temporal_review/source_confirmation/temporal_source_mapping.csv",
+        "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json",
+        "scripts/reconcile_temporal_metadata.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_evaluation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "reviews": [],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "head_sha": "885221c66fa4d512af0228f54914f53f696ad0fd",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42758284415/job/129637688901"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "base": "feature/temporal-evaluation-preparation",
+      "author": "fervera",
+      "draft": true,
+      "files": [
+        ".github/workflows/temporal-synthetic-tests.yml"
+      ],
+      "reviews": [],
+      "checks": [
+        {
+          "name": "temporal-synthetic",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836603768/job/129900362940"
+        },
+        {
+          "name": "audit-tests",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836603813/job/129900360507"
+        },
+        {
+          "name": "temporal-synthetic",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42828760928/job/129872910661"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "head": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+      "base": "codex/temporal-synthetic-ci",
+      "author": "fervera",
+      "draft": true,
+      "files": [
+        ".gitattributes",
+        ".github/workflows/temporal-candidate-metadata.yml",
+        ".github/workflows/temporal-synthetic-tests.yml",
+        "docs/phase2_temporal_hardening.md",
+        "outputs/validation/technical_closure/temporal_candidate/execution_record_TEMPLATE.json",
+        "outputs/validation/technical_closure/temporal_candidate/preparation_integrity.json",
+        "outputs/validation/technical_closure/temporal_candidate/temporal_bound_freeze.json",
+        "src/temporal_candidate_validation.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_candidate_validation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "reviews": [],
+      "checks": [
+        {
+          "name": "unapproved-metadata",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875724/job/129901320119"
+        },
+        {
+          "name": "temporal-synthetic",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875428/job/129901319634"
+        },
+        {
+          "name": "audit-tests",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875394/job/129901318793"
+        },
+        {
+          "name": "unapproved-metadata",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836066011/job/129898461327"
+        },
+        {
+          "name": "temporal-synthetic",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836065785/job/129898458870"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "head": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+      "base": "feature/predictive-modeling",
+      "author": "fervera",
+      "draft": true,
+      "files": [
+        ".gitattributes",
+        ".github/workflows/closure-verification.yml",
+        "config/development_verification_sources.json",
+        "config/technical_closure_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/config/data_audit_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/data_audit.py",
+        "data/reference/technical_closure/shared-62ae3f/transition_dataset.py",
+        "docs/phase2_development_verification.md",
+        "requirements_closure.lock.txt",
+        "requirements_closure.txt",
+        "scripts/run_closure_tests.py",
+        "src/closure_verification.py",
+        "src/main.py",
+        "tests/test_development_closure.py"
+      ],
+      "reviews": [],
+      "checks": [
+        {
+          "name": "synthetic-modeling",
+          "head_sha": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836884397/job/129901351327"
+        },
+        {
+          "name": "audit-tests",
+          "head_sha": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836884346/job/129901350636"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "head_sha": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836884318/job/129901350511"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "head_sha": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836072295/job/129898483179"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "head": "fb3102794ec1c1561a12a3a6732b74de1b533e9f",
+      "base": "feature/o1-4-adjusted-associations",
+      "author": "fervera",
+      "draft": true,
+      "files": [
+        ".gitattributes",
+        ".github/workflows/provenance-reconciliation.yml",
+        "config/provenance_reconciliation_sources.json",
+        "docs/phase2_commit_ownership.json",
+        "docs/phase2_handoff.md",
+        "docs/phase2_provenance_reconciliation.md",
+        "outputs/validation/phase2/ci_head_tests.json",
+        "outputs/validation/phase2/ci_verified_counts.json",
+        "outputs/validation/phase2/closure_register.json",
+        "outputs/validation/phase2/development_head_tests.json",
+        "outputs/validation/phase2/historical_reconciliation.json",
+        "outputs/validation/phase2/integrated_windows_tests.json",
+        "outputs/validation/phase2/integration_manifest.json",
+        "outputs/validation/phase2/integration_sequence.json",
+        "outputs/validation/phase2/logs/ci/01-tests.log",
+        "outputs/validation/phase2/logs/ci/02-tests.log",
+        "outputs/validation/phase2/logs/development/01-runner.log",
+        "outputs/validation/phase2/logs/development/02-saved_verification.log",
+        "outputs/validation/phase2/logs/integrated/test_development_closure.py.log",
+        "outputs/validation/phase2/logs/integrated/test_development_panel_build.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_inputs.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_integration.py.log",
+        "outputs/validation/phase2/logs/integrated/test_o1_4_evidence.py.log",
+        "outputs/validation/phase2/logs/integrated/test_o1_4_nested_models.py.log",
+        "outputs/validation/phase2/logs/integrated/test_panel_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_predictive_modeling.py.log",
+        "outputs/validation/phase2/logs/integrated/test_provenance_reconciliation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_state_panel.py.log",
+        "outputs/validation/phase2/logs/integrated/test_statistical_findings.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_candidate_validation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_evaluation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_visualization_export.py.log",
+        "outputs/validation/phase2/logs/integrated/test_week3_transitions.py.log",
+        "outputs/validation/phase2/logs/provenance/01-tests.log",
+        "outputs/validation/phase2/logs/provenance/02-tests.log",
+        "outputs/validation/phase2/logs/provenance/03-tests.log",
+        "outputs/validation/phase2/logs/provenance/04-saved_verification.log",
+        "outputs/validation/phase2/logs/temporal/01-tests.log",
+        "outputs/validation/phase2/logs/temporal/02-metadata.log",
+        "outputs/validation/phase2/nested_verification.json",
+        "outputs/validation/phase2/provenance_head_tests.json",
+        "outputs/validation/phase2/remote_snapshot.json",
+        "outputs/validation/phase2/retarget_ancestry_proof.json",
+        "outputs/validation/phase2/technical_handoff_inventory.json",
+        "outputs/validation/phase2/temporal_head_tests.json",
+        "requirements_provenance.txt",
+        "src/provenance_reconciliation.py",
+        "tests/test_provenance_reconciliation.py"
+      ],
+      "reviews": [],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838915618/job/129908498963"
+        },
+        {
+          "name": "saved-provenance",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838915588/job/129908498959"
+        },
+        {
+          "name": "saved-provenance",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838904838/job/129908460511"
+        }
+      ]
+    }
+  ],
+  "merge25": {
+    "state": "closed",
+    "merged_at": "2026-11-10T16:19:19Z",
+    "sha": "9fd2d43d4233901b19209616d96c0aae6ba988d1",
+    "main": "9fd2d43d4233901b19209616d96c0aae6ba988d1"
+  },
+  "protected_branch_api": false,
+  "rulesets": {
+    "error": "GitHub API error 403: {\"message\":\"Upgrade to GitHub Pro or make this repository public to enable this feature.\",\"documentation_url\":\"https://docs.github.com/rest/repos/rules#get-all-repository-rulesets\",\"status\":\"403\"}",
+    "error_code": "FORBIDDEN",
+    "error_data": {
+      "message": "Upgrade to GitHub Pro or make this repository public to enable this feature.",
+      "documentation_url": "https://docs.github.com/rest/repos/rules#get-all-repository-rulesets",
+      "status": "403"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema": "integration-main-safe-tests-v1",
+  "target_head": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+  "target_tree": "6b96d5dfd8468eb504c2bad33f42bc619ed9c6ee",
+  "python": "3.13.5",
+  "external_runner_sha256": "57d843a99e7731fe0248feda4a62e933ee921f02eaa23905b865d997ae3b433b",
+  "external_pinned_shared_code": "C:\\MDA\\2026\\Term 5\\Final_Project\\Repo\\phase2-development-verification\\data\\reference\\technical_closure\\shared-62ae3f",
+  "suites": [
+    {
+      "suite": "test_predictive_modeling.py",
+      "returncode": 0,
+      "tests_run": 39,
+      "skipped": 0,
+      "log_sha256": "dd2fa94187f9a00baaa535df23225bda176e26262a7a3cc1db03de4ca44af284",
+      "passed": true
+    },
+    {
+      "suite": "test_model_inputs.py",
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 1,
+      "log_sha256": "20eb6985ba383fccae19ba2b0bad4aa84bacb538cf6bbf50e2f0f5feb969a173",
+      "passed": true
+    },
+    {
+      "suite": "test_model_handoff.py",
+      "returncode": 0,
+      "tests_run": 20,
+      "skipped": 0,
+      "log_sha256": "980c5ca849bc5bf5d528ce983eb14caea437037cfd9cdcf844661a094d0f417f",
+      "passed": true
+    },
+    {
+      "suite": "test_model_integration.py",
+      "returncode": 0,
+      "tests_run": 13,
+      "skipped": 0,
+      "log_sha256": "8bcff98453fe4bb8951a5165ee0439ba03ae59940e4090c015be1fb7b95819ce",
+      "passed": true
+    },
+    {
+      "suite": "test_statistical_findings.py",
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "log_sha256": "9a2f6bda7dc909472e8a1c9841138cbc293dac31e3eb99cb1ef78e9620ea9f18",
+      "passed": true
+    },
+    {
+      "suite": "test_week3_transitions.py",
+      "returncode": 0,
+      "tests_run": 33,
+      "skipped": 2,
+      "log_sha256": "acc0a5d88b19801016f7592a0da876877107808cb16615fc7eed7dbe6e62399b",
+      "passed": true
+    },
+    {
+      "suite": "test_state_panel.py",
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "log_sha256": "de8d8dfd5791d6d4b85e3e4e80f84998d63f61b73c7e9d36db0dad4bccab7bb6",
+      "passed": true
+    },
+    {
+      "suite": "test_panel_handoff.py",
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "log_sha256": "09231032b0cd065f6f20c18f1a81bb7a0fa40b577b93451c39f35a3c7b199324",
+      "passed": true
+    },
+    {
+      "suite": "test_development_panel_build.py",
+      "returncode": 0,
+      "tests_run": 6,
+      "skipped": 0,
+      "log_sha256": "d60ba32ce6f8a73aab71bc0410ab6c328955bfa789b23c607e08984ab3d511f2",
+      "passed": true
+    },
+    {
+      "suite": "test_visualization_export.py",
+      "returncode": 0,
+      "tests_run": 10,
+      "skipped": 0,
+      "log_sha256": "2f2b08fbe46a7d851c3d769c0fd4ea7d1dd49cad97fc51783203830a8ca5c804",
+      "passed": true
+    },
+    {
+      "suite": "test_o1_4_evidence.py",
+      "returncode": 0,
+      "tests_run": 31,
+      "skipped": 0,
+      "log_sha256": "463ea68a88d3e6866da2f9d08309cc44f99abcf67be1822df358a80e23374518",
+      "passed": true
+    },
+    {
+      "suite": "test_o1_4_nested_models.py",
+      "returncode": 0,
+      "tests_run": 17,
+      "skipped": 0,
+      "log_sha256": "c33e62471659fb4c65df9baef6becfe43ff71f0fef18a089342c3a46b39945d8",
+      "passed": true
+    },
+    {
+      "suite": "test_data_audit.py",
+      "returncode": 0,
+      "tests_run": 54,
+      "skipped": 3,
+      "log_sha256": "272463cf29935db96bdc53dbc206361aaf671c1518f1e67f947b5b805197e86f",
+      "passed": true
+    },
+    {
+      "suite": "test_audit_diagnostics.py",
+      "returncode": 0,
+      "tests_run": 19,
+      "skipped": 1,
+      "log_sha256": "ca33db38ccda731d148f4816af4e04a501e54bb2f4bb106fa3dc8c26cfd18f16",
+      "passed": true
+    },
+    {
+      "suite": "test_data_quality.py",
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "log_sha256": "d0593bebc9d5980f3999cc6f1083443579d27a87afbd601ee9cf5ebe4e543aec",
+      "passed": true
+    },
+    {
+      "suite": "test_coverage_matrix.py",
+      "returncode": 0,
+      "tests_run": 24,
+      "skipped": 6,
+      "log_sha256": "3f5b002e4c36b85d0e1cbf0e4b772f591c09dc1b2a3a6d94669380e33b90cd52",
+      "passed": true
+    },
+    {
+      "suite": "test_coverage_visualization.py",
+      "returncode": 0,
+      "tests_run": 41,
+      "skipped": 0,
+      "log_sha256": "a2c025e383abe39b9d73d479e79b824ec4c902f9d5eed022922fc6ab42042119",
+      "passed": true
+    },
+    {
+      "suite": "test_core_transitions.py",
+      "returncode": 0,
+      "tests_run": 19,
+      "skipped": 4,
+      "log_sha256": "677889669d6071c6c053f29c18cc31efb7fb64a4a8bf74f2ca6bc2b07d9c84dd",
+      "passed": true
+    },
+    {
+      "suite": "test_core_isolation.py",
+      "returncode": 0,
+      "tests_run": 8,
+      "skipped": 1,
+      "log_sha256": "64cbfa842e517a550341b64b69dba29f194410465a4b301d125e031f81eabaa5",
+      "passed": true
+    },
+    {
+      "suite": "test_transition_dataset.py",
+      "returncode": 0,
+      "tests_run": 9,
+      "skipped": 1,
+      "log_sha256": "d9e77478004d47e411c586375bc2cd970146f64e6a4d85386aafe631e7e07c71",
+      "passed": true
+    },
+    {
+      "suite": "test_panel_contract.py",
+      "returncode": 0,
+      "tests_run": 13,
+      "skipped": 0,
+      "log_sha256": "11af38feb240e4fccad264c8458a22f417dc6bec1e5b8504bf330c86a5dd67ef",
+      "passed": true
+    }
+  ],
+  "tests_run": 453,
+  "skipped": 19,
+  "passed": true,
+  "accepted_input_sha256": {
+    "data/processed/cleaned_analytical_dataset.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "data/processed/cleaned_analytical_dataset_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b",
+    "data/processed/cleaned_analytical_dataset_manifest.json": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0",
+    "data/interim/week3_transitions_provisional_v4/development.csv": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e",
+    "data/interim/week3_transitions_provisional_v4/sensitivity_development.csv": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2",
+    "data/interim/week3_transitions_provisional_v4/transition_pairs.csv": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1",
+    "data/reference/week4_modeling/transition_manifest.json": "e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238"
+  },
+  "protected_outcomes_accessed": false,
+  "real_temporal_predictions_or_scores_generated": false,
+  "independent_human_review": false
+}
