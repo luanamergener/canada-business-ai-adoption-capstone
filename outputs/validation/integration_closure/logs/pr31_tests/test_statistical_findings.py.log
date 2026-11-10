@@ -1,0 +1,28 @@
+test_exact_metric_extraction (test_statistical_findings.EvidenceTests.test_exact_metric_extraction) ... ok
+test_missing_population_excludes_entire_finding (test_statistical_findings.EvidenceTests.test_missing_population_excludes_entire_finding) ... ok
+test_mixed_population_evidence_and_units (test_statistical_findings.EvidenceTests.test_mixed_population_evidence_and_units) ... ok
+test_multiple_rows_and_valid_zero (test_statistical_findings.EvidenceTests.test_multiple_rows_and_valid_zero) ... ok
+test_order_independence_and_no_source_mutation (test_statistical_findings.EvidenceTests.test_order_independence_and_no_source_mutation) ... ok
+test_report_preserves_nonzero_sign_and_finding_references (test_statistical_findings.EvidenceTests.test_report_preserves_nonzero_sign_and_finding_references) ... ok
+test_duplicate_header (test_statistical_findings.ParsingTests.test_duplicate_header) ... ok
+test_malformed_row (test_statistical_findings.ParsingTests.test_malformed_row) ... ok
+test_missing_column (test_statistical_findings.ParsingTests.test_missing_column) ... ok
+test_schema_and_bom (test_statistical_findings.ParsingTests.test_schema_and_bom) ... ok
+test_zero_missing_and_nonfinite_are_distinct (test_statistical_findings.ParsingTests.test_zero_missing_and_nonfinite_are_distinct) ... ok
+test_annual_and_matched_grains (test_statistical_findings.PopulationTests.test_annual_and_matched_grains) ... ok
+test_denominator_and_directions (test_statistical_findings.PopulationTests.test_denominator_and_directions) ... ok
+test_duplicate_keys (test_statistical_findings.PopulationTests.test_duplicate_keys) ... ok
+test_missing_mean_is_not_zero (test_statistical_findings.PopulationTests.test_missing_mean_is_not_zero) ... ok
+test_unexpected_sample (test_statistical_findings.PopulationTests.test_unexpected_sample) ... ok
+test_valid_empty_population_and_singleton_dispersion (test_statistical_findings.PopulationTests.test_valid_empty_population_and_singleton_dispersion) ... ok
+test_checksum_change_rejected (test_statistical_findings.ProvenanceTests.test_checksum_change_rejected) ... ok
+test_commit_and_blob_provenance (test_statistical_findings.ProvenanceTests.test_commit_and_blob_provenance) ... ok
+test_exact_bytes_and_source_not_rewritten (test_statistical_findings.ProvenanceTests.test_exact_bytes_and_source_not_rewritten) ... ok
+test_wrong_file_regime_and_path_escape (test_statistical_findings.ProvenanceTests.test_wrong_file_regime_and_path_escape) ... ok
+test_actual_selected_evidence_and_determinism (test_statistical_findings.ReviewedSnapshotIntegrationTests.test_actual_selected_evidence_and_determinism) ... ok
+test_cli_round_trip_preserves_inputs_and_check_mode (test_statistical_findings.ReviewedSnapshotIntegrationTests.test_cli_round_trip_preserves_inputs_and_check_mode) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.579s
+
+OK

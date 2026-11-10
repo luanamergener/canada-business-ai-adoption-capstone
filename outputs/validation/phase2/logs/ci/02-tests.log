@@ -1,0 +1,19 @@
+test_bound_draft_has_exact_features_and_ids_but_no_approval (test_temporal_handoff.FileHandoffTests.test_bound_draft_has_exact_features_and_ids_but_no_approval) ... ok
+test_changed_2025_endpoint_rejected_in_preparation (test_temporal_handoff.FileHandoffTests.test_changed_2025_endpoint_rejected_in_preparation) ... ok
+test_feature_and_coefficient_tampering_rejected (test_temporal_handoff.FileHandoffTests.test_feature_and_coefficient_tampering_rejected) ... ok
+test_fixed_receipt_path_enforced (test_temporal_handoff.FileHandoffTests.test_fixed_receipt_path_enforced) ... ok
+test_fresh_destination_required (test_temporal_handoff.FileHandoffTests.test_fresh_destination_required) ... ok
+test_frozen_implementation_tampering_rejected (test_temporal_handoff.FileHandoffTests.test_frozen_implementation_tampering_rejected) ... ok
+test_missing_approval_stops_before_feature_read (test_temporal_handoff.FileHandoffTests.test_missing_approval_stops_before_feature_read) ... ok
+test_missing_member_and_wrong_runtime_rejected (test_temporal_handoff.FileHandoffTests.test_missing_member_and_wrong_runtime_rejected) ... ok
+test_prediction_csv_438_rows_and_source_files_unchanged (test_temporal_handoff.FileHandoffTests.test_prediction_csv_438_rows_and_source_files_unchanged) ... ok
+test_repeat_scoring_refused_even_with_different_output (test_temporal_handoff.FileHandoffTests.test_repeat_scoring_refused_even_with_different_output) ... ok
+test_score_publishes_private_aggregates_without_row_labels (test_temporal_handoff.FileHandoffTests.test_score_publishes_private_aggregates_without_row_labels) ... ok
+test_scoring_denied_before_label_read_on_wrong_phase (test_temporal_handoff.FileHandoffTests.test_scoring_denied_before_label_read_on_wrong_phase) ... ok
+test_wrong_approval_digest_rejected (test_temporal_handoff.FileHandoffTests.test_wrong_approval_digest_rejected) ... ok
+test_wrong_label_hash_consumes_attempt_and_does_not_publish (test_temporal_handoff.FileHandoffTests.test_wrong_label_hash_consumes_attempt_and_does_not_publish) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.346s
+
+OK

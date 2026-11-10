@@ -1,0 +1,12 @@
+{
+  "candidate_sha256": "12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040",
+  "original_draft_preserved": true,
+  "status": "DRAFT_NOT_AUTHORIZED",
+  "features_or_outcomes_read": false,
+  "implementation_sha256": {
+    "__init__.py": "c7e0a97927507fd970d096b601bc9c2917e3e7eee6c42239ecf7cf3ab5a8cb17",
+    "core_model_data.py": "87dc8c36268cf0b8fbe97eb92ee6de57c80b1aeed14c11c98d1392fb531c7175",
+    "temporal_evaluation.py": "3921dcb07b4f08cb3492909bd7cab19eccebc352f22c713861ea73de5b8da616",
+    "temporal_handoff.py": "19c8800e18f9efe52d107ab8fc086c553c3753ff284051aaf82030209ed27f86"
+  }
+}

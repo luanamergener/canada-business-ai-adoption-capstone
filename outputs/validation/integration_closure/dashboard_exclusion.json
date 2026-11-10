@@ -1,0 +1,17 @@
+{
+  "excluded_prs": [
+    4,
+    19,
+    22
+  ],
+  "checked_paths": [
+    "src/visualization.py",
+    "src/coverage_visualization.py",
+    "tests/test_visualization_export.py",
+    "docs/dashboard_wireframe.pdf",
+    "outputs/tables",
+    "outputs/figures"
+  ],
+  "changed_paths": [],
+  "scope": "No dashboard PR or implementation was modified, merged or closed during this assignment"
+}

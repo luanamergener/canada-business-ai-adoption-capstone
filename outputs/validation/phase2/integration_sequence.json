@@ -1,0 +1,69 @@
+{
+  "base": "9efcff3374b11d88f21929f44495488a99d7c4ca",
+  "candidate_head": "af95225bafea3bbaffd35c522104e8319c067252",
+  "remote_PR_merges_performed": false,
+  "sequence": [
+    {
+      "after": "46d82232aa7845cbc9a271a6bcee946ba4d8f0e7",
+      "before": "9efcff3374b11d88f21929f44495488a99d7c4ca",
+      "conflicts_resolved": [],
+      "dependency": "PR25",
+      "input_head": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "resolution": "automatic"
+    },
+    {
+      "after": "9e13464e0d4c67138198daf741df279e4a87a893",
+      "before": "46d82232aa7845cbc9a271a6bcee946ba4d8f0e7",
+      "conflicts_resolved": [
+        ".gitattributes"
+      ],
+      "dependency": "PR27",
+      "input_head": "5bc89225dee82686b2623a54bd22cf4e77823423",
+      "resolution": "additive attribute union only"
+    },
+    {
+      "after": "37eb4706453120819980c8f51d00e8bc2ec9f808",
+      "before": "9e13464e0d4c67138198daf741df279e4a87a893",
+      "conflicts_resolved": [],
+      "dependency": "PR32",
+      "input_head": "6822cdb09c2af856a8306f784ad0768645b8e6f8",
+      "resolution": "automatic"
+    },
+    {
+      "after": "05e16878794657592c495c3152d840233b8fded6",
+      "before": "37eb4706453120819980c8f51d00e8bc2ec9f808",
+      "conflicts_resolved": [
+        ".gitattributes"
+      ],
+      "dependency": "PR31",
+      "input_head": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+      "resolution": "additive attribute union only"
+    },
+    {
+      "after": "b9404abcbf0fef2afbef9f38ac1d6961438f639f",
+      "before": "05e16878794657592c495c3152d840233b8fded6",
+      "conflicts_resolved": [
+        ".gitattributes"
+      ],
+      "dependency": "PR28",
+      "input_head": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "resolution": "additive attribute union only"
+    },
+    {
+      "after": "05523eae5fef12a0bc886dd10b0633868118cd93",
+      "before": "b9404abcbf0fef2afbef9f38ac1d6961438f639f",
+      "conflicts_resolved": [],
+      "dependency": "PR29",
+      "input_head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "resolution": "automatic"
+    },
+    {
+      "after": "af95225bafea3bbaffd35c522104e8319c067252",
+      "before": "05523eae5fef12a0bc886dd10b0633868118cd93",
+      "conflicts_resolved": [],
+      "dependency": "PR30",
+      "input_head": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+      "resolution": "automatic"
+    }
+  ]
+}

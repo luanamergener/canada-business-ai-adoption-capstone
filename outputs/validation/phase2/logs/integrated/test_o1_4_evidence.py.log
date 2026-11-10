@@ -1,0 +1,38 @@
+Wrote 5 O1.4 evidence artifacts; no models fitted
+Checked 5 O1.4 evidence artifacts; no models fitted
+test_changed_residual_rejected (test_o1_4_evidence.EvidenceTests.test_changed_residual_rejected) ... ok
+test_contrast_support_and_overlap_rejected (test_o1_4_evidence.EvidenceTests.test_contrast_support_and_overlap_rejected) ... ok
+test_duplicate_keys_rejected (test_o1_4_evidence.EvidenceTests.test_duplicate_keys_rejected) ... ok
+test_empty_or_duplicate_csv_headers_rejected (test_o1_4_evidence.EvidenceTests.test_empty_or_duplicate_csv_headers_rejected) ... ok
+test_estimated_zero_is_not_inferred_to_be_a_reference (test_o1_4_evidence.EvidenceTests.test_estimated_zero_is_not_inferred_to_be_a_reference) ... ok
+test_export_status_addition_preserves_every_source_estimate (test_o1_4_evidence.EvidenceTests.test_export_status_addition_preserves_every_source_estimate) ... ok
+test_future_or_unaccepted_manifest_rejected (test_o1_4_evidence.EvidenceTests.test_future_or_unaccepted_manifest_rejected) ... ok
+test_future_scope_or_interactions_rejected (test_o1_4_evidence.EvidenceTests.test_future_scope_or_interactions_rejected) ... ok
+test_group_count_and_small_group_rejected (test_o1_4_evidence.EvidenceTests.test_group_count_and_small_group_rejected) ... ok
+test_incomplete_contrasts_rejected (test_o1_4_evidence.EvidenceTests.test_incomplete_contrasts_rejected) ... ok
+test_missing_and_tampered_sources_rejected (test_o1_4_evidence.EvidenceTests.test_missing_and_tampered_sources_rejected) ... ok
+test_missing_candidate_rejected (test_o1_4_evidence.EvidenceTests.test_missing_candidate_rejected) ... ok
+test_missing_columns_rejected (test_o1_4_evidence.EvidenceTests.test_missing_columns_rejected) ... ok
+test_nonfinite_coefficient_rejected (test_o1_4_evidence.EvidenceTests.test_nonfinite_coefficient_rejected) ... ok
+test_population_count_mismatch_rejected (test_o1_4_evidence.EvidenceTests.test_population_count_mismatch_rejected) ... ok
+test_predictive_fit_cannot_replace_full_fit_diagnostics (test_o1_4_evidence.EvidenceTests.test_predictive_fit_cannot_replace_full_fit_diagnostics) ... ok
+test_priority_estimates_are_extracted_not_rounded (test_o1_4_evidence.EvidenceTests.test_priority_estimates_are_extracted_not_rounded) ... ok
+test_provenance_outputs_and_no_execution_claim (test_o1_4_evidence.EvidenceTests.test_provenance_outputs_and_no_execution_claim) ... ok
+test_quality_ineligible_membership_rejected (test_o1_4_evidence.EvidenceTests.test_quality_ineligible_membership_rejected) ... ok
+test_rank_deficiency_rejected_not_hidden (test_o1_4_evidence.EvidenceTests.test_rank_deficiency_rejected_not_hidden) ... ok
+test_read_only_check_detects_stale_outputs (test_o1_4_evidence.EvidenceTests.test_read_only_check_detects_stale_outputs) ... ok
+test_reference_category_mismatch_rejected (test_o1_4_evidence.EvidenceTests.test_reference_category_mismatch_rejected) ... ok
+test_reference_status_survives_both_exports (test_o1_4_evidence.EvidenceTests.test_reference_status_survives_both_exports) ... ok
+test_reviewed_sources_and_complete_evidence (test_o1_4_evidence.EvidenceTests.test_reviewed_sources_and_complete_evidence) ... ok
+test_sensitivity_is_exact_descriptive_difference (test_o1_4_evidence.EvidenceTests.test_sensitivity_is_exact_descriptive_difference) ... ok
+test_source_row_order_does_not_change_results (test_o1_4_evidence.EvidenceTests.test_source_row_order_does_not_change_results) ... ok
+test_stale_cook_statistic_rejected (test_o1_4_evidence.EvidenceTests.test_stale_cook_statistic_rejected) ... ok
+test_stale_range_flag_rejected (test_o1_4_evidence.EvidenceTests.test_stale_range_flag_rejected) ... ok
+test_transformed_units_rejected (test_o1_4_evidence.EvidenceTests.test_transformed_units_rejected) ... ok
+test_unknown_sample_rejected (test_o1_4_evidence.EvidenceTests.test_unknown_sample_rejected) ... ok
+test_wrong_contrast_value_and_direction_rejected (test_o1_4_evidence.EvidenceTests.test_wrong_contrast_value_and_direction_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 1.389s
+
+OK

@@ -1,0 +1,351 @@
+{
+  "head": "a8487508cb9d078f8d18aa51792885cce06ed4e8",
+  "run_id": 42856557754,
+  "job_id": 129971048339,
+  "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42856557754/job/129971048339",
+  "conclusion": "success",
+  "tests_run": 291,
+  "skipped": 2,
+  "suites": [
+    {
+      "suite": "test_predictive_modeling.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_predictive_modeling.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 39,
+      "skipped": 0,
+      "seconds": 2.149,
+      "log_sha256": "1985fa7dded84495eaefd15cd4c4f0e8d35e2b57d8a35be7aca78c6941e55730",
+      "passed": true
+    },
+    {
+      "suite": "test_model_inputs.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_inputs.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "seconds": 0.518,
+      "log_sha256": "f093989cd2a0adcbc3276292f3cbc91471966ea4e24086c95978ecf3b88ad753",
+      "passed": true
+    },
+    {
+      "suite": "test_model_handoff.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 20,
+      "skipped": 0,
+      "seconds": 4.927,
+      "log_sha256": "ab9aa42ef4fef57935a13e2ce05d7696b5a4f082e68b2d584db7e8d7e7d7b0b9",
+      "passed": true
+    },
+    {
+      "suite": "test_model_integration.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_integration.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 13,
+      "skipped": 0,
+      "seconds": 3.535,
+      "log_sha256": "d3043b71545b8c7b323cf5a8769ec1cfa6e83502e7afd5c5fff15be252376d9b",
+      "passed": true
+    },
+    {
+      "suite": "test_statistical_findings.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_statistical_findings.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "seconds": 0.274,
+      "log_sha256": "0e8a5b54262ced566a67cbe960c92c9075e0c488039adce550ae218a7a35ec21",
+      "passed": true
+    },
+    {
+      "suite": "test_week3_transitions.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_week3_transitions.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 33,
+      "skipped": 2,
+      "seconds": 1.181,
+      "log_sha256": "ed4545b057fd7c79f6c91697ff5fee5d876024b6fcb9c5d243978362b98b268f",
+      "passed": true
+    },
+    {
+      "suite": "test_state_panel.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_state_panel.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "seconds": 0.35,
+      "log_sha256": "e6b362635530521cbed29f6826d44329f34fd5403637971eb6058a0b72b8e3e4",
+      "passed": true
+    },
+    {
+      "suite": "test_panel_handoff.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_panel_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "seconds": 0.399,
+      "log_sha256": "97edd4588cffc31825c82787531b801403f1718a42cbb604c0a2e8550a140c14",
+      "passed": true
+    },
+    {
+      "suite": "test_development_panel_build.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_development_panel_build.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 6,
+      "skipped": 0,
+      "seconds": 0.354,
+      "log_sha256": "dd19e15044c5b9a80a2ef81999ac0e62294affdeaae77839384b3dc29cc3ca23",
+      "passed": true
+    },
+    {
+      "suite": "test_visualization_export.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_visualization_export.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 10,
+      "skipped": 0,
+      "seconds": 2.601,
+      "log_sha256": "6d08c2153a714b0a985af39e192133a2f3d79317fe2aa0e7950b4ce55299a3e9",
+      "passed": true
+    },
+    {
+      "suite": "test_development_closure.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_development_closure.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 5,
+      "skipped": 0,
+      "seconds": 0.506,
+      "log_sha256": "041411a30e9ffefd5d74e1b8305419e15862ba0874dce5f28fbc3dffbb90be51",
+      "passed": true
+    },
+    {
+      "suite": "test_o1_4_evidence.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_o1_4_evidence.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 31,
+      "skipped": 0,
+      "seconds": 1.376,
+      "log_sha256": "c3d8f81cec73158579bee1a961420d0039509705da35fb60c350bc84b1df8e77",
+      "passed": true
+    },
+    {
+      "suite": "test_o1_4_nested_models.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_o1_4_nested_models.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 17,
+      "skipped": 0,
+      "seconds": 0.486,
+      "log_sha256": "db85f966a0919387d85d20d3fcfa60a6729e6e26a1aceb28be71ba9046c38c0e",
+      "passed": true
+    },
+    {
+      "suite": "test_temporal_evaluation.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_evaluation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "seconds": 0.09,
+      "log_sha256": "d28f7e13322195dadc890d808c05405fa3fad3cb704b807752afc705ad043db6",
+      "passed": true
+    },
+    {
+      "suite": "test_temporal_handoff.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 19,
+      "skipped": 0,
+      "seconds": 0.385,
+      "log_sha256": "f9fec9ddff050b3f7ea169c1723c87c652facf3735fa4a66fc15cacedd696d31",
+      "passed": true
+    },
+    {
+      "suite": "test_temporal_candidate_validation.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_candidate_validation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 4,
+      "skipped": 0,
+      "seconds": 0.198,
+      "log_sha256": "b700e9db85e8b307569dc58e84f7d0f54e8c39851c62b4e3ab93d210604884da",
+      "passed": true
+    },
+    {
+      "suite": "test_provenance_reconciliation.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_provenance_reconciliation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 6,
+      "skipped": 0,
+      "seconds": 0.825,
+      "log_sha256": "6d9f53abf49a7bd790d759bd637dbab88f4a47e21266754f82c3eb29172578e7",
+      "passed": true
+    }
+  ]
+}

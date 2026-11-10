@@ -1,0 +1,354 @@
+{
+  "observed_utc": "2026-11-10 16:32:12 UTC",
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "merge25": {
+    "state": "closed",
+    "merged_at": "2026-11-10T16:19:19Z",
+    "sha": "9fd2d43d4233901b19209616d96c0aae6ba988d1",
+    "main": "9fd2d43d4233901b19209616d96c0aae6ba988d1"
+  },
+  "merge27": {
+    "state": "closed",
+    "merged_at": "2026-11-10T16:26:03Z",
+    "sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+    "main": "726fa4bf11aedaadb2a73a8c487fef25baed3194"
+  },
+  "prs": [
+    {
+      "number": 25,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25",
+      "title": "Week 4: Development model comparison (A–D/A–E), O1.4 handoff and shared entry point",
+      "author": "luanamergener",
+      "head": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "head_branch": "feature/predictive-modeling",
+      "base": "main",
+      "base_sha": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-10T16:19:19Z",
+      "merge_commit": "9fd2d43d4233901b19209616d96c0aae6ba988d1",
+      "mergeable": "unknown",
+      "reviews": [
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5830609225"
+        },
+        {
+          "author": "carlos-villarreal7",
+          "state": "COMMENTED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5831588291"
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/25#pullrequestreview-5832061058"
+        }
+      ],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42578815726/job/129032472311",
+          "head_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8"
+        },
+        {
+          "name": "synthetic-modeling",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42578815649/job/129032471437",
+          "head_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27",
+      "title": "O1.4: Add validated adjusted-association evidence package",
+      "author": "fervera",
+      "head": "86a23df27b8072be6da2ef70621f176b1ffeb28b",
+      "head_branch": "feature/o1-4-adjusted-associations",
+      "base": "main",
+      "base_sha": "9fd2d43d4233901b19209616d96c0aae6ba988d1",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-10T16:26:03Z",
+      "merge_commit": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "mergeable": "unknown",
+      "reviews": [
+        {
+          "author": "antonioangelyza",
+          "state": "COMMENTED",
+          "commit": "9c7c99a16ac1051ec592876f5d85689a6cdc25dd",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5819205014"
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "COMMENTED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830491025"
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5830557362"
+        },
+        {
+          "author": "carlos-villarreal7",
+          "state": "COMMENTED",
+          "commit": "7e62c7bde299e953402240d05b984ad6432826a7",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5831589123"
+        },
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "commit": "5bc89225dee82686b2623a54bd22cf4e77823423",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/27#pullrequestreview-5832195380"
+        }
+      ],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42854658727/job/129964276589",
+          "head_sha": "86a23df27b8072be6da2ef70621f176b1ffeb28b"
+        },
+        {
+          "name": "synthetic-modeling",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42854262754/job/129962866860",
+          "head_sha": "86a23df27b8072be6da2ef70621f176b1ffeb28b"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42854256975/job/129962850426",
+          "head_sha": "86a23df27b8072be6da2ef70621f176b1ffeb28b"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/28",
+      "title": "Week 4: Temporal evaluation preparation",
+      "author": "antonioangelyza",
+      "head": "95bee8eaf69c33fbe8a6fed1fd8e7c9fbd1a7406",
+      "head_branch": "feature/temporal-evaluation-preparation",
+      "base": "main",
+      "base_sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "state": "open",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit": null,
+      "mergeable": "clean",
+      "reviews": [],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855191488/job/129966208574",
+          "head_sha": "95bee8eaf69c33fbe8a6fed1fd8e7c9fbd1a7406"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29",
+      "title": "[Phase 2][1A] Isolate synthetic-only temporal CI",
+      "author": "fervera",
+      "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "head_branch": "codex/temporal-synthetic-ci",
+      "base": "feature/temporal-evaluation-preparation",
+      "base_sha": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit": null,
+      "mergeable": "unknown",
+      "reviews": [],
+      "checks": [
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836603768/job/129900362940",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836603813/job/129900360507",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42828760928/job/129872910661",
+          "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/30",
+      "title": "[Phase 2][5] Isolate temporal hardening and unapproved packet validation",
+      "author": "fervera",
+      "head": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+      "head_branch": "codex/phase2-temporal-hardening",
+      "base": "codex/temporal-synthetic-ci",
+      "base_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit": null,
+      "mergeable": "clean",
+      "reviews": [],
+      "checks": [
+        {
+          "name": "unapproved-metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875724/job/129901320119",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875428/job/129901319634",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875394/job/129901318793",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "unapproved-metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836066011/job/129898461327",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836065785/job/129898458870",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/31",
+      "title": "[Phase 2][2,4] Isolate no-refit development verification and focused CI",
+      "author": "fervera",
+      "head": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a",
+      "head_branch": "codex/phase2-development-verification",
+      "base": "main",
+      "base_sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "state": "open",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit": null,
+      "mergeable": "clean",
+      "reviews": [],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855183844/job/129966205669",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855177893/job/129966174481",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855070758/job/129965770800",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/32",
+      "title": "[Phase 2][3,10] Reconcile historical development provenance independently",
+      "author": "fervera",
+      "head": "fb3102794ec1c1561a12a3a6732b74de1b533e9f",
+      "head_branch": "codex/phase2-provenance",
+      "base": "main",
+      "base_sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit": null,
+      "mergeable": "dirty",
+      "reviews": [],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838915618/job/129908498963",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f"
+        },
+        {
+          "name": "saved-provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838915588/job/129908498959",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f"
+        },
+        {
+          "name": "saved-provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42838904838/job/129908460511",
+          "head_sha": "fb3102794ec1c1561a12a3a6732b74de1b533e9f"
+        }
+      ]
+    }
+  ],
+  "main_ci": [
+    {
+      "id": 42854579185,
+      "head_sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "name": "Week 4 modeling unit tests",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42854579185"
+    },
+    {
+      "id": 42854572987,
+      "head_sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+      "name": "Audit tests",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42854572987"
+    }
+  ]
+}

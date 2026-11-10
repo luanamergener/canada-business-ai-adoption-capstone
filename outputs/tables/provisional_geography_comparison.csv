@@ -1,0 +1,27 @@
+GEO,original_geography,Year,mean_pct,eligible_n,candidate_n,dataset_status,dataset_frozen,dataset_version
+10,Newfoundland and Labrador,2024,4.24375,16,16,ACCEPTED,True,development-panel-v1
+10,Newfoundland and Labrador,2025,1.3166666666666667,12,16,ACCEPTED,True,development-panel-v1
+11,Prince Edward Island,2024,4.2615384615384615,13,16,ACCEPTED,True,development-panel-v1
+11,Prince Edward Island,2025,4.941666666666666,12,16,ACCEPTED,True,development-panel-v1
+12,Nova Scotia,2024,6.753333333333333,15,16,ACCEPTED,True,development-panel-v1
+12,Nova Scotia,2025,4.99,10,16,ACCEPTED,True,development-panel-v1
+13,New Brunswick,2024,6.95,14,16,ACCEPTED,True,development-panel-v1
+13,New Brunswick,2025,4.133333333333334,12,16,ACCEPTED,True,development-panel-v1
+24,Quebec,2024,9.21875,16,16,ACCEPTED,True,development-panel-v1
+24,Quebec,2025,10.161538461538461,13,16,ACCEPTED,True,development-panel-v1
+35,Ontario,2024,5.7375,16,16,ACCEPTED,True,development-panel-v1
+35,Ontario,2025,12.42,15,16,ACCEPTED,True,development-panel-v1
+46,Manitoba,2024,3.66875,16,16,ACCEPTED,True,development-panel-v1
+46,Manitoba,2025,8.984615384615385,13,16,ACCEPTED,True,development-panel-v1
+47,Saskatchewan,2024,6.825,16,16,ACCEPTED,True,development-panel-v1
+47,Saskatchewan,2025,7.314285714285715,14,16,ACCEPTED,True,development-panel-v1
+48,Alberta,2024,5.45625,16,16,ACCEPTED,True,development-panel-v1
+48,Alberta,2025,10.426666666666668,15,16,ACCEPTED,True,development-panel-v1
+59,British Columbia,2024,4.04,15,16,ACCEPTED,True,development-panel-v1
+59,British Columbia,2025,8.457142857142857,14,16,ACCEPTED,True,development-panel-v1
+60,Yukon,2024,1.1142857142857143,14,16,ACCEPTED,True,development-panel-v1
+60,Yukon,2025,1.8615384615384616,13,16,ACCEPTED,True,development-panel-v1
+61,Northwest Territories,2024,2.053846153846154,13,16,ACCEPTED,True,development-panel-v1
+61,Northwest Territories,2025,1.3916666666666666,12,16,ACCEPTED,True,development-panel-v1
+62,Nunavut,2024,2.092857142857143,14,16,ACCEPTED,True,development-panel-v1
+62,Nunavut,2025,0.0,12,16,ACCEPTED,True,development-panel-v1

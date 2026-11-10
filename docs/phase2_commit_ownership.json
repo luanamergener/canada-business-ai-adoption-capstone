@@ -1,0 +1,376 @@
+{
+  "existing_prs": [
+    {
+      "base": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "commits": [
+        "823a9e27f6ee33b9662336592af6ae3ba7c9ed5b",
+        "9fe48004c0e5719fa4bc142fea46e96dc2d9c4e7",
+        "c31b5be1dce53448431a602132520f420c551b38",
+        "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
+        "85bc3f391e013648e0b0fd493065f73b77f72c19",
+        "f88a47e1f832f322d838de02112212722111c25a",
+        "801551fa61cdcebcad2357d226e7bcc4b76c06d2",
+        "e2a0996a22675b019e3b05b74c28e6911e680291",
+        "d9ea55c0994234b9397c82545ed38ec0260937e8"
+      ],
+      "files": [
+        ".gitattributes",
+        ".github/workflows/week4-synthetic-tests.yml",
+        "README.md",
+        "config/week4_model_configuration.json",
+        "config/week4_pending_decisions.json",
+        "data/reference/week4_modeling/transition_findings.md",
+        "data/reference/week4_modeling/transition_manifest.json",
+        "docs/fernando_linear_handoff.md",
+        "docs/week4_criteria_review.md",
+        "docs/week4_predictive_modeling.md",
+        "outputs/model_results/development/accepted_input_verification.json",
+        "outputs/model_results/development/findings.md",
+        "outputs/model_results/development/fit_evidence.json",
+        "outputs/model_results/development/fold_metrics.csv",
+        "outputs/model_results/development/group_metrics.csv",
+        "outputs/model_results/development/linear_coefficients.csv",
+        "outputs/model_results/development/linear_contrasts.csv",
+        "outputs/model_results/development/linear_diagnostics.json",
+        "outputs/model_results/development/linear_diagnostics_primary_AD.png",
+        "outputs/model_results/development/linear_diagnostics_primary_AD.svg",
+        "outputs/model_results/development/linear_diagnostics_sensitivity_AE.png",
+        "outputs/model_results/development/linear_diagnostics_sensitivity_AE.svg",
+        "outputs/model_results/development/linear_group_support.csv",
+        "outputs/model_results/development/linear_residuals.csv",
+        "outputs/model_results/development/manifest.json",
+        "outputs/model_results/development/model_comparison.csv",
+        "outputs/model_results/development/model_configuration.json",
+        "outputs/model_results/development/oof_predictions.csv",
+        "outputs/model_results/development/presentation/Linear_Handoff_Visual_Summary.pdf",
+        "outputs/model_results/development/presentation/linear_coefficients_geography_code.png",
+        "outputs/model_results/development/presentation/linear_coefficients_geography_code.svg",
+        "outputs/model_results/development/presentation/linear_coefficients_industry_code.png",
+        "outputs/model_results/development/presentation/linear_coefficients_industry_code.svg",
+        "outputs/model_results/development/presentation/model_comparison.png",
+        "outputs/model_results/development/presentation/model_comparison.svg",
+        "outputs/model_results/development/presentation/pdf_review_manifest.json",
+        "outputs/model_results/development/presentation/presentation_manifest.json",
+        "outputs/model_results/development/ridge_tuning.json",
+        "outputs/model_results/development/sample_membership.csv",
+        "outputs/model_results/development/sample_sensitivity.csv",
+        "outputs/model_results/week4_synthetic_demo/findings.md",
+        "outputs/model_results/week4_synthetic_demo/fit_evidence.json",
+        "outputs/model_results/week4_synthetic_demo/fold_metrics.csv",
+        "outputs/model_results/week4_synthetic_demo/group_metrics.csv",
+        "outputs/model_results/week4_synthetic_demo/manifest.json",
+        "outputs/model_results/week4_synthetic_demo/model_comparison.csv",
+        "outputs/model_results/week4_synthetic_demo/oof_predictions.csv",
+        "outputs/model_results/week4_synthetic_demo/ridge_tuning.json",
+        "outputs/model_results/week4_synthetic_demo/sample_sensitivity.csv",
+        "outputs/validation/week4_modeling/accepted_input_verification.json",
+        "outputs/validation/week4_modeling/archive_reproduction.json",
+        "outputs/validation/week4_modeling/artifact_validation.json",
+        "outputs/validation/week4_modeling/execution_review.json",
+        "outputs/validation/week4_modeling/independent_development_review.json",
+        "outputs/validation/week4_modeling/integration_review/current_ci_style_test_results.txt",
+        "outputs/validation/week4_modeling/integration_review/development_review/accepted_input_verification.json",
+        "outputs/validation/week4_modeling/integration_review/development_review/artifact_validation.json",
+        "outputs/validation/week4_modeling/integration_review/development_review/integration_manifest.json",
+        "outputs/validation/week4_modeling/integration_review/final_review.json",
+        "outputs/validation/week4_modeling/integration_review/synthetic_reproduction.json",
+        "outputs/validation/week4_modeling/review_findings.json",
+        "outputs/validation/week4_modeling/synthetic_test_results.txt",
+        "outputs/validation/week4_modeling/test_results.txt",
+        "outputs/validation/week4_modeling/verification.json",
+        "requirements_week4.txt",
+        "requirements_week4_presentation.txt",
+        "requirements_week4_synthetic.txt",
+        "scripts/build_handoff_summary_pdf.py",
+        "scripts/render_handoff_charts.py",
+        "scripts/verify_development_handoff.py",
+        "src/main.py",
+        "src/predictive_modeling.py",
+        "tests/test_model_handoff.py",
+        "tests/test_model_inputs.py",
+        "tests/test_model_integration.py",
+        "tests/test_predictive_modeling.py"
+      ],
+      "head": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "merge_base": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "pr": 25
+    },
+    {
+      "base": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "commits": [
+        "9c7c99a16ac1051ec592876f5d85689a6cdc25dd",
+        "7e62c7bde299e953402240d05b984ad6432826a7",
+        "5bc89225dee82686b2623a54bd22cf4e77823423"
+      ],
+      "files": [
+        ".gitattributes",
+        "config/o1_4_development_execution.json",
+        "config/o1_4_sources.json",
+        "data/reference/o1_4/pr25-c31b5be/docs/fernando_linear_handoff.md",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_coefficients.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_contrasts.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_diagnostics.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_group_support.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/linear_residuals.csv",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/manifest.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/model_configuration.json",
+        "data/reference/o1_4/pr25-c31b5be/outputs/model_results/development/sample_membership.csv",
+        "docs/o1_4_development_execution_record.md",
+        "docs/o1_4_evidence_package.md",
+        "docs/o1_4_nested_model_comparison.md",
+        "outputs/analysis/o1_4_adjusted_associations.csv",
+        "outputs/analysis/o1_4_diagnostic_summary.csv",
+        "outputs/analysis/o1_4_incremental_r2.csv",
+        "outputs/analysis/o1_4_nested_model_metrics.csv",
+        "outputs/analysis/o1_4_nested_provenance.json",
+        "outputs/analysis/o1_4_provenance.json",
+        "outputs/analysis/o1_4_sensitivity.csv",
+        "src/o1_4_evidence.py",
+        "src/o1_4_nested_models.py",
+        "tests/test_o1_4_evidence.py",
+        "tests/test_o1_4_nested_models.py"
+      ],
+      "head": "5bc89225dee82686b2623a54bd22cf4e77823423",
+      "merge_base": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "pr": 27
+    },
+    {
+      "base": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "commits": [
+        "02bf1eb74e79b34709248e3001eb9a56d8130ada",
+        "9f735ac9eb4dff6145c454d84a091950102bc3a9",
+        "2922d2889fc4eab39e103f28c95c5e42cf6a88a6",
+        "3519377f2e8df10d30fd23aed7e1c8143e5ccf93",
+        "885221c66fa4d512af0228f54914f53f696ad0fd"
+      ],
+      "files": [
+        ".gitattributes",
+        "INSTALL_METADATA_REVIEW.md",
+        "INSTALL_TEMPORAL_ADAPTER.md",
+        "INSTALL_TEMPORAL_PREPARATION.md",
+        "docs/temporal_evaluation_implementation.md",
+        "docs/temporal_file_handoff.md",
+        "docs/temporal_review/README.md",
+        "docs/temporal_review/assigned_roles.json",
+        "docs/temporal_review/evidence/temporal_21_exclusions_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_id_mapping_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_metadata_reconciliation.json",
+        "docs/temporal_review/source_confirmation/source_reconciliation.json",
+        "docs/temporal_review/source_confirmation/temporal_21_exclusions.csv",
+        "docs/temporal_review/source_confirmation/temporal_source_mapping.csv",
+        "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json",
+        "scripts/reconcile_temporal_metadata.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_evaluation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "head": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "merge_base": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "pr": 28
+    }
+  ],
+  "mixed_source_commits": [
+    {
+      "files": [
+        ".gitattributes",
+        ".github/workflows/closure-verification.yml",
+        "README.md",
+        "config/technical_closure_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/config/data_audit_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/data_audit.py",
+        "data/reference/technical_closure/shared-62ae3f/transition_dataset.py",
+        "docs/technical_closure.md",
+        "requirements_closure.lock.txt",
+        "requirements_closure.txt",
+        "scripts/run_closure_tests.py",
+        "src/closure_verification.py",
+        "src/main.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_closure_verification.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "sha": "b5da7fba594339a790f3c7f91449a55799f18281",
+      "subject": "feat: verify integrated development evidence and harden temporal handoff",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    },
+    {
+      "files": [
+        ".github/workflows/closure-verification.yml",
+        "README.md"
+      ],
+      "sha": "966206cd63791932bbcf00ec19ad2ac86e8b93ca",
+      "subject": "fix(ci): scope runner temp context to verification step",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    },
+    {
+      "files": [
+        ".gitattributes",
+        ".github/workflows/closure-verification.yml",
+        "docs/technical_closure.md",
+        "src/closure_verification.py",
+        "tests/test_closure_verification.py"
+      ],
+      "sha": "de011fe4daaa0826aaf466a6ff3c9887c4051930",
+      "subject": "feat: bind unapproved temporal candidate to hardened runtime",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    },
+    {
+      "files": [
+        "outputs/validation/technical_closure/temporal_candidate/execution_record_TEMPLATE.json",
+        "outputs/validation/technical_closure/temporal_candidate/preparation_integrity.json",
+        "outputs/validation/technical_closure/temporal_candidate/temporal_bound_freeze.json"
+      ],
+      "sha": "d81c72175c2bc0cfc7308131538ada45f69ba7d8",
+      "subject": "fix: include unapproved candidate packet in sparse integration",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    },
+    {
+      "files": [
+        "scripts/run_closure_tests.py"
+      ],
+      "sha": "c6839daafbfb942cf3f8b25d2983018ee545e0d9",
+      "subject": "fix: retain exact test log bytes across platforms",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    },
+    {
+      "files": [
+        "outputs/validation/technical_closure/ci_results.json",
+        "outputs/validation/technical_closure/closure_checklist.json",
+        "outputs/validation/technical_closure/historical_reconciliation.json",
+        "outputs/validation/technical_closure/logs/test_closure_verification.py.log",
+        "outputs/validation/technical_closure/logs/test_development_panel_build.py.log",
+        "outputs/validation/technical_closure/logs/test_model_handoff.py.log",
+        "outputs/validation/technical_closure/logs/test_model_inputs.py.log",
+        "outputs/validation/technical_closure/logs/test_model_integration.py.log",
+        "outputs/validation/technical_closure/logs/test_o1_4_evidence.py.log",
+        "outputs/validation/technical_closure/logs/test_o1_4_nested_models.py.log",
+        "outputs/validation/technical_closure/logs/test_panel_handoff.py.log",
+        "outputs/validation/technical_closure/logs/test_predictive_modeling.py.log",
+        "outputs/validation/technical_closure/logs/test_state_panel.py.log",
+        "outputs/validation/technical_closure/logs/test_statistical_findings.py.log",
+        "outputs/validation/technical_closure/logs/test_temporal_evaluation.py.log",
+        "outputs/validation/technical_closure/logs/test_temporal_handoff.py.log",
+        "outputs/validation/technical_closure/logs/test_visualization_export.py.log",
+        "outputs/validation/technical_closure/logs/test_week3_transitions.py.log",
+        "outputs/validation/technical_closure/nested_verification.json",
+        "outputs/validation/technical_closure/preservation.json",
+        "outputs/validation/technical_closure/saved_artifact_verification.json",
+        "outputs/validation/technical_closure/task1a.patch",
+        "outputs/validation/technical_closure/technical_handoff_inventory.json",
+        "outputs/validation/technical_closure/test_results_windows.json",
+        "outputs/validation/technical_closure/validation_scope.json",
+        "src/closure_verification.py"
+      ],
+      "sha": "c18a417fc50db690d8bca18fd6698b5824bdbcac",
+      "subject": "docs: record executed closure evidence and technical handoff",
+      "transfer": "Selected owned files/functions only; mixed commit not cherry-picked wholesale"
+    }
+  ],
+  "new_prs": [
+    {
+      "base_sha": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "commits": [
+        "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0"
+      ],
+      "files": [
+        ".github/workflows/temporal-synthetic-tests.yml"
+      ],
+      "implementation_head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "pr": 29
+    },
+    {
+      "base_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "commits": [
+        "6aa9f9e96334d61b290a42e742289ccc48f46828"
+      ],
+      "files": [
+        ".gitattributes",
+        ".github/workflows/temporal-candidate-metadata.yml",
+        ".github/workflows/temporal-synthetic-tests.yml",
+        "docs/phase2_temporal_hardening.md",
+        "outputs/validation/technical_closure/temporal_candidate/execution_record_TEMPLATE.json",
+        "outputs/validation/technical_closure/temporal_candidate/preparation_integrity.json",
+        "outputs/validation/technical_closure/temporal_candidate/temporal_bound_freeze.json",
+        "src/temporal_candidate_validation.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_candidate_validation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "implementation_head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+      "pr": 30
+    },
+    {
+      "base_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "commits": [
+        "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1"
+      ],
+      "files": [
+        ".gitattributes",
+        ".github/workflows/closure-verification.yml",
+        "config/development_verification_sources.json",
+        "config/technical_closure_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/config/data_audit_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/data_audit.py",
+        "data/reference/technical_closure/shared-62ae3f/transition_dataset.py",
+        "docs/phase2_development_verification.md",
+        "requirements_closure.lock.txt",
+        "requirements_closure.txt",
+        "scripts/run_closure_tests.py",
+        "src/closure_verification.py",
+        "src/main.py",
+        "tests/test_development_closure.py"
+      ],
+      "implementation_head_sha": "fe9021fcefb0cb08c9ffa4a6968f12d97da1b5b1",
+      "pr": 31
+    },
+    {
+      "base_sha": "5bc89225dee82686b2623a54bd22cf4e77823423",
+      "commits": [
+        "6822cdb09c2af856a8306f784ad0768645b8e6f8"
+      ],
+      "files": [
+        ".gitattributes",
+        ".github/workflows/provenance-reconciliation.yml",
+        "config/provenance_reconciliation_sources.json",
+        "docs/phase2_provenance_reconciliation.md",
+        "requirements_provenance.txt",
+        "src/provenance_reconciliation.py",
+        "tests/test_provenance_reconciliation.py"
+      ],
+      "implementation_head_sha": "6822cdb09c2af856a8306f784ad0768645b8e6f8",
+      "pr": 32
+    }
+  ],
+  "old_validation_evidence": "Retained unchanged at c18a417; not copied as evidence of isolated Phase2 PR tests",
+  "original_candidate": "c18a417fc50db690d8bca18fd6698b5824bdbcac",
+  "register_and_handoff_owner": {
+    "paths": [
+      "docs/phase2_commit_ownership.json",
+      "docs/phase2_handoff.md",
+      "outputs/validation/phase2/**"
+    ],
+    "pr": 32,
+    "scope": "New Phase2 evidence/register only; original c18a417 evidence remains immutable"
+  },
+  "runtime_transfer_exact_sha256": {
+    "src/temporal_evaluation.py": "3921dcb07b4f08cb3492909bd7cab19eccebc352f22c713861ea73de5b8da616",
+    "src/temporal_handoff.py": "19c8800e18f9efe52d107ab8fc086c553c3753ff284051aaf82030209ed27f86",
+    "tests/test_temporal_handoff.py": "7f136055c0bcf4d43ca0541cbb5f2fe4e5a2d1886bc0d672bfd077b2af6e28e7"
+  },
+  "schema": "phase2-commit-file-ownership-v1",
+  "shared_paths": {
+    ".gitattributes": "additive preservation/EOL rules; union resolved only in validation branch",
+    ".github/workflows/temporal-synthetic-tests.yml": "PR29 initial workflow; PR30 adds helper trigger paths only",
+    "src/main.py": "PR25 original entry point; PR31 adds explicit verification profiles",
+    "src/temporal_evaluation.py": "PR28 implementation; PR30 verified hardening only",
+    "src/temporal_handoff.py": "PR28 implementation; PR30 verified hardening only"
+  },
+  "unchanged_computational_functions": {
+    "compare_rows": true,
+    "reconcile_history": true,
+    "verify_nested": true
+  }
+}

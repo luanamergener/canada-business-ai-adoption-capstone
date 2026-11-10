@@ -1,0 +1,62 @@
+{
+  "head": "9d8ded8ce866221f7e3baa263146faaa2574a33a",
+  "tree": "449988d24d53b0b14d0ab6bdab84134eb5dcbda1",
+  "suites": [
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_o1_4*.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 48,
+      "skipped": 0,
+      "log_sha256": "b526d4e80f6d11bffad2c62667cf3107a1e4b06ca011a5c2630a0fb5600edc68"
+    },
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_statistical_findings.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "log_sha256": "84a75230b4b9f924dce9d0377f47f0cb674c6ddc560638296d49c4605214c1a3"
+    },
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_provenance_reconciliation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 6,
+      "skipped": 0,
+      "log_sha256": "e3f1549e96335a8e2eafba6358486a97eb433eee28726d3e08ebbdde375297ef"
+    }
+  ],
+  "tests_run": 77,
+  "skipped": 0,
+  "passed": true,
+  "protected_outcomes_accessed": false,
+  "real_temporal_execution": false
+}

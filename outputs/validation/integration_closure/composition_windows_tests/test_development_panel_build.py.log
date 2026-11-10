@@ -1,0 +1,11 @@
+test_absence_not_invented (test_development_panel_build.Tests.test_absence_not_invented) ... ok
+test_bad_identity_or_scalar (test_development_panel_build.Tests.test_bad_identity_or_scalar) ... ok
+test_duplicate_rejected (test_development_panel_build.Tests.test_duplicate_rejected) ... ok
+test_grid_zeros_composite_codes (test_development_panel_build.Tests.test_grid_zeros_composite_codes) ... ok
+test_protected_year_rejected (test_development_panel_build.Tests.test_protected_year_rejected) ... ok
+test_unpublished_not_imputed (test_development_panel_build.Tests.test_unpublished_not_imputed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.103s
+
+OK

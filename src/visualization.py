@@ -1,8 +1,10 @@
-"""Create provisional 2024–2025 actual AI-use heatmaps."""
+"""Create release-aware 2024–2025 actual AI-use visualizations."""
 
 from pathlib import Path
 from io import BytesIO
 import argparse
+import hashlib
+import json
 import textwrap
 
 import matplotlib
@@ -31,17 +33,58 @@ SOURCE_TABLES = {
 }
 
 
-def load_panel(bundle):
-    """Load development data and join source labels without modifying inputs."""
-    panel = pd.read_csv(
-        bundle / "development_panel.csv",
-        dtype={"GEO": str, "NAICS": str},
-    )
+def read_panel_release(bundle=None, panel_path=None, lineage_path=None, manifest_path=None):
+    """Verify the two input files against their own release manifest."""
+    if bundle is None:
+        base = Path("data/processed")
+        defaults = (base / "cleaned_analytical_dataset.csv",
+                    base / "cleaned_analytical_dataset_lineage.csv",
+                    base / "cleaned_analytical_dataset_manifest.json")
+    else:
+        base = Path(bundle)
+        defaults = (base / "development_panel.csv", base / "source_lineage.csv", base / "manifest.json")
+    panel_path = Path(panel_path) if panel_path else defaults[0]
+    lineage_path = Path(lineage_path) if lineage_path else defaults[1]
+    manifest_path = Path(manifest_path) if manifest_path else defaults[2]
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
+    status = manifest.get("status")
+    frozen = manifest.get("dataset_frozen")
+    if not isinstance(status, str) or not status.strip() or type(frozen) is not bool:
+        raise ValueError("Manifest requires a nonblank status and boolean dataset_frozen.")
+    # Fail closed on unknown states. ACCEPTED is the supported canonical
+    # contract; confirm the final publisher's vocabulary before integration.
+    allowed_release_states = {
+        ("PROVISIONAL_NOT_ACCEPTED", False),
+        ("ACCEPTED", True),
+    }
+    if (status, frozen) not in allowed_release_states:
+        raise ValueError("Manifest release state contradicts the supported status/frozen combinations.")
+    hashes = manifest.get("output_sha256", {})
+    verification = {}
+    contents = []
+    for path in (panel_path, lineage_path):
+        expected = hashes.get(path.name)
+        if not isinstance(expected, str) or len(expected) != 64:
+            raise ValueError(f"Manifest has no SHA256 for {path.name}.")
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() == expected:
+            verification[path.name] = "exact"
+        elif (not frozen and hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest() == expected):
+            # Historical Git checkouts may convert LF to CRLF. Never rewrite inputs.
+            verification[path.name] = "LF-normalized provisional checkout"
+        else:
+            raise ValueError(f"SHA256 mismatch for {path.name}.")
+        contents.append(raw)
+    return contents, {"status": status, "dataset_frozen": frozen,
+                      "dataset_version": manifest.get("dataset_version", manifest.get("proposed_dataset_version", "unspecified")),
+                      "manifest_path": str(manifest_path), "hash_verification": verification}
 
-    lineage = pd.read_csv(
-        bundle / "source_lineage.csv",
-        dtype={"GEO": str, "NAICS": str},
-    )
+
+def load_panel(bundle=None, panel_path=None, lineage_path=None, manifest_path=None):
+    """Read verified input bytes; retain the recorded release status."""
+    contents, release = read_panel_release(bundle, panel_path, lineage_path, manifest_path)
+    panel = pd.read_csv(BytesIO(contents[0]), dtype={"GEO": str, "NAICS": str})
+    lineage = pd.read_csv(BytesIO(contents[1]), dtype={"GEO": str, "NAICS": str})
 
     required_panel = KEY + [
         "actual_use_pct",
@@ -129,6 +172,7 @@ def load_panel(bundle):
         if not actual.eq(expected).all():
             raise ValueError(f"Unexpected source table for {year}.")
 
+    data.attrs["release"] = release
     return data
 
 
@@ -143,7 +187,36 @@ def cell_label(row):
     return STATE_LABELS[row["actual_value_state"]]
 
 
-def create_distribution_chart(data, output):
+def q2_release_metadata(data):
+    """Read Q2 lifecycle metadata carried by the verified panel loader."""
+    release = data.attrs.get("release", {})
+    return {
+        "dataset_status": release.get("status", "PROVISIONAL_NOT_ACCEPTED"),
+        "dataset_frozen": release.get("dataset_frozen", False),
+        "dataset_version": release.get("dataset_version", "unspecified"),
+    }
+
+
+def q2_release_label(data):
+    metadata = q2_release_metadata(data)
+    return "Accepted" if metadata["dataset_status"] == "ACCEPTED" else "Provisional"
+
+
+def q2_release_note(data):
+    metadata = q2_release_metadata(data)
+    if metadata["dataset_status"] == "ACCEPTED":
+        return f"ACCEPTED — frozen Q2 input; version: {metadata['dataset_version']}. "
+    return "PROVISIONAL — input not accepted or frozen. "
+
+
+def add_q2_release_metadata(frame, data):
+    for column, value in q2_release_metadata(data).items():
+        frame[column] = value
+
+
+def create_distribution_chart(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
+    table_output.mkdir(parents=True, exist_ok=True)
     """Compare annual A–D segment-rate distributions."""
     eligible = data.loc[
         data["actual_value_state"].eq("numeric")
@@ -166,9 +239,9 @@ def create_distribution_chart(data, output):
         .reset_index()
     )
     summary["candidate_segment_years"] = 208
-    summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    add_q2_release_metadata(summary, data)
     summary.to_csv(
-        output / "provisional_adoption_distribution_summary.csv",
+        table_output / "provisional_adoption_distribution_summary.csv",
         index=False,
     )
 
@@ -194,13 +267,14 @@ def create_distribution_chart(data, output):
     ax.set_ylabel("Published segment AI-use estimate (%)")
     ax.set_xlabel("Q2 survey cycle")
     ax.set_title(
-        "Provisional Distribution of Actual AI Use\n"
+        f"{q2_release_label(data)} Distribution of Actual AI Use\n"
         "Across Province/Territory × Industry Segments"
     )
     ax.grid(axis="y", alpha=0.25)
 
     note = (
-        "PROVISIONAL — input not accepted or frozen. Population: "
+        q2_release_note(data)
+        + "Population: "
         "published estimates for each segment’s in-scope establishments. "
         "A–D numeric estimates only; valid zeros retained. "
         "208 candidate segments per year. Boxes show the middle 50% "
@@ -227,14 +301,16 @@ def create_distribution_chart(data, output):
         stem.with_suffix(".svg"),
         metadata={
             "Date": None,
-            "Title": "Provisional actual AI-use distributions, 2024–2025",
+            "Title": f"{q2_release_label(data)} actual AI-use distributions, 2024–2025",
             "Description": note,
         },
     )
     plt.close(fig)
     print("Created distribution chart and backing summary table.")
 
-def create_group_comparisons(data, output):
+def create_group_comparisons(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
+    table_output.mkdir(parents=True, exist_ok=True)
     """Display annual unweighted means, retaining group sample counts."""
     eligible = (
         data["actual_value_state"].eq("numeric")
@@ -260,9 +336,9 @@ def create_group_comparisons(data, output):
         if not summary["candidate_n"].eq(denominator).all():
             raise ValueError(f"Unexpected {name} candidate counts.")
 
-        summary["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        add_q2_release_metadata(summary, data)
         summary.to_csv(
-            output / f"provisional_{name}_comparison.csv",
+            table_output / f"provisional_{name}_comparison.csv",
             index=False,
         )
 
@@ -320,7 +396,7 @@ def create_group_comparisons(data, output):
         ax.set_xlim(0, 30)
         ax.set_xlabel("Unweighted mean of eligible segment estimates (%)")
         ax.set_title(
-            f"Provisional Actual AI Use by {name.title()}\n"
+            f"{q2_release_label(data)} Actual AI Use by {name.title()}\n"
             "Annual A–D Segment Means, Q2 2024–2025"
         )
         ax.legend(title="Q2 survey cycle", loc="lower right")
@@ -328,7 +404,8 @@ def create_group_comparisons(data, output):
         ax.set_axisbelow(True)
 
         note = (
-            "PROVISIONAL — input not accepted or frozen. "
+            q2_release_note(data)
+                + ""
             "Measure: reported AI use during the previous 12 months "
             "among each segment’s in-scope establishments. "
             f"Each dot averages eligible {'geographic' if key == 'NAICS' else 'industry'} "
@@ -358,7 +435,7 @@ def create_group_comparisons(data, output):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Provisional actual AI use by {name}",
+                "Title": f"{q2_release_label(data)} actual AI use by {name}",
                 "Description": note,
             },
         )
@@ -366,10 +443,10 @@ def create_group_comparisons(data, output):
 
     print("Created industry/geographic comparisons and backing tables.")
 
-def create_quality_composition(data, output):
-    """Show quality and availability for all development candidate rows."""
-    table_output = Path("outputs/tables")
+def create_quality_composition(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
     table_output.mkdir(parents=True, exist_ok=True)
+    """Show quality and availability for all development candidate rows."""
 
     categories = [
         "A–D numeric",
@@ -425,7 +502,7 @@ def create_quality_composition(data, output):
     ).reset_index()
     backing["candidate_n"] = 208
     backing["percentage"] = backing["segment_year_count"] / 208 * 100
-    backing["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+    add_q2_release_metadata(backing, data)
     backing.to_csv(
         table_output / "provisional_quality_composition.csv",
         index=False,
@@ -481,7 +558,7 @@ def create_quality_composition(data, output):
     ax.set_xlim(0, 208)
     ax.set_xlabel("Candidate segment-years (208 per Q2 survey cycle)")
     ax.set_title(
-        "Provisional Quality and Availability of Actual AI-Use Estimates\n"
+        f"{q2_release_label(data)} Quality and Availability of Actual AI-Use Estimates\n"
         "Province/Territory × Industry, Q2 2024–2025"
     )
     ax.legend(
@@ -492,7 +569,8 @@ def create_quality_composition(data, output):
     )
 
     note = (
-        "PROVISIONAL — input not accepted or frozen. "
+        q2_release_note(data)
+                + ""
         "Each year contains 208 candidate province/territory × industry "
         "segment estimates, not 208 businesses. A–D numeric: primary "
         "and sensitivity; E numeric: use with caution, sensitivity only; "
@@ -518,17 +596,17 @@ def create_quality_composition(data, output):
         stem.with_suffix(".svg"),
         metadata={
             "Date": None,
-            "Title": "Provisional quality composition, Q2 2024–2025",
+            "Title": f"{q2_release_label(data)} quality composition, Q2 2024–2025",
             "Description": note,
         },
     )
     plt.close(fig)
     print("Created quality-composition chart and backing table.")
 
-def create_highest_segment_charts(data, output):
-    """Show highest A–D published estimates; include cutoff ties."""
-    table_output = Path("outputs/tables")
+def create_highest_segment_charts(data, output, table_directory=None):
+    table_output = Path(table_directory) if table_directory is not None else Path(output)
     table_output.mkdir(parents=True, exist_ok=True)
+    """Show highest A–D published estimates; include cutoff ties."""
 
     eligible = data.loc[
         data["actual_value_state"].eq("numeric")
@@ -555,14 +633,14 @@ def create_highest_segment_charts(data, output):
         ).astype(int)
         selected["eligible_n"] = len(annual)
         selected["candidate_n"] = 208
-        selected["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        add_q2_release_metadata(selected, data)
 
         columns = [
             "GEO", "NAICS", "Year",
             "original_geography", "original_industry",
             "actual_use_pct", "actual_quality",
             "estimate_rank", "eligible_n", "candidate_n",
-            "source_table_id", "dataset_status",
+            "source_table_id", "dataset_status", "dataset_frozen", "dataset_version",
         ]
         selected[columns].to_csv(
             table_output / f"provisional_highest_segments_{year}.csv",
@@ -605,14 +683,15 @@ def create_highest_segment_charts(data, output):
         ax.set_xlim(0, 100)
         ax.set_xlabel("Published segment AI-use estimate (%)")
         ax.set_title(
-            f"Provisional Highest Eligible Actual AI-Use Estimates, Q2 {year}\n"
+            f"{q2_release_label(data)} Highest Eligible Actual AI-Use Estimates, Q2 {year}\n"
             f"Top 10 Including Cutoff Ties — {len(selected)} Segments Shown"
         )
         ax.grid(axis="x", alpha=0.25)
         ax.set_axisbelow(True)
 
         note = (
-            "PROVISIONAL — input not accepted or frozen. "
+            q2_release_note(data)
+                + ""
             "Measure: reported AI use during the previous 12 months among "
             "each segment’s in-scope establishments. "
             f"Selection: highest estimates among {len(annual)}/208 "
@@ -645,7 +724,7 @@ def create_highest_segment_charts(data, output):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Highest eligible segment estimates, Q2 {year}",
+                "Title": f"{q2_release_label(data)} highest eligible segment estimates, Q2 {year}",
                 "Description": note,
             },
         )
@@ -653,8 +732,12 @@ def create_highest_segment_charts(data, output):
 
     print("Created highest-segment charts and backing tables.")
 
-def create_visualizations(bundle, output):
-    data = load_panel(bundle)
+def create_visualizations(bundle=None, output=Path("outputs/figures"), table_directory=None, **panel_options):
+    data = load_panel(bundle, **panel_options)
+    output = Path(output)
+    table_output = (Path(table_directory) if table_directory is not None else
+                    Path("outputs/tables") if output == Path("outputs/figures") else output)
+    table_output.mkdir(parents=True, exist_ok=True)
     output.mkdir(parents=True, exist_ok=True)
 
     plt.rcParams.update({
@@ -662,10 +745,10 @@ def create_visualizations(bundle, output):
         "font.size": 9,
         "svg.hashsalt": "development-adoption-v1",
     })
-    create_distribution_chart(data, output)
-    create_group_comparisons(data, output)
-    create_quality_composition(data, output)
-    create_highest_segment_charts(data, output)
+    create_distribution_chart(data, output, table_output)
+    create_group_comparisons(data, output, table_output)
+    create_quality_composition(data, output, table_output)
+    create_highest_segment_charts(data, output, table_output)
     geos = sorted(data["GEO"].unique())
     industries = sorted(data["NAICS"].unique())
 
@@ -685,8 +768,8 @@ def create_visualizations(bundle, output):
         tableau["primary_eligible"]
     )
 
-    tableau["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
-    tableau["dataset_frozen"] = False
+    tableau["dataset_status"] = data.attrs.get("release", {}).get("status", "PROVISIONAL_NOT_ACCEPTED")
+    tableau["dataset_frozen"] = data.attrs.get("release", {}).get("dataset_frozen", False)
     tableau["survey_cycle"] = "Q2"
     tableau["unit"] = "Percent"
 
@@ -710,8 +793,6 @@ def create_visualizations(bundle, output):
         "dataset_frozen",
     ]
 
-    table_output = Path("outputs/tables")
-    table_output.mkdir(parents=True, exist_ok=True)
     export_path = table_output / "tableau_actual_use_provisional.csv"
 
 
@@ -721,7 +802,7 @@ def create_visualizations(bundle, output):
         encoding="utf-8-sig",
     )
 
-    print(f"Exported {len(tableau)} provisional Tableau rows.")
+    print(f"Exported {len(tableau)} {q2_release_label(data).lower()} Tableau rows.")
 
     if len(geos) != 13 or len(industries) != 16:
         raise ValueError("Expected 13 geographies and 16 industries.")
@@ -814,7 +895,7 @@ def create_visualizations(bundle, output):
         ax.tick_params(which="minor", bottom=False, left=False)
 
         ax.set_title(
-            f"Provisional Q2 Actual AI Use, {year}\n"
+            f"{q2_release_label(data)} Q2 Actual AI Use, {year}\n"
             "Province/Territory × Industry",
             fontsize=11,
             pad=12,
@@ -834,7 +915,8 @@ def create_visualizations(bundle, output):
 
         paragraphs = [
             (
-                "PROVISIONAL — input not accepted or frozen. "
+                q2_release_note(data)
+                + ""
                 f"Q2 {year}: A–D numeric estimates displayed for "
                 f"{n}/208 candidate segment-years."
             ),
@@ -885,7 +967,7 @@ def create_visualizations(bundle, output):
             stem.with_suffix(".svg"),
             metadata={
                 "Date": None,
-                "Title": f"Provisional Q2 actual AI use, {year}",
+                "Title": f"{q2_release_label(data)} Q2 actual AI use, {year}",
                 "Description": note,
             },
         )
@@ -893,25 +975,939 @@ def create_visualizations(bundle, output):
         plt.close(fig)
         print(f"{year}: displayed {n}/208 A–D estimates.")
 
-    print(f"Created four provisional figure files in {output}")
+    print(f"Created four {q2_release_label(data).lower()} figure files in {output}")
 
+
+# Week 4: separate Q3 populations, using 2024–2025 sources only.
+
+WEEK4_SOURCES = {
+    "planned": {2024: "33100878", 2025: "33101045"},
+    "reasons": {2024: "33100879", 2025: "33101046"},
+    "changes": {2024: "33100881", 2025: "33101048"},
+}
+
+WEEK4_POPULATIONS = {
+    "planned": "All in-scope businesses or organizations",
+    "reasons": (
+        "Businesses or organizations NOT planning to use AI "
+        "over the next 12 months"
+    ),
+    "changes": (
+        "Businesses or organizations planning to use AI "
+        "over the next 12 months"
+    ),
+}
+
+ALL_INDUSTRIES = (
+    "North American Industry Classification System (NAICS), all industries"
+)
+
+
+WEEK4_GEOGRAPHIES = frozenset({
+    "Canada", "Newfoundland and Labrador", "Prince Edward Island",
+    "Nova Scotia", "New Brunswick", "Quebec", "Ontario", "Manitoba",
+    "Saskatchewan", "Alberta", "British Columbia", "Yukon",
+    "Northwest Territories", "Nunavut",
+})
+WEEK4_INDUSTRY_CODES = frozenset({
+    "11", "21", "23", "31-33", "41", "44-45", "48-49", "51",
+    "52", "53", "54", "56", "62", "71", "72", "81",
+})
+
+
+def validate_week4_members(data, table_id):
+    """Require the approved geography and industry-code members, not counts alone."""
+    if set(data["GEO"]) != WEEK4_GEOGRAPHIES:
+        raise ValueError(f"{table_id}: unexpected geography members")
+    industries = data["Business characteristics"].drop_duplicates()
+    codes = industries.str.extract(r"\[([\d-]+)\]$")[0]
+    if (set(codes.dropna()) != WEEK4_INDUSTRY_CODES
+            or industries.nunique() != 17
+            or set(industries[codes.isna()]) != {ALL_INDUSTRIES}):
+        raise ValueError(f"{table_id}: unexpected industry members")
+
+
+def normalize_week4_response(label, family):
+    """Handle known wording changes between the two source years."""
+    label = (
+        label.strip()
+        .replace("Artificial intelligence (AI)", "AI")
+        .replace("artificial intelligence (AI)", "AI")
+    )
+
+    if family == "planned":
+        if label.startswith("Yes, business plans to use "):
+            return "Plans to use AI"
+
+        if label.startswith("No, business or organization does not plan "):
+            return "Does not plan to use AI"
+
+        if label.startswith("Use of AI by ") and label.endswith(", unknown"):
+            return "Unknown plans"
+
+        # Application types have a different, conditional population.
+        if label.startswith("Type of AI"):
+            return None
+
+    elif family == "reasons":
+        if label.endswith(", other reason"):
+            return "Other reason"
+
+        if label == "Too expensive":
+            label = "AI is too expensive"
+
+        allowed = {
+            "AI is too expensive",
+            "AI is not a mature enough technology yet",
+            "Lack of knowledge on the capabilities of AI",
+            "Concerns about privacy or security",
+            "Concerns about bias",
+            "Lack of skilled workforce",
+            "Lack of required data",
+            "Laws and regulations prevent or restrict use of AI",
+            "Previous or current use of AI did not meet expectations",
+            "AI is not relevant to the goods produced or services delivered",
+        }
+
+        if label in allowed:
+            return label
+
+    elif family == "changes":
+        if label.startswith("Changes business or organization will make "):
+            endings = {
+                "other change": "Other change",
+                "unknown": "Unknown changes",
+                "none": "No changes",
+            }
+            ending = label.rsplit(", ", 1)[-1]
+
+            if ending in endings:
+                return endings[ending]
+
+        allowed = {
+            "Train current staff to use AI",
+            "Hire staff trained in AI",
+            "Purchase computing power or specialized equipment",
+            "Purchase cloud services or cloud storage",
+            "Change data collection or data management practices",
+            "Develop new workflows",
+            "Use vendors or consulting services to install or integrate AI",
+        }
+
+        if label in allowed:
+            return label
+
+    raise ValueError(f"Unexpected {family} response: {label!r}")
+
+
+def load_week4_data(raw_directory, family):
+    """Read source cells without pooling different populations."""
+    frames = []
+    response_count = {"planned": 3, "reasons": 11, "changes": 10}[family]
+
+    for year, table_id in WEEK4_SOURCES[family].items():
+        path = Path(raw_directory) / f"{table_id}.csv"
+
+        if not path.exists():
+            raise FileNotFoundError(f"Required source file not found: {path}")
+
+        data = pd.read_csv(path, encoding="utf-8-sig")
+        data.columns = data.columns.str.strip()
+
+        required = {
+            "REF_DATE", "GEO", "Business characteristics",
+            "UOM", "SCALAR_FACTOR", "VALUE", "STATUS",
+            "VECTOR", "COORDINATE",
+        }
+
+        if not required.issubset(data.columns):
+            raise ValueError(f"{table_id}: missing required columns")
+
+        response_columns = [
+            column for column in data.columns
+            if column.startswith((
+                "Use of artificial",
+                "Reasons business",
+                "Changes business",
+            ))
+        ]
+
+        if len(response_columns) != 1:
+            raise ValueError(f"{table_id}: ambiguous response column")
+
+        if set(data["REF_DATE"]) != {year}:
+            raise ValueError(f"{table_id}: unexpected reference year")
+
+        response_column = response_columns[0]
+
+        data["response"] = data[response_column].map(
+            lambda value: normalize_week4_response(value, family)
+        )
+
+        # Keep 16 industry categories plus the all-industries context.
+        industry_rows = data["Business characteristics"].str.contains(
+            r"\[\d[\d-]*\]$",
+            regex=True,
+            na=False,
+        )
+
+        data = data.loc[
+            (
+                industry_rows
+                | data["Business characteristics"].eq(ALL_INDUSTRIES)
+            )
+            & data["response"].notna()
+        ].copy()
+
+        validate_week4_members(data, table_id)
+
+        keys = ["GEO", "Business characteristics", "response"]
+
+        if data.duplicated(keys).any():
+            raise ValueError(f"{table_id}: duplicate source cells")
+
+        expected_rows = 14 * 17 * response_count
+
+        if (
+            data["GEO"].nunique() != 14
+            or data["Business characteristics"].nunique() != 17
+            or len(data) != expected_rows
+        ):
+            raise ValueError(f"{table_id}: unexpected source grid")
+
+        if (
+            not data["UOM"].eq("Percent").all()
+            or not data["SCALAR_FACTOR"].eq("units").all()
+        ):
+            raise ValueError(f"{table_id}: unexpected units")
+
+        quality = data["STATUS"].fillna("").astype(str)
+        allowed_quality = list("ABCDEF") + ["..", "...", "x", ""]
+
+        if not quality.isin(allowed_quality).all():
+            raise ValueError(f"{table_id}: unexpected quality flag")
+
+        values = pd.to_numeric(data["VALUE"], errors="raise")
+        numeric = quality.isin(list("ABCDE"))
+
+        if (
+            not np.isfinite(values[numeric]).all()
+            or not values[numeric].between(0, 100).all()
+        ):
+            raise ValueError(f"{table_id}: invalid numeric estimates")
+
+        if values[~numeric].notna().any():
+            raise ValueError(f"{table_id}: suppressed state has a value")
+
+        data["Year"] = year
+        data["survey_cycle"] = "Q3"
+        data["family"] = family
+        data["population"] = WEEK4_POPULATIONS[family]
+        data["original_response"] = data[response_column]
+        data["quality"] = quality
+        data["published_estimate_pct"] = values
+
+        data["primary_eligible"] = (
+            numeric & quality.isin(list("ABCD"))
+        )
+        data["sensitivity_eligible"] = numeric
+
+        data["primary_estimate_pct"] = values.where(
+            data["primary_eligible"]
+        )
+
+        data["geography_scope"] = np.where(
+            data["GEO"].eq("Canada"),
+            "National context",
+            "Province/Territory",
+        )
+
+        data["industry_scope"] = np.where(
+            data["Business characteristics"].eq(ALL_INDUSTRIES),
+            "All industries",
+            "Industry",
+        )
+
+        data["source_table_id"] = table_id
+        data["source_url"] = (
+            "https://www150.statcan.gc.ca/t1/tbl1/en/"
+            f"tv.action?pid={table_id}01"
+        )
+        data["dataset_status"] = "PROVISIONAL_NOT_ACCEPTED"
+        data["dataset_frozen"] = False
+
+        export_columns = [
+            "GEO", "Business characteristics", "Year",
+            "survey_cycle", "family", "population",
+            "response", "original_response",
+            "published_estimate_pct", "quality",
+            "primary_eligible", "sensitivity_eligible",
+            "primary_estimate_pct",
+            "geography_scope", "industry_scope",
+            "source_table_id", "source_url",
+            "VECTOR", "COORDINATE", "UOM",
+            "dataset_status", "dataset_frozen",
+        ]
+
+        frames.append(data[export_columns])
+
+    return pd.concat(frames, ignore_index=True).sort_values(
+        ["Year", "GEO", "Business characteristics", "response"]
+    )
+
+def plot_week4_comparison(
+    data, category, title, filename, family,
+    figure_directory, table_directory,
+):
+    """Use stacked bars, grouped bars, or dumbbells by population."""
+    colours = {2024: "#6BAED6", 2025: "#08519C"}
+
+    labels = sorted(data[category].unique())
+    planned_summary = family == "planned" and category == "response"
+    regional = category == "GEO"
+
+    if planned_summary:
+        labels = [
+            "Plans to use AI",
+            "Does not plan to use AI",
+            "Unknown plans",
+        ]
+
+    annual = {}
+    for year in [2024, 2025]:
+        rows = data.loc[data["Year"].eq(year)]
+
+        if rows.duplicated(category).any():
+            raise ValueError(f"{filename}: duplicate chart categories")
+
+        annual[year] = rows.set_index(category).reindex(labels)
+
+        if annual[year]["quality"].isna().any():
+            raise ValueError(f"{filename}: missing backing rows")
+
+    fig, ax = plt.subplots(
+        figsize=(13.66, max(7.68, len(labels) * 0.58 + 3))
+    )
+
+    if planned_summary:
+        # Only stack complete, eligible published distributions.
+        for year, rows in annual.items():
+            if not rows["primary_eligible"].all():
+                plt.close(fig)
+                raise ValueError(
+                    f"{year}: stacked bars require all three "
+                    "categories to have A-D estimates."
+                )
+
+            total = rows["primary_estimate_pct"].sum()
+            if not np.isclose(total, 100, atol=0.2, rtol=0):
+                plt.close(fig)
+                raise ValueError(
+                    f"{year}: published categories total {total:.1f}%, "
+                    "so a 100% composition chart is inappropriate."
+                )
+
+        stack_colours = ["#08519C", "#6BAED6", "#DEEBF7"]
+
+        for position, year in enumerate([2024, 2025]):
+            left = 0.0
+
+            for label, colour in zip(labels, stack_colours):
+                value = float(
+                    annual[year].loc[label, "primary_estimate_pct"]
+                )
+
+                ax.barh(
+                    position,
+                    value,
+                    left=left,
+                    height=0.48,
+                    color=colour,
+                    edgecolor="white",
+                    label=label if position == 0 else None,
+                )
+
+                if value >= 4:
+                    ax.text(
+                        left + value / 2,
+                        position,
+                        f"{value:.1f}%",
+                        ha="center",
+                        va="center",
+                        color="white" if colour == "#08519C" else "#172A3A",
+                        fontsize=12,
+                        fontweight="bold",
+                    )
+                else:
+                    ax.annotate(
+                        f"{label}: {value:.1f}%",
+                        (left + value / 2, position),
+                        xytext=(0, 25),
+                        textcoords="offset points",
+                        ha="center",
+                        fontsize=9,
+                        arrowprops={"arrowstyle": "-", "color": "#526575"},
+                    )
+
+                left += value
+
+        ax.set_yticks([0, 1], ["Q3 2024", "Q3 2025"])
+        ax.set_ylim(1.65, -0.65)
+        ax.set_xlim(0, 101)
+        ax.set_xlabel("Published share of in-scope businesses (%)")
+        ax.legend(
+            loc="upper center",
+            bbox_to_anchor=(0.5, -0.13),
+            ncol=3,
+            frameon=False,
+        )
+        chart_note = (
+            "Published categories are stacked without rescaling; "
+            "totals may differ slightly from 100% due to rounding."
+        )
+        left_margin = 0.15
+        bottom_margin = 0.34
+
+    else:
+        positions = np.arange(len(labels))
+
+        if regional:
+            # Join only regions with eligible estimates in both years.
+            paired = (
+                annual[2024]["primary_eligible"]
+                & annual[2025]["primary_eligible"]
+            )
+
+            ax.hlines(
+                positions[paired.to_numpy()],
+                annual[2024].loc[paired, "primary_estimate_pct"],
+                annual[2025].loc[paired, "primary_estimate_pct"],
+                color="#A6B6C4",
+                linewidth=3,
+                zorder=1,
+            )
+
+        for year, offset, marker in [
+            (2024, -0.19, "o"),
+            (2025, 0.19, "D"),
+        ]:
+            rows = annual[year]
+            values = rows["primary_estimate_pct"]
+            y_positions = positions if regional else positions + offset
+
+            if regional:
+                ax.scatter(
+                    values,
+                    y_positions,
+                    color=colours[year],
+                    marker=marker,
+                    s=65,
+                    label=f"Q3 {year}",
+                    zorder=3,
+                )
+            else:
+                ax.barh(
+                    y_positions,
+                    values,
+                    height=0.34,
+                    color=colours[year],
+                    label=f"Q3 {year}",
+                    zorder=3,
+                )
+
+            for position, (_, row) in zip(
+                y_positions, rows.iterrows()
+            ):
+                if row["primary_eligible"]:
+                    value = float(row["primary_estimate_pct"])
+
+                    ax.annotate(
+                        f"{value:.1f}%",
+                        (value, position),
+                        xytext=(
+                            (0, -13 if year == 2024 else 12)
+                            if regional else (5, 0)
+                        ),
+                        textcoords="offset points",
+                        ha="center" if regional else "left",
+                        va="center",
+                        fontsize=9,
+                        color="#172A3A",
+                    )
+                else:
+                    flag = row["quality"] or "quality unknown"
+                    ax.annotate(
+                        f"{year}: {flag} (excluded)",
+                        (0, position),
+                        xytext=(5, -12 if year == 2024 else 12),
+                        textcoords="offset points",
+                        fontsize=8,
+                        va="center",
+                    )
+
+        ax.set_yticks(
+            positions,
+            [textwrap.fill(label, 42) for label in labels],
+            fontsize=10,
+        )
+        ax.set_ylim(len(labels) - 0.4, -0.6)
+
+        eligible_values = data["primary_estimate_pct"].dropna()
+        maximum = (
+            float(eligible_values.max())
+            if not eligible_values.empty else 0
+        )
+
+        # Leave room for labels; preserve a zero baseline.
+        upper_limit = min(
+            110,
+            max(20, np.ceil((maximum + 5) / 10) * 10),
+        )
+        ax.set_xlim(0, upper_limit)
+        ax.set_xlabel(
+            "Published estimate (%) within the stated population"
+        )
+        ax.legend(loc="lower right", frameon=False)
+
+        chart_note = (
+            "Connecting lines compare independent annual regional "
+            "estimates; they do not track the same businesses or "
+            "establish statistically significant changes."
+            if regional else
+            "Responses can overlap. Bars are separate percentages "
+            "within the stated population and are not stacked."
+        )
+        left_margin = 0.34
+        bottom_margin = 0.27
+
+    ax.set_title(
+        f"{title}\nQ3 2024 and Q3 2025 | PROVISIONAL",
+        loc="left",
+        fontsize=15,
+        pad=20,
+    )
+    ax.grid(axis="x", alpha=0.2)
+    ax.set_axisbelow(True)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+
+    source_ids = ", ".join(WEEK4_SOURCES[family].values())
+    eligible_count = int(data["primary_eligible"].sum())
+
+    note = (
+        f"Population: {WEEK4_POPULATIONS[family]}. "
+        "Canada/all-industries context unless geography is listed. "
+        f"{chart_note} "
+        "A-D numeric estimates displayed; E (caution), F (unpublished), "
+        "and unavailable values excluded. Valid zeros retained; "
+        "no imputation. Descriptive comparisons; no causal conclusions. "
+        "Expectations cover the next 12 months from response. "
+        f"Source: Statistics Canada CSBC, tables {source_ids}. "
+        f"Eligible cells: {eligible_count}/{len(data)}; "
+        "these are not respondent counts. Input not accepted or frozen."
+    )
+
+    fig.text(
+        0.025,
+        0.025,
+        textwrap.fill(note, 150),
+        fontsize=9,
+        va="bottom",
+    )
+    fig.subplots_adjust(
+        left=left_margin,
+        right=0.96,
+        bottom=bottom_margin,
+        top=0.86,
+    )
+
+    stem = Path(figure_directory) / filename
+    fig.savefig(stem.with_suffix(".png"), dpi=300)
+
+    svg_path = stem.with_suffix(".svg")
+    fig.savefig(
+        svg_path,
+        metadata={"Date": None, "Description": note},
+    )
+    plt.close(fig)
+
+    # Remove generated trailing spaces so Git's whitespace check passes.
+    svg_text = svg_path.read_text(encoding="utf-8")
+    svg_path.write_text(
+        "\n".join(line.rstrip() for line in svg_text.splitlines()) + "\n",
+        encoding="utf-8",
+    )
+
+    data.to_csv(
+        Path(table_directory) / f"{filename}.csv",
+        index=False,
+        encoding="utf-8-sig",
+    )
+
+def create_week4_visualizations(raw_directory, figure_directory, table_directory):
+    """Generate four charts and three separate Tableau exports."""
+    # Validate all six sources before writing outputs.
+    datasets = {
+        family: load_week4_data(raw_directory, family)
+        for family in WEEK4_SOURCES
+    }
+
+    figure_directory = Path(figure_directory)
+    table_directory = Path(table_directory)
+
+    figure_directory.mkdir(parents=True, exist_ok=True)
+    table_directory.mkdir(parents=True, exist_ok=True)
+
+    titles = {
+        "planned": "Planned AI use | Canada",
+        "reasons": "Why businesses do not plan to use AI | Canada",
+        "changes": "Intended changes among businesses planning AI use | Canada",
+    }
+
+    for family, data in datasets.items():
+        data.to_csv(
+            table_directory / f"tableau_week4_{family}_provisional.csv",
+            index=False,
+            encoding="utf-8-sig",
+        )
+
+        national = data.loc[
+            data["GEO"].eq("Canada")
+            & data["Business characteristics"].eq(ALL_INDUSTRIES)
+        ].copy()
+
+        plot_week4_comparison(
+            national,
+            "response",
+            titles[family],
+            f"week4_{family}_canada",
+            family,
+            figure_directory,
+            table_directory,
+        )
+
+        print(
+            f"{family}: exported {len(data)} rows; "
+            f"{int(data['primary_eligible'].sum())} A-D eligible."
+        )
+
+    planned = datasets["planned"]
+
+    regional = planned.loc[
+        ~planned["GEO"].eq("Canada")
+        & planned["Business characteristics"].eq(ALL_INDUSTRIES)
+        & planned["response"].eq("Plans to use AI")
+    ].copy()
+
+    plot_week4_comparison(
+        regional,
+        "GEO",
+        "Planned AI use | Provinces and territories",
+        "week4_planned_geography",
+        "planned",
+        figure_directory,
+        table_directory,
+    )
+
+    print(f"Created four Week 4 charts (PNG/SVG) in {figure_directory}")
+    print(f"Created three Tableau exports and four backing tables in {table_directory}")
+
+def export_combined_dashboard(
+    bundle=None,
+    raw_directory=Path("data/raw"),
+    output=Path("outputs/tables/tableau_dashboard_provisional.csv"),
+    **panel_options,
+):
+    """Append populations with their own release scope; national context is not panel-frozen."""
+    frames = []
+
+    # Actual use: verified canonical Q2 panel unless an explicit bundle is selected.
+    actual = load_panel(bundle, **panel_options).copy()
+
+    actual["family"] = "actual"
+    actual["population"] = (
+        "All in-scope businesses or organizations within the stated "
+        "geography and industry"
+    )
+    actual["survey_cycle"] = "Q2"
+    actual["response"] = "Used AI during the previous 12 months"
+    actual["original_response"] = actual["response"]
+
+    # Use readable geography labels consistently across all families.
+    actual["GEO"] = actual["original_geography"]
+    actual["industry"] = actual["original_industry"]
+
+    actual["quality"] = actual["actual_quality"].fillna("")
+    actual["value_state"] = actual["actual_value_state"]
+    actual["published_estimate_pct"] = actual["actual_use_pct"]
+
+    numeric = actual["actual_value_state"].eq("numeric")
+
+    actual["primary_eligible"] = (
+        numeric & actual["quality"].isin(list("ABCD"))
+    )
+    actual["sensitivity_eligible"] = (
+        numeric & actual["quality"].isin(list("ABCDE"))
+    )
+    actual["primary_estimate_pct"] = actual[
+        "published_estimate_pct"
+    ].where(actual["primary_eligible"])
+
+    actual["geography_scope"] = "Province/Territory"
+    actual["industry_scope"] = "Industry"
+    actual["source_table_id"] = actual[
+        "source_table_id"
+    ].astype(str)
+
+    actual["source_url"] = actual["source_table_id"].map(
+        lambda table_id: (
+            "https://www150.statcan.gc.ca/t1/tbl1/en/"
+            f"tv.action?pid={table_id}01"
+        )
+    )
+
+    actual["unit"] = "Percent"
+    actual["dataset_status"] = actual.attrs["release"]["status"]
+    actual["dataset_frozen"] = actual.attrs["release"]["dataset_frozen"]
+    actual["dataset_version"] = actual.attrs["release"].get("dataset_version", "unspecified")
+    actual["release_scope"] = "Q2 province/territory x industry development panel"
+    frames.append(actual)
+
+    # Official national context; separate from the 416 segment rows.
+    for year, table_id in [
+        (2024, "33100825"),
+        (2025, "33101004"),
+    ]:
+        source = pd.read_csv(
+            Path(raw_directory) / f"{table_id}.csv",
+            encoding="utf-8-sig",
+        )
+        source.columns = source.columns.str.strip()
+
+        response_columns = [
+            column for column in source.columns
+            if column.startswith("Use of artificial")
+        ]
+        if len(response_columns) != 1:
+            raise ValueError(f"{table_id}: ambiguous response column")
+
+        response_column = response_columns[0]
+        response_label = (
+            "Yes, business used AI for producing goods or delivering "
+            "services over the last 12 months"
+        )
+
+        national = source.loc[
+            source["GEO"].eq("Canada")
+            & source["Business characteristics"].eq(ALL_INDUSTRIES)
+            & source[response_column].str.strip().eq(response_label)
+        ].copy()
+
+        if len(national) != 1:
+            raise ValueError(
+                f"{table_id}: expected exactly one national actual-use row"
+            )
+
+        row = national.iloc[0]
+        value = pd.to_numeric(row["VALUE"], errors="raise")
+        quality = str(row["STATUS"]).strip()
+
+        if (
+            int(row["REF_DATE"]) != year
+            or row["UOM"] != "Percent"
+            or row["SCALAR_FACTOR"] != "units"
+            or quality not in {"A", "B", "C", "D"}
+            or not np.isfinite(value)
+            or not 0 <= value <= 100
+        ):
+            raise ValueError(f"{table_id}: invalid national estimate")
+
+        frames.append(pd.DataFrame([{
+            "family": "actual",
+            "population": (
+                "All in-scope businesses or organizations; "
+                "reported AI use during the previous 12 months"
+            ),
+            "GEO": "Canada",
+            "industry": ALL_INDUSTRIES,
+            "Year": year,
+            "survey_cycle": "Q2",
+            "response": "Used AI during the previous 12 months",
+            "original_response": row[response_column],
+            "published_estimate_pct": float(value),
+            "primary_estimate_pct": float(value),
+            "quality": quality,
+            "value_state": "numeric",
+            "primary_eligible": True,
+            "sensitivity_eligible": True,
+            "geography_scope": "National context",
+            "industry_scope": "All industries",
+            "source_table_id": table_id,
+            "source_url": (
+                "https://www150.statcan.gc.ca/t1/tbl1/en/"
+                f"tv.action?pid={table_id}01"
+            ),
+            "unit": "Percent",
+            "dataset_status": "PUBLISHED_CONTEXT_NOT_FROZEN",
+            "dataset_frozen": False,
+            "dataset_version": "not_part_of_development_panel",
+            "release_scope": "Separate national Q2 context; outside panel acceptance",
+        }]))
+
+    # Planned use, reasons, and intended changes retain separate populations.
+    for family in WEEK4_SOURCES:
+        data = load_week4_data(
+            Path(raw_directory), family
+        ).copy()
+
+        data["industry"] = data["Business characteristics"]
+        data["unit"] = data["UOM"]
+        data["value_state"] = data["quality"].map({
+            **{flag: "numeric" for flag in "ABCDE"},
+            "F": "quality_unpublished",
+            "..": "unavailable",
+            "...": "not_applicable",
+            "x": "confidentiality_suppressed",
+            "": "quality_unknown",
+        })
+
+        data["dataset_version"] = "unspecified"
+        data["release_scope"] = "Separate Q3 population; outside Q2 panel acceptance"
+        frames.append(data)
+
+    columns = [
+        "family",
+        "population",
+        "GEO",
+        "industry",
+        "Year",
+        "survey_cycle",
+        "response",
+        "original_response",
+        "published_estimate_pct",
+        "primary_estimate_pct",
+        "quality",
+        "value_state",
+        "primary_eligible",
+        "sensitivity_eligible",
+        "geography_scope",
+        "industry_scope",
+        "source_table_id",
+        "source_url",
+        "unit",
+        "dataset_status",
+        "dataset_frozen",
+        "dataset_version",
+        "release_scope",
+    ]
+
+    combined = pd.concat(
+        [frame[columns] for frame in frames],
+        ignore_index=True,
+    )
+
+    # Remove trailing NAICS codes from display labels consistently.
+    combined["industry"] = (
+        combined["industry"]
+        .str.replace(r"\s*\[[\d-]+\]$", "", regex=True)
+        .str.strip()
+    )
+    combined["GEO"] = combined["GEO"].str.strip()
+
+    keys = [
+        "family", "GEO", "industry",
+        "Year", "survey_cycle", "response",
+    ]
+
+    if combined[keys].isna().any().any():
+        raise ValueError("Combined dashboard export has missing keys.")
+
+    if combined.duplicated(keys).any():
+        raise ValueError("Combined dashboard export has duplicate keys.")
+
+    if set(combined["Year"]) != {2024, 2025}:
+        raise ValueError("Only 2024 and 2025 are permitted.")
+
+    excluded = ~combined["primary_eligible"]
+
+    if combined.loc[excluded, "primary_estimate_pct"].notna().any():
+        raise ValueError("Excluded cells contain primary display values.")
+
+    eligible_values = combined.loc[
+        combined["primary_eligible"], "primary_estimate_pct"
+    ]
+
+    if (
+        not np.isfinite(eligible_values).all()
+        or not eligible_values.between(0, 100).all()
+    ):
+        raise ValueError("Invalid primary percentage values.")
+
+    combined = combined.sort_values(keys).reset_index(drop=True)
+
+    output = Path(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    combined.to_csv(output, index=False, encoding="utf-8-sig")
+
+    print(f"Created combined Tableau export: {output}")
+    print(f"Total rows: {len(combined)}")
+    print(combined.groupby("family").size().to_string())
+
+    return combined
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Generate provisional development-only adoption heatmaps."
+        description="Generate release-aware Q2 and separate provisional Q3 visualizations."
     )
 
     parser.add_argument(
         "--bundle",
         type=Path,
-        default=Path("data/interim/development_panel_provisional_v1"),
+        default=None,
+        help="Explicit historical bundle; omitted uses canonical data/processed files.",
+    )
+    parser.add_argument("--output", type=Path, default=None)
+    parser.add_argument("--week4", action="store_true")
+    parser.add_argument("--raw", type=Path, default=Path("data/raw"))
+    parser.add_argument(
+        "--tables",
+        type=Path,
+        default=None,
+        help="Backing-table destination. Custom Q2 --output also contains tables unless overridden.",
     )
 
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=Path("outputs/figures"),
-    )
+    parser.add_argument("--combined-dashboard", action="store_true")
+
+    parser.add_argument("--panel-path", type=Path)
+    parser.add_argument("--lineage-path", type=Path)
+    parser.add_argument("--manifest-path", type=Path)
 
     args = parser.parse_args()
-    create_visualizations(args.bundle, args.output)
+    panel_options = dict(panel_path=args.panel_path, lineage_path=args.lineage_path,
+                         manifest_path=args.manifest_path)
+
+    if args.week4 and args.combined_dashboard:
+        parser.error("Choose either --week4 or --combined-dashboard.")
+
+    if args.combined_dashboard:
+        export_combined_dashboard(
+            bundle=args.bundle,
+            **panel_options,
+            raw_directory=args.raw,
+            output=args.output or Path(
+                "outputs/tables/tableau_dashboard_provisional.csv"
+            ),
+        )
+    elif args.week4:
+        create_week4_visualizations(
+            args.raw,
+            args.output or Path("outputs/figures"),
+            args.tables or Path("outputs/tables/week4"),
+        )
+    else:
+        create_visualizations(
+            args.bundle,
+            args.output or Path("outputs/figures"),
+            table_directory=args.tables,
+            **panel_options,
+        )

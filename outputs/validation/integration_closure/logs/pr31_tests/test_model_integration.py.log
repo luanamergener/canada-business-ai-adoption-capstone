@@ -1,0 +1,18 @@
+test_actual_chain_preserves_inputs_and_never_fits_models (test_model_integration.SharedDevelopmentTests.test_actual_chain_preserves_inputs_and_never_fits_models) ... ok
+test_bad_acceptance_stops_before_result_verifier_and_output (test_model_integration.SharedDevelopmentTests.test_bad_acceptance_stops_before_result_verifier_and_output) ... ok
+test_existing_or_protected_output_is_rejected (test_model_integration.SharedDevelopmentTests.test_existing_or_protected_output_is_rejected) ... ok
+test_failed_artifact_validation_never_publishes_a_report (test_model_integration.SharedDevelopmentTests.test_failed_artifact_validation_never_publishes_a_report) ... ok
+test_failed_or_wrong_mode_review_cannot_be_marked_complete (test_model_integration.SharedDevelopmentTests.test_failed_or_wrong_mode_review_cannot_be_marked_complete) ... ok
+test_missing_saved_pair_cannot_pass_binding (test_model_integration.SharedDevelopmentTests.test_missing_saved_pair_cannot_pass_binding) ... ok
+test_recorded_configuration_mismatch_is_rejected (test_model_integration.SharedDevelopmentTests.test_recorded_configuration_mismatch_is_rejected) ... ok
+test_saved_endpoints_are_checked_before_the_artifact_verifier (test_model_integration.SharedDevelopmentTests.test_saved_endpoints_are_checked_before_the_artifact_verifier) ... ok
+test_valid_inputs_cannot_be_bound_to_a_different_recorded_run (test_model_integration.SharedDevelopmentTests.test_valid_inputs_cannot_be_bound_to_a_different_recorded_run) ... ok
+test_cli_requires_a_mode_and_does_not_accept_training_switch (test_model_integration.SharedSyntheticTests.test_cli_requires_a_mode_and_does_not_accept_training_switch) ... ok
+test_failed_generation_leaves_no_partial_directory (test_model_integration.SharedSyntheticTests.test_failed_generation_leaves_no_partial_directory) ... ok
+test_module_help_has_no_generation_side_effect (test_model_integration.SharedSyntheticTests.test_module_help_has_no_generation_side_effect) ... ok
+test_synthetic_shared_run_is_repeatable_and_never_opens_real_inputs (test_model_integration.SharedSyntheticTests.test_synthetic_shared_run_is_repeatable_and_never_opens_real_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.913s
+
+OK

@@ -1,0 +1,11 @@
+test_cli_report_preserves_pending_acceptance (test_provenance_reconciliation.ProvenanceTests.test_cli_report_preserves_pending_acceptance) ... ok
+test_duplicate_and_missing_rows_fail (test_provenance_reconciliation.ProvenanceTests.test_duplicate_and_missing_rows_fail) ... ok
+test_existing_destination_is_refused (test_provenance_reconciliation.ProvenanceTests.test_existing_destination_is_refused) ... ok
+test_numeric_roundoff_is_separate_from_keys_and_labels (test_provenance_reconciliation.ProvenanceTests.test_numeric_roundoff_is_separate_from_keys_and_labels) ... ok
+test_reconciliation_uses_saved_results_without_model_import (test_provenance_reconciliation.ProvenanceTests.test_reconciliation_uses_saved_results_without_model_import) ... ok
+test_undefined_values_are_not_zero (test_provenance_reconciliation.ProvenanceTests.test_undefined_values_are_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.876s
+
+OK

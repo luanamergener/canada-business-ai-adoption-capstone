@@ -1,0 +1,72 @@
+{
+  "status": "RECONCILED_SAVED_DEVELOPMENT_ONLY",
+  "comparisons": {
+    "year_primary_AD": {
+      "rows": 2,
+      "fields_compared": 30,
+      "differences": 0
+    },
+    "industry_primary_AD": {
+      "rows": 32,
+      "fields_compared": 544,
+      "differences": 0
+    },
+    "geography_primary_AD": {
+      "rows": 26,
+      "fields_compared": 442,
+      "differences": 0
+    },
+    "year_sensitivity_AE": {
+      "rows": 2,
+      "fields_compared": 30,
+      "differences": 0
+    },
+    "industry_sensitivity_AE": {
+      "rows": 32,
+      "fields_compared": 544,
+      "differences": 0
+    },
+    "geography_sensitivity_AE": {
+      "rows": 26,
+      "fields_compared": 442,
+      "differences": 0
+    },
+    "accounting": {
+      "rows": 14,
+      "fields_compared": 56,
+      "differences": 0
+    },
+    "matched_accepted_panel": {
+      "rows": 60,
+      "fields_compared": 1140,
+      "differences": 0
+    },
+    "matched_v3": {
+      "rows": 60,
+      "fields_compared": 1140,
+      "differences": 0
+    },
+    "matched_v4": {
+      "rows": 60,
+      "fields_compared": 1140,
+      "differences": 0
+    }
+  },
+  "annual_eligible_counts": {
+    "primary_AD": {
+      "2024": 194,
+      "2025": 167
+    },
+    "sensitivity_AE": {
+      "2024": 201,
+      "2025": 199
+    }
+  },
+  "candidate_pairs": 208,
+  "matched_primary": 156,
+  "matched_sensitivity": 193,
+  "historical_status_and_pins_preserved": true,
+  "independent_acceptance_created": false,
+  "legacy_all_year_metadata_handoff": "Separate archived record remains pending; no source archive opened",
+  "numeric_comparison_tolerance": 1e-12
+}

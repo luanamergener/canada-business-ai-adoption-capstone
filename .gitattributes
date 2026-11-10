@@ -26,6 +26,27 @@
 /reports/statistical_findings.md text eol=lf
 /outputs/analysis/statistical_findings.csv -text
 
+# O1.4: preserve pinned handoff bytes and deterministic evidence exports.
+/data/reference/o1_4/** -text
+/config/o1_4_sources.json text eol=lf
+/src/o1_4_evidence.py text eol=lf
+/tests/test_o1_4_evidence.py text eol=lf
+/docs/o1_4_evidence_package.md text eol=lf
+/outputs/analysis/o1_4_*.csv -text
+/outputs/analysis/o1_4_provenance.json text eol=lf
+/src/o1_4_nested_models.py text eol=lf
+/tests/test_o1_4_nested_models.py text eol=lf
+/docs/o1_4_nested_model_comparison.md text eol=lf
+/config/o1_4_development_execution.json text eol=lf
+/docs/o1_4_development_execution_record.md text eol=lf
+/outputs/analysis/o1_4_nested_provenance.json text eol=lf
+
+# Phase 2 provenance evidence; original snapshots and statuses stay unchanged.
+/src/provenance_reconciliation.py text eol=lf
+/tests/test_provenance_reconciliation.py text eol=lf
+/config/provenance_reconciliation_sources.json text eol=lf
+/outputs/validation/phase2/** -text
+/requirements_provenance.txt text eol=lf
 # Week 4: preserve provenance bytes across platforms; PDF uses binary diffs.
 /src/predictive_modeling.py text eol=lf
 /tests/test_predictive_modeling.py text eol=lf
@@ -44,6 +65,36 @@
 /data/reference/week4_modeling/transition_findings.md -text
 
 /docs/fernando_linear_handoff.md text eol=lf
+
+# Preserve generated integration evidence bytes, including Windows log endings.
+/outputs/validation/integration_closure/** -text whitespace=cr-at-eol
+# Retain original runner log whitespace as evidence rather than editing logs.
+/outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
+# Phase 2 saved-development verification; preserve canonical Git bytes.
+/data/processed/cleaned_analytical_dataset* -text
+/data/interim/development_panel_provisional_v1/** -text
+/data/interim/week3_transitions_provisional_v3/** -text
+/data/interim/week3_transitions_provisional_v4/** -text
+/src/main.py text eol=lf
+/src/closure_verification.py text eol=lf
+/tests/test_development_closure.py text eol=lf
+/scripts/run_closure_tests.py text eol=lf
+/config/development_verification_sources.json text eol=lf
+/config/technical_closure_sources.json text eol=lf
+/requirements_closure*.txt text eol=lf
+/data/reference/technical_closure/** -text
+/outputs/validation/phase2/** -text
+
+# Keep preserved analysis exports at their recorded LF bytes.
+/outputs/analysis/provisional_descriptive_geography_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_statistical_value_accounting.csv text eol=lf
+/outputs/analysis/provisional_validation_summary.csv text eol=lf
+/outputs/analysis/statistical_panel_checks.json text eol=lf
 /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json -text
 /docs/temporal_review/evidence/** -text
 /scripts/reconcile_temporal_metadata.py text eol=lf

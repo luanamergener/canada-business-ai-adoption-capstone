@@ -1,11 +1,11 @@
-GEO,NAICS,Year,original_geography,original_industry,actual_use_pct,actual_quality,estimate_rank,eligible_n,candidate_n,source_table_id,dataset_status
-13,51,2024,New Brunswick,Information and cultural industries [51],46.6,D,1,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-24,54,2024,Quebec,"Professional, scientific and technical services [54]",26.9,D,2,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-62,52,2024,Nunavut,Finance and insurance [52],24.8,D,3,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-13,54,2024,New Brunswick,"Professional, scientific and technical services [54]",24.0,D,4,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-24,53,2024,Quebec,Real estate and rental and leasing [53],20.9,D,5,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-47,71,2024,Saskatchewan,"Arts, entertainment and recreation [71]",20.9,D,5,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-47,41,2024,Saskatchewan,Wholesale trade [41],20.3,D,7,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-12,54,2024,Nova Scotia,"Professional, scientific and technical services [54]",20.2,C,8,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-24,51,2024,Quebec,Information and cultural industries [51],20.2,D,8,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
-12,52,2024,Nova Scotia,Finance and insurance [52],20.1,D,10,194,208,33100825,PROVISIONAL_NOT_ACCEPTED
+GEO,NAICS,Year,original_geography,original_industry,actual_use_pct,actual_quality,estimate_rank,eligible_n,candidate_n,source_table_id,dataset_status,dataset_frozen,dataset_version
+13,51,2024,New Brunswick,Information and cultural industries [51],46.6,D,1,194,208,33100825,ACCEPTED,True,development-panel-v1
+24,54,2024,Quebec,"Professional, scientific and technical services [54]",26.9,D,2,194,208,33100825,ACCEPTED,True,development-panel-v1
+62,52,2024,Nunavut,Finance and insurance [52],24.8,D,3,194,208,33100825,ACCEPTED,True,development-panel-v1
+13,54,2024,New Brunswick,"Professional, scientific and technical services [54]",24.0,D,4,194,208,33100825,ACCEPTED,True,development-panel-v1
+24,53,2024,Quebec,Real estate and rental and leasing [53],20.9,D,5,194,208,33100825,ACCEPTED,True,development-panel-v1
+47,71,2024,Saskatchewan,"Arts, entertainment and recreation [71]",20.9,D,5,194,208,33100825,ACCEPTED,True,development-panel-v1
+47,41,2024,Saskatchewan,Wholesale trade [41],20.3,D,7,194,208,33100825,ACCEPTED,True,development-panel-v1
+12,54,2024,Nova Scotia,"Professional, scientific and technical services [54]",20.2,C,8,194,208,33100825,ACCEPTED,True,development-panel-v1
+24,51,2024,Quebec,Information and cultural industries [51],20.2,D,8,194,208,33100825,ACCEPTED,True,development-panel-v1
+12,52,2024,Nova Scotia,Finance and insurance [52],20.1,D,10,194,208,33100825,ACCEPTED,True,development-panel-v1
