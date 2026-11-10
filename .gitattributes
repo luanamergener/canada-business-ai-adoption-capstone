@@ -72,6 +72,10 @@
 /outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
 
 # Official public metadata and new preparation evidence retain exact bytes.
+/outputs/validation/pr35_independent/** -text whitespace=cr-at-eol
+/outputs/validation/pr35_independent/**/*.log -text whitespace=-trailing-space,cr-at-eol
+/src/saved_temporal_validation.py text eol=lf
+/tests/test_saved_temporal_validation.py text eol=lf
 /data/reference/temporal_preparation/** -text
 /outputs/validation/official_temporal_preparation/** -text whitespace=cr-at-eol
 /outputs/validation/official_temporal_preparation/**/*.log -text whitespace=-trailing-space,cr-at-eol

@@ -1,0 +1,14 @@
+test_baseline_formula_corruption_detected (test_saved_temporal_validation.SavedValidationTests.test_baseline_formula_corruption_detected) ... ok
+test_cross_method_r2_inconsistency_detected (test_saved_temporal_validation.SavedValidationTests.test_cross_method_r2_inconsistency_detected) ... ok
+test_independent_replay_is_exact_without_execution_adapter (test_saved_temporal_validation.SavedValidationTests.test_independent_replay_is_exact_without_execution_adapter) ... ok
+test_missing_duplicate_unexpected_methods_and_nonfinite_rejected (test_saved_temporal_validation.SavedValidationTests.test_missing_duplicate_unexpected_methods_and_nonfinite_rejected) ... ok
+test_missing_duplicate_wrong_denominator_and_range_totals_rejected (test_saved_temporal_validation.SavedValidationTests.test_missing_duplicate_wrong_denominator_and_range_totals_rejected) ... ok
+test_undefined_r2_and_singleton_denominators_supported (test_saved_temporal_validation.SavedValidationTests.test_undefined_r2_and_singleton_denominators_supported) ... ok
+test_valid_aggregate_identities_and_baseline_arithmetic (test_saved_temporal_validation.SavedValidationTests.test_valid_aggregate_identities_and_baseline_arithmetic) ... ok
+test_weighted_subgroup_error_not_simple_average_or_sum (test_saved_temporal_validation.SavedValidationTests.test_weighted_subgroup_error_not_simple_average_or_sum) ... ok
+test_wrong_predictor_or_prediction_detected (test_saved_temporal_validation.SavedValidationTests.test_wrong_predictor_or_prediction_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK

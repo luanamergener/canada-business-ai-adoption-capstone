@@ -1,0 +1,20 @@
+{
+  "aggregate_arithmetic": "VERIFIED_INTERNAL_ONLY",
+  "artifact_replay": "INDEPENDENT_NOT_PREDICT_ONLY",
+  "branch": "codex/pr35-independent-validation",
+  "decision_owners": {
+    "original_script_inventory_and_instruction": "Angelyza / original run producer",
+    "preserved_labels_and_source_mapping": "Carlos / authorized custodian",
+    "protocol_disposition_and_reporting": "Four freeze owners and research team"
+  },
+  "future_disposition": "B_ACCEPT_WITH_EXPLICIT_LIMITATIONS may be considered only after essential arithmetic/mapping verification and documented retrospective-use disposition.",
+  "independent_human_approval_created": false,
+  "main_at_review": "aa2086808e303eb89cfec4a51cd7306f0ce89edc",
+  "observed_utc": "2026-11-10T20:09:46.106165+00:00",
+  "original_row_level_metric_arithmetic": "NOT_INDEPENDENTLY_VERIFIED",
+  "pr": 35,
+  "reason": "Essential authorized label arithmetic and actual source/mapping evidence unavailable; no demonstrated numerical defect found.",
+  "recommendation": "D_HOLD",
+  "reviewed_head": "f03d998ef9ef779be506cdbaacf66f6de414adbe",
+  "scope": "No real prediction/scoring, labels, refit, PR merge/approval, original artifact change or dashboard modification"
+}

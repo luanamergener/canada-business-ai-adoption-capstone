@@ -1,0 +1,28 @@
+{
+  "dashboard_changes": [],
+  "main_at_review": "aa2086808e303eb89cfec4a51cd7306f0ce89edc",
+  "merge_tree_simulation": {
+    "base": "aa2086808e303eb89cfec4a51cd7306f0ce89edc",
+    "branch_moved": false,
+    "clean": true,
+    "head": "f03d998ef9ef779be506cdbaacf66f6de414adbe",
+    "tree": "255568184a2d6cf660ad39a9b7602c3cf9e84987"
+  },
+  "original_receipts_modified": false,
+  "original_result_sha256_unchanged": {
+    "README.md": "3ee100cacc780e05cd600a0ec62a7bb992e5d0c5f20fac025fa0a4408514a9b1",
+    "prediction_execution_record.json": "11a6289d43ada0310e958f40ecd5ea1fd42cf15d986d143b5f3239dc052de9e2",
+    "scoring_receipt.json": "b87c756b4e5d619aa41d7c7781b886c42061f1ec7f2528701f6c9929775815a8",
+    "temporal_baseline_comparisons.csv": "643facdaf9fba6dcf72ecfd6b04a37da830588425bd309d12e87bc1401b8d82e",
+    "temporal_metrics.csv": "8fcfe358836d2476ec63594181a857ac8313bce2fdf3c71b1c1a9e5d01e3e0c6",
+    "temporal_predictions.csv": "253b5b3f59249d848699fbe5c1dcc5635af139ee94230987251160f88213557a"
+  },
+  "original_results_modified": false,
+  "preserved_accepted_hash_count": 93,
+  "reviewed_pr_head": "f03d998ef9ef779be506cdbaacf66f6de414adbe",
+  "validation_source_sha256": {
+    "scripts/run_closure_tests.py": "f1c32140e4b583a761a408f927d05a28d82676a4126f8cedaa33cc7cbc1b5f16",
+    "src/saved_temporal_validation.py": "f6827a82c4e5090ae75d96bf64c14f415e6fea42233e78f54f73cdb9c0e8c1e3",
+    "tests/test_saved_temporal_validation.py": "d8ebbe6818d1a1df33b81f5367392ab98626a9db7927bd4ffdcc2cee2470a3ca"
+  }
+}

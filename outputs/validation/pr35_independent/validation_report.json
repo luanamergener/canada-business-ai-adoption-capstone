@@ -1,0 +1,337 @@
+{
+  "actual_runtime_source_commit_independently_attested": false,
+  "aggregate_metric_validation": {
+    "heterogeneity": {
+      "geography_code": {
+        "group_count": 13,
+        "groups": [
+          {
+            "group": "10",
+            "linear_mae_pp": 10.357953855444308,
+            "linear_r2": -0.7295447443324343,
+            "n": 11,
+            "persistence_mae_gain_pp": 0.10568250819205538
+          },
+          {
+            "group": "11",
+            "linear_mae_pp": 9.153080562136637,
+            "linear_r2": -0.923098469045043,
+            "n": 9,
+            "persistence_mae_gain_pp": -0.030858339914413335
+          },
+          {
+            "group": "12",
+            "linear_mae_pp": 5.452566309004242,
+            "linear_r2": -0.49293352007980973,
+            "n": 10,
+            "persistence_mae_gain_pp": 0.9774336909957579
+          },
+          {
+            "group": "13",
+            "linear_mae_pp": 6.445845374790868,
+            "linear_r2": -0.3821255170694591,
+            "n": 12,
+            "persistence_mae_gain_pp": 0.6874879585424649
+          },
+          {
+            "group": "24",
+            "linear_mae_pp": 7.682485302304568,
+            "linear_r2": -0.6324480802043191,
+            "n": 12,
+            "persistence_mae_gain_pp": 1.6675146976954318
+          },
+          {
+            "group": "35",
+            "linear_mae_pp": 4.58433619325317,
+            "linear_r2": 0.6565279091467737,
+            "n": 13,
+            "persistence_mae_gain_pp": 1.838740729823753
+          },
+          {
+            "group": "46",
+            "linear_mae_pp": 4.446579643461285,
+            "linear_r2": 0.7754622684744701,
+            "n": 12,
+            "persistence_mae_gain_pp": 0.8700870232053823
+          },
+          {
+            "group": "47",
+            "linear_mae_pp": 6.848176058636547,
+            "linear_r2": 0.3682641460463011,
+            "n": 14,
+            "persistence_mae_gain_pp": 0.5875382270777392
+          },
+          {
+            "group": "48",
+            "linear_mae_pp": 7.311011479056336,
+            "linear_r2": 0.4301162665450744,
+            "n": 14,
+            "persistence_mae_gain_pp": 1.2389885209436633
+          },
+          {
+            "group": "59",
+            "linear_mae_pp": 10.887899775553695,
+            "linear_r2": -0.21640632884799182,
+            "n": 13,
+            "persistence_mae_gain_pp": 1.0890233013693802
+          },
+          {
+            "group": "60",
+            "linear_mae_pp": 3.5869425717707766,
+            "linear_r2": -9.881487872817285,
+            "n": 7,
+            "persistence_mae_gain_pp": -2.8297997146279195
+          },
+          {
+            "group": "61",
+            "linear_mae_pp": 6.499304637304689,
+            "linear_r2": -3.6351109156518415,
+            "n": 10,
+            "persistence_mae_gain_pp": -2.9993046373046894
+          },
+          {
+            "group": "62",
+            "linear_mae_pp": 3.87503773222344,
+            "linear_r2": -6.6114508693637895,
+            "n": 9,
+            "persistence_mae_gain_pp": -2.997259954445662
+          }
+        ],
+        "linear_lower_mae_than_persistence": 9,
+        "n_max": 14,
+        "n_min": 7
+      },
+      "industry_code": {
+        "group_count": 16,
+        "groups": [
+          {
+            "group": "11",
+            "linear_mae_pp": 3.054458401335863,
+            "linear_r2": -0.14259935250929434,
+            "n": 12,
+            "persistence_mae_gain_pp": -0.6127917346691967
+          },
+          {
+            "group": "21",
+            "linear_mae_pp": 3.9109098641480378,
+            "linear_r2": 0.45109412775669355,
+            "n": 10,
+            "persistence_mae_gain_pp": -0.5209098641480372
+          },
+          {
+            "group": "23",
+            "linear_mae_pp": 7.206264157346396,
+            "linear_r2": -1.1116946400722671,
+            "n": 12,
+            "persistence_mae_gain_pp": 0.5020691759869367
+          },
+          {
+            "group": "31-33",
+            "linear_mae_pp": 3.5597262008751263,
+            "linear_r2": 0.5512710939377738,
+            "n": 11,
+            "persistence_mae_gain_pp": -0.050635291784217884
+          },
+          {
+            "group": "41",
+            "linear_mae_pp": 4.143129815615183,
+            "linear_r2": 0.38092415793040557,
+            "n": 8,
+            "persistence_mae_gain_pp": -0.2931298156151829
+          },
+          {
+            "group": "44-45",
+            "linear_mae_pp": 8.566063143538798,
+            "linear_r2": -0.31573445693985924,
+            "n": 11,
+            "persistence_mae_gain_pp": 0.3521186746430196
+          },
+          {
+            "group": "48-49",
+            "linear_mae_pp": 5.183952249128041,
+            "linear_r2": -0.26346251531849885,
+            "n": 11,
+            "persistence_mae_gain_pp": -0.10213406730985941
+          },
+          {
+            "group": "51",
+            "linear_mae_pp": 18.95972918487245,
+            "linear_r2": 0.13660241885248425,
+            "n": 5,
+            "persistence_mae_gain_pp": -2.7597291848724517
+          },
+          {
+            "group": "52",
+            "linear_mae_pp": 12.794263990159516,
+            "linear_r2": null,
+            "n": 1,
+            "persistence_mae_gain_pp": -4.6942639901595165
+          },
+          {
+            "group": "53",
+            "linear_mae_pp": 8.008978982499384,
+            "linear_r2": -0.08877959876112085,
+            "n": 7,
+            "persistence_mae_gain_pp": 0.3195924460720434
+          },
+          {
+            "group": "54",
+            "linear_mae_pp": 7.604530183835423,
+            "linear_r2": 0.4582569827181907,
+            "n": 6,
+            "persistence_mae_gain_pp": 3.3621364828312457
+          },
+          {
+            "group": "56",
+            "linear_mae_pp": 3.998786105871784,
+            "linear_r2": -0.2950887661555994,
+            "n": 11,
+            "persistence_mae_gain_pp": 0.8103048032191253
+          },
+          {
+            "group": "62",
+            "linear_mae_pp": 9.854793092808896,
+            "linear_r2": -1.0129615233813682,
+            "n": 10,
+            "persistence_mae_gain_pp": 3.115206907191107
+          },
+          {
+            "group": "71",
+            "linear_mae_pp": 7.39242562927828,
+            "linear_r2": -0.060119286566885144,
+            "n": 8,
+            "persistence_mae_gain_pp": -0.2174256292782797
+          },
+          {
+            "group": "72",
+            "linear_mae_pp": 8.230372795362287,
+            "linear_r2": -1.4767707551615201,
+            "n": 12,
+            "persistence_mae_gain_pp": 0.23629387130437962
+          },
+          {
+            "group": "81",
+            "linear_mae_pp": 9.324828684331843,
+            "linear_r2": -1.284841932027748,
+            "n": 11,
+            "persistence_mae_gain_pp": -0.19755595705911588
+          }
+        ],
+        "linear_lower_mae_than_persistence": 7,
+        "n_max": 12,
+        "n_min": 1
+      }
+    },
+    "implied_aggregate_sst_consistent": true,
+    "label_level_arithmetic_independently_verified": false,
+    "metric_rows": 90,
+    "r2_convention": "1-SSE/SST around each evaluation group mean; undefined for singleton or constant outcomes. R2 is not additive.",
+    "same_group_denominators_all_methods": true,
+    "weighted_mae_and_mse_identities": true
+  },
+  "bundle_inventory_independently_available": false,
+  "bundle_inventory_sha256_reference": "1926225f596416e096d6937b17f5d8261b066f794b9ec61538755a115d6c92b1",
+  "candidate_sha256": "12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040",
+  "cohort_reconciliation": {
+    "already_ineligible_2025": 41,
+    "candidate_domains": 208,
+    "eligible_2025": 167,
+    "excluded_from_eligible_2025": 21,
+    "exclusion_quality_counts": {
+      "E": 11,
+      "F": 10
+    },
+    "expected_prediction_rows": 438,
+    "metadata_domains_observed": 167,
+    "retained": 146
+  },
+  "coverage": {
+    "retained_of_candidate_domains_pct": 70.1923076923077,
+    "retained_of_eligible_pct": 87.42514970059881
+  },
+  "current_private_source_version_and_outcome_mapping_verified": false,
+  "declared_source_commit": "b68a377a0d1d862497e9e55c6769710b1c2056d6",
+  "declared_source_commit_time": "2026-11-10T13:28:54-05:00",
+  "declared_source_tree_matches_frozen_artifacts_and_current_main": true,
+  "label_sha256_reference": "6789c961b971c5cc693a07b6249f46329487072642db69fc0932614aa3ddf976",
+  "mode": "INDEPENDENT_SAVED_ARTIFACT_VALIDATION_NO_REAL_EXECUTION_OR_LABEL_ACCESS",
+  "official_contract": {
+    "classification_verified": "Canonical codes and official labels; classification type74",
+    "measure": "Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026",
+    "release": "2026-05-27T08:30",
+    "table": "33-10-1167-01",
+    "unit": "Percent"
+  },
+  "original_result_sha256": {
+    "README.md": "3ee100cacc780e05cd600a0ec62a7bb992e5d0c5f20fac025fa0a4408514a9b1",
+    "prediction_execution_record.json": "11a6289d43ada0310e958f40ecd5ea1fd42cf15d986d143b5f3239dc052de9e2",
+    "scoring_receipt.json": "b87c756b4e5d619aa41d7c7781b886c42061f1ec7f2528701f6c9929775815a8",
+    "temporal_baseline_comparisons.csv": "643facdaf9fba6dcf72ecfd6b04a37da830588425bd309d12e87bc1401b8d82e",
+    "temporal_metrics.csv": "8fcfe358836d2476ec63594181a857ac8313bce2fdf3c71b1c1a9e5d01e3e0c6",
+    "temporal_predictions.csv": "253b5b3f59249d848699fbe5c1dcc5635af139ee94230987251160f88213557a"
+  },
+  "originals_unchanged": true,
+  "predict_only_or_score_once_executed": false,
+  "prediction_validation": {
+    "by_model": {
+      "linear": {
+        "above_100": 0,
+        "below_zero": 19,
+        "n": 146,
+        "prediction_max": 35.75624935783068,
+        "prediction_min": -3.9788946091175874
+      },
+      "persistence": {
+        "above_100": 0,
+        "below_zero": 0,
+        "n": 146,
+        "prediction_max": 39.2,
+        "prediction_min": 0.0
+      },
+      "training_mean": {
+        "above_100": 0,
+        "below_zero": 0,
+        "n": 146,
+        "prediction_max": 6.371153846153846,
+        "prediction_min": 6.371153846153846
+      }
+    },
+    "byte_identical_replay": true,
+    "maximum_absolute_difference": 0.0,
+    "mode": "INDEPENDENT_TARGET_FREE_SAVED_ARTIFACT_REPLAY_NOT_PREDICT_ONLY",
+    "rows": 438,
+    "segments": 146
+  },
+  "protected_outcomes_accessed": false,
+  "protocol": {
+    "direct_instruction_claim_independently_authenticated": false,
+    "execution_status": "USER_DIRECTED_PROTOCOL_EXCEPTION_NOT_TEAM_APPROVED",
+    "four_member_freeze_established": false,
+    "interpretation": "Retrospective and previously exposed; not established as unseen/prospective. Reconcile the consumed scoring receipt before any further execution.",
+    "no_retrospective_approval_created": true,
+    "readiness_established": false
+  },
+  "recommendation": "HOLD_PENDING_AUTHORIZED_LABEL_ARITHMETIC_AND_SOURCE_MAPPING_VALIDATION",
+  "recomputed_baseline_comparisons": [
+    {
+      "baseline": "persistence",
+      "mae_gain_pp": 0.24805149661997916,
+      "mae_relative_gain_pct": 3.5014520454913427,
+      "model": "linear",
+      "n": 146,
+      "rmse_gain_pp": 0.6832901534885565,
+      "rmse_relative_gain_pct": 6.681354100797854
+    },
+    {
+      "baseline": "training_mean",
+      "mae_gain_pp": 1.8399113490962709,
+      "mae_relative_gain_pct": 21.206647986668823,
+      "model": "linear",
+      "n": 146,
+      "rmse_gain_pp": 3.23924357738146,
+      "rmse_relative_gain_pct": 25.340691771015887
+    }
+  ],
+  "recorded_chronology_internally_consistent": true,
+  "statistical_limit": "Aggregate identities and replay can pass despite wrong labels or a shared scoring defect; no confidence intervals or significance claims established."
+}

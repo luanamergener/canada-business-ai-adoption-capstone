@@ -1,0 +1,42 @@
+{
+  "download_headers": {
+    "33100825": {
+      "content_length": "238328",
+      "content_type": "application/zip",
+      "etag": "\"3a2f8-61a37dab2eb0d\"",
+      "http_status": 200,
+      "last_modified": "Thu, 06 Jun 2024 12:30:54 GMT",
+      "method": "HEAD",
+      "observation_body_requested": false
+    },
+    "33101004": {
+      "content_length": "241496",
+      "content_type": "application/zip",
+      "etag": "\"3af58-6361d3a430140\"",
+      "http_status": 200,
+      "last_modified": "Tue, 27 May 2025 12:30:19 GMT",
+      "method": "HEAD",
+      "observation_body_requested": false
+    },
+    "33101167": {
+      "content_length": "244340",
+      "content_type": "application/zip",
+      "etag": "\"3ba74-6535898abda06\"",
+      "http_status": 200,
+      "last_modified": "Wed, 03 Jun 2026 12:30:43 GMT",
+      "method": "HEAD",
+      "observation_body_requested": false
+    }
+  },
+  "files_sha256": {
+    "33100825_download_locator.json": "b8709fdec7703d853b018c9eed84416dd58c674e17f1928e6263a6f6a942bd81",
+    "33101004_download_locator.json": "d4a6e6952271c7a4d17a489764602f59a5c0bdba026ee0000037ac5fe746e5e8",
+    "33101167_download_locator.json": "22255f6b67eadbcdc884399c7d1e6d760882e5fc793efb5847618734c5cc4156",
+    "cube_metadata.json": "a2744c1b601cf4b73fbd467d5fd85558451546bcc03f850bc3bb58c8f54c80a0"
+  },
+  "private_source_version_authenticated": false,
+  "raw_outcome_zip_downloaded": false,
+  "request_url": "https://www150.statcan.gc.ca/t1/wds/rest/getCubeMetadata",
+  "response_bytes_match_main_metadata": true,
+  "retrieved_utc": "2026-11-10T20:05:40.861600+00:00"
+}

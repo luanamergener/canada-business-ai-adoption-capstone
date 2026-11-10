@@ -1,0 +1,77 @@
+[
+  {
+    "criterion": "V01",
+    "evidence_or_blocker": "Present record hashes, candidate/prediction/aggregate references and declared chronological order are internally consistent. Original bundle inventory and actual runtime attestation remain externally unverified.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V02",
+    "evidence_or_blocker": "Prediction SHA253b5b3f... matches both records; independently reconstructed bytes match exactly.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V03",
+    "evidence_or_blocker": "438 rows,146 unique canonical IDs, exactly3 methods, no duplicates/missing rows; exact frozen/archived ID sets match.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V04",
+    "evidence_or_blocker": "Independent frozen coefficient/development-mean replay has max difference0 and byte-identical output; accepted2025 predictor values match.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V05",
+    "evidence_or_blocker": "3 pooled rows have common146 denominator, valid finite errors, range counts and coherent R2 conventions.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V06",
+    "evidence_or_blocker": "39 geography and48 industry rows cover expected keys/counts; weighted MAE/MSE partitions and cross-method implied SST agree. This is internal consistency only.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V07",
+    "evidence_or_blocker": "Both baseline rows recomputed; persistence MAE relative gain3.50145204549134%, absolute0.248051496619979pp.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V08",
+    "evidence_or_blocker": "No already-authorized controlled original-label environment verified. Need independent preserved-label MAE/RMSE/R2 audit, not another SCORE_ONCE execution.",
+    "status": "BLOCKED"
+  },
+  {
+    "criterion": "V09",
+    "evidence_or_blocker": "Official construct/codes/units and archived IDs verified; actual private source version, original label bytes and outcome mapping not independently authenticated.",
+    "status": "BLOCKED"
+  },
+  {
+    "criterion": "V10",
+    "evidence_or_blocker": "No outcome-derived predictor found and2025 features match; absence of outcome influence on model selection/runtime cannot be established from supplied exposure/access history.",
+    "status": "BLOCKED"
+  },
+  {
+    "criterion": "V11",
+    "evidence_or_blocker": "Recorded chronology, prior preparation exposure, missing readiness/four-member freeze and claimed direct instruction are explicitly disclosed as claims/limitations; no retrospective approvals invented.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V12",
+    "evidence_or_blocker": "Conditional aggregate interpretation supported; unconditional actual temporal accuracy/generalization claims await V08/V09 and retrospective-use decision. No inferential significance established.",
+    "status": "BLOCKED"
+  },
+  {
+    "criterion": "V13",
+    "evidence_or_blocker": "All6 original result/README/receipt hashes unchanged against exact PR head and external input copies; no dashboard changes.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V14",
+    "evidence_or_blocker": "539 Windows safe tests:520 passed/19 skipped;9 new mutation tests; integrated saved-artifact verification passed with93 preserved hashes.",
+    "status": "PASS"
+  },
+  {
+    "criterion": "V15",
+    "evidence_or_blocker": "Frozen four execution modules and model artifacts match declared source/current main; target-free PR34 contract agrees; clean merge-tree simulation without merging.",
+    "status": "PASS"
+  }
+]
