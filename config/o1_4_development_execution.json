@@ -1,0 +1,37 @@
+{
+  "schema": "o1-4-user-authorized-development-execution-v1",
+  "decision": "USER_AUTHORIZED_DEVELOPMENT_RUN_WITH_DOCUMENTED_DEPARTURE",
+  "purpose": "O1.4_nested_OLS",
+  "dataset_version": "development-panel-v1",
+  "years": [
+    2024,
+    2025
+  ],
+  "permitted_models": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "authorization_reference": "Fernando Vera user instruction: DAMO 699 — Execute O1.4 Nested OLS Analysis with Real Development Data, 2026-11-09; explicit instruction to execute and record actual departures, without claiming W1-02 compliance.",
+  "operator": "Fernando Vera (fervera), execution through Codex on his workstation",
+  "runtime_identity": {
+    "host": "THE_PC",
+    "user": "F_ver"
+  },
+  "applicable_protocol_reference": "docs/W1-02_reviewer_evaluation_protocol.md (unchanged)",
+  "w1_02_compliance_verified": false,
+  "independent_signoff_obtained": false,
+  "team_exception_adopted": false,
+  "custodian_acceptance_verified": false,
+  "os_isolation_verified": false,
+  "denied_file_network_checks_performed": false,
+  "protected_temporal_evaluation_authorized": false,
+  "departure": "New development-only fits proceed on explicit user instruction without the independently verified operational readiness required by the unchanged repository procedure. No retrospective or team approval is asserted.",
+  "input_boundary": "Seven explicit SHA-256-verified 2024–2025 inputs only; no directory scanning or protected outcomes. Network used beforehand to retrieve these fixed GitHub objects; this is not an offline runtime.",
+  "limitations": [
+    "Not independent peer reproduction",
+    "No protected temporal evaluation",
+    "User authorization is distinct from team protocol compliance"
+  ]
+}

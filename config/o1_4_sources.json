@@ -1,0 +1,59 @@
+{
+  "schema": "o1-4-source-contract-v1",
+  "source_repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "source_pr": 25,
+  "source_commit": "c31b5be1dce53448431a602132520f420c551b38",
+  "snapshot_root": "data/reference/o1_4/pr25-c31b5be",
+  "dataset_version": "development-panel-v1",
+  "expected_counts": {
+    "primary_AD": 156,
+    "sensitivity_AE": 193
+  },
+  "files": [
+    {
+      "path": "outputs/model_results/development/linear_coefficients.csv",
+      "sha256": "475fa32f751f297b289ccedb9ad01cf2adab848b607aa2a32e7443cda87598e2",
+      "git_blob_sha": "0d1534960d85742bb42c6870847c0c426d107b07"
+    },
+    {
+      "path": "outputs/model_results/development/linear_contrasts.csv",
+      "sha256": "0b77de500eef390bb8569ebfff787b8be292b6e2387f8c4af9f578514bc5065a",
+      "git_blob_sha": "dbe2e98fc4049bdb792acad17e6723ba72e987c4"
+    },
+    {
+      "path": "outputs/model_results/development/linear_group_support.csv",
+      "sha256": "7f2782a7c669c3ff2ae16ca802a816a883cc8672c5fe3c78482e16b52187d391",
+      "git_blob_sha": "3aec389de385d2f4a2f1941abbbced43d87ae981"
+    },
+    {
+      "path": "outputs/model_results/development/sample_membership.csv",
+      "sha256": "620bf18ac56217708af7a57a0597dd3caf8aa65dfaf0c1b8e15db1012ef9e768",
+      "git_blob_sha": "99d95ecfd55fb433b5c7ae0b41c563c598a4a6fc"
+    },
+    {
+      "path": "outputs/model_results/development/linear_residuals.csv",
+      "sha256": "46f9c648bedbfd2b409ad44e28e3b123012a414827565bfbe639bed09d7629c9",
+      "git_blob_sha": "735ea69e4dec7187ba4827b00d664c8b1377323e"
+    },
+    {
+      "path": "outputs/model_results/development/linear_diagnostics.json",
+      "sha256": "3b8cf7697e371ac1035343787b9711e366cf3fb9e7073fe90dd51172d0510482",
+      "git_blob_sha": "5d55e2c7f2fe102726b7cf4e497057aacf99cede"
+    },
+    {
+      "path": "outputs/model_results/development/model_configuration.json",
+      "sha256": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9",
+      "git_blob_sha": "d282fd107fb8f0c41c6b690fe963d1b0d559d874"
+    },
+    {
+      "path": "outputs/model_results/development/manifest.json",
+      "sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+      "git_blob_sha": "722420c34c34c26985b1c51aed21003b79406bdc"
+    },
+    {
+      "path": "docs/fernando_linear_handoff.md",
+      "sha256": "ae629d4e1071ab2fd0b232c6cd9f66484c02d40d20370df607ce1e3b9ea4cae7",
+      "git_blob_sha": "d64350087b7f719bab61c395e06b237f73b2f3d5"
+    }
+  ]
+}
