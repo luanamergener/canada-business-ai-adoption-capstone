@@ -1,0 +1,20 @@
+{
+  "schema": "temporal-assigned-responsibilities-v1",
+  "status": "ASSIGNED_BY_ANGELYZA_NOT_EXECUTION_APPROVAL",
+  "roles": {
+    "Carlos Villarreal": ["2026 label custody", "metadata-only eligibility, exact ID mapping and 21 exclusion confirmation", "private label and prediction handoff", "one-time custodian scoring"],
+    "Luana Mergener": ["frozen model and configuration verification", "target-free prediction generation in the approved runtime"],
+    "Fernando Vera": ["independent operational readiness verification before execution"],
+    "Angelyza Antonio": ["freeze and approval documentation", "dashboard and report integration using approved released results"]
+  },
+  "custody_transfer_completed": false,
+  "private_label_mapping_confirmed": false,
+  "operational_readiness_verified": false,
+  "member_freeze_decisions": {
+    "Carlos Villarreal": null,
+    "Luana Mergener": null,
+    "Fernando Vera": null,
+    "Angelyza Antonio": null
+  },
+  "note": "Task assignments record the user's instruction; no member decision, signoff, transfer or completed control is fabricated. W1-02 remains applicable."
+}
