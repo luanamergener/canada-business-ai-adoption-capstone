@@ -1,0 +1,14 @@
+{
+  "status": "USER_DIRECTED_PROTOCOL_EXCEPTION_NOT_TEAM_APPROVED",
+  "instruction": "Proceed despite pending W1-02 signoffs and freeze approvals.",
+  "recorded_at_utc": "2026-11-10T19:17:06.730396+00:00",
+  "freeze_sha256": "12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040",
+  "bundle_inventory_sha256": "1926225f596416e096d6937b17f5d8261b066f794b9ec61538755a115d6c92b1",
+  "independent_readiness_signoff_established": false,
+  "four_member_freeze_established": false,
+  "labels_read_by_this_script": false,
+  "scoring_performed": false,
+  "prediction_sha256": "253b5b3f59249d848699fbe5c1dcc5635af139ee94230987251160f88213557a",
+  "prediction_rows": 438,
+  "segments": 146
+}

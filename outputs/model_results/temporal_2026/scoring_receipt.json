@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETED",
+  "started_at_utc": "2026-11-10T19:20:35.357079+00:00",
+  "freeze_sha256": "12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040",
+  "prediction_sha256": "253b5b3f59249d848699fbe5c1dcc5635af139ee94230987251160f88213557a",
+  "label_sha256": "6789c961b971c5cc693a07b6249f46329487072642db69fc0932614aa3ddf976",
+  "authorization_basis": "Direct user instruction in this chat",
+  "team_approval_established_by_this_script": false,
+  "completed_at_utc": "2026-11-10T19:20:35.385476+00:00",
+  "segments": 146,
+  "output_sha256": {
+    "temporal_metrics_PRIVATE.csv": "8fcfe358836d2476ec63594181a857ac8313bce2fdf3c71b1c1a9e5d01e3e0c6",
+    "temporal_baseline_comparisons_PRIVATE.csv": "643facdaf9fba6dcf72ecfd6b04a37da830588425bd309d12e87bc1401b8d82e"
+  },
+  "row_level_outcomes_exported": false
+}
