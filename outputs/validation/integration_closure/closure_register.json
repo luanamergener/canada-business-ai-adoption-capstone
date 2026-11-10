@@ -15,18 +15,36 @@
       "merged_at": "2026-11-10T16:26:03Z",
       "sha": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
       "main": "726fa4bf11aedaadb2a73a8c487fef25baed3194"
+    },
+    {
+      "pr": 29,
+      "state": "closed",
+      "merged_at": "2026-11-10T17:53:13Z",
+      "sha": "d30d6d35432d245a874d8b7c765205eb010f5996",
+      "target": "feature/temporal-evaluation-preparation",
+      "target_head": "d30d6d35432d245a874d8b7c765205eb010f5996",
+      "review": [
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29#pullrequestreview-5846668144",
+          "submitted_at": "2026-11-10T17:50:09Z",
+          "body": "Reviewed bc0dbc5. Relative to PR28’s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
+        }
+      ],
+      "main_integrated": false
     }
   ],
   "closed_without_merge": [],
   "remaining_open_technical_prs": [
     28,
-    29,
     30,
     31,
     32
   ],
   "new_prs_created": [],
-  "final_open_technical_pr_count": 5,
+  "final_open_technical_pr_count": 4,
   "final_main": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
   "main_ci": [
     {
@@ -55,7 +73,7 @@
       "merged_at": null,
       "merge_commit": null,
       "head": "6aa9f9e96334d61b290a42e742289ccc48f46828",
-      "base": "codex/temporal-synthetic-ci",
+      "base": "feature/temporal-evaluation-preparation",
       "draft": true,
       "reviews": [],
       "checks": [
@@ -98,13 +116,22 @@
     },
     {
       "number": 29,
-      "state": "open",
-      "merged_at": null,
-      "merge_commit": null,
+      "state": "closed",
+      "merged_at": "2026-11-10T17:53:13Z",
+      "merge_commit": "d30d6d35432d245a874d8b7c765205eb010f5996",
       "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
       "base": "feature/temporal-evaluation-preparation",
-      "draft": true,
-      "reviews": [],
+      "draft": false,
+      "reviews": [
+        {
+          "author": "antonioangelyza",
+          "state": "APPROVED",
+          "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29#pullrequestreview-5846668144",
+          "submitted_at": "2026-11-10T17:50:09Z",
+          "body": "Reviewed bc0dbc5. Relative to PR28’s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
+        }
+      ],
       "checks": [
         {
           "name": "temporal-synthetic",
@@ -181,7 +208,7 @@
       "state": "open",
       "merged_at": null,
       "merge_commit": null,
-      "head": "95bee8eaf69c33fbe8a6fed1fd8e7c9fbd1a7406",
+      "head": "d30d6d35432d245a874d8b7c765205eb010f5996",
       "base": "main",
       "draft": false,
       "reviews": [],
@@ -378,7 +405,6 @@
   ],
   "pending_review_workstreams": [
     28,
-    29,
     30,
     31,
     32
@@ -402,7 +428,6 @@
     32,
     31,
     28,
-    29,
     30
   ],
   "phase3_development": "READY_FOR_INDEPENDENT_ANALYTICAL_REVIEW_OF_INTEGRATED_DEVELOPMENT_EVIDENCE",
@@ -458,5 +483,8 @@
     "No Git mutation or test remained in progress at resume",
     "Final composition evidence had completed but had not yet been appended to this register",
     "PR32 description still needed the synchronized base/head and final evidence links"
-  ]
+  ],
+  "pr29_workstream": "MERGED_AND_VERIFIED_ON_FEATURE_BASE_PENDING_MAIN_INTEGRATION_THROUGH_PR28",
+  "sequence_revision_reason": "Independent exact-head approval enabled deliberate PR29 merge into its existing PR28 feature base, adding dedicated synthetic CI before PR28 implementation review. No accidental target change.",
+  "pr30_current_base": "feature/temporal-evaluation-preparation"
 }
