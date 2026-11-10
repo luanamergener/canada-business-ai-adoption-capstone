@@ -1,0 +1,22 @@
+test_cli_cannot_override_missing_operational_approval (test_o1_4_nested_models.PreparationTests.test_cli_cannot_override_missing_operational_approval) ... ok
+test_execution_denied_before_reads_import_or_output (test_o1_4_nested_models.PreparationTests.test_execution_denied_before_reads_import_or_output) ... ok
+test_existing_real_reference_counts_and_ids (test_o1_4_nested_models.PreparationTests.test_existing_real_reference_counts_and_ids) ... ok
+test_formulas_and_comparison_directions (test_o1_4_nested_models.PreparationTests.test_formulas_and_comparison_directions) ... ok
+test_full_fit_metric_arithmetic_against_published_reference_only (test_o1_4_nested_models.PreparationTests.test_full_fit_metric_arithmetic_against_published_reference_only) ... ok
+test_no_incremental_results_from_missing_model_fits (test_o1_4_nested_models.PreparationTests.test_no_incremental_results_from_missing_model_fits) ... ok
+test_reference_command_is_read_only_and_reports_no_execution (test_o1_4_nested_models.PreparationTests.test_reference_command_is_read_only_and_reports_no_execution) ... ok
+test_restrictions_from_actual_historical_design_terms (test_o1_4_nested_models.PreparationTests.test_restrictions_from_actual_historical_design_terms) ... ok
+test_singular_and_undefined_metric_inputs_fail (test_o1_4_nested_models.PreparationTests.test_singular_and_undefined_metric_inputs_fail) ... ok
+test_unknown_or_duplicate_design_features_fail (test_o1_4_nested_models.PreparationTests.test_unknown_or_duplicate_design_features_fail) ... ok
+test_actual_ids_match_historical_samples (test_o1_4_nested_models.RealOutputTests.test_actual_ids_match_historical_samples) ... ok
+test_actual_m3_matches_immutable_reference (test_o1_4_nested_models.RealOutputTests.test_actual_m3_matches_immutable_reference) ... ok
+test_actual_metric_arithmetic_rank_and_membership (test_o1_4_nested_models.RealOutputTests.test_actual_metric_arithmetic_rank_and_membership) ... ok
+test_actual_output_and_input_hashes (test_o1_4_nested_models.RealOutputTests.test_actual_output_and_input_hashes) ... ok
+test_actual_ten_incremental_comparisons (test_o1_4_nested_models.RealOutputTests.test_actual_ten_incremental_comparisons) ... ok
+test_explicit_departure_record_not_false_compliance (test_o1_4_nested_models.RealOutputTests.test_explicit_departure_record_not_false_compliance) ... ok
+test_user_execution_record_rejects_tampering_and_wrong_identity (test_o1_4_nested_models.RealOutputTests.test_user_execution_record_rejects_tampering_and_wrong_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.435s
+
+OK

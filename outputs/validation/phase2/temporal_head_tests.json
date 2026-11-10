@@ -1,0 +1,50 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal*.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "01-tests.log",
+      "log_sha256": "d9d78a5bacbb3f1af6277fe3d19e69cfc138ccb8b4f8627a99133b909460408b",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 37
+    },
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "src.temporal_candidate_validation",
+        "--check"
+      ],
+      "kind": "metadata",
+      "log": "02-metadata.log",
+      "log_sha256": "4da64f05cc88e26729ec700f02d64c1888260127b28270df3fd3fb79284d8053",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 0
+    }
+  ],
+  "head_branch": "codex/phase2-temporal-hardening",
+  "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+  "independent_human_approval": false,
+  "passed": true,
+  "protected_outcomes_accessed": false,
+  "schema": "phase2-head-verification-v1",
+  "skipped": 0,
+  "temporal_prediction_or_scoring_executed": false,
+  "tests_run": 37
+}

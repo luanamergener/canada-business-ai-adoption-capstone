@@ -1,0 +1,146 @@
+[
+  {
+    "requirement": "Academic temporal requirement",
+    "evidence": "Local proposal pp. 6–8; academic_source.json",
+    "owner": "Team / supervisor",
+    "status": "REQUIRED_IN_AVAILABLE_PROPOSAL",
+    "blocker": "Formal approval/revised scope unverified",
+    "required_action": "Confirm current academic scope; do not silently waive temporal validation"
+  },
+  {
+    "requirement": "Actual 2026 source",
+    "evidence": "PR28 source_confirmation/source_reconciliation.json; table 33101167",
+    "owner": "Carlos / source preparer",
+    "status": "REPORTED_AVAILABLE_NOT_OPENED",
+    "blocker": "Current raw bytes and external label availability not independently authenticated here",
+    "required_action": "Custodian confirms current source/version and private manifest without exposing outcomes"
+  },
+  {
+    "requirement": "Outcome and observation period",
+    "evidence": "Proposal pp. 4,6–7; PR28 source mapping",
+    "owner": "Carlos / four freeze owners",
+    "status": "SPECIFIED_PENDING_ATTESTATION",
+    "blocker": "Cross-year definition and source selection require custodian confirmation",
+    "required_action": "Confirm Q2 2026 past-12-month actual-use Yes percentage, percent units, source coordinate and population"
+  },
+  {
+    "requirement": "Predictors and keys",
+    "evidence": "src/core_model_data.py; draft packet expected_ids",
+    "owner": "Luana / Carlos",
+    "status": "SPECIFIED",
+    "blocker": "Actual authorized feature bundle not mounted in this audit",
+    "required_action": "Confirm geography/industry codes, 2025 Q2 prior adoption, canonical composite transition IDs and feature hash"
+  },
+  {
+    "requirement": "Eligibility and exclusions",
+    "evidence": "temporal_metadata_verification.json",
+    "owner": "Carlos",
+    "status": "ARCHIVED_METADATA_VERIFIED",
+    "blocker": "No independent current private-label mapping attestation",
+    "required_action": "Confirm 167 eligible 2025 =146 retained +21 excluded (11 E,10 F); 41 of208 already ineligible in2025"
+  },
+  {
+    "requirement": "Expected predictions",
+    "evidence": "Three prespecified methods ×146 IDs",
+    "owner": "Luana",
+    "status": "EXPECTATION_ONLY",
+    "blocker": "No real prediction execution",
+    "required_action": "Verify 438 rows only during authorized PREDICT_ONLY; do not report synthetic counts as real results"
+  },
+  {
+    "requirement": "Source provenance / custody",
+    "evidence": "assigned_roles.json; source_reconciliation.json; PR28 comment 6760313348",
+    "owner": "Carlos",
+    "status": "BLOCKED",
+    "blocker": "Custody transfer and independent attestation remain false",
+    "required_action": "Accept custody and pin private-label hash, source mapping and secure evidence reference"
+  },
+  {
+    "requirement": "Frozen artifacts",
+    "evidence": "frozen_artifact_verification.json; candidate source hashes",
+    "owner": "Luana / four owners",
+    "status": "SAVED_DEVELOPMENT_BYTES_VERIFIED",
+    "blocker": "Packet 0f61f6… differs from hardened candidate12d13c…",
+    "required_action": "Review exact final runtime and same freeze packet; do not reuse approvals for old implementation hashes"
+  },
+  {
+    "requirement": "Freeze before outcome exposure",
+    "evidence": "Proposal p.6 acknowledges prior export/availability audits; PR28 preparer reports label access",
+    "owner": "All four owners / independent reviewer",
+    "status": "UNVERIFIED_METHODOLOGICAL_GATE",
+    "blocker": "No four decisions precede preparation access; prior exposure cannot be undone",
+    "required_action": "Document model-selection chronology, actor separation and unscored-versus-unseen limitation; independently decide acceptability without retuning"
+  },
+  {
+    "requirement": "Four member freeze decisions",
+    "evidence": "assigned_roles.json and candidate member_approval_links are null",
+    "owner": "Carlos, Fernando, Angelyza, Luana",
+    "status": "BLOCKED",
+    "blocker": "0 of4 explicit decisions tied to candidate and execution scope",
+    "required_action": "Each member records their own decision; this assistant cannot sign"
+  },
+  {
+    "requirement": "Runtime and isolation",
+    "evidence": "W1-02 protocol; PR28 Sandbox claim/attachment",
+    "owner": "Fernando independent readiness; Carlos custody",
+    "status": "BLOCKED",
+    "blocker": "Actual identity, mounts/ACL, denied paths and positive-baseline network evidence not independently reviewed",
+    "required_action": "Review current exact code/runtime bundle and private controls; record actual independent signoff"
+  },
+  {
+    "requirement": "Temporal code integration",
+    "evidence": "PR28 →PR29 →PR30",
+    "owner": "Independent technical reviewers",
+    "status": "BLOCKED_REVIEW_PENDING",
+    "blocker": "No submitted independent reviews; hardening not on main",
+    "required_action": "Review verified-byte reuse, runtime pins, pre-label validation, fixed receipt and private outputs; merge only when accepted"
+  },
+  {
+    "requirement": "Metrics / baselines",
+    "evidence": "src/temporal_evaluation.py; candidate packet",
+    "owner": "Four freeze owners",
+    "status": "PRESPECIFIED_PENDING_FREEZE",
+    "blocker": "No executed temporal performance",
+    "required_action": "Linear, persistence and development training mean; MAE/RMSE in percentage points, meaningful R², regional/industry support and range flags; no clipping"
+  },
+  {
+    "requirement": "Leakage / selection / coverage",
+    "evidence": "Target-free fields, exact-ID checks, metadata eligibility",
+    "owner": "Independent data/model reviewers",
+    "status": "CODE_CONTROLS_REVIEWED_LIMITED",
+    "blocker": "Source/custody isolation and selection chronology still unverified",
+    "required_action": "Reject outcome-derived features; preserve fixed A–D sample, exclusions, unmatched IDs and denominators; report quality-selection and coverage limits"
+  },
+  {
+    "requirement": "PREDICT_ONLY authorization",
+    "evidence": "Draft execution_record_TEMPLATE.json",
+    "owner": "Authorized team / Luana operator",
+    "status": "BLOCKED",
+    "blocker": "No approved exact-hash runtime-bound prediction record",
+    "required_action": "Authorize prediction separately after custody, mapping, freeze and readiness"
+  },
+  {
+    "requirement": "SCORE_ONCE authorization",
+    "evidence": "Draft record and fixed custodian receipt protocol",
+    "owner": "Authorized team / Carlos scorer",
+    "status": "BLOCKED",
+    "blocker": "No separate scoring approval or approved prediction digest",
+    "required_action": "After authorized predictions, approve hashes and fixed receipt; score once in custodian environment"
+  },
+  {
+    "requirement": "Release of results",
+    "evidence": "Private aggregate output contract",
+    "owner": "Custodian / independent reviewers",
+    "status": "BLOCKED",
+    "blocker": "No real results exist",
+    "required_action": "Review and release only authorized aggregates in a narrowly scoped results PR"
+  },
+  {
+    "requirement": "Legacy all-year metadata handoff",
+    "evidence": "docs/US-03_US-04_acceptance_status.md; phase2 register",
+    "owner": "Fernando supplies / Carlos reconciles / team scope decision",
+    "status": "BLOCKED_EXTERNAL_INPUT_OR_SCOPE",
+    "blocker": "Full actual/planned metadata-only handoff remains pending",
+    "required_action": "Supply reviewed safe metadata or explicitly decide retirement; accepted Q2 panel does not satisfy all-year contract"
+  }
+]

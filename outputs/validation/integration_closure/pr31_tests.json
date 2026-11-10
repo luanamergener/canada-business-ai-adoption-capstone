@@ -1,0 +1,275 @@
+{
+  "schema": "safe-closure-tests-v1",
+  "passed": true,
+  "tests_run": 200,
+  "skipped": 3,
+  "suites": [
+    {
+      "suite": "test_predictive_modeling.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_predictive_modeling.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 39,
+      "skipped": 0,
+      "seconds": 3.461,
+      "log_sha256": "d138687d28e7428b3114f89f2044083dd71df0cba646d64acca96345de8d8db1",
+      "passed": true
+    },
+    {
+      "suite": "test_model_inputs.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_inputs.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 1,
+      "seconds": 3.829,
+      "log_sha256": "df49c29d6a0b8963702ea1e0d4ae8f0c39ba383a9d42ba27b5f94c09f259a8b7",
+      "passed": true
+    },
+    {
+      "suite": "test_model_handoff.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 20,
+      "skipped": 0,
+      "seconds": 6.556,
+      "log_sha256": "764c857a0b21df4f0a56c5df9221abd17b43c623a8ae431ce94baf53bc16033b",
+      "passed": true
+    },
+    {
+      "suite": "test_model_integration.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_model_integration.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 13,
+      "skipped": 0,
+      "seconds": 5.381,
+      "log_sha256": "7e6b9214a311065feba08caaecef1f42dcfac0eedd3d4b5731f9fb494e1ed32d",
+      "passed": true
+    },
+    {
+      "suite": "test_statistical_findings.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_statistical_findings.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 23,
+      "skipped": 0,
+      "seconds": 0.815,
+      "log_sha256": "5719e09ead5dc4f506a38b36f3ddc3a84cefe3519e1438d7b0388f2e80981a8f",
+      "passed": true
+    },
+    {
+      "suite": "test_week3_transitions.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_week3_transitions.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 33,
+      "skipped": 2,
+      "seconds": 5.586,
+      "log_sha256": "1d5857f4d54aa16c890ffca53017e555e9202d846f124a4b79eade49cf52c672",
+      "passed": true
+    },
+    {
+      "suite": "test_state_panel.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_state_panel.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "seconds": 1.062,
+      "log_sha256": "6e25e138e1b050c5d6c92f65dda6ca9290412cfa0478db807a7d9e3b9e8e6a5c",
+      "passed": true
+    },
+    {
+      "suite": "test_panel_handoff.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_panel_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "seconds": 1.381,
+      "log_sha256": "3af40489494e93b6701b052573d6121151999f0431b2b1fd92315c442d51cfdc",
+      "passed": true
+    },
+    {
+      "suite": "test_development_panel_build.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_development_panel_build.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 6,
+      "skipped": 0,
+      "seconds": 0.968,
+      "log_sha256": "a87ef29905c3c71c8fe46c3e3a692e6a3146067e7aed4f59ae76f9f90a80a563",
+      "passed": true
+    },
+    {
+      "suite": "test_visualization_export.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_visualization_export.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 10,
+      "skipped": 0,
+      "seconds": 3.939,
+      "log_sha256": "6fdd1a40bd5c18d5c73eb65bb6e1ed00c969f6c2e4102e4e44bd604a793d63ef",
+      "passed": true
+    },
+    {
+      "suite": "test_development_closure.py",
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_development_closure.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 5,
+      "skipped": 0,
+      "seconds": 1.501,
+      "log_sha256": "22fc3bf20314af9abca08064f7ab592a0210c59120e8f88a9679188478787c3f",
+      "passed": true
+    }
+  ],
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "Pillow": "11.0.0"
+  },
+  "accepted_input_sha256": {
+    "data/processed/cleaned_analytical_dataset.csv": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+    "data/processed/cleaned_analytical_dataset_lineage.csv": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b",
+    "data/processed/cleaned_analytical_dataset_manifest.json": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0",
+    "data/interim/week3_transitions_provisional_v4/development.csv": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e",
+    "data/interim/week3_transitions_provisional_v4/sensitivity_development.csv": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2",
+    "data/interim/week3_transitions_provisional_v4/transition_pairs.csv": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1",
+    "data/reference/week4_modeling/transition_manifest.json": "e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238"
+  },
+  "protected_outcomes_accessed": false,
+  "real_temporal_predictions_or_scores_generated": false,
+  "independent_human_review": false,
+  "execution_authorization_created": false,
+  "tested_file_sha256": {
+    "scripts/run_closure_tests.py": "b991669c5152cf2cd123c3b1551c6884583b9f119ab34cb5cf5c2c7c172c8ef0",
+    "src/main.py": "9e5c1ce46ce7acd6fe942b150209fde24cf7e968daf44a2a6199e489bf7b924f",
+    "src/closure_verification.py": "05b92d754717bf2a82a4be25b22bbe75cee135948f1e2ec6fdeb6fe422b3cf96",
+    "src/predictive_modeling.py": "ac6d9795e5f7020fc418a4d455ff3eaab6c544f6525d55255cc276b931c217b8",
+    "src/core_model_data.py": "87dc8c36268cf0b8fbe97eb92ee6de57c80b1aeed14c11c98d1392fb531c7175",
+    "src/transition_dataset.py": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
+    "src/statistical_analysis.py": "a2b734da26b1751eff830ba761bfe2965090324154e9b3e63033a9678a654ecb",
+    "src/statistical_findings.py": "7a5c0d904d06d8a5438ca7e8d8c427fc346975df2a53bb92877472a92cd2aec2",
+    "src/panel_handoff.py": "cc638bca8a88f3bbd62da17dbe40ec19197bbb15924e9f8ce75883d5032cfd78",
+    "src/build_development_panel.py": "e80adf7eb7ac733e5b97bc0e695f50a0f050f91cd8212205a7b4d5817c8ab6d1",
+    "src/visualization.py": "ebaef703711f1b3609cea862590d4a85bf44cf0713ce9a14b048321f79c665aa",
+    "tests/test_predictive_modeling.py": "f50b1d9efefa5799039ce5c1f0cef64eaf948792902ea0ff3969c054dceddbd3",
+    "tests/test_model_inputs.py": "2f37592e0851e26ec42b1d5e4d89932ad8176b94f108ebbb5d3a156f0157e0f4",
+    "tests/test_model_handoff.py": "312e52e238cd0205294579ffda5068acc0ea6b9b3f9310430eca713e8d337c4f",
+    "tests/test_model_integration.py": "7b40b40eac24d37f2b0cb92991710dd135a3e82c94a23cdce831faddfdb8b155",
+    "tests/test_statistical_findings.py": "eceddea73421f7e5d3850670f81679caa795a6f5ce8133ec0a229f641867833d",
+    "tests/test_week3_transitions.py": "1a3984288689e53cedec36dcd1a4a05a56619d71e7ca542702d28e639d3170c9",
+    "tests/test_state_panel.py": "ea1b779c3dafc1c6ba5e17fc8e3c19a405ef3f5a0d0e749f2b210e185f79a8cb",
+    "tests/test_panel_handoff.py": "2c02fd47ada9bf8e5d05ee65a99d33c292ea351a651d0153497f4420c22b2f45",
+    "tests/test_development_panel_build.py": "5ac3f13fa6833035fcc9cb8e78729ca37b314638f6a62007f7c9c046927c111b",
+    "tests/test_visualization_export.py": "f541914f0b7072e7f73ef8c8d2f502307dd1b3a163996381c8a76d6656d31525",
+    "tests/test_development_closure.py": "1262b66ac2d597a97d1f006c4fe85bb63262fe26a30e31c1d2704a84fdabdfdf"
+  }
+}

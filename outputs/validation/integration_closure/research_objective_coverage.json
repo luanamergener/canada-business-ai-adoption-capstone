@@ -1,0 +1,38 @@
+[
+  {
+    "objective": "O1: Describe comparable adoption gaps and changes, including O1.4 adjusted associations",
+    "source": "Proposal pp.2–3; PR25 and PR27",
+    "method": "Annual/paired A–D and A–E summaries; adjusted OLS contrasts; M0–M3 descriptive in-sample R² increments",
+    "evidence": "outputs/analysis/statistical_findings.csv; o1_4_*.csv; main saved-artifact checks",
+    "result": "Development contributions integrated and saved evidence verified without refitting",
+    "limitations": "Aggregate associations; unequal annual/paired samples; no causal or survey-significance claim; historical W1-02 departure retained",
+    "completion_status": "DEVELOPMENT_INTEGRATED_PENDING_FINAL_ANALYTICAL_REVIEW"
+  },
+  {
+    "objective": "O2: Audit coverage, quality, denominators and predictor availability",
+    "source": "Proposal pp.3–5; US03/US04 acceptance records",
+    "method": "Source catalogue, keyed lineage, quality/missingness rules and safe metadata reconciliation",
+    "evidence": "Accepted 416-row panel/lineage; 93 preservation hashes; archived temporal mapping; US03/US04 acceptance status",
+    "result": "Accepted development bytes preserved; 146/21 archived metadata arithmetic reconciles",
+    "limitations": "No all-year raw-source rebuild or independent historical vintage authentication; legacy full-year handoff pending",
+    "completion_status": "PARTIAL_EXTERNAL_METADATA_OR_EXPLICIT_SCOPE_DECISION_REQUIRED"
+  },
+  {
+    "objective": "O3: Compare baselines and parsimonious predictive models on a later comparable cycle",
+    "source": "Proposal pp.3,6–8; PR25; PR28–30",
+    "method": "Leave-one-region-out development comparison; one frozen 2025→2026 temporal evaluation",
+    "evidence": "1396 saved development predictions; paired primary156/sensitivity193; unapproved temporal packet",
+    "result": "Development artifacts verified; no actual2026 predictions, scores or temporal results produced",
+    "limitations": "Regional holdout is not temporal generalization; repeated segments, quality selection, prior preparation exposure and one temporal test limit inference",
+    "completion_status": "DEVELOPMENT_INTEGRATED_TEMPORAL_BLOCKED"
+  },
+  {
+    "objective": "O4: Examine conditional profiles and translate supported findings into decision guidance",
+    "source": "Proposal pp.3,5–8; existing merged visualization/report material",
+    "method": "Separate Q3 conditional denominators and cautious decision-support interpretation",
+    "evidence": "Existing main Q3 tables/figures and measurement documentation; proposal-reported exploratory clustering",
+    "result": "Existing contributions preserved; no completed clustering analysis was recreated or replaced",
+    "limitations": "No fresh raw-Q3 reproduction or verification of proposal-only clustering; final analytical interpretation and dashboard are outside this technical assignment",
+    "completion_status": "GROUP_ANALYTICAL_VALIDATION_PENDING_DASHBOARD_EXCLUDED"
+  }
+]

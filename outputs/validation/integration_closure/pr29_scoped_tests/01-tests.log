@@ -1,0 +1,19 @@
+test_bad_label_year_key_and_value_rejected (test_temporal_evaluation.TemporalTests.test_bad_label_year_key_and_value_rejected) ... ok
+test_constant_and_single_group_r2_undefined (test_temporal_evaluation.TemporalTests.test_constant_and_single_group_r2_undefined) ... ok
+test_csv_boolean_flags (test_temporal_evaluation.TemporalTests.test_csv_boolean_flags) ... ok
+test_feature_membership_mismatch_rejected (test_temporal_evaluation.TemporalTests.test_feature_membership_mismatch_rejected) ... ok
+test_invalid_coefficient_source_rejected (test_temporal_evaluation.TemporalTests.test_invalid_coefficient_source_rejected) ... ok
+test_metric_arithmetic_and_gain_direction (test_temporal_evaluation.TemporalTests.test_metric_arithmetic_and_gain_direction) ... ok
+test_missing_duplicate_labels_rejected (test_temporal_evaluation.TemporalTests.test_missing_duplicate_labels_rejected) ... ok
+test_missing_duplicate_predictions_rejected (test_temporal_evaluation.TemporalTests.test_missing_duplicate_predictions_rejected) ... ok
+test_near_zero_tolerance_without_clipping (test_temporal_evaluation.TemporalTests.test_near_zero_tolerance_without_clipping) ... ok
+test_no_real_scoring_cli (test_temporal_evaluation.TemporalTests.test_no_real_scoring_cli) ... ok
+test_outcome_column_in_features_rejected (test_temporal_evaluation.TemporalTests.test_outcome_column_in_features_rejected) ... ok
+test_prediction_math_no_clipping_no_mutation (test_temporal_evaluation.TemporalTests.test_prediction_math_no_clipping_no_mutation) ... ok
+test_range_flag_and_nonfinite_prediction_rejected (test_temporal_evaluation.TemporalTests.test_range_flag_and_nonfinite_prediction_rejected) ... ok
+test_training_mean_development_only (test_temporal_evaluation.TemporalTests.test_training_mean_development_only) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK

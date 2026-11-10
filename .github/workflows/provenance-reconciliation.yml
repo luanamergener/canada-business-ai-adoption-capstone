@@ -1,0 +1,71 @@
+name: Development provenance reconciliation
+
+on:
+  pull_request:
+    paths:
+      - "src/provenance_reconciliation.py"
+      - "src/o1_4*.py"
+      - "src/statistical*.py"
+      - "src/transition_dataset.py"
+      - "tests/test_provenance_reconciliation.py"
+      - "tests/test_o1_4*.py"
+      - "tests/test_statistical_findings.py"
+      - "config/provenance_reconciliation_sources.json"
+      - "config/o1_4*.json"
+      - "config/statistical_findings_sources.json"
+      - "data/processed/**"
+      - "data/reference/o1_4/**"
+      - "data/reference/statistical_findings/**"
+      - "data/interim/development_panel_provisional_v1/**"
+      - "data/interim/week3_transitions_provisional_v*/**"
+      - "outputs/analysis/**"
+      - "requirements_provenance.txt"
+      - ".github/workflows/provenance-reconciliation.yml"
+  push:
+    branches:
+      - codex/phase2-provenance
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  saved-provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitattributes
+            /src/
+            /tests/
+            /config/
+            /requirements_provenance.txt
+            /data/processed/
+            /data/reference/o1_4/
+            /data/reference/statistical_findings/
+            /data/interim/development_panel_provisional_v1/
+            /data/interim/week3_transitions_provisional_v3/
+            /data/interim/week3_transitions_provisional_v4/
+            /outputs/analysis/
+            /docs/o1_4_evidence_package.md
+            /reports/statistical_findings.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install provenance dependencies
+        run: python -m pip install -r requirements_provenance.txt
+      - name: Test original O1.4 evidence
+        run: python -B -m unittest discover -s tests -p 'test_o1_4*.py' -v
+      - name: Test statistical findings
+        run: python -B -m unittest discover -s tests -p 'test_statistical_findings.py' -v
+      - name: Test reconciliation boundaries and arithmetic
+        run: python -B -m unittest discover -s tests -p 'test_provenance_reconciliation.py' -v
+      - name: Reconcile saved development evidence
+        run: python -B -m src.provenance_reconciliation --output-dir "$RUNNER_TEMP/provenance-review"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: provenance-review
+          path: ${{ runner.temp }}/provenance-review/provenance_report.json

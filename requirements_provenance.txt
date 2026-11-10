@@ -1,0 +1,6 @@
+# Python 3.13; same numerical versions as the verified closure environment.
+numpy==2.1.3
+pandas==2.2.3
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

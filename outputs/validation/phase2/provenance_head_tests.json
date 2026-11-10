@@ -1,0 +1,89 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_o1_4*.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "01-tests.log",
+      "log_sha256": "ecb26970c03ece23d6397b94661d203f94d99749f49eaa1e35a6b8ed65bf3f96",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 48
+    },
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_statistical_findings.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "02-tests.log",
+      "log_sha256": "61cba6c3e74848c9d0cc7e2f4d3d09e73d77a1dbb5678d98e7197326cf11ae3e",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 23
+    },
+    {
+      "command": [
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_provenance_reconciliation.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "03-tests.log",
+      "log_sha256": "c3deffc543fc6ad67425e645e5795a265b835bf0a9af8f081b2d0e6bbf87cb46",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 6
+    },
+    {
+      "command": [
+        "-B",
+        "-m",
+        "src.provenance_reconciliation",
+        "--output-dir",
+        "C:\\MDA\\2026\\Term 5\\Final_Project\\phase2_evidence\\provenance\\saved_review"
+      ],
+      "kind": "saved_verification",
+      "log": "04-saved_verification.log",
+      "log_sha256": "cccc93aa76b353a42b30f82f22294864b166ea18bb232dcf2c8affdac4a76e60",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 0
+    }
+  ],
+  "head_branch": "codex/phase2-provenance",
+  "head_sha": "6822cdb09c2af856a8306f784ad0768645b8e6f8",
+  "independent_human_approval": false,
+  "passed": true,
+  "protected_outcomes_accessed": false,
+  "schema": "phase2-head-verification-v1",
+  "skipped": 0,
+  "temporal_prediction_or_scoring_executed": false,
+  "tests_run": 77
+}

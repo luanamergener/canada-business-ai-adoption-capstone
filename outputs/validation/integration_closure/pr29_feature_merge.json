@@ -1,0 +1,44 @@
+{
+  "pr": 29,
+  "state": "closed",
+  "merged_at": "2026-11-10T17:53:13Z",
+  "sha": "d30d6d35432d245a874d8b7c765205eb010f5996",
+  "target": "feature/temporal-evaluation-preparation",
+  "target_head": "d30d6d35432d245a874d8b7c765205eb010f5996",
+  "review": [
+    {
+      "author": "antonioangelyza",
+      "state": "APPROVED",
+      "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29#pullrequestreview-5846668144",
+      "submitted_at": "2026-11-10T17:50:09Z",
+      "body": "Reviewed bc0dbc5. Relative to PR28’s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
+    }
+  ],
+  "target_tree": "77775a5de7ecf066c7acd035e332db139996a4be",
+  "matches_locally_tested_tree": true,
+  "synthetic_tests": 28,
+  "main_integrated": false,
+  "post_merge_checks": [
+    {
+      "name": "audit-tests",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869520109/job/130016705246"
+    },
+    {
+      "name": "temporal-synthetic",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869520092/job/130016701249"
+    },
+    {
+      "name": "temporal-synthetic",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869510291/job/130016670491"
+    }
+  ],
+  "pr30_dependency_ancestor_verified": true,
+  "pr30_base_after_retarget": "feature/temporal-evaluation-preparation"
+}

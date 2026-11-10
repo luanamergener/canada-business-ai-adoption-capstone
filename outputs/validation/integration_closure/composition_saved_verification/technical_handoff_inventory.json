@@ -1,0 +1,279 @@
+{
+  "files": [
+    {
+      "path": "data/processed/cleaned_analytical_dataset.csv",
+      "sha256": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a",
+      "rows": 416,
+      "fields": [
+        "GEO",
+        "NAICS",
+        "Year",
+        "actual_use_pct",
+        "actual_quality",
+        "actual_value_state",
+        "source_row_present"
+      ],
+      "verified_unique_keys": [
+        "GEO",
+        "NAICS",
+        "Year"
+      ],
+      "units_and_use": "adoption percent, quality and value state",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/model_results/development/model_comparison.csv",
+      "sha256": "6ee49f2462792eb9bfe9a05da3eb3c4e184b1203f36c243ea6c58b11d1ae68f9",
+      "rows": 8,
+      "fields": [
+        "data_kind",
+        "sample",
+        "model",
+        "group_type",
+        "group_code",
+        "n",
+        "mae_pp",
+        "rmse_pp",
+        "r2",
+        "r2_status",
+        "denominator_basis",
+        "small_group",
+        "mae_reduction_vs_persistence_pp",
+        "rmse_reduction_vs_persistence_pp",
+        "regions_improved",
+        "regions_tied",
+        "regions_worse",
+        "region_denominator",
+        "predictions_below_zero",
+        "predictions_above_100",
+        "predictions_near_zero",
+        "predictions_near_100",
+        "range_tolerance_pp"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "model"
+      ],
+      "units_and_use": "MAE/RMSE in adoption percentage points; R2 dimensionless",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/model_results/development/oof_predictions.csv",
+      "sha256": "a56af7a114cd437af5be15281a80467e90ecfa96da7fddbb22bb248569d8d113",
+      "rows": 1396,
+      "fields": [
+        "data_kind",
+        "sample",
+        "model",
+        "fold_id",
+        "transition_id",
+        "geography_code",
+        "industry_code",
+        "prior_q2_adoption_percent",
+        "observed_percent",
+        "predicted_percent",
+        "residual_pp",
+        "absolute_error_pp",
+        "squared_error_pp2",
+        "prediction_below_zero",
+        "prediction_above_100",
+        "range_tolerance_pp",
+        "prediction_near_zero",
+        "prediction_near_100"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "model",
+        "transition_id"
+      ],
+      "units_and_use": "adoption percent and signed errors in percentage points",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/model_results/development/group_metrics.csv",
+      "sha256": "23d789044820acb487098780c29f873a353ce97f60fab71e208e40a5800ba623",
+      "rows": 264,
+      "fields": [
+        "data_kind",
+        "sample",
+        "model",
+        "group_type",
+        "group_code",
+        "n",
+        "mae_pp",
+        "rmse_pp",
+        "r2",
+        "r2_status",
+        "denominator_basis",
+        "small_group",
+        "mae_reduction_vs_persistence_pp",
+        "rmse_reduction_vs_persistence_pp",
+        "regions_improved",
+        "regions_tied",
+        "regions_worse",
+        "region_denominator",
+        "predictions_below_zero",
+        "predictions_above_100",
+        "predictions_near_zero",
+        "predictions_near_100",
+        "range_tolerance_pp"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "model",
+        "group_type",
+        "group_code"
+      ],
+      "units_and_use": "metrics by geography/industry group; preserve n and undefined R2",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/analysis/o1_4_adjusted_associations.csv",
+      "sha256": "6bd95f7f76299f2270215e50cdc20642d5b1ddf4b0b535477277102a75e64433",
+      "rows": 458,
+      "fields": [
+        "sample",
+        "evidence_id",
+        "kind",
+        "status",
+        "dimension",
+        "first_code",
+        "second_code",
+        "first_label",
+        "second_label",
+        "estimate",
+        "units",
+        "n_fit",
+        "n_first",
+        "n_second",
+        "small_group",
+        "prior_range_overlap",
+        "shared_categories",
+        "priority",
+        "source_file",
+        "source_selector"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "evidence_id"
+      ],
+      "units_and_use": "coefficient/contrast units and reference identities declared in rows",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/analysis/o1_4_sensitivity.csv",
+      "sha256": "6dfdc8ab74338f4efcd4ea870f93e2885b3c06721cdb84a1f28434c5175ff0f9",
+      "rows": 229,
+      "fields": [
+        "evidence_id",
+        "primary_status",
+        "sensitivity_status",
+        "primary_estimate",
+        "sensitivity_estimate",
+        "sensitivity_minus_primary",
+        "units",
+        "direction_changed",
+        "n_primary",
+        "n_sensitivity",
+        "priority",
+        "interpretation_limit"
+      ],
+      "verified_unique_keys": [
+        "evidence_id"
+      ],
+      "units_and_use": "primary/sensitivity comparison; overlapping populations",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/analysis/o1_4_nested_model_metrics.csv",
+      "sha256": "86d02ba620086b160a79cdc0938eb0938381ca7d043b3ac1ce1dbec18887bd6c",
+      "rows": 8,
+      "fields": [
+        "sample",
+        "model",
+        "formula",
+        "predictor_blocks",
+        "n",
+        "parameters",
+        "rank",
+        "residual_df",
+        "sse",
+        "sst",
+        "r2",
+        "adjusted_r2",
+        "sample_ids_sha256",
+        "response_sha256",
+        "fit_role",
+        "warnings"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "model"
+      ],
+      "units_and_use": "in-sample R2 and adjusted R2; dimensionless",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/analysis/o1_4_incremental_r2.csv",
+      "sha256": "1139897d5519f708db82d69b3d686ca31136838ce1ee19248c892c9782808724",
+      "rows": 10,
+      "fields": [
+        "sample",
+        "comparison",
+        "comparison_type",
+        "reduced_model",
+        "expanded_model",
+        "n",
+        "reduced_r2",
+        "expanded_r2",
+        "delta_r2",
+        "variance_explained_percentage_points",
+        "interpretation_limit"
+      ],
+      "verified_unique_keys": [
+        "sample",
+        "comparison"
+      ],
+      "units_and_use": "delta R2 and percentage points of variance explained",
+      "scope": "2024-2025 development evidence"
+    },
+    {
+      "path": "outputs/analysis/statistical_findings.csv",
+      "sha256": "e03945fc8884358c6061f8bb5ea63a202c99364790d26c89ecd88dff30cbec23",
+      "rows": 86,
+      "fields": [
+        "finding_id",
+        "evidence_id",
+        "research_objective",
+        "finding_category",
+        "comparison_type",
+        "metric",
+        "value",
+        "unit",
+        "period",
+        "dimension",
+        "category_code",
+        "category",
+        "quality_regime",
+        "n_eligible",
+        "n_candidates",
+        "population_definition",
+        "source_pr",
+        "source_commit",
+        "source_file",
+        "source_row_selector",
+        "source_sha256",
+        "provisional_status",
+        "interpretation_limit"
+      ],
+      "verified_unique_keys": [
+        "finding_id",
+        "evidence_id"
+      ],
+      "units_and_use": "claim/provenance evidence; do not join one-to-many to segment facts",
+      "scope": "2024-2025 development evidence"
+    }
+  ],
+  "temporal_performance_included": false,
+  "limitations": "Aggregate unweighted segment evidence; no causal or survey-significance claim"
+}
