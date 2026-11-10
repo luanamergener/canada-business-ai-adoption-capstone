@@ -1,0 +1,58 @@
+Created combined Tableau export: review\combined.csv
+Total rows: 421
+family
+actual     418
+changes      1
+planned      1
+reasons      1
+Created distribution chart and backing summary table.
+Created industry/geographic comparisons and backing tables.
+Created quality-composition chart and backing table.
+Created highest-segment charts and backing tables.
+Exported 416 accepted Tableau rows.
+2024: displayed 208/208 A–D estimates.
+2025: displayed 208/208 A–D estimates.
+Created four accepted figure files in review\charts
+Created distribution chart and backing summary table.
+Created industry/geographic comparisons and backing tables.
+Created quality-composition chart and backing table.
+Created highest-segment charts and backing tables.
+Exported 416 accepted Tableau rows.
+2024: displayed 208/208 A–D estimates.
+2025: displayed 208/208 A–D estimates.
+Created four accepted figure files in review\figures
+Created distribution chart and backing summary table.
+Created industry/geographic comparisons and backing tables.
+Created quality-composition chart and backing table.
+Created highest-segment charts and backing tables.
+Exported 416 accepted Tableau rows.
+2024: displayed 195/208 A–D estimates.
+2025: displayed 195/208 A–D estimates.
+Created four accepted figure files in outputs\figures
+Created distribution chart and backing summary table.
+Created industry/geographic comparisons and backing tables.
+Created quality-composition chart and backing table.
+Created highest-segment charts and backing tables.
+Exported 416 provisional Tableau rows.
+2024: displayed 195/208 A–D estimates.
+2025: displayed 195/208 A–D estimates.
+Created four provisional figure files in outputs\figures
+Exported 416 provisional Tableau rows.
+2024: displayed 195/208 A–D estimates.
+2025: displayed 195/208 A–D estimates.
+Created four provisional figure files in outputs\figures
+test_combined_preserves_panel_national_and_q3_release_scopes (test_visualization_export.CanonicalWorkflowTests.test_combined_preserves_panel_national_and_q3_release_scopes) ... ok
+test_custom_output_contains_all_q2_tables_and_no_default_writes (test_visualization_export.CanonicalWorkflowTests.test_custom_output_contains_all_q2_tables_and_no_default_writes) ... ok
+test_default_loader_uses_canonical_without_interim_fallback (test_visualization_export.CanonicalWorkflowTests.test_default_loader_uses_canonical_without_interim_fallback) ... ok
+test_verified_release_drives_all_q2_captions_and_summaries (test_visualization_export.Q2ReleaseOutputTests.test_verified_release_drives_all_q2_captions_and_summaries) ... ok
+test_explicit_canonical_paths_and_recorded_status (test_visualization_export.ReleaseManifestTests.test_explicit_canonical_paths_and_recorded_status) ... ok
+test_missing_or_contradictory_manifest_fails (test_visualization_export.ReleaseManifestTests.test_missing_or_contradictory_manifest_fails) ... ok
+test_provisional_crlf_and_frozen_exact_bytes (test_visualization_export.ReleaseManifestTests.test_provisional_crlf_and_frozen_exact_bytes) ... ok
+test_workflow_creates_fresh_export (test_visualization_export.TableauExportTests.test_workflow_creates_fresh_export) ... ok
+test_week4_loader_preserves_quality_and_zeros (test_visualization_export.Week4ExportTests.test_week4_loader_preserves_quality_and_zeros) ... ok
+test_week4_sources_and_response_labels (test_visualization_export.Week4ExportTests.test_week4_sources_and_response_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.715s
+
+OK

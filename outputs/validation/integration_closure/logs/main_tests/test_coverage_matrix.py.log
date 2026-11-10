@@ -1,0 +1,29 @@
+test_E_available_only_for_sensitivity (test_coverage_matrix.ClassificationTests.test_E_available_only_for_sensitivity) ... ok
+test_F_is_unreliability_not_confidentiality (test_coverage_matrix.ClassificationTests.test_F_is_unreliability_not_confidentiality) ... ok
+test_absent_row_cannot_contain_evidence (test_coverage_matrix.ClassificationTests.test_absent_row_cannot_contain_evidence) ... ok
+test_invalid_or_unexpected_source_evidence_fails (test_coverage_matrix.ClassificationTests.test_invalid_or_unexpected_source_evidence_fails) ... ok
+test_unavailable_is_distinct_from_absent (test_coverage_matrix.ClassificationTests.test_unavailable_is_distinct_from_absent) ... ok
+test_valid_zero_retained_and_not_missing (test_coverage_matrix.ClassificationTests.test_valid_zero_retained_and_not_missing) ... ok
+test_complete_grid_and_structural_absence_without_fabrication (test_coverage_matrix.GridTests.test_complete_grid_and_structural_absence_without_fabrication) ... ok
+test_duplicate_source_key_rejected (test_coverage_matrix.GridTests.test_duplicate_source_key_rejected) ... ok
+test_heatmap_has_624_cells_and_denominator_notes (test_coverage_matrix.GridTests.test_heatmap_has_624_cells_and_denominator_notes) ... ok
+test_metadata_membership_drift_rejected (test_coverage_matrix.GridTests.test_metadata_membership_drift_rejected) ... ok
+test_missing_source_row_explicit_but_snapshot_must_fail (test_coverage_matrix.GridTests.test_missing_source_row_explicit_but_snapshot_must_fail) ... ok
+test_mixed_heatmap_semantics_at_geography_industry_year_positions (test_coverage_matrix.GridTests.test_mixed_heatmap_semantics_at_geography_industry_year_positions) ... ok
+test_modified_value_or_classification_detected (test_coverage_matrix.GridTests.test_modified_value_or_classification_detected) ... ok
+test_national_totals_marginal_categories_and_other_responses_excluded (test_coverage_matrix.GridTests.test_national_totals_marginal_categories_and_other_responses_excluded) ... ok
+test_observation_outside_universe_rejected (test_coverage_matrix.GridTests.test_observation_outside_universe_rejected) ... ok
+test_raw_directory_cannot_be_output_target (test_coverage_matrix.GridTests.test_raw_directory_cannot_be_output_target) ... ok
+test_semantic_checks_detect_wrong_position_color_label_and_tooltip (test_coverage_matrix.GridTests.test_semantic_checks_detect_wrong_position_color_label_and_tooltip) ... ok
+test_wrong_year_and_units_rejected (test_coverage_matrix.GridTests.test_wrong_year_and_units_rejected) ... ok
+test_changed_estimate_with_updated_inventory_rejected_before_parsing (test_coverage_matrix.SourceIntegrationTests.test_changed_estimate_with_updated_inventory_rejected_before_parsing) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+test_changed_input_hash_rejected (test_coverage_matrix.SourceIntegrationTests.test_changed_input_hash_rejected) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+test_delivered_csv_and_svg_semantically_match_original_sources (test_coverage_matrix.SourceIntegrationTests.test_delivered_csv_and_svg_semantically_match_original_sources) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+test_export_round_trip_and_deterministic_outputs (test_coverage_matrix.SourceIntegrationTests.test_export_round_trip_and_deterministic_outputs) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+test_modified_inventory_alone_rejected (test_coverage_matrix.SourceIntegrationTests.test_modified_inventory_alone_rejected) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+test_original_snapshot_totals_and_zeros (test_coverage_matrix.SourceIntegrationTests.test_original_snapshot_totals_and_zeros) ... skipped 'Set CAPSTONE_SOURCE_ROOT for source integration checks'
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.040s
+
+OK (skipped=6)
