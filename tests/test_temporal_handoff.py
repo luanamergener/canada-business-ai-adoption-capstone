@@ -132,4 +132,48 @@ class FileHandoffTests(unittest.TestCase):
         self.predict()
         with self.assertRaisesRegex(ValueError,'fresh'):self.predict()
 
+    def test_complete_runtime_modules_are_pinned(self):
+        self.assertEqual(set(h.implementation_hashes()),
+                         {'temporal_handoff.py','temporal_evaluation.py','core_model_data.py','__init__.py'})
+        packet=json.loads(self.freeze.read_bytes())
+        packet['implementation_sha256']['core_model_data.py']='0'*64
+        self.freeze.write_bytes(h.json_bytes(packet));self.record['freeze_sha256']=t.sha(self.freeze.read_bytes())
+        self.pred_record.write_bytes(h.json_bytes(self.record))
+        with self.assertRaisesRegex(ValueError,'Implementation'):self.predict()
+
+    def test_predictions_use_the_verified_bytes_without_reopening(self):
+        original=h.read_exact
+        def mutate_after_verification(path,expected):
+            raw=original(path,expected)
+            if Path(path).name=='linear_coefficients.csv':
+                rows=h.csv_rows(raw)
+                for row in rows:
+                    if row['term']=='intercept':row['estimate']='99'
+                Path(path).write_bytes(h.csv_bytes(rows))
+            return raw
+        with patch.object(h,'read_exact',side_effect=mutate_after_verification):self.predict()
+        rows=h.csv_rows((self.pred_out/'temporal_predictions.csv').read_bytes())
+        self.assertEqual(float(rows[0]['predicted_percent']),-2)
+
+    def test_nonfinite_prediction_stops_before_receipt_or_label_access(self):
+        self.score_setup()
+        path=self.pred_out/'temporal_predictions.csv';rows=h.csv_rows(path.read_bytes())
+        rows[0]['predicted_percent']='nan';path.write_bytes(h.csv_bytes(rows,h.PREDICTION_FIELDS))
+        record=json.loads(self.score_record.read_bytes());record['prediction_sha256']=t.sha(path.read_bytes())
+        self.score_record.write_bytes(h.json_bytes(record));self.labels.unlink()
+        with self.assertRaisesRegex(ValueError,'Invalid prediction/tolerance'):self.score()
+        self.assertFalse(self.receipt.exists())
+
+    def test_private_label_path_inside_checkout_is_rejected_before_open(self):
+        self.score_setup();self.labels=h.ROOT/'never-opened-test-labels.csv'
+        with self.assertRaisesRegex(ValueError,'Private labels'):self.score()
+        self.assertFalse(self.receipt.exists())
+
+    def test_unexpected_frozen_source_path_is_rejected(self):
+        packet=json.loads(self.freeze.read_bytes())
+        packet['source_sha256']['../unexpected.csv']='0'*64
+        self.freeze.write_bytes(h.json_bytes(packet));self.record['freeze_sha256']=t.sha(self.freeze.read_bytes())
+        self.pred_record.write_bytes(h.json_bytes(self.record))
+        with self.assertRaisesRegex(ValueError,'file inventory'):self.predict()
+
 if __name__=='__main__':unittest.main()

@@ -193,12 +193,17 @@ def main(argv=None):
     verify.add_argument("--config", type=Path, default=ROOT / "config/week4_model_configuration.json")
     verify.add_argument("--result-dir", type=Path, default=ROOT / "outputs/model_results/development")
     verify.add_argument("--expected-acceptance-sha256", default=ACCEPTANCE_SHA256)
+    closure = commands.add_parser("verify-closure", help="Verify saved development integration; no refitting or temporal execution")
+    closure.add_argument("--output-dir", type=Path, required=True)
     for role, path in INPUTS.items():
         verify.add_argument("--" + role.replace("_", "-"), type=Path, default=ROOT / path)
     args = parser.parse_args(argv)
     try:
         if args.command == "synthetic-demo":
             report = synthetic_demo(args.output_dir)
+        elif args.command == "verify-closure":
+            from .closure_verification import verify_closure
+            report = verify_closure(args.output_dir)
         else:
             report = verify_development(inputs={role: getattr(args, role) for role in INPUTS},
                                         config_path=args.config, result_dir=args.result_dir, output_dir=args.output_dir,

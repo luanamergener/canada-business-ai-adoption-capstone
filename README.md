@@ -210,3 +210,12 @@ The dependent W1-02 implementation reconstructs the 156 primary 2024->2025 devel
 Public outputs are under `outputs/core/`, with development data and target-free temporal features in the dedicated `model_package/`. Restricted 2026 labels must be written outside all Git working trees, never committed or displayed in notebook outputs. **Actual model selection remains blocked pending a verified isolated runtime and separate label custody.** W1-01's existing all-year coverage data and Git history already contain published 2026 rates; this workspace cannot establish target inaccessibility. No W1-02 modeling or temporal scoring is performed.
 
 The [reviewer-controlled evaluation protocol](docs/W1-02_reviewer_evaluation_protocol.md) describes proposed custody arrangements, a minimal offline runtime and reproducible denied-file/network checks under the model-running identity. Carlos has not accepted label custody; the custodian and environment operator require explicit agreement. The protocol clarifies baseline compatibility and recorded later-task responsibilities without reassigning evaluation to Carlos. `python -B -m src.core_runtime` prepares the allowlisted transfer bundle; it does not establish isolation. Unapproved policy templates fail closed, and no selection authorization is generated automatically.
+# Safe technical closure verification
+
+The integrated development verification command, pinned environment, focused CI,
+preservation inventory and remaining human gates are documented in
+[docs/technical_closure.md](docs/technical_closure.md). Run
+`python -B -m src.main verify-closure --output-dir ../closure-artifact-evidence`
+with a fresh destination to verify saved 2024-2025 evidence without refitting or
+temporal execution.
+

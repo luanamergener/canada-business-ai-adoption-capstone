@@ -113,6 +113,24 @@ def metric_row(rows, model, dimension='pooled', group='all'):
             'above_100_count':sum(r['prediction_above_100'] for r in rows)}
 
 
+def validate_prediction(row):
+    """Validate a prediction independently of any real or invented label."""
+    require(row['sample']=='primary_AD' and str(row['predictor_year'])=='2025' and str(row['target_year'])=='2026',
+            'Prediction scope differs')
+    require(row['geography_code'] in GEO and row['industry_code'] in INDUSTRY, 'Invalid prediction category')
+    require(row['transition_id']==f"core:{row['geography_code']}:{row['industry_code']}:2025:2026", 'Prediction ID differs')
+    percentage(row['prior_q2_adoption_percent'])
+    predicted=float(row['predicted_percent']); tolerance=float(row['range_tolerance_pp'])
+    require(math.isfinite(predicted) and math.isfinite(tolerance) and tolerance>=0,'Invalid prediction/tolerance')
+    def boolean(value):
+        require(value in (True,False,'True','False'), 'Invalid Boolean range flag')
+        return value is True or value=='True'
+    below=predicted < -tolerance; above=predicted > 100+tolerance
+    require(boolean(row['prediction_below_zero'])==below and boolean(row['prediction_above_100'])==above,
+            'Prediction range flag differs')
+    return predicted, below, above
+
+
 def score_predictions(predictions, labels, expected_ids):
     """Pure scorer for the authorized label-custodian session, not model selection.
 
@@ -139,18 +157,8 @@ def score_predictions(predictions, labels, expected_ids):
         require(key in expected and key not in seen, 'Unexpected or duplicate prediction')
         seen.add(key)
         label=label_index[key[0]]
-        require(row['sample']=='primary_AD' and str(row['predictor_year'])=='2025' and str(row['target_year'])=='2026',
-                'Prediction scope differs')
+        predicted, below, above = validate_prediction(row)
         require(all(row[c]==label[c] for c in ('geography_code','industry_code')), 'Prediction key differs')
-        percentage(row['prior_q2_adoption_percent'])
-        predicted=float(row['predicted_percent']); tolerance=float(row['range_tolerance_pp'])
-        require(math.isfinite(predicted) and math.isfinite(tolerance) and tolerance>=0,'Invalid prediction/tolerance')
-        def boolean(v):
-            require(v in (True,False,'True','False'), 'Invalid Boolean range flag')
-            return v is True or v=='True'
-        below=predicted < -tolerance; above=predicted > 100+tolerance
-        require(boolean(row['prediction_below_zero'])==below and boolean(row['prediction_above_100'])==above,
-                'Prediction range flag differs')
         observed=label['observed_percent']
         scored.append({**row,'observed_percent':observed,'error_pp':predicted-observed,
                        'prediction_below_zero':below,'prediction_above_100':above})

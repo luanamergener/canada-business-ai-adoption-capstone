@@ -17,12 +17,20 @@ import platform
 import tempfile
 
 from . import temporal_evaluation as t
+from . import core_model_data
 from .core_model_data import TEST_FIELDS, validate_rows
 
 ROOT=Path(__file__).resolve().parents[1]
 MEMBERS=('Carlos Villarreal','Fernando Vera','Angelyza Antonio','Luana Mergener')
 PREDICTION_FIELDS=(*TEST_FIELDS,'sample','model','predicted_percent','prediction_below_zero',
                    'prediction_above_100','range_tolerance_pp')
+
+
+def implementation_hashes():
+    """Pin all project modules imported by the deployed prediction/scoring code."""
+    paths = (Path(__file__), Path(t.__file__), Path(core_model_data.__file__),
+             Path(__file__).with_name('__init__.py'))
+    return {path.name: t.sha(path.read_bytes()) for path in paths}
 
 
 def json_bytes(value):
@@ -104,8 +112,7 @@ def prepare(*,result_dir,feature_path,package_manifest,panel_path,output_dir):
             'expected_ids':sorted(r['transition_id'] for r in rows),
             'range_tolerance_pp':1e-10,'prediction_clipping':False,
             'development_training_mean_percent':t.training_mean(csv_rows((result_dir/'linear_residuals.csv').read_bytes())),
-            'implementation_sha256':{'temporal_handoff.py':t.sha(Path(__file__).read_bytes()),
-                                     'temporal_evaluation.py':t.sha(Path(t.__file__).read_bytes())},
+            'implementation_sha256':implementation_hashes(),
             'custodian_test_eligibility_confirmed':False,'member_approval_links':{m:None for m in MEMBERS},
             'operational_readiness_verified':False,'outcomes_accessed':False,'predictions_generated':False,
             'note':'Candidate freeze only; review eligibility, exact hashes, implementation and execution arrangement.'}
@@ -139,8 +146,7 @@ def authorize(record_path,expected_record_hash,freeze_path,phase):
               and frozen['expected_test_count']==146 and len(frozen['expected_ids'])==146
               and len(set(frozen['expected_ids']))==146 and frozen['range_tolerance_pp']==1e-10
               and frozen['prediction_clipping'] is False,'Frozen scope differs')
-    t.require(frozen['implementation_sha256']=={'temporal_handoff.py':t.sha(Path(__file__).read_bytes()),
-              'temporal_evaluation.py':t.sha(Path(t.__file__).read_bytes())},'Implementation changed after freeze')
+    t.require(frozen['implementation_sha256']==implementation_hashes(),'Implementation changed after freeze')
     return record,frozen
 
 
@@ -149,9 +155,12 @@ def predict(*,record_path,record_sha256,freeze_path,feature_path,result_dir,outp
     features=csv_rows(read_exact(feature_path,frozen['feature_sha256']),TEST_FIELDS)
     result_dir=Path(result_dir)
     # Re-verify every pinned development artifact used for predictions.
-    for name,digest in frozen['source_sha256'].items():read_exact(result_dir/name,digest)
-    coefficients=csv_rows((result_dir/'linear_coefficients.csv').read_bytes())
-    mean=t.training_mean(csv_rows((result_dir/'linear_residuals.csv').read_bytes()))
+    expected={'manifest.json','model_configuration.json','linear_coefficients.csv','linear_residuals.csv'}
+    t.require(set(frozen['source_sha256'])==expected,'Frozen development file inventory differs')
+    sources={name:read_exact(result_dir/name,digest) for name,digest in frozen['source_sha256'].items()}
+    # Parse the bytes that were verified, rather than reopening mutable files.
+    coefficients=csv_rows(sources['linear_coefficients.csv'])
+    mean=t.training_mean(csv_rows(sources['linear_residuals.csv']))
     t.require(mean==frozen['development_training_mean_percent'],'Frozen training mean differs')
     rows=t.predict_frozen(features,coefficients,mean,frozen['expected_ids'],frozen['range_tolerance_pp'])
     raw=csv_bytes(rows,PREDICTION_FIELDS)
@@ -175,6 +184,7 @@ def score(*,record_path,record_sha256,freeze_path,prediction_path,label_path,rec
     receipt=Path(receipt_path).absolute();dest=Path(output_dir).absolute()
     t.require(not receipt.resolve().is_relative_to(ROOT) and not dest.resolve().is_relative_to(ROOT),
               'Custodian receipt and results must stay outside repository')
+    t.require(not Path(label_path).resolve().is_relative_to(ROOT),'Private labels must stay outside repository')
     t.require(isinstance(record.get('scoring_receipt_path'),str) and
               Path(record['scoring_receipt_path']).resolve()==receipt.resolve(),
               'Use the fixed custodian receipt path in the reviewed record')
@@ -186,6 +196,7 @@ def score(*,record_path,record_sha256,freeze_path,prediction_path,label_path,rec
                   'Scoring destination overlaps input')
     seen_features={}
     for row in predictions:
+        t.validate_prediction(row)
         feature={k:row[k] for k in TEST_FIELDS}
         validate_rows([feature],TEST_FIELDS,(2025,2026))
         t.require(row['sample']=='primary_AD','Prediction sample differs')
