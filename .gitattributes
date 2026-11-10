@@ -1,7 +1,10 @@
 # Preserve exact bytes for files referenced by SHA-256 execution provenance.
 /src/coverage_matrix.py -text
 /config/W1-01_approved_inputs.json -text
-/outputs/coverage/* -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/tables/coverage_matrix.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/figures/coverage_heatmap.svg -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/validation/q2_coverage_reconciliation.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/validation/q2_coverage_manifest.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /src/core_transitions.py -text
 /src/core_model_data.py -text
 /src/core_runtime.py -text

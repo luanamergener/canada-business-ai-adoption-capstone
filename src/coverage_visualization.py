@@ -391,7 +391,7 @@ def run_coverage_visualization(*,source_root,w1_reference=None,quality_reference
     dependencies=validate_dependencies(dependency_manifest or ROOT/'dependency_manifest.json')
     style=Path(visual_standards) if visual_standards else ROOT/'docs/visual_standards.md'
     if digest(style)!=STYLE_SHA256:raise ValueError('Review changed visual standards before plotting')
-    reference_path=Path(w1_reference) if w1_reference else ROOT/'outputs/coverage/coverage_reconciliation.json'
+    reference_path=Path(w1_reference) if w1_reference else ROOT/'outputs/validation/q2_coverage_reconciliation.json'
     reference=read_reference(reference_path)
     registry=audit.source_registry();collectors=[];sources=[]
     for table,c in sorted(registry.items()):
@@ -457,7 +457,7 @@ def _write_coverage_outputs(output,adoption,profiles,summary,dependencies,source
         'quality_reconciliation':quality_check,'figures':figures,'missing_estimate_rows':missing,
         'actual_use_heatmap_redrawn':False,'PDF_generated':False,'protected_observation_files_opened':0,
         'source_rates_exported':False,'category_harmonization_performed':False,
-        'existing_artifacts':['outputs/coverage/coverage_heatmap.svg','outputs/figures/coverage_figures.pdf'],
+        'existing_artifacts':['outputs/figures/coverage_heatmap.svg','outputs/figures/coverage_figures.pdf'],
         'existing_artifact_repository':'https://github.com/luanamergener/canada-business-ai-adoption-capstone',
         'module_sha256':digest(__file__),'table_sha256':{name:digest(tables/name) for name in list(products)+['coverage_findings.md']}}
     (tables/'coverage_manifest.json').write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n',encoding='utf-8')
