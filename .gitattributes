@@ -25,3 +25,26 @@
 /docs/statistical_findings.md text eol=lf
 /reports/statistical_findings.md text eol=lf
 /outputs/analysis/statistical_findings.csv -text
+
+# Week 4: preserve provenance bytes across platforms; PDF uses binary diffs.
+/src/predictive_modeling.py text eol=lf
+/tests/test_predictive_modeling.py text eol=lf
+/tests/test_model_inputs.py text eol=lf
+/tests/test_model_handoff.py text eol=lf
+/config/week4_model_configuration.json text eol=lf
+/scripts/verify_development_handoff.py text eol=lf
+/scripts/render_handoff_charts.py text eol=lf
+/scripts/build_handoff_summary_pdf.py text eol=lf
+/outputs/model_results/development/** -text
+/outputs/model_results/week4_synthetic_demo/** -text
+/outputs/validation/week4_modeling/** -text
+/outputs/model_results/development/presentation/Linear_Handoff_Visual_Summary.pdf binary
+
+/data/reference/week4_modeling/transition_manifest.json -text
+/data/reference/week4_modeling/transition_findings.md -text
+
+/docs/fernando_linear_handoff.md text eol=lf
+/outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json -text
+/docs/temporal_review/evidence/** -text
+/scripts/reconcile_temporal_metadata.py text eol=lf
+/docs/temporal_review/source_confirmation/** -text

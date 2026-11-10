@@ -1,0 +1,88 @@
+{
+  "status": "PASSED_DEVELOPMENT_MODELS_AND_FERNANDO_HANDOFF",
+  "tests_run": 71,
+  "tests_passed": 71,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "test_command": "python -B -m unittest discover -s tests -p 'test*model*.py' -v",
+  "accepted_integration_environment": "Explicit frozen 2024-2025 paths and reviewed accepted-manifest digest supplied",
+  "ci_style_without_accepted_integration_paths": {
+    "tests_run": 71,
+    "tests_passed": 70,
+    "tests_skipped": 1,
+    "reason": "Explicit accepted-input integration files/digest not supplied."
+  },
+  "module_sha256": "ac6d9795e5f7020fc418a4d455ff3eaab6c544f6525d55255cc276b931c217b8",
+  "configuration_sha256": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "python": "3.13.5",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "real_data_fitted": true,
+  "protected_outcomes_accessed": false,
+  "sample_counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "full_linear_fit_count": 2,
+  "independent_checks": {
+    "status": "PASSED",
+    "metric_rows_checked": 272,
+    "contrasts_checked": 396,
+    "full_fit_rows_checked": 349,
+    "prediction_rows_checked": 1396,
+    "independent_cv_predictions_checked": 1396,
+    "independent_ridge_inner_fits_checked": 936,
+    "output_hashes_checked": 20,
+    "independent_implementation": "Manual NumPy OLS and penalized normal equations; full nested regional validation; no sklearn/modeling-module import",
+    "optional_statsmodels_checks": {
+      "version": "0.14.4",
+      "primary_AD": "coefficients, leverage, studentized residuals, Cook and all VIFs agree",
+      "sensitivity_AE": "coefficients, leverage, studentized residuals, Cook and all VIFs agree"
+    },
+    "protected_outcomes_accessed": false
+  },
+  "numeric_csv_reproduction": "All ten analytical CSVs were byte-identical on the second development run.",
+  "source_checkout_head_unchanged": "823a9e27f6ee33b9662336592af6ae3ba7c9ed5b",
+  "git_actions": {
+    "commit": false,
+    "push": false,
+    "merge": false
+  },
+  "teammate_files_changed": false,
+  "proposal_code_recovery_required": false,
+  "proposal_implementation_reproduced": false,
+  "remaining": [
+    "Normal peer review",
+    "Update existing PR when Luana chooses",
+    "Shared main.py and report/dashboard integration"
+  ],
+  "github_ci": "Updated local code has not been pushed or run on GitHub Actions.",
+  "visual_review": {
+    "figures": 5,
+    "png_dpi": 300,
+    "pdf_pages_visually_inspected": 6,
+    "source_figure_minimum_font_pt": 11,
+    "pdf_minimum_effective_figure_font_pt": 8.75925925925926
+  },
+  "review_changes_leave_numerical_csvs_unchanged": true,
+  "figure_rendering": {
+    "dpi": 300,
+    "figure_size_inches": [
+      11,
+      8
+    ],
+    "matplotlib_version": "3.10.0",
+    "minimum_font_pt": 11
+  },
+  "git_export_fix": {
+    "svg_trailing_spaces_removed": true,
+    "pdf_bytes_unchanged": true,
+    "pdf_binary_attribute": "/outputs/model_results/development/presentation/Linear_Handoff_Visual_Summary.pdf binary",
+    "pager_disabled_for_diff_checks": true,
+    "analytical_csvs_and_pngs_unchanged": true
+  }
+}
