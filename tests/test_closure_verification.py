@@ -73,5 +73,19 @@ class IntegrationTests(unittest.TestCase):
             with patch('sys.stderr'), self.assertRaises(SystemExit):
                 shared.main(['verify-closure','--output-dir',temporary,'--labels','never-read'])
 
+    def test_stale_temporal_candidate_is_rejected_without_execution(self):
+        original=c.sha
+        changed={}
+        def simulated_code_change(raw):
+            digest=original(raw)
+            module=(c.ROOT/'src/core_model_data.py').read_bytes()
+            if raw==module:
+                changed['checked']=True
+                return '0'*64
+            return digest
+        with patch.object(c,'sha',side_effect=simulated_code_change):
+            with self.assertRaisesRegex(ValueError,'implementation pins'):c.verify_temporal_candidate()
+        self.assertTrue(changed['checked'])
+
 
 if __name__=='__main__':unittest.main()

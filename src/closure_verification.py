@@ -176,6 +176,44 @@ def verify_nested():
             "reference": nested.preparation_status(), "models_fitted": False}
 
 
+def verify_temporal_candidate():
+    """Inspect draft metadata/code hashes only; no features, labels or execution."""
+    directory = ROOT / "outputs/validation/technical_closure/temporal_candidate"
+    raw = (directory / "temporal_bound_freeze.json").read_bytes()
+    packet = json.loads(raw)
+    require(packet["status"] == "DRAFT_NOT_AUTHORIZED" and
+            all(v is None for v in packet["member_approval_links"].values()), "Candidate must remain unapproved")
+    require(not packet["operational_readiness_verified"] and not packet["custodian_test_eligibility_confirmed"],
+            "Candidate must not imply readiness or custodian acceptance")
+    expected = {name: sha((ROOT / "src" / name).read_bytes()) for name in
+                ("__init__.py", "core_model_data.py", "temporal_evaluation.py", "temporal_handoff.py")}
+    require(packet["implementation_sha256"] == expected, "Candidate implementation pins are stale")
+    require(packet["models"] == ["linear", "persistence", "training_mean"] and
+            packet["expected_test_count"] == len(packet["expected_ids"]) == len(set(packet["expected_ids"])) == 146 and
+            packet["sample"] == "primary_AD" and packet["years"] == [2025, 2026] and
+            packet["range_tolerance_pp"] == 1e-10 and packet["prediction_clipping"] is False,
+            "Candidate frozen specification differs")
+    require(packet["feature_sha256"] == "60768a051d082b26ba3046908dbfc5d17aa708e8950a71e3485e27a4285c615a",
+            "Candidate feature pin differs")
+    sources = {name: sha((ROOT / "outputs/model_results/development" / name).read_bytes()) for name in
+               ("manifest.json", "model_configuration.json", "linear_coefficients.csv", "linear_residuals.csv")}
+    require(packet["source_sha256"] == sources, "Candidate development pins differ")
+    residuals = [r for r in csv_rows(ROOT / "outputs/model_results/development/linear_residuals.csv")
+                 if r['sample'] == 'primary_AD']
+    require(len(residuals) == 156 and packet['development_training_mean_percent'] ==
+            math.fsum(float(r['observed_percent']) for r in residuals) / len(residuals), "Candidate training mean differs")
+    template = json.loads((directory / "execution_record_TEMPLATE.json").read_bytes())
+    require(template['status'] == 'DRAFT_NOT_AUTHORIZED' and template['freeze_sha256'] == sha(raw) and
+            all(v is None for v in template['member_approval_links'].values()) and
+            template['runtime_identity'] == {'host': None, 'user': None}, "Execution template must remain draft")
+    original = (ROOT / "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json").read_bytes()
+    require(sha(original) == "0f61f6b17703924d2dc86075cfb7c3d2aa24c6ced734793df67376f17db688f5",
+            "Original temporal draft changed")
+    return {"candidate_sha256": sha(raw), "original_draft_preserved": True,
+            "status": "DRAFT_NOT_AUTHORIZED", "features_or_outcomes_read": False,
+            "implementation_sha256": expected}
+
+
 def verify_closure(output_dir):
     from . import main as shared
     from . import statistical_findings as findings
@@ -198,6 +236,7 @@ def verify_closure(output_dir):
             require((ROOT / path).read_bytes() == raw, "O1.4 evidence requires regeneration")
         history = reconcile_history()
         nested = verify_nested()
+        temporal_candidate = verify_temporal_candidate()
         _, release = visualization.read_panel_release()
         data = visualization.load_panel()
         require(len(data) == 416 and release["status"] == "ACCEPTED", "Visualization consumer release differs")
@@ -229,6 +268,7 @@ def verify_closure(output_dir):
         return {"schema": "technical-closure-verification-v1", "status": "PASSED_SAFE_TECHNICAL_VERIFICATION",
                 "mode": "SAVED_DEVELOPMENT_ONLY_NO_REFIT", "development_review": development,
                 "historical_reconciliation": history, "nested_arithmetic": nested,
+                "temporal_candidate_metadata": temporal_candidate,
                 "statistical_findings": {"excluded": len(excluded), "artifacts_checked": 2},
                 "o1_4_artifacts_checked": len(products), "visualization_panel_rows": len(data),
                 "preserved_sha256": before, "python": platform.python_version(),

@@ -114,8 +114,14 @@ range tolerance and unclipped predictions are unchanged.
 
 The original `outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json`
 is preserved. Its two-module implementation map does not authorize this changed
-code. Any new candidate packet must be generated after code bytes stabilize,
-reviewed independently and approved by all four members for its exact digest
+code. A new feature-only candidate is in
+`outputs/validation/technical_closure/temporal_candidate/temporal_bound_freeze.json`,
+SHA-256 `12d13c1789c5c04f2bb81892d0c05d19610b0537820c31a74a673f0b11a5c040`.
+It binds the unchanged target-free feature hash and 146 IDs to the four
+stabilized runtime-module hashes. Preparation read saved development evidence
+and target-free 2025 predictors only; it generated no temporal predictions or
+scores. All member decisions/readiness fields remain unapproved. The candidate
+requires independent review and all four members' approval for its exact digest
 and execution arrangement. No old approval or readiness evidence carries
 forward automatically. JSON strings/digests do not authenticate approval.
 

@@ -81,3 +81,4 @@
 /.github/workflows/closure-verification.yml text eol=lf
 /requirements_closure*.txt text eol=lf
 /data/reference/technical_closure/** -text
+/outputs/validation/technical_closure/** -text

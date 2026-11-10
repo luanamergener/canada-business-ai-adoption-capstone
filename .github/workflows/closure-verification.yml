@@ -18,6 +18,8 @@ on:
       - "data/interim/week3_transitions_provisional_v*/**"
       - "outputs/analysis/**"
       - "outputs/model_results/development/**"
+      - "outputs/validation/technical_closure/temporal_candidate/**"
+      - "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json"
       - "outputs/tables/tableau_actual_use_provisional.csv"
       - "reports/statistical_findings.md"
       - "docs/o1_4_evidence_package.md"
@@ -64,6 +66,8 @@ jobs:
             /data/interim/week3_transitions_provisional_v4/
             /outputs/analysis/
             /outputs/model_results/development/
+            /outputs/validation/technical_closure/temporal_candidate/
+            /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json
             /outputs/tables/tableau_actual_use_provisional.csv
             /reports/statistical_findings.md
             /docs/o1_4_evidence_package.md
