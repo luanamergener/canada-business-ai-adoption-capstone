@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "metric_rows_checked": 272,
+  "contrasts_checked": 396,
+  "full_fit_rows_checked": 349,
+  "prediction_rows_checked": 1396,
+  "independent_cv_predictions_checked": 1396,
+  "independent_ridge_inner_fits_checked": 936,
+  "output_hashes_checked": 20,
+  "independent_implementation": "Manual NumPy OLS and penalized normal equations; full nested regional validation; no sklearn/modeling-module import",
+  "optional_statsmodels_checks": {
+    "version": "0.14.4",
+    "primary_AD": "coefficients, leverage, studentized residuals, Cook and all VIFs agree",
+    "sensitivity_AE": "coefficients, leverage, studentized residuals, Cook and all VIFs agree"
+  },
+  "protected_outcomes_accessed": false
+}

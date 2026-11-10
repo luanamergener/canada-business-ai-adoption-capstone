@@ -142,7 +142,21 @@ Document which datasets are stored in Git and how any externally stored files ar
 
 The reproducibility package will document raw-file hashes, source versions, preparation rules, dependencies, model configurations, seeds, and the sequence used to generate outputs.
 
-Installation and execution commands will be added alongside the validated scripts and pinned dependencies. The intended sequence is: retrieve documented source versions → prepare and audit datasets → run descriptive and conditional analyses → reproduce development comparisons → run the frozen temporal evaluation → generate final outputs.
+Module-specific commands accompany the scripts and pinned dependencies. The intended full-project sequence is: retrieve documented source versions → prepare and audit datasets → run descriptive and conditional analyses → reproduce development comparisons → run the frozen temporal evaluation → generate final outputs. The shared commands below cover only their explicitly stated development scope; the later temporal step requires its separate approvals.
+
+### Shared development entry point
+
+The implemented shared entry point covers Week 4 synthetic execution and verification of the existing development handoff. It does not yet orchestrate every team module, rebuild raw sources or run the 2026 temporal test. From the repository root, install the pinned numerical dependencies and choose one explicit mode:
+
+```bash
+python -m pip install -r requirements_week4_synthetic.txt
+python -B -m src.main synthetic-demo --output-dir /tmp/capstone-shared-synthetic
+python -B -m src.main verify-development --output-dir /tmp/capstone-development-review
+```
+
+Use fresh destinations. synthetic-demo fits only invented data. verify-development validates the seven published accepted inputs, binds them to the recorded model configuration/results and runs arithmetic-only validation without fitting project-data models. It writes a new review directory and integration manifest, preserving all inputs and original results. The source-manifest digest is explicitly pinned; input/configuration/result paths can be supplied as command options. Run python -B -m src.main verify-development --help for them.
+
+See the [integration scope and reproducibility evidence](docs/week4_predictive_modeling.md#shared-entry-point-and-reproducibility-scope) and [Fernando review clarifications](docs/fernando_linear_handoff.md#review-clarifications-for-fernando). The existing project-data modeling CLI remains a separately documented historical reproduction procedure; its execution requirements and recorded operational limitations are not overridden by this entry point. A no-refit review is not a new complete project-data model run or an independent approval.
 
 ## Team workflow and instructor guidance
 

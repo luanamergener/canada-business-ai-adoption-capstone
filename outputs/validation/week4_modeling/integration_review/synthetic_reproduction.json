@@ -1,0 +1,19 @@
+{
+  "CSV_sha256": {
+    "fold_metrics.csv": "1558dd906e3d23dab1a3b18e2d0c9a2cfb03803ffa260b47b22e195fa42e55e8",
+    "group_metrics.csv": "be520ac5fbcd0ed8b608de75f73003ef748a15a1b9ad24bd7bd8df1ab2c624d6",
+    "model_comparison.csv": "a61936b26066e0dba5c62c30418a9d39bb42aabd77732780643b62ca5cb5ebe8",
+    "oof_predictions.csv": "f78afc5e2a7a4a6a339e0ef447769a203834430750818ed7569dfccbc7c893a2",
+    "sample_sensitivity.csv": "0943dd58de7dd673e92e157f693dcae7b5c761a6b4cf3cc923c1d23c6eb7ed74"
+  },
+  "entrypoint_sha256": "8ccd36b41b5cab0bb4ecc363f4ca2d0356f348a4a73962cf35000bd0f0aaa215",
+  "five_CSV_outputs_byte_identical": true,
+  "fresh_dependency_installation_performed": false,
+  "fresh_temporary_working_directory": true,
+  "integration_manifests_byte_identical": true,
+  "mode": "TWO_FRESH_SYNTHETIC_SHARED_CLI_RUNS",
+  "new_project_data_model_fitting": false,
+  "operational_approval_generated": false,
+  "status": "PASSED",
+  "temporal_evaluation_performed": false
+}
