@@ -1,0 +1,69 @@
+diff --git a/.github/workflows/temporal-synthetic-tests.yml b/.github/workflows/temporal-synthetic-tests.yml
+new file mode 100644
+index 0000000..abbb81b
+--- /dev/null
++++ b/.github/workflows/temporal-synthetic-tests.yml
+@@ -0,0 +1,63 @@
++name: Temporal synthetic tests
++
++on:
++  pull_request:
++    paths:
++      - "src/__init__.py"
++      - "src/temporal_evaluation.py"
++      - "src/temporal_handoff.py"
++      - "src/core_model_data.py"
++      - "src/main.py"
++      - "src/predictive_modeling.py"
++      - "scripts/verify_development_handoff.py"
++      - "tests/test_temporal*.py"
++      - "config/week4_model_configuration.json"
++      - "requirements_week4*.txt"
++      - ".gitattributes"
++      - ".github/workflows/temporal-synthetic-tests.yml"
++  push:
++    paths:
++      - "src/__init__.py"
++      - "src/temporal_evaluation.py"
++      - "src/temporal_handoff.py"
++      - "src/core_model_data.py"
++      - "src/main.py"
++      - "src/predictive_modeling.py"
++      - "scripts/verify_development_handoff.py"
++      - "tests/test_temporal*.py"
++      - "config/week4_model_configuration.json"
++      - "requirements_week4*.txt"
++      - ".gitattributes"
++      - ".github/workflows/temporal-synthetic-tests.yml"
++  workflow_dispatch:
++
++permissions:
++  contents: read
++
++jobs:
++  temporal-synthetic:
++    runs-on: ubuntu-latest
++    timeout-minutes: 10
++    steps:
++      - uses: actions/checkout@v4
++        with:
++          # Only implementation and invented-data fixtures are materialized.
++          # No project datasets, feature packages, labels or saved results.
++          sparse-checkout-cone-mode: false
++          sparse-checkout: |
++            /src/__init__.py
++            /src/core_model_data.py
++            /src/temporal_evaluation.py
++            /src/temporal_handoff.py
++            /tests/test_temporal_evaluation.py
++            /tests/test_temporal_handoff.py
++      - uses: actions/setup-python@v5
++        with:
++          python-version: "3.13"
++      # These two suites use only the standard library. The handoff fixtures
++      # mock saved-artifact preparation and create all inputs in temporary dirs.
++      # -S also prevents accidental reliance on installed third-party packages.
++      - name: Test temporal primitives with invented inputs
++        run: python -S -B -m unittest discover -s tests -p 'test_temporal_evaluation.py' -v
++      - name: Test file handoff with invented inputs
++        run: python -S -B -m unittest discover -s tests -p 'test_temporal_handoff.py' -v

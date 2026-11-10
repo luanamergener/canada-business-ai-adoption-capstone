@@ -1,0 +1,23 @@
+test_changed_preserved_bytes_fail (test_closure_verification.ComparisonTests.test_changed_preserved_bytes_fail) ... ok
+test_duplicate_and_missing_rows_fail (test_closure_verification.ComparisonTests.test_duplicate_and_missing_rows_fail) ... ok
+test_numeric_roundoff_is_separate_from_key_or_text_drift (test_closure_verification.ComparisonTests.test_numeric_roundoff_is_separate_from_key_or_text_drift) ... ok
+test_preservation_rejects_protected_path_before_read (test_closure_verification.ComparisonTests.test_preservation_rejects_protected_path_before_read) ... ok
+test_undefined_numeric_values_are_explicit (test_closure_verification.ComparisonTests.test_undefined_numeric_values_are_explicit) ... ok
+test_existing_destination_and_temporal_arguments_fail (test_closure_verification.IntegrationTests.test_existing_destination_and_temporal_arguments_fail) ... C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In C:\MDA\2026\Term 5\Final_Project\tmp\closure-venv\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+ok
+test_saved_integration_never_fits_or_calls_temporal_computation (test_closure_verification.IntegrationTests.test_saved_integration_never_fits_or_calls_temporal_computation) ... ok
+test_stale_temporal_candidate_is_rejected_without_execution (test_closure_verification.IntegrationTests.test_stale_temporal_candidate_is_rejected_without_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.559s
+
+OK

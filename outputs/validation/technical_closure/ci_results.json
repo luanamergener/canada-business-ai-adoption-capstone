@@ -1,0 +1,323 @@
+{
+  "schema": "observed-ci-evidence-v1",
+  "task1a": {
+    "commit": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+    "run_id": 42828760928,
+    "job_id": 129872910661,
+    "conclusion": "success",
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42828760928",
+    "synthetic_tests": 28
+  },
+  "linux_closure": {
+    "commit": "c6839daafbfb942cf3f8b25d2983018ee545e0d9",
+    "run_id": 42832612061,
+    "job_id": 129886326143,
+    "conclusion": "success",
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42832612061",
+    "tests_run": 284,
+    "skipped": 2,
+    "suites": [
+      {
+        "suite": "test_predictive_modeling.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_predictive_modeling.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 39,
+        "skipped": 0,
+        "seconds": 2.887,
+        "log_sha256": "156bd4431e804d79b88ffccaf80ea6490dc29e10056082d6ef23f299219491f0",
+        "passed": true
+      },
+      {
+        "suite": "test_model_inputs.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_inputs.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 23,
+        "skipped": 0,
+        "seconds": 0.648,
+        "log_sha256": "f95578d4e0c025e2f21a5d680174cee8318d7b37e9dddd7caaeb4324cb9ba198",
+        "passed": true
+      },
+      {
+        "suite": "test_model_handoff.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_handoff.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 20,
+        "skipped": 0,
+        "seconds": 6.863,
+        "log_sha256": "e6d4f18dd28b6e90111347e1e1ecb9c4544bd73d3a8d8b80cb845e14937a514e",
+        "passed": true
+      },
+      {
+        "suite": "test_model_integration.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_integration.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 13,
+        "skipped": 0,
+        "seconds": 4.727,
+        "log_sha256": "fc0247a5dd79030288b3e97fa0ab1be35378f6907478d8ad17e0addf7c602457",
+        "passed": true
+      },
+      {
+        "suite": "test_o1_4_evidence.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_o1_4_evidence.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 31,
+        "skipped": 0,
+        "seconds": 1.795,
+        "log_sha256": "2e2dc70dd4b5c1d0a47c20f01da564721a93058b16497765bb451bafd0fcce1d",
+        "passed": true
+      },
+      {
+        "suite": "test_o1_4_nested_models.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_o1_4_nested_models.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 17,
+        "skipped": 0,
+        "seconds": 0.633,
+        "log_sha256": "981ee978d4cb563a27044a3952496a01d335a0b54556b6b0da06fa302e6d6281",
+        "passed": true
+      },
+      {
+        "suite": "test_statistical_findings.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_statistical_findings.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 23,
+        "skipped": 0,
+        "seconds": 0.341,
+        "log_sha256": "4a89ad62c733767932b65b753846dba4f61dc36d94d0a5dd47c0c0eef5647716",
+        "passed": true
+      },
+      {
+        "suite": "test_temporal_evaluation.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_temporal_evaluation.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 14,
+        "skipped": 0,
+        "seconds": 0.112,
+        "log_sha256": "5ed5fd65fc21c84d482e0934be31756232194fa641d557c0b0595d0521fce196",
+        "passed": true
+      },
+      {
+        "suite": "test_temporal_handoff.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_temporal_handoff.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 19,
+        "skipped": 0,
+        "seconds": 0.5,
+        "log_sha256": "ede322780d21d5c8f6732e8daede16296b20dfd9c325a60ff445b510de3574c1",
+        "passed": true
+      },
+      {
+        "suite": "test_week3_transitions.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_week3_transitions.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 33,
+        "skipped": 2,
+        "seconds": 1.418,
+        "log_sha256": "d7391515afca0011c7933430180581081fab73609c8cad9008e2e2e4a4906adb",
+        "passed": true
+      },
+      {
+        "suite": "test_state_panel.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_state_panel.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 14,
+        "skipped": 0,
+        "seconds": 0.46,
+        "log_sha256": "29369278aefc9e59e0a5db6b77d66b242a1727faa552d684712ba2ff18c38c72",
+        "passed": true
+      },
+      {
+        "suite": "test_panel_handoff.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_panel_handoff.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 14,
+        "skipped": 0,
+        "seconds": 0.511,
+        "log_sha256": "d473829e8a67cf45c88ac9e3a5f3c6bc917d3cb8707e774fdc01979936064aa8",
+        "passed": true
+      },
+      {
+        "suite": "test_development_panel_build.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_development_panel_build.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 6,
+        "skipped": 0,
+        "seconds": 0.435,
+        "log_sha256": "b932eb609e0f52bc096db450135a17bdf2c6cbef66252e26e9aa8d4c4c9d822b",
+        "passed": true
+      },
+      {
+        "suite": "test_visualization_export.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_visualization_export.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 10,
+        "skipped": 0,
+        "seconds": 3.602,
+        "log_sha256": "c07669931320ed6ef7b5f8ec78d15b993a5827e6d177589300c9a8636e3fa0d7",
+        "passed": true
+      },
+      {
+        "suite": "test_closure_verification.py",
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_closure_verification.py",
+          "-v"
+        ],
+        "returncode": 0,
+        "tests_run": 8,
+        "skipped": 0,
+        "seconds": 1.657,
+        "log_sha256": "90d19436b1d9d194add245f040009681c5f3adfb070c65f5954ed069a536c045",
+        "passed": true
+      }
+    ]
+  },
+  "scope": "Executed CI at the named commits; independent human approval and temporal authorization are not implied. Final branch checks are refreshed separately."
+}

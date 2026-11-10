@@ -1,0 +1,28 @@
+{
+  "followup_executed": "verify-closure passed after adding exact handoff-grain uniqueness checks",
+  "followup_since_full_windows_suite": {
+    "src/closure_verification.py": {
+      "followup_sha256": "8285c4c56f85257d89219fcc2c636f8e762ddbcce2c9be91604b3982190a8a10",
+      "full_suite_run_sha256": "3fb6509633231c8ec0409a4fa59d57c13fc6aa5769e90428efb4448f111db267"
+    }
+  },
+  "independent_human_review": false,
+  "initial_attempts_not_counted_as_passes": [
+    "Incomplete dependency installation caused missing-package errors; clean pinned run supersedes it",
+    "Initial broader workflow rejected runner context at job level; corrected to step context",
+    "Sparse staging initially omitted candidate files; explicit inclusion fixed packaging",
+    "Initial metadata comparator used wrong median display format; existing producer formatting retained"
+  ],
+  "protected_outcomes_accessed": false,
+  "source_archive_rebuild_performed": false,
+  "temporal_execution_authorized": false,
+  "windows_skips": [
+    "One symlink-permission fixture",
+    "Two legacy external-reference Week3 tests"
+  ],
+  "windows_tests": {
+    "passed": 281,
+    "run": 284,
+    "skipped": 3
+  }
+}

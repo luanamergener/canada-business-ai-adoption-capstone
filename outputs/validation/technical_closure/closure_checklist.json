@@ -1,0 +1,55 @@
+{
+  "acceptance_or_execution_authorization_generated": false,
+  "mandatory_human_gates": [
+    "Independent review of the candidate and merge decisions; contributor work is not independent approval",
+    "Provide reviewed full-year metadata-only legacy handoff or explicitly retire that acceptance item",
+    "Custody/role acceptance and exact private-label mapping attestation",
+    "Actual-runtime independent readiness signoff under W1-02",
+    "Four explicit freeze decisions for the new candidate digest and execution arrangement",
+    "Separate prediction and one-time custodian scoring authorization; neither executed here"
+  ],
+  "protected_temporal_evaluation_completed": false,
+  "remaining_group_artifacts": [
+    "Final academic report",
+    "Tableau dashboard"
+  ],
+  "remote_main_integrated": false,
+  "schema": "technical-closure-checklist-v1",
+  "tasks": [
+    {
+      "evidence": "Dedicated six-file, standard-library-only temporal CI; exact diff in task1a.patch",
+      "status": "COMPLETE",
+      "task": "1A"
+    },
+    {
+      "evidence": "Focused CI covers modeling, O1.4, statistical findings, panel/transition, visualization and saved integration",
+      "status": "COMPLETE_SAFE_SCOPE",
+      "task": "1"
+    },
+    {
+      "evidence": "Current main plus PR25/27/28 combined in isolated branch; no remote main or PR merge",
+      "status": "COMPLETE_CANDIDATE_ONLY",
+      "task": "2"
+    },
+    {
+      "evidence": "Historical nine-file evidence and v3/v4 summaries reconcile; full-year actual/planned legacy handoff remains separate",
+      "status": "DEVELOPMENT_RECONCILED_LEGACY_DECISION_OPEN",
+      "task": "3"
+    },
+    {
+      "evidence": "Pinned clean environment and shared verify-closure; raw-source/legacy-notebook rebuild not claimed",
+      "status": "COMPLETE_SAVED_ARTIFACT_SCOPE",
+      "task": "4"
+    },
+    {
+      "evidence": "33 synthetic temporal tests; hardened runtime pinning, verified-byte reuse and label preflight; new packet unapproved",
+      "status": "COMPLETE_IMPLEMENTATION_REVIEW_PENDING",
+      "task": "5"
+    },
+    {
+      "evidence": "Versioned inventory with hashes, fields, row counts, unique keys, units and limitations",
+      "status": "COMPLETE_TECHNICAL_HANDOFF",
+      "task": "10"
+    }
+  ]
+}

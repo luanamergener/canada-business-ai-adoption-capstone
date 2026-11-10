@@ -248,12 +248,12 @@ def verify_closure(output_dir):
             ("data/processed/cleaned_analytical_dataset.csv", ["GEO", "NAICS", "Year"], "adoption percent, quality and value state"),
             ("outputs/model_results/development/model_comparison.csv", ["sample", "model"], "MAE/RMSE in adoption percentage points; R2 dimensionless"),
             ("outputs/model_results/development/oof_predictions.csv", ["sample", "model", "transition_id"], "adoption percent and signed errors in percentage points"),
-            ("outputs/model_results/development/group_metrics.csv", [], "metrics at the file's declared sample/model/group grain"),
-            ("outputs/analysis/o1_4_adjusted_associations.csv", [], "coefficient/contrast units and reference identities declared in rows"),
-            ("outputs/analysis/o1_4_sensitivity.csv", [], "primary/sensitivity comparison; overlapping populations"),
+            ("outputs/model_results/development/group_metrics.csv", ["sample", "model", "group_type", "group_code"], "metrics by geography/industry group; preserve n and undefined R2"),
+            ("outputs/analysis/o1_4_adjusted_associations.csv", ["sample", "evidence_id"], "coefficient/contrast units and reference identities declared in rows"),
+            ("outputs/analysis/o1_4_sensitivity.csv", ["evidence_id"], "primary/sensitivity comparison; overlapping populations"),
             ("outputs/analysis/o1_4_nested_model_metrics.csv", ["sample", "model"], "in-sample R2 and adjusted R2; dimensionless"),
             ("outputs/analysis/o1_4_incremental_r2.csv", ["sample", "comparison"], "delta R2 and percentage points of variance explained"),
-            ("outputs/analysis/statistical_findings.csv", [], "claim/provenance evidence; do not join one-to-many to segment facts")):
+            ("outputs/analysis/statistical_findings.csv", ["finding_id", "evidence_id"], "claim/provenance evidence; do not join one-to-many to segment facts")):
             raw = (ROOT / relative).read_bytes()
             rows = csv_rows(ROOT / relative)
             if keys:
