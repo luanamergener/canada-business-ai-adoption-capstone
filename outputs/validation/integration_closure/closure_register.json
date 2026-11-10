@@ -1,5 +1,5 @@
 {
-  "schema": "integration-closure-register-v1",
+  "schema": "integration-closure-register-v2",
   "repository": "luanamergener/canada-business-ai-adoption-capstone",
   "observed_utc": "2026-11-10 17:45:40 UTC",
   "initial_open_technical_pr_count": 7,
@@ -30,7 +30,7 @@
           "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
           "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29#pullrequestreview-5846668144",
           "submitted_at": "2026-11-10T17:50:09Z",
-          "body": "Reviewed bc0dbc5. Relative to PR28’s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
+          "body": "Reviewed bc0dbc5. Relative to PR28\u2019s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
         }
       ],
       "main_integrated": false
@@ -38,14 +38,9 @@
   ],
   "closed_without_merge": [],
   "remaining_open_technical_prs": [
-    28,
-    30,
-    31,
-    32
+    30
   ],
   "new_prs_created": [],
-  "final_open_technical_pr_count": 4,
-  "final_main": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
   "main_ci": [
     {
       "id": 42854579185,
@@ -73,7 +68,7 @@
       "merged_at": null,
       "merge_commit": null,
       "head": "6aa9f9e96334d61b290a42e742289ccc48f46828",
-      "base": "feature/temporal-evaluation-preparation",
+      "base": "main",
       "draft": true,
       "reviews": [],
       "checks": [
@@ -112,7 +107,8 @@
           "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836065785/job/129898458870",
           "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
         }
-      ]
+      ],
+      "status_at_snapshot": "IMPLEMENTATION_REVIEWED_COMPLETE_SAFE_TESTS_PASSED_PENDING_CI_AND_MERGE"
     },
     {
       "number": 29,
@@ -129,7 +125,7 @@
           "head": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
           "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/29#pullrequestreview-5846668144",
           "submitted_at": "2026-11-10T17:50:09Z",
-          "body": "Reviewed bc0dbc5. Relative to PR28’s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
+          "body": "Reviewed bc0dbc5. Relative to PR28\u2019s branch, this PR adds only the temporal synthetic-test workflow. All 28 tests passed locally using the restricted file layout without project datasets. I approve this CI change for merge."
         }
       ],
       "checks": [
@@ -158,10 +154,10 @@
     },
     {
       "number": 32,
-      "state": "open",
-      "merged_at": null,
-      "merge_commit": null,
-      "head": "c81f3050e441e8e1de2ee412247a030cb92f83a6",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:05:28Z",
+      "merge_commit": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a",
+      "head": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119",
       "base": "main",
       "draft": false,
       "reviews": [],
@@ -205,10 +201,10 @@
     },
     {
       "number": 28,
-      "state": "open",
-      "merged_at": null,
-      "merge_commit": null,
-      "head": "d30d6d35432d245a874d8b7c765205eb010f5996",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:14:43Z",
+      "merge_commit": "4849fa95a00d0cd63f093492cea89b09e39fcf26",
+      "head": "bb10ce2e94a5dd48d46d9cca7638cc971cd4e7f0",
       "base": "main",
       "draft": false,
       "reviews": [],
@@ -340,10 +336,10 @@
     },
     {
       "number": 31,
-      "state": "open",
-      "merged_at": null,
-      "merge_commit": null,
-      "head": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:12:02Z",
+      "merge_commit": "610d0155b220d20c804dca0e828044decd31d716",
+      "head": "3c36f3619c2bc53feea89faaa69e500aa3ccbec3",
       "base": "main",
       "draft": false,
       "reviews": [],
@@ -403,35 +399,23 @@
     "PR25 reviewed contribution merged and target verified",
     "PR27 independently reviewed unchanged analytical contribution merged and target verified"
   ],
-  "pending_review_workstreams": [
-    28,
-    30,
-    31,
-    32
-  ],
+  "pending_review_workstreams": [],
   "temporal_status": "BLOCKED_NOT_AUTHORIZED",
   "protected_outcomes_accessed": false,
   "real_temporal_predictions_or_scores_generated": false,
   "results_pr_created": false,
   "mandatory_remaining_gates": [
-    "Source provenance / custody",
-    "Freeze before outcome exposure",
-    "Four member freeze decisions",
-    "Runtime and isolation",
-    "Temporal code integration",
-    "PREDICT_ONLY authorization",
-    "SCORE_ONCE authorization",
-    "Release of results",
-    "Legacy all-year metadata handoff"
+    "Carlos accepts source/label custody and exact current private-label mapping",
+    "Fernando independently verifies actual runtime readiness",
+    "Carlos, Fernando, Angelyza and Luana each record the same exact final packet/runtime freeze decision",
+    "Separate PREDICT_ONLY and SCORE_ONCE authorizations",
+    "Resolve prior-exposure chronology and the legacy full-year metadata-only acceptance/scope item"
   ],
   "remaining_review_and_merge_order": [
-    32,
-    31,
-    28,
     30
   ],
-  "phase3_development": "READY_FOR_INDEPENDENT_ANALYTICAL_REVIEW_OF_INTEGRATED_DEVELOPMENT_EVIDENCE",
-  "phase3_full_project": "NOT_READY_UNTIL_REMAINING_TECHNICAL_REVIEWS_INTEGRATION_AND_TEMPORAL_GATES_RESOLVED",
+  "phase3_development": "INTEGRATED_SAVED_DEVELOPMENT_EVIDENCE_AVAILABLE_FOR_FINAL_ANALYTICAL_REVIEW",
+  "phase3_full_project": "REAL_TEMPORAL_EVALUATION_BLOCKED_BY_SEPARATE_CUSTODY_FREEZE_AND_EXECUTION_GATES",
   "closure_register_delivery": "Existing PR32; not yet merged into main",
   "task_map": {
     "1A": [
@@ -486,5 +470,72 @@
   ],
   "pr29_workstream": "MERGED_AND_VERIFIED_ON_FEATURE_BASE_PENDING_MAIN_INTEGRATION_THROUGH_PR28",
   "sequence_revision_reason": "Independent exact-head approval enabled deliberate PR29 merge into its existing PR28 feature base, adding dedicated synthetic CI before PR28 implementation review. No accidental target change.",
-  "pr30_current_base": "feature/temporal-evaluation-preparation"
+  "pr30_current_base": "feature/temporal-evaluation-preparation",
+  "snapshot_stage": "Before final PR30 merge; resolve completion from live GitHub merged_at, main ancestry, target CI and the final PR30 closure-receipt comment",
+  "authorized_resume_open_pr_count": 4,
+  "open_technical_pr_count_at_snapshot": 1,
+  "historical_main_before_authorized_wave": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+  "main_sha_at_snapshot": "4849fa95a00d0cd63f093492cea89b09e39fcf26",
+  "final_main_authority": "PR30 merge_commit_sha verified against branches/main and final-main GitHub Actions",
+  "authorized_merge_evidence": [
+    {
+      "pr": 32,
+      "head": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:05:28Z",
+      "sha": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a",
+      "target": "main",
+      "main": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a"
+    },
+    {
+      "pr": 31,
+      "head": "3c36f3619c2bc53feea89faaa69e500aa3ccbec3",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:12:02Z",
+      "sha": "610d0155b220d20c804dca0e828044decd31d716",
+      "target": "main",
+      "main": "610d0155b220d20c804dca0e828044decd31d716"
+    },
+    {
+      "pr": 28,
+      "head": "bb10ce2e94a5dd48d46d9cca7638cc971cd4e7f0",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:14:43Z",
+      "sha": "4849fa95a00d0cd63f093492cea89b09e39fcf26",
+      "target": "main",
+      "main": "4849fa95a00d0cd63f093492cea89b09e39fcf26"
+    }
+  ],
+  "applicable_review_policy": {
+    "source": "Fernando's explicit current user instruction",
+    "scope": "Technical review, normal merges and technical PR closure; voluntary independent GitHub approvals are not required unless GitHub enforces them",
+    "main_protected": false,
+    "required_checks_enforcement": "off",
+    "review_decision": "empty",
+    "classic_protection_endpoint": "404",
+    "rulesets_endpoint": "403 repository-plan limitation; not enumerable",
+    "bypass_used": false,
+    "independent_approval_submitted": false,
+    "protected_temporal_gates_changed": false
+  },
+  "technical_review_status": "ALL_FOUR_PR_IMPLEMENTATIONS_TECHNICALLY_REVIEWED_NO_FALSE_INDEPENDENT_APPROVAL",
+  "final_pr30_status_at_snapshot": "COMPLETE_SAFE_SUITE_PASSED_PENDING_EXACT_HEAD_CI_AND_NORMAL_MERGE",
+  "final_target_acceptance_criteria": [
+    "All seven technical PRs report merged_at and are ancestors of main",
+    "All26 explicitly allowlisted safe suites pass on final main",
+    "Integrated no-refit verifier passes and all93 frozen hashes match",
+    "Actual final-main Actions pass",
+    "Dashboard code, tables and figures unchanged",
+    "No protected outcome access, prediction/scoring or fabricated signoff"
+  ],
+  "final_closure_receipt": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/30#issuecomment: look for FINAL_AUTHORIZED_TECHNICAL_CLOSURE_RECEIPT after merge",
+  "safe_complete_tests_before_final_merge": {
+    "tests_run": 501,
+    "passed": 482,
+    "skipped": 19,
+    "suites": 26,
+    "source": "authorized_integration/complete_test_results.json"
+  },
+  "technical_review_is_not_temporal_authorization": true,
+  "legacy_verifier_status_note": "Historical VERIFIED_PENDING_INDEPENDENT_REVIEW labels are not enforced GitHub integration requirements; this explicit policy supersedes earlier voluntary code-review gates. They do not supply or remove protected temporal authorization."
 }

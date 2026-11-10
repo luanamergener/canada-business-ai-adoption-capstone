@@ -1,0 +1,10 @@
+test_default_profile_never_fits_and_declares_deferred_dependencies (test_development_closure.DevelopmentClosureTests.test_default_profile_never_fits_and_declares_deferred_dependencies) ... ok
+test_existing_destination_and_outcome_arguments_fail (test_development_closure.DevelopmentClosureTests.test_existing_destination_and_outcome_arguments_fail) ... ok
+test_integrated_dependencies_cannot_be_implicitly_skipped (test_development_closure.DevelopmentClosureTests.test_integrated_dependencies_cannot_be_implicitly_skipped) ... ok
+test_modified_preserved_bytes_fail (test_development_closure.DevelopmentClosureTests.test_modified_preserved_bytes_fail) ... ok
+test_protected_path_is_rejected_before_read (test_development_closure.DevelopmentClosureTests.test_protected_path_is_rejected_before_read) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.331s
+
+OK

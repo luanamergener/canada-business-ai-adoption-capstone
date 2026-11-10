@@ -1,0 +1,28 @@
+{
+  "OS_isolation_established": false,
+  "cached_error_and_range_rows_checked": 1745,
+  "coefficient_rows_checked": 62,
+  "contrasts_checked": 396,
+  "diagnostic_designs_checked": 2,
+  "full_fit_rows_checked": 349,
+  "independence": "Standalone arithmetic/matrix checks; no modeling-module import or model fitting. Historical alternate-estimator evidence is retained separately.",
+  "metric_rows_checked": 272,
+  "mode": "ARTIFACTS_ONLY_NO_REFIT",
+  "model_result_manifest_sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+  "new_model_fitting_performed": false,
+  "numeric_comparison": {
+    "absolute_tolerance": 1e-08,
+    "range_flags": "Exact Boolean comparison using the recorded range_tolerance_pp",
+    "relative_tolerance": 1e-08
+  },
+  "outer_model_fold_records_checked": 104,
+  "output_hashes_checked": 20,
+  "peer_approval_established": false,
+  "prediction_rows_checked": 1396,
+  "protected_outcomes_accessed": false,
+  "ridge_inner_membership_records_checked": 936,
+  "sample_membership_rows_checked": 416,
+  "status": "PASSED",
+  "table_coverage": "Complete unique metric, coefficient, contrast and diagnostic sample keys verified",
+  "validator_sha256": "28d6e8e118aab3ae49d8d2200c2f5801ddef5deab7d1b49eb3c6fdb5b63b5efd"
+}

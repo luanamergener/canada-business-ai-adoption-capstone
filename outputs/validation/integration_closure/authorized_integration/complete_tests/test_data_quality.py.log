@@ -1,0 +1,28 @@
+test_2026_is_rejected (test_data_quality.SummaryTests.test_2026_is_rejected) ... ok
+test_absent_endpoint_records_still_report_declared_study_grid (test_data_quality.SummaryTests.test_absent_endpoint_records_still_report_declared_study_grid) ... ok
+test_absent_record_is_distinct_from_present_record_without_number (test_data_quality.SummaryTests.test_absent_record_is_distinct_from_present_record_without_number) ... ok
+test_context_historical_years_are_excluded_from_quality_summaries (test_data_quality.SummaryTests.test_context_historical_years_are_excluded_from_quality_summaries) ... ok
+test_duplicate_actual_segment_is_rejected (test_data_quality.SummaryTests.test_duplicate_actual_segment_is_rejected) ... ok
+test_empty_numeric_denominator_has_blank_percentage (test_data_quality.SummaryTests.test_empty_numeric_denominator_has_blank_percentage) ... ok
+test_reference_primary_must_be_subset_of_sensitivity (test_data_quality.SummaryTests.test_reference_primary_must_be_subset_of_sensitivity) ... ok
+test_scope_reconciliation_denominators_and_absent_flag_categories (test_data_quality.SummaryTests.test_scope_reconciliation_denominators_and_absent_flag_categories) ... ok
+test_segment_table_keys_and_availability_categories (test_data_quality.SummaryTests.test_segment_table_keys_and_availability_categories) ... ok
+test_transition_reference_availability_conflict_is_rejected (test_data_quality.SummaryTests.test_transition_reference_availability_conflict_is_rejected) ... ok
+test_transition_reference_does_not_accept_different_keys (test_data_quality.SummaryTests.test_transition_reference_does_not_accept_different_keys) ... ok
+test_blank_without_flag_is_missing_unclassified_not_zero (test_data_quality.ValueSemanticsTests.test_blank_without_flag_is_missing_unclassified_not_zero) ... ok
+test_conflicting_value_status_symbols_are_rejected (test_data_quality.ValueSemanticsTests.test_conflicting_value_status_symbols_are_rejected) ... ok
+test_context_blank_status_does_not_require_grade (test_data_quality.ValueSemanticsTests.test_context_blank_status_does_not_require_grade) ... ok
+test_context_negative_values_are_not_invalid_percentages (test_data_quality.ValueSemanticsTests.test_context_negative_values_are_not_invalid_percentages) ... ok
+test_context_termination_is_independent_of_availability (test_data_quality.ValueSemanticsTests.test_context_termination_is_independent_of_availability) ... ok
+test_context_unavailable_or_suppressed_marker_cannot_have_number (test_data_quality.ValueSemanticsTests.test_context_unavailable_or_suppressed_marker_cannot_have_number) ... ok
+test_e_with_value_is_available (test_data_quality.ValueSemanticsTests.test_e_with_value_is_available) ... ok
+test_f_with_value_is_rejected (test_data_quality.ValueSemanticsTests.test_f_with_value_is_rejected) ... ok
+test_nonfinite_and_invalid_percentages_rejected (test_data_quality.ValueSemanticsTests.test_nonfinite_and_invalid_percentages_rejected) ... ok
+test_unknown_context_status_does_not_certify_valid_zero (test_data_quality.ValueSemanticsTests.test_unknown_context_status_does_not_certify_valid_zero) ... ok
+test_unreliable_unavailable_and_confidential_are_distinct (test_data_quality.ValueSemanticsTests.test_unreliable_unavailable_and_confidential_are_distinct) ... ok
+test_zero_is_published_and_not_missing (test_data_quality.ValueSemanticsTests.test_zero_is_published_and_not_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.027s
+
+OK

@@ -9,6 +9,8 @@ on:
       - "scripts/verify_development_handoff.py"
       - "config/**"
       - "requirements*.txt"
+      - "dependency_manifest.json"
+      - "validation_inputs/w1_01_2024_2025.json"
       - "data/processed/**"
       - "data/reference/statistical_findings/**"
       - "data/reference/o1_4/**"
@@ -42,7 +44,8 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
       PYTHONDONTWRITEBYTECODE: "1"
-      CLOSURE_PROFILE: ${{ startsWith(github.ref, 'refs/heads/codex/phase2-validation') && 'integrated' || 'development' }}
+      CLOSURE_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation')) && 'integrated' || 'development' }}
+      CLOSURE_TEST_PROFILE: ${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/codex/phase2-validation')) && 'complete' || 'development' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,6 +60,8 @@ jobs:
             /scripts/run_closure_tests.py
             /scripts/verify_development_handoff.py
             /config/
+            /dependency_manifest.json
+            /validation_inputs/w1_01_2024_2025.json
             /data/processed/
             /data/reference/statistical_findings/
             /data/reference/o1_4/
@@ -80,7 +85,7 @@ jobs:
       - name: Install pinned verification environment
         run: python -m pip install -r requirements_closure.lock.txt
       - name: Run reviewed synthetic and saved-development tests
-        run: python -B scripts/run_closure_tests.py --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-tests"
+        run: python -B scripts/run_closure_tests.py --profile "$CLOSURE_TEST_PROFILE" --output-dir "$RUNNER_TEMP/closure-tests"
       - name: Verify integrated saved artifacts without refitting
         env:
           MPLCONFIGDIR: ${{ runner.temp }}/closure-matplotlib

@@ -1,0 +1,24 @@
+test_delivered_model_package_audit_and_provenance (test_core_transitions.CoreIntegrationTests.test_delivered_model_package_audit_and_provenance) ... skipped 'Set CAPSTONE_SOURCE_ROOT for trusted source integration tests'
+test_deterministic_exports_loader_boundaries_and_restricted_hashes (test_core_transitions.CoreIntegrationTests.test_deterministic_exports_loader_boundaries_and_restricted_hashes) ... skipped 'Set CAPSTONE_SOURCE_ROOT for trusted source integration tests'
+test_exact_counts_exclusions_and_independent_joins (test_core_transitions.CoreIntegrationTests.test_exact_counts_exclusions_and_independent_joins) ... skipped 'Set CAPSTONE_SOURCE_ROOT for trusted source integration tests'
+test_loader_rejects_outcome_column_even_with_matching_updated_hash (test_core_transitions.CoreIntegrationTests.test_loader_rejects_outcome_column_even_with_matching_updated_hash) ... skipped 'Set CAPSTONE_SOURCE_ROOT for trusted source integration tests'
+test_E_is_sensitivity_only_F_and_unavailable_excluded (test_core_transitions.TransitionTests.test_E_is_sensitivity_only_F_and_unavailable_excluded) ... ok
+test_audit_metadata_mutations_and_duplicate_composite_keys_rejected (test_core_transitions.TransitionTests.test_audit_metadata_mutations_and_duplicate_composite_keys_rejected) ... ok
+test_audit_permutations_with_unique_composite_keys_still_reject_bad_ids (test_core_transitions.TransitionTests.test_audit_permutations_with_unique_composite_keys_still_reject_bad_ids) ... ok
+test_dependency_drift_requires_explicit_review (test_core_transitions.TransitionTests.test_dependency_drift_requires_explicit_review) ... ok
+test_duplicate_source_keys_rejected (test_core_transitions.TransitionTests.test_duplicate_source_keys_rejected) ... ok
+test_feature_schema_rejects_2026_target_or_change (test_core_transitions.TransitionTests.test_feature_schema_rejects_2026_target_or_change) ... ok
+test_heldout_magnitudes_cannot_change_development_or_features (test_core_transitions.TransitionTests.test_heldout_magnitudes_cannot_change_development_or_features) ... ok
+test_heldout_record_order_cannot_change_outputs (test_core_transitions.TransitionTests.test_heldout_record_order_cannot_change_outputs) ... ok
+test_invalid_transition_order_direction_and_lag_rejected (test_core_transitions.TransitionTests.test_invalid_transition_order_direction_and_lag_rejected) ... ok
+test_missing_fields_bad_flags_values_and_identifiers_rejected (test_core_transitions.TransitionTests.test_missing_fields_bad_flags_values_and_identifiers_rejected) ... ok
+test_model_loader_rejects_extra_files_and_symlinks (test_core_transitions.TransitionTests.test_model_loader_rejects_extra_files_and_symlinks) ... ok
+test_model_selection_gate_blocks_before_any_file_read (test_core_transitions.TransitionTests.test_model_selection_gate_blocks_before_any_file_read) ... ok
+test_restricted_outputs_cannot_be_under_git_raw_or_public_outputs (test_core_transitions.TransitionTests.test_restricted_outputs_cannot_be_under_git_raw_or_public_outputs) ... ok
+test_tampered_eligibility_duplicate_transition_and_values_rejected (test_core_transitions.TransitionTests.test_tampered_eligibility_duplicate_transition_and_values_rejected) ... ok
+test_zero_endpoints_preserved_and_missing_not_zero (test_core_transitions.TransitionTests.test_zero_endpoints_preserved_and_missing_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.042s
+
+OK (skipped=4)

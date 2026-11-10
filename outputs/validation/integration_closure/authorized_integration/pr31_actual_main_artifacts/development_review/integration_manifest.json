@@ -1,0 +1,36 @@
+{
+  "OS_isolation_established": false,
+  "accepted_export_to_result_binding": {
+    "endpoint_comparison": "Exact decimal equality; source formatting may differ",
+    "rows_checked": {
+      "linear_residuals.csv": 349,
+      "oof_predictions.csv": 1396
+    }
+  },
+  "mode": "VERIFY_RECORDED_DEVELOPMENT_NO_REFIT",
+  "model_module_sha256": "ac6d9795e5f7020fc418a4d455ff3eaab6c544f6525d55255cc276b931c217b8",
+  "new_project_data_model_fitting": false,
+  "operational_approval_generated": false,
+  "output_sha256": {
+    "accepted_input_verification.json": "91d793abe7033d1981c2de64d39a3391df7411b47915b409dcbf7a96fbaed8c1",
+    "artifact_validation.json": "367212a2be3e6116686a872f39cb63c535e331cb5564e03d5a512e6ce10be1dd"
+  },
+  "sample_counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "schema": "shared-development-integration-v1",
+  "scope_limit": "Existing accepted-input/result review only; not an all-project rebuild, new project-data model execution or temporal test. Original operational limitations remain documented.",
+  "shared_entrypoint_sha256": "9e5c1ce46ce7acd6fe942b150209fde24cf7e968daf44a2a6199e489bf7b924f",
+  "source_config_sha256": "383d6ec5f2f2c06afb590bba27772614591e0e74cf4b3e205df38d589d69e596",
+  "source_result_manifest_sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+  "stages": [
+    "accepted_input_validation",
+    "recorded_run_binding",
+    "artifact_validation"
+  ],
+  "status": "COMPLETED_VERIFICATION_NOT_A_NEW_MODEL_RUN",
+  "temporal_evaluation_performed": false,
+  "validator_sha256": "28d6e8e118aab3ae49d8d2200c2f5801ddef5deab7d1b49eb3c6fdb5b63b5efd"
+}

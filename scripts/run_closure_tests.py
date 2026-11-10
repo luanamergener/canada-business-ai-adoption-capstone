@@ -29,7 +29,12 @@ DEVELOPMENT_SUITES=(
 INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_models.py',
     'test_temporal_evaluation.py','test_temporal_handoff.py','test_temporal_candidate_validation.py',
     'test_provenance_reconciliation.py')
-SUITES=INTEGRATED_SUITES
+COMPLETE_SUITES=INTEGRATED_SUITES+(
+    'test_data_audit.py','test_audit_diagnostics.py','test_data_quality.py',
+    'test_coverage_matrix.py','test_coverage_visualization.py',
+    'test_core_transitions.py','test_core_isolation.py',
+    'test_transition_dataset.py','test_panel_contract.py')
+SUITES=COMPLETE_SUITES
 
 
 def run(output_dir, suites=DEVELOPMENT_SUITES):
@@ -128,8 +133,13 @@ def run(output_dir, suites=DEVELOPMENT_SUITES):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, required=True)
-    parser.add_argument("--profile",choices=("development","integrated"),default="development")
+    parser.add_argument("--profile",choices=("development","integrated","complete"),default="development")
     parser.add_argument("--suite", action="append", choices=SUITES)
     args = parser.parse_args()
-    report = run(args.output_dir, args.suite or (INTEGRATED_SUITES if args.profile=="integrated" else DEVELOPMENT_SUITES))
+    profiles={"development":DEVELOPMENT_SUITES,"integrated":INTEGRATED_SUITES,"complete":COMPLETE_SUITES}
+    if args.profile=="complete" and not args.suite:
+        actual={p.name for p in (ROOT/'tests').glob('test_*.py')}
+        if actual != set(COMPLETE_SUITES):
+            parser.error("Review the complete safe-suite allowlist before adding or removing tests")
+    report = run(args.output_dir, args.suite or profiles[args.profile])
     raise SystemExit(0 if report["passed"] else 1)
