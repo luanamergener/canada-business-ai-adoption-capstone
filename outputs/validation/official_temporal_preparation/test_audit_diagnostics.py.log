@@ -1,0 +1,24 @@
+test_classification_conflict_does_not_use_reused_id (test_audit_diagnostics.CorrespondenceTests.test_classification_conflict_does_not_use_reused_id) ... ok
+test_duplicate_names_are_not_paired_by_id (test_audit_diagnostics.CorrespondenceTests.test_duplicate_names_are_not_paired_by_id) ... ok
+test_header_whitespace_and_evidence (test_audit_diagnostics.CorrespondenceTests.test_header_whitespace_and_evidence) ... ok
+test_insertion_shifts_ids_without_false_wording_changes (test_audit_diagnostics.CorrespondenceTests.test_insertion_shifts_ids_without_false_wording_changes) ... ok
+test_new_parent_relationship_is_reviewed_without_false_additions (test_audit_diagnostics.CorrespondenceTests.test_new_parent_relationship_is_reviewed_without_false_additions) ... ok
+test_protected_table_headers_are_metadata_definitions_only (test_audit_diagnostics.CorrespondenceTests.test_protected_table_headers_are_metadata_definitions_only) ... ok
+test_removed_definition_is_explicit (test_audit_diagnostics.CorrespondenceTests.test_removed_definition_is_explicit) ... ok
+test_repeated_names_can_match_distinct_parent_contexts (test_audit_diagnostics.CorrespondenceTests.test_repeated_names_can_match_distinct_parent_contexts) ... ok
+test_same_id_wording_is_not_approved_equivalence (test_audit_diagnostics.CorrespondenceTests.test_same_id_wording_is_not_approved_equivalence) ... ok
+test_space_only_preserves_original_labels (test_audit_diagnostics.CorrespondenceTests.test_space_only_preserves_original_labels) ... ok
+test_unique_code_with_new_text_still_needs_review (test_audit_diagnostics.CorrespondenceTests.test_unique_code_with_new_text_still_needs_review) ... ok
+test_missing_evidence_removes_only_stale_owned_diagnostics (test_audit_diagnostics.DiagnosticIntegrationTests.test_missing_evidence_removes_only_stale_owned_diagnostics) ... ok
+test_q3_insertion_and_q2_terminology_using_metadata_only (test_audit_diagnostics.RealDefinitionTests.test_q3_insertion_and_q2_terminology_using_metadata_only) ... skipped 'Explicit source root required'
+test_conditional_categories_all_remain_in_scope (test_audit_diagnostics.ScopeTests.test_conditional_categories_all_remain_in_scope) ... ok
+test_context_mapping_pending_and_combined_geography (test_audit_diagnostics.ScopeTests.test_context_mapping_pending_and_combined_geography) ... ok
+test_coordinate_label_conflict_rejected (test_audit_diagnostics.ScopeTests.test_coordinate_label_conflict_rejected) ... ok
+test_historical_context_year_outside_study_scope (test_audit_diagnostics.ScopeTests.test_historical_context_year_outside_study_scope) ... ok
+test_scope_partition_reconciles_and_no_values_exported (test_audit_diagnostics.ScopeTests.test_scope_partition_reconciles_and_no_values_exported) ... ok
+test_scope_rejects_protected_year (test_audit_diagnostics.ScopeTests.test_scope_rejects_protected_year) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.010s
+
+OK (skipped=1)

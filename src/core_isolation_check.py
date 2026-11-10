@@ -41,14 +41,24 @@ def runtime_integrity(root, expected_manifest_sha256=None):
         required = {"core_model_data.py", "isolation_check.py", "policy.template.json",
                     "model_package/development.csv", "model_package/temporal_test_features.csv",
                     "model_package/package_manifest.json"}
-        if manifest["schema_version"] != 1 or set(hashes) != required:
+        directories={"model_package"}
+        if manifest['schema_version']==2:
+            required={"isolation_check.py","policy.template.json","temporal_bound_freeze.json",
+                      "model_package/development.csv","model_package/temporal_test_features.csv","model_package/package_manifest.json",
+                      "src/__init__.py","src/core_model_data.py","src/temporal_evaluation.py","src/temporal_handoff.py",
+                      "frozen_model/manifest.json","frozen_model/model_configuration.json",
+                      "frozen_model/linear_coefficients.csv","frozen_model/linear_residuals.csv"}
+            directories={"model_package","src","frozen_model"}
+        elif manifest['schema_version']!=1:
+            return False
+        if set(hashes) != required:
             return False
         entries = list(root.rglob("*"))
         if any(p.is_symlink() for p in entries):
             return False
         actual_files = {p.relative_to(root).as_posix() for p in entries if p.is_file()}
         actual_dirs = {p.relative_to(root).as_posix() for p in entries if p.is_dir()}
-        if actual_files != required | {"runtime_manifest.json"} or actual_dirs != {"model_package"}:
+        if actual_files != required | {"runtime_manifest.json"} or actual_dirs != directories:
             return False
         for relative, expected in hashes.items():
             with (root / relative).open("rb") as stream:

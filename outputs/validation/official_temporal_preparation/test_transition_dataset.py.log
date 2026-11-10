@@ -1,0 +1,14 @@
+test_2026_request_rejected_before_loader_call (test_transition_dataset.IntegrityTests.test_2026_request_rejected_before_loader_call) ... ok
+test_absent_source_key_rejected (test_transition_dataset.IntegrityTests.test_absent_source_key_rejected) ... ok
+test_changed_industry_label_requires_review (test_transition_dataset.IntegrityTests.test_changed_industry_label_requires_review) ... ok
+test_duplicate_source_key_rejected (test_transition_dataset.IntegrityTests.test_duplicate_source_key_rejected) ... ok
+test_missing_is_not_zero_and_e_is_sensitivity_only (test_transition_dataset.IntegrityTests.test_missing_is_not_zero_and_e_is_sensitivity_only) ... ok
+test_quality_without_numeric_rate_rejected (test_transition_dataset.IntegrityTests.test_quality_without_numeric_rate_rejected) ... ok
+test_wrong_year_rejected (test_transition_dataset.IntegrityTests.test_wrong_year_rejected) ... ok
+test_zero_remains_observed_and_eligible (test_transition_dataset.IntegrityTests.test_zero_remains_observed_and_eligible) ... ok
+test_real_sources_counts_file_boundary_and_repeatability (test_transition_dataset.SourceIntegrationTests.test_real_sources_counts_file_boundary_and_repeatability) ... skipped 'Set explicit pre-2026 source and shared-loader paths for the real-data check'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.006s
+
+OK (skipped=1)

@@ -1,0 +1,100 @@
+{
+  "acceptance": [
+    {
+      "criterion": "AC01",
+      "evidence_or_required_action": "Official actual-use Q2 2026 metadata, locator and HTTP200 HEAD verified",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC02",
+      "evidence_or_required_action": "Acquisition implemented and synthetic-tested; real protected ZIP acquisition requires custody/source-preparation authority",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC03",
+      "evidence_or_required_action": "Official construct, unit code, rolling collection periods and dimensional comparability validated; actual raw-row checks await authorized input",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC04",
+      "evidence_or_required_action": "Archived 167/146/21 independently recomputed; current official raw eligibility/coverage requires authorized acquisition",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC05",
+      "evidence_or_required_action": "Metadata hashes and accepted lineage verified; current official raw hashes/quality not yet independently executed",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC06",
+      "evidence_or_required_action": "Deterministic target-free 146-row package generated from accepted 2025 predictors and archived metadata; not current-source attestation",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC07",
+      "evidence_or_required_action": "Saved frozen artifacts, exact feature schema/order, 93 hashes and no-refit contracts verified",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC08",
+      "evidence_or_required_action": "Existing constructors, loader, handoff/scorer and runtime checker reused; v1 compatibility and v2 transfer tested",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC09",
+      "evidence_or_required_action": "530 Windows safe tests, 511 passed/19 skipped; integrated saved-artifact verifier passed; no refit",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC10",
+      "evidence_or_required_action": "All 93 preservation hashes and frozen execution modules unchanged; dashboard untouched",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC11",
+      "evidence_or_required_action": "No authorized real PREDICT_ONLY execution; 438 is only an expected count",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC12",
+      "evidence_or_required_action": "No separately authorized SCORE_ONCE execution or current private labels verified",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC13",
+      "evidence_or_required_action": "No real 2026 metrics exist; synthetic arithmetic does not establish temporal validity",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC14",
+      "evidence_or_required_action": "Submitted proposal inspected; objective/result/limitations matrix in docs/official_temporal_preparation.md; formal academic approval unverified",
+      "status": "PASS"
+    },
+    {
+      "criterion": "AC15",
+      "evidence_or_required_action": "Implemented in isolated branch; integration must be verified by actual GitHub merged state/main checks",
+      "status": "BLOCKED"
+    },
+    {
+      "criterion": "AC16",
+      "evidence_or_required_action": "Exact custody, version/eligibility, readiness, four freeze and separate execution gates recorded with owners",
+      "status": "PASS"
+    }
+  ],
+  "baseline_main": "b68a377a0d1d862497e9e55c6769710b1c2056d6",
+  "branch": "codex/official-temporal-preparation",
+  "local_test_evidence": "local_test_results.json",
+  "merge_evidence_policy": "Integration status is finalized by the PR Conversation receipt with verified merged_at, merge SHA and actual-main CI; no future merge is invented in this pre-merge snapshot.",
+  "new_fitting": false,
+  "observed_utc": "2026-11-10T19:40:18.509982+00:00",
+  "prior_exposure": "Prior trusted preparation exposure is documented in PR28; this run did not read outcomes. Do not call the test unseen.",
+  "readiness_matrix": "readiness_matrix.json",
+  "real_prediction_execution": false,
+  "real_scoring_execution": false,
+  "remaining_legacy_scope": "All-year actual/planned source acceptance requires reviewed safe metadata or explicit scope decision; not silently closed here.",
+  "research_objective_matrix": "docs/official_temporal_preparation.md",
+  "saved_evidence": "saved_verification/integration_manifest.json",
+  "schema": "official-temporal-closure-register-v1",
+  "source_metadata": "data/reference/temporal_preparation/official_metadata/acquisition_manifest.json",
+  "workstream_status": "IMPLEMENTED_SAFE_VALIDATION_PASSED_INTEGRATION_PENDING_TEMPORAL_EXECUTION_BLOCKED"
+}
