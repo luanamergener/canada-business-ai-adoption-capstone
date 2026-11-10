@@ -44,3 +44,18 @@
 /data/reference/week4_modeling/transition_findings.md -text
 
 /docs/fernando_linear_handoff.md text eol=lf
+
+# Phase 2 saved-development verification; preserve canonical Git bytes.
+/data/processed/cleaned_analytical_dataset* -text
+/data/interim/development_panel_provisional_v1/** -text
+/data/interim/week3_transitions_provisional_v3/** -text
+/data/interim/week3_transitions_provisional_v4/** -text
+/src/main.py text eol=lf
+/src/closure_verification.py text eol=lf
+/tests/test_development_closure.py text eol=lf
+/scripts/run_closure_tests.py text eol=lf
+/config/development_verification_sources.json text eol=lf
+/config/technical_closure_sources.json text eol=lf
+/requirements_closure*.txt text eol=lf
+/data/reference/technical_closure/** -text
+/outputs/validation/phase2/** -text
