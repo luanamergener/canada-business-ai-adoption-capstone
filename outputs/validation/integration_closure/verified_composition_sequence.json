@@ -1,0 +1,32 @@
+{
+  "main": "726fa4bf11aedaadb2a73a8c487fef25baed3194",
+  "validation_only_branch": "codex/phase2-validation-integration-20261110",
+  "head": "a8487508cb9d078f8d18aa51792885cce06ed4e8",
+  "sequence": [
+    {
+      "pr": 32,
+      "local_validation_merge_commit": "61d8d3209c4051cbd53cdd8fc39208b0f84d23a3"
+    },
+    {
+      "pr": 31,
+      "local_validation_merge_commit": "388fdf6c7e53af4e4a4440f27603fa9aec8ce45b"
+    },
+    {
+      "pr": 28,
+      "local_validation_merge_commit": "17e63ce584a61a67c3b00605e30fc8e4f11c7447"
+    },
+    {
+      "pr": 29,
+      "local_validation_merge_commit": "c793ffeebef512c1e35ef2a0546c492790af24a1"
+    },
+    {
+      "pr": 30,
+      "local_validation_merge_commit": "a8487508cb9d078f8d18aa51792885cce06ed4e8"
+    }
+  ],
+  "only_conflict": ".gitattributes additive blocks at PR28; both preserved",
+  "source_test_config_frozen_output_diff_from_previous_a9d43af": "EMPTY",
+  "protected_outcomes_accessed": false,
+  "real_temporal_execution": false,
+  "no_pr_created": true
+}

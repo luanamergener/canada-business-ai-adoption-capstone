@@ -1,0 +1,362 @@
+﻿2026-11-10T16:38:30.9223887Z Current runner version: '2.338.2'
+2026-11-10T16:38:30.9246137Z ##[group]Runner Image Provisioner
+2026-11-10T16:38:30.9246871Z Hosted Compute Agent
+2026-11-10T16:38:30.9247383Z Version: 20261028.624
+2026-11-10T16:38:30.9248193Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-10T16:38:30.9248837Z Build Date: 2026-10-28T21:51:42Z
+2026-11-10T16:38:30.9249476Z Worker ID: {d08b31e9-f688-468e-a20b-ede26cd0571d}
+2026-11-10T16:38:30.9250071Z Region: westus2
+2026-11-10T16:38:30.9250528Z Cloud: Azure
+2026-11-10T16:38:30.9251044Z ##[endgroup]
+2026-11-10T16:38:30.9252153Z ##[group]Operating System
+2026-11-10T16:38:30.9252741Z Ubuntu
+2026-11-10T16:38:30.9253208Z 24.04.5
+2026-11-10T16:38:30.9253660Z LTS
+2026-11-10T16:38:30.9254146Z ##[endgroup]
+2026-11-10T16:38:30.9254673Z ##[group]Runner Image
+2026-11-10T16:38:30.9255233Z Image: ubuntu-24.04
+2026-11-10T16:38:30.9255745Z Version: 20261101.360.1
+2026-11-10T16:38:30.9256830Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-10T16:38:30.9258215Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+2026-11-10T16:38:30.9259058Z ##[endgroup]
+2026-11-10T16:38:30.9259973Z ##[group]GITHUB_TOKEN Permissions
+2026-11-10T16:38:30.9261580Z Contents: read
+2026-11-10T16:38:30.9262103Z Metadata: read
+2026-11-10T16:38:30.9262606Z ##[endgroup]
+2026-11-10T16:38:30.9264727Z Secret source: Actions
+2026-11-10T16:38:30.9265545Z Cache mode: write
+2026-11-10T16:38:30.9266200Z Prepare workflow directory
+2026-11-10T16:38:30.9741943Z Prepare all required actions
+2026-11-10T16:38:30.9782557Z Getting action download info
+2026-11-10T16:38:31.2990709Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-10T16:38:31.4220995Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-10T16:38:31.5944833Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-11-10T16:38:31.9384944Z Complete job name: saved-development-and-synthetic
+2026-11-10T16:38:32.0182485Z ##[group]Run actions/checkout@v4
+2026-11-10T16:38:32.0183229Z with:
+2026-11-10T16:38:32.0183636Z   sparse-checkout-cone-mode: false
+2026-11-10T16:38:32.0187683Z   sparse-checkout: /.gitattributes
+/requirements*.txt
+/src/
+/tests/
+/scripts/run_closure_tests.py
+/scripts/verify_development_handoff.py
+/config/
+/data/processed/
+/data/reference/statistical_findings/
+/data/reference/o1_4/
+/data/reference/week4_modeling/
+/data/reference/technical_closure/
+/data/interim/development_panel_provisional_v1/
+/data/interim/week3_transitions_provisional_v3/
+/data/interim/week3_transitions_provisional_v4/
+/outputs/analysis/
+/outputs/model_results/development/
+/outputs/validation/technical_closure/temporal_candidate/
+/outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json
+/outputs/tables/tableau_actual_use_provisional.csv
+/reports/statistical_findings.md
+/docs/o1_4_evidence_package.md
+
+2026-11-10T16:38:32.0191714Z   repository: luanamergener/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.0195075Z   token: ***
+2026-11-10T16:38:32.0195470Z   ssh-strict: true
+2026-11-10T16:38:32.0195868Z   ssh-user: git
+2026-11-10T16:38:32.0196256Z   persist-credentials: true
+2026-11-10T16:38:32.0196681Z   clean: true
+2026-11-10T16:38:32.0197052Z   fetch-depth: 1
+2026-11-10T16:38:32.0197436Z   fetch-tags: false
+2026-11-10T16:38:32.0197915Z   show-progress: true
+2026-11-10T16:38:32.0198328Z   lfs: false
+2026-11-10T16:38:32.0198700Z   submodules: false
+2026-11-10T16:38:32.0199097Z   set-safe-directory: true
+2026-11-10T16:38:32.0199542Z   allow-unsafe-pr-checkout: false
+2026-11-10T16:38:32.0200235Z env:
+2026-11-10T16:38:32.0200618Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:38:32.0201045Z   OMP_NUM_THREADS: 1
+2026-11-10T16:38:32.0201463Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:38:32.0201914Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:38:32.0202351Z ##[endgroup]
+2026-11-10T16:38:32.2277350Z Syncing repository: luanamergener/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.2281082Z ##[group]Getting Git version info
+2026-11-10T16:38:32.2285784Z Working directory is '/home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone'
+2026-11-10T16:38:32.2288490Z [command]/usr/bin/git version
+2026-11-10T16:38:32.2383303Z git version 2.56.0
+2026-11-10T16:38:32.2388393Z ##[endgroup]
+2026-11-10T16:38:32.2396989Z Temporarily overriding HOME='/home/runner/work/_temp/bef243fa-162a-465e-b76b-d229ceff42d8' before making global git config changes
+2026-11-10T16:38:32.2399833Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-10T16:38:32.2402715Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.2483401Z Deleting the contents of '/home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone'
+2026-11-10T16:38:32.2500340Z ##[group]Initializing the repository
+2026-11-10T16:38:32.2520279Z [command]/usr/bin/git init /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.2628403Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-10T16:38:32.2630875Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-10T16:38:32.2632833Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-10T16:38:32.2634274Z hint: call:
+2026-11-10T16:38:32.2635408Z hint:
+2026-11-10T16:38:32.2636455Z hint: 	git config --global init.defaultBranch <name>
+2026-11-10T16:38:32.2638081Z hint:
+2026-11-10T16:38:32.2639231Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-10T16:38:32.2641007Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-10T16:38:32.2642309Z hint:
+2026-11-10T16:38:32.2643459Z hint: 	git branch -m <name>
+2026-11-10T16:38:32.2644673Z hint:
+2026-11-10T16:38:32.2646387Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-10T16:38:32.2649008Z Initialized empty Git repository in /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone/.git/
+2026-11-10T16:38:32.2655375Z [command]/usr/bin/git remote add origin https://github.com/luanamergener/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.2715592Z ##[endgroup]
+2026-11-10T16:38:32.2717017Z ##[group]Disabling automatic garbage collection
+2026-11-10T16:38:32.2731013Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-10T16:38:32.2885785Z ##[endgroup]
+2026-11-10T16:38:32.2886825Z ##[group]Setting up auth
+2026-11-10T16:38:32.2888077Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-10T16:38:32.2891271Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-10T16:38:32.3478250Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-10T16:38:32.3513799Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-10T16:38:32.3770197Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-10T16:38:32.3817271Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-10T16:38:32.4037067Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-10T16:38:32.4083988Z ##[endgroup]
+2026-11-10T16:38:32.4085613Z ##[group]Fetching the repository
+2026-11-10T16:38:32.4096191Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=blob:none --depth=1 origin +a8487508cb9d078f8d18aa51792885cce06ed4e8:refs/remotes/origin/codex/phase2-validation-integration-20261110
+2026-11-10T16:38:32.7674483Z From https://github.com/luanamergener/canada-business-ai-adoption-capstone
+2026-11-10T16:38:32.7677737Z  * [new ref]         a8487508cb9d078f8d18aa51792885cce06ed4e8 -> origin/codex/phase2-validation-integration-20261110
+2026-11-10T16:38:32.7683517Z ##[endgroup]
+2026-11-10T16:38:32.7685413Z ##[group]Determining the checkout info
+2026-11-10T16:38:32.7687465Z ##[endgroup]
+2026-11-10T16:38:32.7690027Z ##[group]Setting up sparse checkout
+2026-11-10T16:38:32.7692149Z [command]/usr/bin/git config core.sparseCheckout true
+2026-11-10T16:38:32.7734474Z [command]/usr/bin/git rev-parse --git-path info/sparse-checkout
+2026-11-10T16:38:32.7772793Z .git/info/sparse-checkout
+2026-11-10T16:38:32.7786049Z ##[endgroup]
+2026-11-10T16:38:32.7788164Z ##[group]Checking out the ref
+2026-11-10T16:38:32.7791113Z [command]/usr/bin/git checkout --progress --force -B codex/phase2-validation-integration-20261110 refs/remotes/origin/codex/phase2-validation-integration-20261110
+2026-11-10T16:38:33.3000355Z Switched to a new branch 'codex/phase2-validation-integration-20261110'
+2026-11-10T16:38:33.3020389Z branch 'codex/phase2-validation-integration-20261110' set up to track 'origin/codex/phase2-validation-integration-20261110'.
+2026-11-10T16:38:33.3027676Z ##[endgroup]
+2026-11-10T16:38:33.3071057Z [command]/usr/bin/git log -1 --format=%H
+2026-11-10T16:38:33.3103167Z a8487508cb9d078f8d18aa51792885cce06ed4e8
+2026-11-10T16:38:33.3607225Z ##[group]Run actions/setup-python@v5
+2026-11-10T16:38:33.3608388Z with:
+2026-11-10T16:38:33.3609093Z   python-version: 3.13
+2026-11-10T16:38:33.3609880Z   cache: pip
+2026-11-10T16:38:33.3610771Z   cache-dependency-path: requirements_closure.lock.txt
+2026-11-10T16:38:33.3611893Z   check-latest: false
+2026-11-10T16:38:33.3619406Z   token: ***
+2026-11-10T16:38:33.3620166Z   update-environment: true
+2026-11-10T16:38:33.3621058Z   allow-prereleases: false
+2026-11-10T16:38:33.3621915Z   freethreaded: false
+2026-11-10T16:38:33.3622684Z env:
+2026-11-10T16:38:33.3623371Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:38:33.3624192Z   OMP_NUM_THREADS: 1
+2026-11-10T16:38:33.3624995Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:38:33.3625888Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:38:33.3626742Z ##[endgroup]
+2026-11-10T16:38:33.4809481Z ##[group]Installed versions
+2026-11-10T16:38:33.4882294Z (node:2009) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-10T16:38:33.4901061Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-10T16:38:33.4902485Z Successfully set up CPython (3.13.18)
+2026-11-10T16:38:33.4908637Z ##[endgroup]
+2026-11-10T16:38:33.5381121Z [command]/opt/hostedtoolcache/Python/3.13.18/x64/bin/pip cache dir
+2026-11-10T16:38:34.9259221Z /home/runner/.cache/pip
+2026-11-10T16:38:35.2121113Z Cache hit for: setup-python-Linux-x64-24.04-Ubuntu-python-3.13.18-pip-eb6f7adeeed0f2c2903ee717a7e02b17168a8dba3851af967b5c613cb290196d
+2026-11-10T16:38:35.2207091Z (node:2009) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-10T16:38:36.5083298Z Received 12582912 of 67225934 (18.7%), 12.0 MBs/sec
+2026-11-10T16:38:36.9388960Z Received 67225934 of 67225934 (100.0%), 44.8 MBs/sec
+2026-11-10T16:38:36.9390149Z Cache Size: ~64 MB (67225934 B)
+2026-11-10T16:38:36.9424559Z [command]/usr/bin/tar -xf /home/runner/work/_temp/929f31e6-bd32-48e3-8a6c-2d3e5ffa0e59/cache.tzst -P -C /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone --use-compress-program unzstd
+2026-11-10T16:38:37.0450755Z Cache restored successfully
+2026-11-10T16:38:37.0491888Z Cache restored from key: setup-python-Linux-x64-24.04-Ubuntu-python-3.13.18-pip-4a3d045c5459501ce21023b1e4e9910640f47d1fafc9eddbe13249961ed62a63
+2026-11-10T16:38:37.1190856Z ##[group]Run python -m pip install -r requirements_closure.lock.txt
+2026-11-10T16:38:37.1191559Z [36;1mpython -m pip install -r requirements_closure.lock.txt[0m
+2026-11-10T16:38:37.1217977Z shell: /usr/bin/bash -e {0}
+2026-11-10T16:38:37.1218218Z env:
+2026-11-10T16:38:37.1218401Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:38:37.1218635Z   OMP_NUM_THREADS: 1
+2026-11-10T16:38:37.1218855Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:38:37.1219080Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:38:37.1219353Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:37.1219711Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-11-10T16:38:37.1220063Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:37.1220375Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:37.1220681Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:37.1221044Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-11-10T16:38:37.1221331Z ##[endgroup]
+2026-11-10T16:38:38.3612694Z Collecting cloudpickle==3.1.2 (from -r requirements_closure.lock.txt (line 2))
+2026-11-10T16:38:38.3626440Z   Using cached cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+2026-11-10T16:38:38.4258054Z Collecting contourpy==1.4.0 (from -r requirements_closure.lock.txt (line 3))
+2026-11-10T16:38:38.4752207Z   Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-11-10T16:38:38.4914686Z Collecting cycler==0.12.1 (from -r requirements_closure.lock.txt (line 4))
+2026-11-10T16:38:38.4977234Z   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+2026-11-10T16:38:38.6200557Z Collecting fonttools==4.68.0 (from -r requirements_closure.lock.txt (line 5))
+2026-11-10T16:38:38.6269313Z   Downloading fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (139 kB)
+2026-11-10T16:38:38.6693942Z Collecting joblib==1.6.0 (from -r requirements_closure.lock.txt (line 6))
+2026-11-10T16:38:38.6700146Z   Using cached joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+2026-11-10T16:38:38.7262906Z Collecting kiwisolver==1.5.1 (from -r requirements_closure.lock.txt (line 7))
+2026-11-10T16:38:38.7331598Z   Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+2026-11-10T16:38:38.8321058Z Collecting matplotlib==3.10.0 (from -r requirements_closure.lock.txt (line 8))
+2026-11-10T16:38:38.8409506Z   Downloading matplotlib-3.10.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-10T16:38:39.0768878Z Collecting numpy==2.1.3 (from -r requirements_closure.lock.txt (line 9))
+2026-11-10T16:38:39.0804995Z   Using cached numpy-2.1.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+2026-11-10T16:38:39.1018817Z Collecting packaging==26.3 (from -r requirements_closure.lock.txt (line 10))
+2026-11-10T16:38:39.1064454Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+2026-11-10T16:38:39.1958423Z Collecting pandas==2.2.3 (from -r requirements_closure.lock.txt (line 11))
+2026-11-10T16:38:39.2046095Z   Downloading pandas-2.2.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+2026-11-10T16:38:39.3550269Z Collecting pillow==11.0.0 (from -r requirements_closure.lock.txt (line 12))
+2026-11-10T16:38:39.3635415Z   Downloading pillow-11.0.0-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-11-10T16:38:39.3836413Z Collecting pyparsing==3.3.3 (from -r requirements_closure.lock.txt (line 13))
+2026-11-10T16:38:39.3900318Z   Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+2026-11-10T16:38:39.4029346Z Collecting python-dateutil==4.0.0 (from -r requirements_closure.lock.txt (line 14))
+2026-11-10T16:38:39.4091790Z   Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+2026-11-10T16:38:39.4394876Z Collecting pytz==2026.6 (from -r requirements_closure.lock.txt (line 15))
+2026-11-10T16:38:39.4460913Z   Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+2026-11-10T16:38:39.5031455Z Collecting scikit-learn==1.6.1 (from -r requirements_closure.lock.txt (line 16))
+2026-11-10T16:38:39.5044954Z   Using cached scikit_learn-1.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (18 kB)
+2026-11-10T16:38:39.5897226Z Collecting scipy==1.15.3 (from -r requirements_closure.lock.txt (line 17))
+2026-11-10T16:38:39.5909230Z   Using cached scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+2026-11-10T16:38:39.6140366Z Collecting threadpoolctl==3.8.0 (from -r requirements_closure.lock.txt (line 18))
+2026-11-10T16:38:39.6150650Z   Using cached threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+2026-11-10T16:38:39.6299885Z Collecting tzdata==2026.6 (from -r requirements_closure.lock.txt (line 19))
+2026-11-10T16:38:39.6364613Z   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+2026-11-10T16:38:39.6544698Z Using cached cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+2026-11-10T16:38:39.6613739Z Downloading contourpy-1.4.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (384 kB)
+2026-11-10T16:38:39.6966882Z Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+2026-11-10T16:38:39.7086708Z Downloading fonttools-4.68.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.4 MB)
+2026-11-10T16:38:39.8953464Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.4/5.4 MB 30.2 MB/s  0:00:00
+2026-11-10T16:38:39.8968305Z Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+2026-11-10T16:38:39.9039421Z Downloading kiwisolver-1.5.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+2026-11-10T16:38:39.9404277Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 37.0 MB/s  0:00:00
+2026-11-10T16:38:39.9517427Z Downloading matplotlib-3.10.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.6 MB)
+2026-11-10T16:38:40.1289299Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.6/8.6 MB 48.3 MB/s  0:00:00
+2026-11-10T16:38:40.1308686Z Using cached numpy-2.1.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.0 MB)
+2026-11-10T16:38:40.1400342Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+2026-11-10T16:38:40.1494231Z Downloading pandas-2.2.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+2026-11-10T16:38:40.3409931Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 65.8 MB/s  0:00:00
+2026-11-10T16:38:40.3550086Z Downloading pillow-11.0.0-cp313-cp313-manylinux_2_28_x86_64.whl (4.4 MB)
+2026-11-10T16:38:40.4266820Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 59.2 MB/s  0:00:00
+2026-11-10T16:38:40.4339801Z Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+2026-11-10T16:38:40.4433825Z Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+2026-11-10T16:38:40.4534178Z Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+2026-11-10T16:38:40.4601245Z Using cached scikit_learn-1.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.2 MB)
+2026-11-10T16:38:40.4648659Z Using cached scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+2026-11-10T16:38:40.4764071Z Using cached threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+2026-11-10T16:38:40.4834128Z Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+2026-11-10T16:38:40.8228427Z Installing collected packages: pytz, tzdata, threadpoolctl, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, cloudpickle, scipy, python-dateutil, joblib, contourpy, scikit-learn, pandas, matplotlib
+2026-11-10T16:38:54.2190079Z 
+2026-11-10T16:38:54.2211284Z Successfully installed cloudpickle-3.1.2 contourpy-1.4.0 cycler-0.12.1 fonttools-4.68.0 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.10.0 numpy-2.1.3 packaging-26.3 pandas-2.2.3 pillow-11.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 pytz-2026.6 scikit-learn-1.6.1 scipy-1.15.3 threadpoolctl-3.8.0 tzdata-2026.6
+2026-11-10T16:38:54.2219293Z 
+2026-11-10T16:38:54.2230383Z [notice] A new release of pip is available: 26.2.2 -> 26.3
+2026-11-10T16:38:54.2231612Z [notice] To update, run: pip install --upgrade pip
+2026-11-10T16:38:54.3165492Z ##[group]Run python -B scripts/run_closure_tests.py --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-tests"
+2026-11-10T16:38:54.3166226Z [36;1mpython -B scripts/run_closure_tests.py --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-tests"[0m
+2026-11-10T16:38:54.3184363Z shell: /usr/bin/bash -e {0}
+2026-11-10T16:38:54.3184571Z env:
+2026-11-10T16:38:54.3184737Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:38:54.3184956Z   OMP_NUM_THREADS: 1
+2026-11-10T16:38:54.3185147Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:38:54.3185361Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:38:54.3185617Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:54.3185961Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-11-10T16:38:54.3186292Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:54.3186592Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:54.3186943Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:38:54.3187256Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-11-10T16:38:54.3187689Z ##[endgroup]
+2026-11-10T16:38:57.7528503Z {"suite": "test_predictive_modeling.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_predictive_modeling.py", "-v"], "returncode": 0, "tests_run": 39, "skipped": 0, "seconds": 2.149, "log_sha256": "1985fa7dded84495eaefd15cd4c4f0e8d35e2b57d8a35be7aca78c6941e55730", "passed": true}
+2026-11-10T16:38:58.2708995Z {"suite": "test_model_inputs.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_model_inputs.py", "-v"], "returncode": 0, "tests_run": 23, "skipped": 0, "seconds": 0.518, "log_sha256": "f093989cd2a0adcbc3276292f3cbc91471966ea4e24086c95978ecf3b88ad753", "passed": true}
+2026-11-10T16:39:03.1981911Z {"suite": "test_model_handoff.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_model_handoff.py", "-v"], "returncode": 0, "tests_run": 20, "skipped": 0, "seconds": 4.927, "log_sha256": "ab9aa42ef4fef57935a13e2ce05d7696b5a4f082e68b2d584db7e8d7e7d7b0b9", "passed": true}
+2026-11-10T16:39:06.7329933Z {"suite": "test_model_integration.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_model_integration.py", "-v"], "returncode": 0, "tests_run": 13, "skipped": 0, "seconds": 3.535, "log_sha256": "d3043b71545b8c7b323cf5a8769ec1cfa6e83502e7afd5c5fff15be252376d9b", "passed": true}
+2026-11-10T16:39:07.0074796Z {"suite": "test_statistical_findings.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_statistical_findings.py", "-v"], "returncode": 0, "tests_run": 23, "skipped": 0, "seconds": 0.274, "log_sha256": "0e8a5b54262ced566a67cbe960c92c9075e0c488039adce550ae218a7a35ec21", "passed": true}
+2026-11-10T16:39:08.1883633Z {"suite": "test_week3_transitions.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_week3_transitions.py", "-v"], "returncode": 0, "tests_run": 33, "skipped": 2, "seconds": 1.181, "log_sha256": "ed4545b057fd7c79f6c91697ff5fee5d876024b6fcb9c5d243978362b98b268f", "passed": true}
+2026-11-10T16:39:08.5386410Z {"suite": "test_state_panel.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_state_panel.py", "-v"], "returncode": 0, "tests_run": 14, "skipped": 0, "seconds": 0.35, "log_sha256": "e6b362635530521cbed29f6826d44329f34fd5403637971eb6058a0b72b8e3e4", "passed": true}
+2026-11-10T16:39:08.9377918Z {"suite": "test_panel_handoff.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_panel_handoff.py", "-v"], "returncode": 0, "tests_run": 14, "skipped": 0, "seconds": 0.399, "log_sha256": "97edd4588cffc31825c82787531b801403f1718a42cbb604c0a2e8550a140c14", "passed": true}
+2026-11-10T16:39:09.2917697Z {"suite": "test_development_panel_build.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_development_panel_build.py", "-v"], "returncode": 0, "tests_run": 6, "skipped": 0, "seconds": 0.354, "log_sha256": "dd19e15044c5b9a80a2ef81999ac0e62294affdeaae77839384b3dc29cc3ca23", "passed": true}
+2026-11-10T16:39:11.8923763Z {"suite": "test_visualization_export.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_visualization_export.py", "-v"], "returncode": 0, "tests_run": 10, "skipped": 0, "seconds": 2.601, "log_sha256": "6d08c2153a714b0a985af39e192133a2f3d79317fe2aa0e7950b4ce55299a3e9", "passed": true}
+2026-11-10T16:39:12.3988550Z {"suite": "test_development_closure.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_development_closure.py", "-v"], "returncode": 0, "tests_run": 5, "skipped": 0, "seconds": 0.506, "log_sha256": "041411a30e9ffefd5d74e1b8305419e15862ba0874dce5f28fbc3dffbb90be51", "passed": true}
+2026-11-10T16:39:13.7749987Z {"suite": "test_o1_4_evidence.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_o1_4_evidence.py", "-v"], "returncode": 0, "tests_run": 31, "skipped": 0, "seconds": 1.376, "log_sha256": "c3d8f81cec73158579bee1a961420d0039509705da35fb60c350bc84b1df8e77", "passed": true}
+2026-11-10T16:39:14.2620480Z {"suite": "test_o1_4_nested_models.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_o1_4_nested_models.py", "-v"], "returncode": 0, "tests_run": 17, "skipped": 0, "seconds": 0.486, "log_sha256": "db85f966a0919387d85d20d3fcfa60a6729e6e26a1aceb28be71ba9046c38c0e", "passed": true}
+2026-11-10T16:39:14.3520188Z {"suite": "test_temporal_evaluation.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_temporal_evaluation.py", "-v"], "returncode": 0, "tests_run": 14, "skipped": 0, "seconds": 0.09, "log_sha256": "d28f7e13322195dadc890d808c05405fa3fad3cb704b807752afc705ad043db6", "passed": true}
+2026-11-10T16:39:14.7374370Z {"suite": "test_temporal_handoff.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_temporal_handoff.py", "-v"], "returncode": 0, "tests_run": 19, "skipped": 0, "seconds": 0.385, "log_sha256": "f9fec9ddff050b3f7ea169c1723c87c652facf3735fa4a66fc15cacedd696d31", "passed": true}
+2026-11-10T16:39:14.9352153Z {"suite": "test_temporal_candidate_validation.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_temporal_candidate_validation.py", "-v"], "returncode": 0, "tests_run": 4, "skipped": 0, "seconds": 0.198, "log_sha256": "b700e9db85e8b307569dc58e84f7d0f54e8c39851c62b4e3ab93d210604884da", "passed": true}
+2026-11-10T16:39:15.7598144Z {"suite": "test_provenance_reconciliation.py", "command": ["-B", "-m", "unittest", "discover", "-s", "tests", "-p", "test_provenance_reconciliation.py", "-v"], "returncode": 0, "tests_run": 6, "skipped": 0, "seconds": 0.825, "log_sha256": "6d9f53abf49a7bd790d759bd637dbab88f4a47e21266754f82c3eb29172578e7", "passed": true}
+2026-11-10T16:39:15.9344131Z ##[group]Run python -B -m src.main verify-closure --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-artifacts"
+2026-11-10T16:39:15.9344867Z [36;1mpython -B -m src.main verify-closure --profile "$CLOSURE_PROFILE" --output-dir "$RUNNER_TEMP/closure-artifacts"[0m
+2026-11-10T16:39:15.9362778Z shell: /usr/bin/bash -e {0}
+2026-11-10T16:39:15.9362985Z env:
+2026-11-10T16:39:15.9363158Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:39:15.9363360Z   OMP_NUM_THREADS: 1
+2026-11-10T16:39:15.9363549Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:39:15.9363760Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:39:15.9364008Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:15.9364359Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-11-10T16:39:15.9364695Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:15.9364997Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:15.9365350Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:15.9365664Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-11-10T16:39:15.9366165Z   MPLCONFIGDIR: /home/runner/work/_temp/closure-matplotlib
+2026-11-10T16:39:15.9366430Z ##[endgroup]
+2026-11-10T16:39:17.2224523Z {"status": "PASSED_SAFE_TECHNICAL_VERIFICATION", "mode": "SAVED_DEVELOPMENT_ONLY_NO_REFIT", "output_dir": "/home/runner/work/_temp/closure-artifacts"}
+2026-11-10T16:39:17.3451477Z ##[group]Run actions/upload-artifact@v4
+2026-11-10T16:39:17.3451723Z with:
+2026-11-10T16:39:17.3451901Z   name: safe-closure-verification
+2026-11-10T16:39:17.3452421Z   path: /home/runner/work/_temp/closure-tests/*.log
+/home/runner/work/_temp/closure-tests/test_results.json
+/home/runner/work/_temp/closure-artifacts/*.json
+
+2026-11-10T16:39:17.3452923Z   if-no-files-found: warn
+2026-11-10T16:39:17.3453122Z   compression-level: 6
+2026-11-10T16:39:17.3453305Z   overwrite: false
+2026-11-10T16:39:17.3453510Z   include-hidden-files: false
+2026-11-10T16:39:17.3453714Z env:
+2026-11-10T16:39:17.3453876Z   OPENBLAS_NUM_THREADS: 1
+2026-11-10T16:39:17.3454067Z   OMP_NUM_THREADS: 1
+2026-11-10T16:39:17.3454279Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-10T16:39:17.3454493Z   CLOSURE_PROFILE: integrated
+2026-11-10T16:39:17.3454734Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:17.3455074Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-11-10T16:39:17.3455454Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:17.3455757Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:17.3456062Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-11-10T16:39:17.3456391Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-11-10T16:39:17.3456654Z ##[endgroup]
+2026-11-10T16:39:17.4926618Z (node:2188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-10T16:39:17.4927946Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-10T16:39:17.5400025Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-11-10T16:39:17.5401710Z The least common ancestor is /home/runner/work/_temp. This will be the root directory of the artifact
+2026-11-10T16:39:17.5402565Z With the provided path, there will be 22 files uploaded
+2026-11-10T16:39:17.5408567Z Artifact name is valid!
+2026-11-10T16:39:17.5409068Z Root directory input is valid!
+2026-11-10T16:39:17.9018676Z Beginning upload of artifact content to blob storage
+2026-11-10T16:39:17.9727193Z (node:2188) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-10T16:39:18.3320199Z Uploaded bytes 25971
+2026-11-10T16:39:18.4126937Z Finished uploading artifact content to blob storage!
+2026-11-10T16:39:18.4128123Z SHA256 digest of uploaded artifact zip is 217936fe96953df04da8c7c9264083e9d018c17af753e95c84a09d925d36258e
+2026-11-10T16:39:18.4128930Z Finalizing artifact upload
+2026-11-10T16:39:18.9176696Z Artifact safe-closure-verification.zip successfully finalized. Artifact ID 13782857073
+2026-11-10T16:39:18.9178035Z Artifact safe-closure-verification has been successfully uploaded! Final size is 25971 bytes. Artifact ID is 13782857073
+2026-11-10T16:39:18.9183900Z Artifact download URL: https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42856557754/artifacts/13782857073
+2026-11-10T16:39:18.9362037Z Post job cleanup.
+2026-11-10T16:39:19.0380486Z (node:2200) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-10T16:39:19.0381518Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-10T16:39:19.0731387Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone --files-from manifest.txt --use-compress-program zstdmt
+2026-11-10T16:39:19.6265612Z (node:2200) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-11-10T16:39:20.6192075Z Sent 19726336 of 102667013 (19.2%), 18.8 MBs/sec
+2026-11-10T16:39:21.6198926Z Sent 76087296 of 102667013 (74.1%), 36.3 MBs/sec
+2026-11-10T16:39:22.1995358Z Sent 102667013 of 102667013 (100.0%), 37.9 MBs/sec
+2026-11-10T16:39:22.4843175Z Cache saved with the key: setup-python-Linux-x64-24.04-Ubuntu-python-3.13.18-pip-eb6f7adeeed0f2c2903ee717a7e02b17168a8dba3851af967b5c613cb290196d
+2026-11-10T16:39:22.5030883Z Post job cleanup.
+2026-11-10T16:39:22.5949545Z [command]/usr/bin/git version
+2026-11-10T16:39:22.6040871Z git version 2.56.0
+2026-11-10T16:39:22.6095098Z Temporarily overriding HOME='/home/runner/work/_temp/a9d7edb7-2af3-4789-99a2-c426e05982da' before making global git config changes
+2026-11-10T16:39:22.6105842Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-10T16:39:22.6107293Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/canada-business-ai-adoption-capstone/canada-business-ai-adoption-capstone
+2026-11-10T16:39:22.6159015Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-10T16:39:22.6219411Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-10T16:39:22.6662334Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-10T16:39:22.6718384Z http.https://github.com/.extraheader
+2026-11-10T16:39:22.6721390Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-10T16:39:22.6831450Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-10T16:39:22.7074273Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-10T16:39:22.7113805Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-10T16:39:22.7465174Z Cleaning up orphan processes
+2026-11-10T16:39:22.7776031Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
