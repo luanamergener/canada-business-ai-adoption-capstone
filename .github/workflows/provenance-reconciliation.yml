@@ -58,7 +58,11 @@ jobs:
       - name: Install provenance dependencies
         run: python -m pip install -r requirements_provenance.txt
       - name: Test original O1.4 evidence
-        run: python -B -m unittest discover -s tests -p 'test_o1_4*.py' -v
+        # Keep the original evidence checks in this lightweight environment.
+        # The SciPy inference suite runs in the pinned complete closure profile.
+        run: |
+          python -B -m unittest discover -s tests -p 'test_o1_4_evidence.py' -v
+          python -B -m unittest discover -s tests -p 'test_o1_4_nested_models.py' -v
       - name: Test statistical findings
         run: python -B -m unittest discover -s tests -p 'test_statistical_findings.py' -v
       - name: Test reconciliation boundaries and arithmetic
