@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "src/visualization.py",
+    "src/coverage_visualization.py",
+    "tests/test_visualization_export.py",
+    "docs/dashboard_wireframe.pdf",
+    "outputs/tables",
+    "outputs/figures"
+  ],
+  "changed_paths": [],
+  "dashboard_prs_modified": []
+}

@@ -1,0 +1,456 @@
+{
+  "repository": "luanamergener/canada-business-ai-adoption-capstone",
+  "policy": {
+    "source": "Fernando's explicit current user instruction",
+    "scope": "Technical review, normal merges and technical PR closure; voluntary independent GitHub approvals are not required unless GitHub enforces them",
+    "main_protected": false,
+    "required_checks_enforcement": "off",
+    "review_decision": "empty",
+    "classic_protection_endpoint": "404",
+    "rulesets_endpoint": "403 repository-plan limitation; not enumerable",
+    "bypass_used": false,
+    "independent_approval_submitted": false,
+    "protected_temporal_gates_changed": false
+  },
+  "merges": [
+    {
+      "pr": 32,
+      "head": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:05:28Z",
+      "sha": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a",
+      "target": "main",
+      "main": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a"
+    },
+    {
+      "pr": 31,
+      "head": "3c36f3619c2bc53feea89faaa69e500aa3ccbec3",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:12:02Z",
+      "sha": "610d0155b220d20c804dca0e828044decd31d716",
+      "target": "main",
+      "main": "610d0155b220d20c804dca0e828044decd31d716"
+    },
+    {
+      "pr": 28,
+      "head": "bb10ce2e94a5dd48d46d9cca7638cc971cd4e7f0",
+      "state": "closed",
+      "merged_at": "2026-11-10T18:14:43Z",
+      "sha": "4849fa95a00d0cd63f093492cea89b09e39fcf26",
+      "target": "main",
+      "main": "4849fa95a00d0cd63f093492cea89b09e39fcf26"
+    }
+  ],
+  "post_merge_checks": {
+    "28": [
+      {
+        "name": "saved-development-and-synthetic",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42873213273/job/130029593050",
+        "head_sha": "4849fa95a00d0cd63f093492cea89b09e39fcf26"
+      },
+      {
+        "name": "temporal-synthetic",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42873213306/job/130029592678",
+        "head_sha": "4849fa95a00d0cd63f093492cea89b09e39fcf26"
+      }
+    ],
+    "31": [
+      {
+        "name": "saved-development-and-synthetic",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42872746270/job/130027962611",
+        "head_sha": "610d0155b220d20c804dca0e828044decd31d716"
+      }
+    ],
+    "32": [
+      {
+        "name": "audit-tests",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42872037680/job/130025484570",
+        "head_sha": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a"
+      },
+      {
+        "name": "saved-provenance",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42872031853/job/130025465720",
+        "head_sha": "43f6d0f905947ed5204d4a8da53bf3d97e3a599a"
+      }
+    ]
+  },
+  "original_pr_audits": [
+    {
+      "pr": 32,
+      "head_at_initial_audit": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119",
+      "base": "main",
+      "files": [
+        ".gitattributes",
+        ".github/workflows/provenance-reconciliation.yml",
+        "config/provenance_reconciliation_sources.json",
+        "docs/integration_closure_handoff.md",
+        "docs/phase2_commit_ownership.json",
+        "docs/phase2_handoff.md",
+        "docs/phase2_provenance_reconciliation.md",
+        "outputs/validation/integration_closure/academic_source.json",
+        "outputs/validation/integration_closure/closure_register.json",
+        "outputs/validation/integration_closure/composition_linux_ci.json",
+        "outputs/validation/integration_closure/composition_saved_verification/development_review/accepted_input_verification.json",
+        "outputs/validation/integration_closure/composition_saved_verification/development_review/artifact_validation.json",
+        "outputs/validation/integration_closure/composition_saved_verification/development_review/integration_manifest.json",
+        "outputs/validation/integration_closure/composition_saved_verification/historical_reconciliation.json",
+        "outputs/validation/integration_closure/composition_saved_verification/integration_manifest.json",
+        "outputs/validation/integration_closure/composition_saved_verification/nested_verification.json",
+        "outputs/validation/integration_closure/composition_saved_verification/technical_handoff_inventory.json",
+        "outputs/validation/integration_closure/composition_windows_tests/test_development_closure.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_development_panel_build.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_model_handoff.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_model_inputs.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_model_integration.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_o1_4_evidence.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_o1_4_nested_models.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_panel_handoff.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_predictive_modeling.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_provenance_reconciliation.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_results.json",
+        "outputs/validation/integration_closure/composition_windows_tests/test_state_panel.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_statistical_findings.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_temporal_candidate_validation.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_temporal_evaluation.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_temporal_handoff.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_visualization_export.py.log",
+        "outputs/validation/integration_closure/composition_windows_tests/test_week3_transitions.py.log",
+        "outputs/validation/integration_closure/dashboard_exclusion.json",
+        "outputs/validation/integration_closure/executed_external_test_harness.py",
+        "outputs/validation/integration_closure/frozen_artifact_verification.json",
+        "outputs/validation/integration_closure/log_byte_integrity_reconciliation.json",
+        "outputs/validation/integration_closure/logs/composition_ci/42856557754-129971048339.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_audit_diagnostics.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_core_isolation.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_core_transitions.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_coverage_matrix.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_coverage_visualization.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_data_audit.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_data_quality.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_development_panel_build.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_model_handoff.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_model_inputs.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_model_integration.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_o1_4_evidence.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_o1_4_nested_models.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_panel_contract.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_panel_handoff.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_predictive_modeling.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_state_panel.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_statistical_findings.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_transition_dataset.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_visualization_export.py.log",
+        "outputs/validation/integration_closure/logs/main_tests/test_week3_transitions.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_development_closure.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_development_panel_build.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_model_handoff.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_model_inputs.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_model_integration.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_panel_handoff.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_predictive_modeling.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_state_panel.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_statistical_findings.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_visualization_export.py.log",
+        "outputs/validation/integration_closure/logs/pr31_tests/test_week3_transitions.py.log",
+        "outputs/validation/integration_closure/main_saved_artifact_verification/accepted_input_verification.json",
+        "outputs/validation/integration_closure/main_saved_artifact_verification/artifact_validation.json",
+        "outputs/validation/integration_closure/main_saved_artifact_verification/integration_manifest.json",
+        "outputs/validation/integration_closure/main_tests.json",
+        "outputs/validation/integration_closure/pr28_scoped_tests/01-tests.log",
+        "outputs/validation/integration_closure/pr28_scoped_tests/02-tests.log",
+        "outputs/validation/integration_closure/pr28_scoped_tests/test_results.json",
+        "outputs/validation/integration_closure/pr29_feature_merge.json",
+        "outputs/validation/integration_closure/pr29_scoped_tests/01-tests.log",
+        "outputs/validation/integration_closure/pr29_scoped_tests/02-tests.log",
+        "outputs/validation/integration_closure/pr29_scoped_tests/test_results.json",
+        "outputs/validation/integration_closure/pr30_scoped_tests/01-tests.log",
+        "outputs/validation/integration_closure/pr30_scoped_tests/test_results.json",
+        "outputs/validation/integration_closure/pr31_saved_artifact_verification/integration_manifest.json",
+        "outputs/validation/integration_closure/pr31_tests.json",
+        "outputs/validation/integration_closure/pr32_saved_provenance_verification/provenance_report.json",
+        "outputs/validation/integration_closure/pr32_scoped_tests/01-tests.log",
+        "outputs/validation/integration_closure/pr32_scoped_tests/02-tests.log",
+        "outputs/validation/integration_closure/pr32_scoped_tests/03-tests.log",
+        "outputs/validation/integration_closure/pr32_scoped_tests/test_results.json",
+        "outputs/validation/integration_closure/pr_file_ownership.json",
+        "outputs/validation/integration_closure/remote_current.json",
+        "outputs/validation/integration_closure/remote_initial.json",
+        "outputs/validation/integration_closure/research_objective_coverage.json",
+        "outputs/validation/integration_closure/resume_checkpoint.json",
+        "outputs/validation/integration_closure/temporal_metadata_verification.json",
+        "outputs/validation/integration_closure/temporal_readiness_matrix.json",
+        "outputs/validation/integration_closure/validation_attempt_limitations.json",
+        "outputs/validation/integration_closure/verified_composition_sequence.json",
+        "outputs/validation/phase2/ci_head_tests.json",
+        "outputs/validation/phase2/ci_verified_counts.json",
+        "outputs/validation/phase2/closure_register.json",
+        "outputs/validation/phase2/development_head_tests.json",
+        "outputs/validation/phase2/historical_reconciliation.json",
+        "outputs/validation/phase2/integrated_windows_tests.json",
+        "outputs/validation/phase2/integration_manifest.json",
+        "outputs/validation/phase2/integration_sequence.json",
+        "outputs/validation/phase2/logs/ci/01-tests.log",
+        "outputs/validation/phase2/logs/ci/02-tests.log",
+        "outputs/validation/phase2/logs/development/01-runner.log",
+        "outputs/validation/phase2/logs/development/02-saved_verification.log",
+        "outputs/validation/phase2/logs/integrated/test_development_closure.py.log",
+        "outputs/validation/phase2/logs/integrated/test_development_panel_build.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_inputs.py.log",
+        "outputs/validation/phase2/logs/integrated/test_model_integration.py.log",
+        "outputs/validation/phase2/logs/integrated/test_o1_4_evidence.py.log",
+        "outputs/validation/phase2/logs/integrated/test_o1_4_nested_models.py.log",
+        "outputs/validation/phase2/logs/integrated/test_panel_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_predictive_modeling.py.log",
+        "outputs/validation/phase2/logs/integrated/test_provenance_reconciliation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_state_panel.py.log",
+        "outputs/validation/phase2/logs/integrated/test_statistical_findings.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_candidate_validation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_evaluation.py.log",
+        "outputs/validation/phase2/logs/integrated/test_temporal_handoff.py.log",
+        "outputs/validation/phase2/logs/integrated/test_visualization_export.py.log",
+        "outputs/validation/phase2/logs/integrated/test_week3_transitions.py.log",
+        "outputs/validation/phase2/logs/provenance/01-tests.log",
+        "outputs/validation/phase2/logs/provenance/02-tests.log",
+        "outputs/validation/phase2/logs/provenance/03-tests.log",
+        "outputs/validation/phase2/logs/provenance/04-saved_verification.log",
+        "outputs/validation/phase2/logs/temporal/01-tests.log",
+        "outputs/validation/phase2/logs/temporal/02-metadata.log",
+        "outputs/validation/phase2/nested_verification.json",
+        "outputs/validation/phase2/provenance_head_tests.json",
+        "outputs/validation/phase2/remote_snapshot.json",
+        "outputs/validation/phase2/retarget_ancestry_proof.json",
+        "outputs/validation/phase2/technical_handoff_inventory.json",
+        "outputs/validation/phase2/temporal_head_tests.json",
+        "requirements_provenance.txt",
+        "src/provenance_reconciliation.py",
+        "tests/test_provenance_reconciliation.py"
+      ],
+      "checks": [
+        {
+          "name": "saved-provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869715878/job/130017379098",
+          "head_sha": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869715752/job/130017378783",
+          "head_sha": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119"
+        },
+        {
+          "name": "saved-provenance",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869705060/job/130017342896",
+          "head_sha": "3d0d0bc3bb7ebedc21f9fc4c677d06b752a85119"
+        }
+      ]
+    },
+    {
+      "pr": 31,
+      "head_at_initial_audit": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a",
+      "base": "main",
+      "files": [
+        ".gitattributes",
+        ".github/workflows/closure-verification.yml",
+        "config/development_verification_sources.json",
+        "config/technical_closure_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/config/data_audit_sources.json",
+        "data/reference/technical_closure/shared-62ae3f/data_audit.py",
+        "data/reference/technical_closure/shared-62ae3f/transition_dataset.py",
+        "docs/phase2_development_verification.md",
+        "requirements_closure.lock.txt",
+        "requirements_closure.txt",
+        "scripts/run_closure_tests.py",
+        "src/closure_verification.py",
+        "src/main.py",
+        "tests/test_development_closure.py"
+      ],
+      "checks": [
+        {
+          "name": "synthetic-modeling",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855616253/job/129967706867",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855615819/job/129967706715",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855616167/job/129967706550",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855183844/job/129966205669",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855177893/job/129966174481",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        },
+        {
+          "name": "saved-development-and-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42855070758/job/129965770800",
+          "head_sha": "4f44f2d30a6226b58fca4b1e15ac5bacf154fc9a"
+        }
+      ]
+    },
+    {
+      "pr": 28,
+      "head_at_initial_audit": "d30d6d35432d245a874d8b7c765205eb010f5996",
+      "base": "main",
+      "files": [
+        ".gitattributes",
+        ".github/workflows/temporal-synthetic-tests.yml",
+        "INSTALL_METADATA_REVIEW.md",
+        "INSTALL_TEMPORAL_ADAPTER.md",
+        "INSTALL_TEMPORAL_PREPARATION.md",
+        "docs/temporal_evaluation_implementation.md",
+        "docs/temporal_file_handoff.md",
+        "docs/temporal_review/README.md",
+        "docs/temporal_review/assigned_roles.json",
+        "docs/temporal_review/evidence/temporal_21_exclusions_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_id_mapping_METADATA_ONLY.csv",
+        "docs/temporal_review/evidence/temporal_metadata_reconciliation.json",
+        "docs/temporal_review/source_confirmation/source_reconciliation.json",
+        "docs/temporal_review/source_confirmation/temporal_21_exclusions.csv",
+        "docs/temporal_review/source_confirmation/temporal_source_mapping.csv",
+        "outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json",
+        "scripts/reconcile_temporal_metadata.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_evaluation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "checks": [
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869520109/job/130016705246",
+          "head_sha": "d30d6d35432d245a874d8b7c765205eb010f5996"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869520092/job/130016701249",
+          "head_sha": "d30d6d35432d245a874d8b7c765205eb010f5996"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42869510291/job/130016670491",
+          "head_sha": "d30d6d35432d245a874d8b7c765205eb010f5996"
+        }
+      ]
+    },
+    {
+      "pr": 30,
+      "head_at_initial_audit": "6aa9f9e96334d61b290a42e742289ccc48f46828",
+      "base": "feature/temporal-evaluation-preparation",
+      "files": [
+        ".gitattributes",
+        ".github/workflows/temporal-candidate-metadata.yml",
+        ".github/workflows/temporal-synthetic-tests.yml",
+        "docs/phase2_temporal_hardening.md",
+        "outputs/validation/technical_closure/temporal_candidate/execution_record_TEMPLATE.json",
+        "outputs/validation/technical_closure/temporal_candidate/preparation_integrity.json",
+        "outputs/validation/technical_closure/temporal_candidate/temporal_bound_freeze.json",
+        "src/temporal_candidate_validation.py",
+        "src/temporal_evaluation.py",
+        "src/temporal_handoff.py",
+        "tests/test_temporal_candidate_validation.py",
+        "tests/test_temporal_handoff.py"
+      ],
+      "checks": [
+        {
+          "name": "unapproved-metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875724/job/129901320119",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875428/job/129901319634",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "audit-tests",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875394/job/129901318793",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "unapproved-metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836066011/job/129898461327",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        },
+        {
+          "name": "temporal-synthetic",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836065785/job/129898458870",
+          "head_sha": "6aa9f9e96334d61b290a42e742289ccc48f46828"
+        }
+      ]
+    }
+  ],
+  "concurrent_update_preserved": {
+    "pr": 31,
+    "commit": "8fbbb0c3b38c3a8a9d999905649a9191ec74af7b",
+    "change": "Angelyza's 11 additive LF-export attribute lines",
+    "stale_push_rejected": true,
+    "rewritten": false
+  },
+  "technical_findings": [
+    "Only additive attribute conflicts during dependency integration; both blocks retained",
+    "Complete existing safe suite and integrated saved verification must run on final main; profile selection corrected in PR30",
+    "PR28 temporal preparation vulnerabilities are addressed by PR30 before any protected execution"
+  ],
+  "scientific_invariants": [
+    "93 preserved dataset/model/result/source hashes unchanged",
+    "No refit, tuning, new predictors, clipping, altered population or denominator",
+    "No dashboard modification",
+    "No protected outcome/label/readiness-attachment access",
+    "No temporal prediction/scoring or human custody/freeze/readiness attestation"
+  ],
+  "temporal_status": "BLOCKED_SEPARATE_AUTHORIZATION_REQUIRED"
+}

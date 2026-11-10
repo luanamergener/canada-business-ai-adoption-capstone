@@ -1,0 +1,47 @@
+{
+  "head": "4849fa95a00d0cd63f093492cea89b09e39fcf26",
+  "tree": "68b0dd63663430172fff9120d63c8199cd67991d",
+  "suites": [
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_evaluation.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "log_sha256": "235bc5be0da8216af71e1f1470a0c6a8087668985f534eaa06cc19868aea5178"
+    },
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_handoff.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "tests_run": 14,
+      "skipped": 0,
+      "log_sha256": "9d7db83285abc15e03bf5ab3baec78213f10f167c37999a52aa950d9d5caefd4"
+    }
+  ],
+  "tests_run": 28,
+  "skipped": 0,
+  "passed": true,
+  "protected_outcomes_accessed": false,
+  "real_temporal_execution": false
+}

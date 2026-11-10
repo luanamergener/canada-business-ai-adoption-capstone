@@ -1,0 +1,13 @@
+test_file_probe_never_reads_contents_and_rejects_readable_target (test_core_isolation.IsolationProbeTests.test_file_probe_never_reads_contents_and_rejects_readable_target) ... ok
+test_incomplete_probe_inventory_or_bad_ip_cannot_pass_prerequisites (test_core_isolation.IsolationProbeTests.test_incomplete_probe_inventory_or_bad_ip_cannot_pass_prerequisites) ... ok
+test_missing_positive_network_baseline_never_connects (test_core_isolation.IsolationProbeTests.test_missing_positive_network_baseline_never_connects) ... ok
+test_network_connectivity_fails_offline_check_and_failures_need_signoff (test_core_isolation.IsolationProbeTests.test_network_connectivity_fails_offline_check_and_failures_need_signoff) ... ok
+test_permission_denial_is_distinct_from_unconfirmed_missing_path (test_core_isolation.IsolationProbeTests.test_permission_denial_is_distinct_from_unconfirmed_missing_path) ... ok
+test_successful_mocked_checks_never_authorize_selection (test_core_isolation.IsolationProbeTests.test_successful_mocked_checks_never_authorize_selection) ... ok
+test_unapproved_policy_and_wrong_identity_never_probe_access (test_core_isolation.IsolationProbeTests.test_unapproved_policy_and_wrong_identity_never_probe_access) ... ok
+test_minimal_bundle_hashes_schema_and_forbidden_artifact_rejection (test_core_isolation.RuntimeBundleTests.test_minimal_bundle_hashes_schema_and_forbidden_artifact_rejection) ... skipped 'Set source root and generate the public model package first'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK (skipped=1)

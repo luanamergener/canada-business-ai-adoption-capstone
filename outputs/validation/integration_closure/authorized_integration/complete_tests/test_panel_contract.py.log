@@ -1,0 +1,18 @@
+test_caution_sensitivity_changes_only_quality_retention (test_panel_contract.PanelTests.test_caution_sensitivity_changes_only_quality_retention) ... ok
+test_contract_has_no_implicit_temporal_or_quality_permission (test_panel_contract.PanelTests.test_contract_has_no_implicit_temporal_or_quality_permission) ... ok
+test_duplicate_input_keys_rejected (test_panel_contract.PanelTests.test_duplicate_input_keys_rejected) ... ok
+test_input_preserved_without_imputation_or_row_deletion (test_panel_contract.PanelTests.test_input_preserved_without_imputation_or_row_deletion) ... ok
+test_known_accounting_distinguishes_absence_quality_missing_and_zero (test_panel_contract.PanelTests.test_known_accounting_distinguishes_absence_quality_missing_and_zero) ... ok
+test_mapping_collision_does_not_drop_duplicates (test_panel_contract.PanelTests.test_mapping_collision_does_not_drop_duplicates) ... ok
+test_numeric_suppression_and_unknown_quality_rejected (test_panel_contract.PanelTests.test_numeric_suppression_and_unknown_quality_rejected) ... ok
+test_order_invariant_key_provenance_and_contract_sensitive_digest (test_panel_contract.PanelTests.test_order_invariant_key_provenance_and_contract_sensitive_digest) ... ok
+test_protected_year_fails_before_estimate_inspection (test_panel_contract.PanelTests.test_protected_year_fails_before_estimate_inspection) ... ok
+test_range_boolean_and_source_tokens_rejected (test_panel_contract.PanelTests.test_range_boolean_and_source_tokens_rejected) ... ok
+test_schema_extras_and_duplicate_columns_rejected (test_panel_contract.PanelTests.test_schema_extras_and_duplicate_columns_rejected) ... ok
+test_unknown_or_blank_identifier_fails (test_panel_contract.PanelTests.test_unknown_or_blank_identifier_fails) ... ok
+test_whitespace_is_not_silently_cleaned (test_panel_contract.PanelTests.test_whitespace_is_not_silently_cleaned) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.037s
+
+OK

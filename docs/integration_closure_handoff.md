@@ -1,3 +1,5 @@
+> Current authority and closure update: see [Final authorized technical integration handoff](technical_integration_final_handoff.md). Earlier voluntary code-review gates and checkpoint counts below are historical; protected temporal gates remain separate.
+
 # Technical integration closure and analytical handoff
 
 Verified main: `726fa4bf11aedaadb2a73a8c487fef25baed3194`. This is partial technical closure: two PRs merged, five remain open for independent review. No new PR was created. The register is delivered through existing PR32 and is not yet on main.
