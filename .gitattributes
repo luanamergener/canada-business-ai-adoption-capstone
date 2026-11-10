@@ -117,3 +117,6 @@
 /tests/test_temporal*.py text eol=lf
 /outputs/validation/technical_closure/temporal_candidate/** -text
 /.github/workflows/temporal-synthetic-tests.yml text eol=lf
+
+/outputs/model_results/temporal_2026/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/model_results/temporal_2026/README.md text eol=lf
