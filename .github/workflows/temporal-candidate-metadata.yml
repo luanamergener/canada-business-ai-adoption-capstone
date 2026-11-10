@@ -1,0 +1,49 @@
+name: Temporal unapproved candidate metadata
+
+on:
+  pull_request:
+    paths:
+      - "src/temporal*.py"
+      - "src/core_model_data.py"
+      - "src/__init__.py"
+      - "tests/test_temporal_candidate_validation.py"
+      - "outputs/validation/technical_closure/temporal_candidate/**"
+      - "outputs/model_results/development/**"
+      - ".github/workflows/temporal-candidate-metadata.yml"
+  push:
+    branches:
+      - "codex/phase2-temporal-hardening"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unapproved-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.gitattributes
+            /src/__init__.py
+            /src/core_model_data.py
+            /src/temporal_evaluation.py
+            /src/temporal_handoff.py
+            /src/temporal_candidate_validation.py
+            /tests/test_temporal_candidate_validation.py
+            /outputs/model_results/development/manifest.json
+            /outputs/model_results/development/model_configuration.json
+            /outputs/model_results/development/linear_coefficients.csv
+            /outputs/model_results/development/linear_residuals.csv
+            /outputs/validation/technical_closure/temporal_candidate/
+            /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Test saved metadata without temporal computation
+        run: python -S -B -m unittest discover -s tests -p 'test_temporal_candidate_validation.py' -v
+      - name: Verify the packet remains unapproved
+        run: python -S -B -m src.temporal_candidate_validation --check
