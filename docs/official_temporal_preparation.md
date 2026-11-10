@@ -179,3 +179,32 @@ End-to-end validation against current private source bytes and real temporal
 scientific validation remain BLOCKED until the custody/freeze/readiness and
 phase-specific authorizations above are evidenced. This workstream is not CLOSED
 merely because code tests pass or a PR exists.
+
+## Verified integration receipt and concurrent work
+
+PR34 merged normally on 2026-11-10 at
+`a6040894d695450d94c8332fb3646216eb45cd29`. Actual-main complete CI
+[42888840721](https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42888840721)
+passed: 530 tests, 515 passed and 15 explicit Linux skips, plus integrated
+saved-artifact verification. Actual-main local Windows verification ran 530
+tests, 511 passed and 19 skips; target-free replay was byte-identical and all
+93 hashes matched. This later receipt changes documentation/evidence only.
+
+During integration, Angelyza opened concurrent
+[PR35](https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/35),
+head `f03d998ef9ef779be506cdbaacf66f6de414adbe`, claiming 2026 predictions and
+scoring results. This workstream inspected only its changed filenames and two
+execution records, not predictions, metrics or protected outcomes. Its prediction
+record declares `USER_DIRECTED_PROTOCOL_EXCEPTION_NOT_TEAM_APPROVED`, with
+independent readiness and four-member freeze explicitly false. Its scoring
+receipt claims completion under direct user instruction in another context;
+that authority and the results were not independently authenticated here.
+
+PR35 was not changed, merged, closed or adopted by this workstream. The safe
+implementation and source discovery reported above are independently verified;
+they do not establish authorization or scientific validity of that concurrent
+run. Before accepting results or attempting any real execution, the designated
+custodian and decision owners must reconcile the claimed prior execution,
+exception authority, provenance and once-only scoring receipt. Do not silently
+repeat scoring or optimize models against outcomes. The register records this
+additional gate and does not claim that no external execution has been reported.

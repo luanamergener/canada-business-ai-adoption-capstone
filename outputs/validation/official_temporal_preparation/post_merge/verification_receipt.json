@@ -1,0 +1,11 @@
+{
+  "actual_prediction_or_scoring_executed_by_this_workstream": false,
+  "all_preserved": true,
+  "dashboard_paths_changed": [],
+  "deterministic_target_free_replay": true,
+  "later_commit_scope": "Documentation and validation receipts only; actual final receipt commit/main CI recorded in PR34 Conversation.",
+  "preserved_hash_count": 93,
+  "raw_outcomes_accessed": false,
+  "source_modules_changed_after_test": false,
+  "verified_main": "a6040894d695450d94c8332fb3646216eb45cd29"
+}

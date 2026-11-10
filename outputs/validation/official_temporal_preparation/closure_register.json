@@ -62,7 +62,7 @@
     },
     {
       "criterion": "AC13",
-      "evidence_or_required_action": "No real 2026 metrics exist; synthetic arithmetic does not establish temporal validity",
+      "evidence_or_required_action": "No authorized real metrics independently validated by this workstream; concurrent PR35 claims results under a protocol exception and requires separate review before acceptance.",
       "status": "BLOCKED"
     },
     {
@@ -72,8 +72,8 @@
     },
     {
       "criterion": "AC15",
-      "evidence_or_required_action": "Implemented in isolated branch; integration must be verified by actual GitHub merged state/main checks",
-      "status": "BLOCKED"
+      "evidence_or_required_action": "PR34 actually merged to main at a6040894; main complete CI and local no-refit verification passed. This later receipt changes documentation/evidence only.",
+      "status": "PASS"
     },
     {
       "criterion": "AC16",
@@ -81,12 +81,60 @@
       "status": "PASS"
     }
   ],
+  "backlog": {
+    "closed_without_merge": [],
+    "concurrent_open_prs": [
+      35
+    ],
+    "initial_open_prs": 0,
+    "merged": [
+      34
+    ],
+    "new_prs_created_by_this_workstream": [
+      34
+    ],
+    "note": "The original integration backlog remains merged. PR35 appeared during this task and is not silently treated as accepted or modified."
+  },
   "baseline_main": "b68a377a0d1d862497e9e55c6769710b1c2056d6",
   "branch": "codex/official-temporal-preparation",
+  "concurrent_results_pr": {
+    "created_at": "2026-11-10T19:41:51Z",
+    "four_member_freeze_established_in_record": false,
+    "head": "f03d998ef9ef779be506cdbaacf66f6de414adbe",
+    "inspected": "Changed filenames and only prediction_execution_record.json/scoring_receipt.json; no predictions or metrics opened",
+    "modified_or_merged_by_this_workstream": false,
+    "owner": "antonioangelyza",
+    "pr": 35,
+    "prediction_record_status": "USER_DIRECTED_PROTOCOL_EXCEPTION_NOT_TEAM_APPROVED",
+    "readiness_established_in_record": false,
+    "required_action": "Custodian and freeze/readiness owners must reconcile the claimed prior execution and once-only receipt, determine permissible use, and independently verify applicable authorization before any acceptance or re-execution.",
+    "results_verified": false,
+    "scoring_authorization_claim": "Direct user instruction in this chat; not independently authenticated here",
+    "scoring_receipt_status": "COMPLETED",
+    "state": "open",
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/35"
+  },
+  "integration": {
+    "correction": "0df3c6d adds two metadata-only sparse checkout references; exact-head and main complete checks passed",
+    "head_complete_ci": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42888026145",
+    "initial_failed_complete_ci": 42887901715,
+    "main_complete_ci": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42888840721",
+    "main_temporal_synthetic_ci": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42888841010",
+    "merge_sha": "a6040894d695450d94c8332fb3646216eb45cd29",
+    "merged_at": "2026-11-10T19:47:48Z",
+    "pr": 34,
+    "required_status_enforcement": "off",
+    "reviewed_head": "0df3c6d9d0a063bb8ece6a65630c5c38d97e4aff",
+    "self_approval_submitted": false,
+    "server_reported_main_protected": false,
+    "state": "closed",
+    "target": "main",
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/pull/34"
+  },
   "local_test_evidence": "local_test_results.json",
-  "merge_evidence_policy": "Integration status is finalized by the PR Conversation receipt with verified merged_at, merge SHA and actual-main CI; no future merge is invented in this pre-merge snapshot.",
+  "merge_evidence_policy": "This receipt records actual GitHub merge state and actual-main safe validation; it does not close the scientific temporal workstream.",
   "new_fitting": false,
-  "observed_utc": "2026-11-10T19:40:18.509982+00:00",
+  "observed_utc": "2026-11-10T19:51:46.644278+00:00",
   "prior_exposure": "Prior trusted preparation exposure is documented in PR28; this run did not read outcomes. Do not call the test unseen.",
   "readiness_matrix": "readiness_matrix.json",
   "real_prediction_execution": false,
@@ -96,5 +144,5 @@
   "saved_evidence": "saved_verification/integration_manifest.json",
   "schema": "official-temporal-closure-register-v1",
   "source_metadata": "data/reference/temporal_preparation/official_metadata/acquisition_manifest.json",
-  "workstream_status": "IMPLEMENTED_SAFE_VALIDATION_PASSED_INTEGRATION_PENDING_TEMPORAL_EXECUTION_BLOCKED"
+  "workstream_status": "TECHNICAL_IMPLEMENTATION_MERGED_VERIFIED_SAFE_TEMPORAL_EXECUTION_AUTHORIZATION_BLOCKED"
 }

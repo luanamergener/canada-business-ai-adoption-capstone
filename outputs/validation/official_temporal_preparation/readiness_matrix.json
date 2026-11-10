@@ -62,5 +62,21 @@
     "required_action": "Freeze predictions, approve exact labels and receipt, execute existing score adapter",
     "requirement": "SCORE_ONCE authorization",
     "status": "BLOCKED"
+  },
+  {
+    "blocker": "Exception authority, prior run custody and once-only receipt not independently verified",
+    "evidence": "PR35 prediction record explicitly lacks readiness and four-member freeze; receipt claims scoring completed",
+    "owner": "Carlos / Fernando / Luana / Angelyza and designated execution authority",
+    "required_action": "Review external authority and custody/provenance; decide admissibility without rerunning or tuning against outcomes",
+    "requirement": "Reconcile concurrent claimed temporal execution before acceptance or retry",
+    "status": "BLOCKED"
+  },
+  {
+    "blocker": "Exception authority, prior run custody and once-only receipt not independently verified",
+    "evidence": "PR35 prediction record explicitly lacks readiness and four-member freeze; receipt claims scoring completed",
+    "owner": "Carlos / Fernando / Luana / Angelyza and designated execution authority",
+    "required_action": "Review external authority and custody/provenance; decide admissibility without rerunning or tuning against outcomes",
+    "requirement": "Reconcile concurrent claimed temporal execution before acceptance or retry",
+    "status": "BLOCKED"
   }
 ]
