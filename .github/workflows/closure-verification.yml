@@ -40,7 +40,6 @@ jobs:
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
       PYTHONDONTWRITEBYTECODE: "1"
-      MPLCONFIGDIR: ${{ runner.temp }}/closure-matplotlib
     steps:
       - uses: actions/checkout@v4
         with:
@@ -78,6 +77,8 @@ jobs:
       - name: Run reviewed synthetic and saved-development tests
         run: python -B scripts/run_closure_tests.py --output-dir "$RUNNER_TEMP/closure-tests"
       - name: Verify integrated saved artifacts without refitting
+        env:
+          MPLCONFIGDIR: ${{ runner.temp }}/closure-matplotlib
         run: python -B -m src.main verify-closure --output-dir "$RUNNER_TEMP/closure-artifacts"
       - name: Retain executed test evidence
         if: always()

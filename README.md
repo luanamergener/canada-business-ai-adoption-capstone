@@ -218,4 +218,3 @@ preservation inventory and remaining human gates are documented in
 `python -B -m src.main verify-closure --output-dir ../closure-artifact-evidence`
 with a fresh destination to verify saved 2024-2025 evidence without refitting or
 temporal execution.
-
