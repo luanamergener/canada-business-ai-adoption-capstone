@@ -48,3 +48,18 @@
 /docs/temporal_review/evidence/** -text
 /scripts/reconcile_temporal_metadata.py text eol=lf
 /docs/temporal_review/source_confirmation/** -text
+
+# O1.4: preserve pinned handoff bytes and deterministic evidence exports.
+/data/reference/o1_4/** -text
+/config/o1_4_sources.json text eol=lf
+/src/o1_4_evidence.py text eol=lf
+/tests/test_o1_4_evidence.py text eol=lf
+/docs/o1_4_evidence_package.md text eol=lf
+/outputs/analysis/o1_4_*.csv -text
+/outputs/analysis/o1_4_provenance.json text eol=lf
+/src/o1_4_nested_models.py text eol=lf
+/tests/test_o1_4_nested_models.py text eol=lf
+/docs/o1_4_nested_model_comparison.md text eol=lf
+/config/o1_4_development_execution.json text eol=lf
+/docs/o1_4_development_execution_record.md text eol=lf
+/outputs/analysis/o1_4_nested_provenance.json text eol=lf

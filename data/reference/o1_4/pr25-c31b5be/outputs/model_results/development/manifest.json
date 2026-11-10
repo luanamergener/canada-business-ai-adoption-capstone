@@ -1,0 +1,99 @@
+{
+  "configuration_sha256": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9",
+  "data_kind": "ACCEPTED_DEVELOPMENT_2024_2025",
+  "dataset_frozen": true,
+  "dataset_version": "development-panel-v1",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "python": "3.13.5",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "execution_basis": "Luana explicitly requested implementation and execution of the accepted-development handoff for Fernando on 2026-11-07. This selects the reconciled 2024-to-2025 transition exports for this analysis without altering shared acceptance records.",
+  "features": [
+    "geography_code",
+    "industry_code",
+    "prior_q2_adoption_percent"
+  ],
+  "figure_rendering": {
+    "dpi": 300,
+    "figure_size_inches": [
+      11,
+      8
+    ],
+    "matplotlib_version": "3.10.0",
+    "minimum_font_pt": 11
+  },
+  "future_transition_constructed": false,
+  "input_sha256": {
+    "acceptance": {
+      "filename": "cleaned_analytical_dataset_manifest.json",
+      "sha256": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0"
+    },
+    "lineage": {
+      "filename": "cleaned_analytical_dataset_lineage.csv",
+      "sha256": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+    },
+    "pairs": {
+      "filename": "transition_pairs.csv",
+      "sha256": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1"
+    },
+    "panel": {
+      "filename": "cleaned_analytical_dataset.csv",
+      "sha256": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a"
+    },
+    "primary": {
+      "filename": "development.csv",
+      "sha256": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e"
+    },
+    "sensitivity": {
+      "filename": "sensitivity_development.csv",
+      "sha256": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2"
+    },
+    "transitions": {
+      "filename": "transition_manifest.json",
+      "sha256": "e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238"
+    }
+  },
+  "module_sha256": "ac6d9795e5f7020fc418a4d455ff3eaab6c544f6525d55255cc276b931c217b8",
+  "output_sha256": {
+    "accepted_input_verification.json": "faa32e6aa0c18a498ad1b016ecf7d843f3c610635ea17988bbe4ec3cbe509204",
+    "findings.md": "b82cf8f37ae74016ceb61ff33cbf57b79138adac1d5cc3d9392d46dd304071be",
+    "fit_evidence.json": "9d5909eb88a8636f0ae8ae6a57bfb1b3b9c6f15b32592e5aeaf3434993331c44",
+    "fold_metrics.csv": "deb8f939ef20b1f67cf9b84d767e1d4c7df2d30db57371b4ae60c1c6b7824aaf",
+    "group_metrics.csv": "23d789044820acb487098780c29f873a353ce97f60fab71e208e40a5800ba623",
+    "linear_coefficients.csv": "475fa32f751f297b289ccedb9ad01cf2adab848b607aa2a32e7443cda87598e2",
+    "linear_contrasts.csv": "0b77de500eef390bb8569ebfff787b8be292b6e2387f8c4af9f578514bc5065a",
+    "linear_diagnostics.json": "3b8cf7697e371ac1035343787b9711e366cf3fb9e7073fe90dd51172d0510482",
+    "linear_diagnostics_primary_AD.png": "ebed15dc65da7367933bb7cf697c15968907de11b453d7a2c562da72df66609f",
+    "linear_diagnostics_primary_AD.svg": "81ff1217d2fdff23fe62542fd0f02b30f9adb0aad53258e62de4e5981adcd932",
+    "linear_diagnostics_sensitivity_AE.png": "fe5458e4235d7a1c536b31edd3bc9ccf255b04f074a4ac5174de44571b090b2f",
+    "linear_diagnostics_sensitivity_AE.svg": "58218860b20c82ded55ec7c54a38b7d433d8e87018dee388c4867394bf8d6860",
+    "linear_group_support.csv": "7f2782a7c669c3ff2ae16ca802a816a883cc8672c5fe3c78482e16b52187d391",
+    "linear_residuals.csv": "46f9c648bedbfd2b409ad44e28e3b123012a414827565bfbe639bed09d7629c9",
+    "model_comparison.csv": "6ee49f2462792eb9bfe9a05da3eb3c4e184b1203f36c243ea6c58b11d1ae68f9",
+    "model_configuration.json": "17fb72906942a60afa935c46902b09bbb80fd5d39c9b34616d641bee4fc474d9",
+    "oof_predictions.csv": "a56af7a114cd437af5be15281a80467e90ecfa96da7fddbb22bb248569d8d113",
+    "ridge_tuning.json": "a8bf2f0fe68a657477cc117a07208d0f85a917cd143b8d559efc3fde9f20c090",
+    "sample_membership.csv": "620bf18ac56217708af7a57a0597dd3caf8aa65dfaf0c1b8e15db1012ef9e768",
+    "sample_sensitivity.csv": "f501e83f5c253c7691466b501f5a906c6a847bf546c49ce87a66e4b4b6ae433b"
+  },
+  "prediction_schema": "week4-held-out-predictions-v2",
+  "proposal_implementation_reproduced": false,
+  "protected_outcomes_accessed": false,
+  "real_data_fitted": true,
+  "sample_counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "schema": "week4-development-modeling-v1",
+  "status": "COMPLETED_DEVELOPMENT_HANDOFF_PENDING_PEER_REVIEW",
+  "transition_exports_selected_for_this_run": true,
+  "upstream_official_model_input": false,
+  "upstream_records_changed": false,
+  "years": [
+    2024,
+    2025
+  ]
+}
