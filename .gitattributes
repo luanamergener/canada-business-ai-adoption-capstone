@@ -72,6 +72,9 @@
 /outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
 
 # Official public metadata and new preparation evidence retain exact bytes.
+/outputs/analysis/o1_4_inference/** -text
+/src/o1_4_inference.py text eol=lf
+/tests/test_o1_4_inference.py text eol=lf
 /data/reference/temporal_preparation/** -text
 /outputs/validation/official_temporal_preparation/** -text whitespace=cr-at-eol
 /outputs/validation/official_temporal_preparation/**/*.log -text whitespace=-trailing-space,cr-at-eol
