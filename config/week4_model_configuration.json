@@ -1,0 +1,22 @@
+{
+  "schema": "week4-adopted-development-v1",
+  "scope": "ACTUAL_DEVELOPMENT_ONLY_2024_2025",
+  "predictors": ["geography_code", "industry_code", "prior_q2_adoption_percent"],
+  "linear_estimator": "ordinary_least_squares",
+  "intercept": true,
+  "categorical_encoding": "drop_first_observed_code_sorted",
+  "numeric_scaling": "training_fit_standardization",
+  "sample_weights": null,
+  "interactions": false,
+  "prediction_clipping": false,
+  "proposal_implementation_reproduced": false,
+  "temporal_outcome_access": false,
+  "execution_basis": "Luana explicitly requested implementation and execution of the accepted-development handoff for Fernando on 2026-11-07. This selects the reconciled 2024-to-2025 transition exports for this analysis without altering shared acceptance records.",
+  "proposal_note": "The original proposal Linear code was not located in the consulted files and Git history. This documented current specification is used for the requested reproducible analysis; exact reproduction of the preliminary proposal metrics is not claimed.",
+  "settings": {
+    "ridge_alphas": [0.1, 1.0, 10.0],
+    "tie_tolerance": 1e-10,
+    "small_group_n": 5,
+    "range_tolerance_pp": 1e-10
+  }
+}

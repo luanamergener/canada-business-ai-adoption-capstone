@@ -1,0 +1,145 @@
+{
+  "code_and_document_sha256": {
+    ".gitattributes": "f80e641921513c0c27a11f2fd64c5d2db85a5f6ea4a2db9d6aa1a15e681cf475",
+    ".github/workflows/week4-synthetic-tests.yml": "4d9725d6f7906e715210971d5a552517f49865117a090af509ef93150f5d0482",
+    "README.md": "c5a129cdc5a7c9c3e6e53d82e9a3b9c53ee4f50b9750962612818f14b5cfae9f",
+    "config/week4_pending_decisions.json": "47259e4983831d5b9cac6d4c205a98c22c76e744efc3b3c8eff4cea948d42676",
+    "data/reference/week4_modeling/transition_findings.md": "dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1",
+    "docs/fernando_linear_handoff.md": "c97f93dde75418374aea102612cb0cd388700a2989d67583421f55307a1e8e1f",
+    "docs/week4_predictive_modeling.md": "cbc140b67db6151bcdf6e7419bcc4fba96c37258f84ab50d39ad01340736b18a",
+    "scripts/verify_development_handoff.py": "28d6e8e118aab3ae49d8d2200c2f5801ddef5deab7d1b49eb3c6fdb5b63b5efd",
+    "src/main.py": "8ccd36b41b5cab0bb4ecc363f4ca2d0356f348a4a73962cf35000bd0f0aaa215",
+    "tests/test_model_handoff.py": "312e52e238cd0205294579ffda5068acc0ea6b9b3f9310430eca713e8d337c4f",
+    "tests/test_model_inputs.py": "2f37592e0851e26ec42b1d5e4d89932ad8176b94f108ebbb5d3a156f0157e0f4",
+    "tests/test_model_integration.py": "7b40b40eac24d37f2b0cb92991710dd135a3e82c94a23cdce831faddfdb8b155"
+  },
+  "coherence_checks": {
+    "2026_outcomes_opened": false,
+    "Tableau_keys_counts_labels_and_metric_interpretation_match": true,
+    "configuration_matches_executed_JSON_content": true,
+    "current_evidence_fingerprints_match": true,
+    "different_acceptance_review_and_execution_states_distinguished": true,
+    "model_and_Carlos_builder_dependencies_unchanged": true,
+    "new_project_data_models_fitted": false,
+    "seven_input_hashes_match_original_run": true,
+    "synthetic_repeatability": "Five CSVs and integration manifests byte-identical in repeated runs within the original macOS environment only; no cross-platform byte-identity guarantee.",
+    "twenty_original_output_hashes_unchanged": true,
+    "visual_artifacts": "Unchanged; no new visual rendering claimed"
+  },
+  "documentation_followup": {
+    "base_commit": "85bc3f391e013648e0b0fd493065f73b77f72c19",
+    "exact_supplementary_findings_sha256": "dbdf084583ae4b9491d4a7138d7107e3fcbbf74551db14802b2ea9981940eec1",
+    "full_fit_OLS_outside_range_counts": {
+      "primary_AD": 19,
+      "sensitivity_AE": 17
+    },
+    "held_out_negative_predictions": {
+      "primary_AD": {
+        "linear": 52,
+        "ridge": 3
+      },
+      "sensitivity_AE": {
+        "linear": 43,
+        "ridge": 7
+      }
+    },
+    "historical_provisional_manifest_and_findings_preserved": true,
+    "models_or_original_analytical_outputs_changed": false
+  },
+  "external_review_observations": {
+    "Linux": {
+      "independent_team_member_review": false,
+      "producer_type": "ASSISTANT_RUN_REPRODUCTION",
+      "reported_flags_and_counts_match": true,
+      "reported_maximum_absolute_numeric_difference": 1.6e-14,
+      "reviewed_commit": "85bc3f3",
+      "source": "Separate assistant-run Linux reproduction; not a review by a team member and not independently repeated on Linux by the author.",
+      "universal_numeric_bound_claimed": false
+    }
+  },
+  "historical_records_preserved": [
+    "src/predictive_modeling.py",
+    "src/transition_dataset.py",
+    "src/data_audit.py",
+    "config/week4_model_configuration.json",
+    "config/development_panel_build.json",
+    "docs/W1-02_reviewer_evaluation_protocol.md",
+    "outputs/validation/week4_modeling/independent_development_review.json",
+    "outputs/validation/week4_modeling/archive_reproduction.json"
+  ],
+  "items": [
+    {
+      "evidence": "Exact 1e-10 pp range convention and sign-variation regression tests; raw values preserved.",
+      "item": 1,
+      "scope_note": "No fresh Windows execution is claimed.",
+      "status": "IMPLEMENTED_AND_LOCALLY_VERIFIED"
+    },
+    {
+      "evidence": "Exact published transition manifest, seven hashes and 208/156/193 reconciliation.",
+      "item": 2,
+      "scope_note": "official_model_input=false and transition_review_status=PENDING_REVIEW remain unchanged.",
+      "status": "ACCEPTED_INPUT_FILES_VALIDATED"
+    },
+    {
+      "evidence": "Parsed configuration matches recorded run; encoding/scaling and nested Ridge rules documented.",
+      "item": 3,
+      "scope_note": "Current methodological resolution, not exact proposal recovery or peer approval.",
+      "status": "IMPLEMENTED_SPECIFICATION_RECONCILED"
+    },
+    {
+      "evidence": "Seven-file scope, schemas/keys/flags/endpoints, exact membership and negative cases checked.",
+      "item": 4,
+      "scope_note": "Accepted-file integration passes; no training by the adapter.",
+      "status": "ADAPTER_TESTED"
+    },
+    {
+      "evidence": "Four-model comparison, explicit input separation and execution_review.json documented.",
+      "item": 5,
+      "scope_note": "OS access boundary, denied-file/network checks and independent readiness are not established; no retrospective approval.",
+      "status": "EXECUTION_REVIEWED_WITH_OPERATIONAL_LIMITATION"
+    },
+    {
+      "evidence": "Historical alternate-estimator evidence retained; current arithmetic review checks predictions/errors, complete tables, folds and diagnostics.",
+      "item": 6,
+      "scope_note": "Technical independence is not independent human approval.",
+      "status": "NUMERICAL_REVIEW_PASSED"
+    },
+    {
+      "evidence": "8/1396/264 core rows, unique grains, 58 label/support rows and filtered-metric rules checked.",
+      "item": 7,
+      "scope_note": "Workbook import/filter/rendering checks belong to Angelyza; no Tableau publication.",
+      "status": "TABLEAU_DATA_HANDOFF_PREPARED"
+    },
+    {
+      "evidence": "Accepted inputs bound to saved result rows; no-refit integration and repeatable synthetic runs pass.",
+      "item": 8,
+      "scope_note": "Not a new full project-data run or all-team-module rebuild. Historical CLI reproduction preserved.",
+      "status": "SHARED_REVIEW_AND_SYNTHETIC_EXECUTION_VERIFIED"
+    }
+  ],
+  "review_base_commit": "d1b48267dc53905eb57962ba8b104f3492c0e9d8",
+  "review_evidence_sha256": {
+    "outputs/validation/week4_modeling/artifact_validation.json": "1c28bc0d29f3b2cef8fa3aee9e8696a7a6193c6d9972d22dd5f544ab1a4b0458",
+    "outputs/validation/week4_modeling/execution_review.json": "cc5dba0a716a84660c051ac7c7d7a03c42ac9a8375afa5526b8fae6796210e60",
+    "outputs/validation/week4_modeling/integration_review/current_ci_style_test_results.txt": "1b9207a938fb1262cb6741b1059f2485629cae342e756281176dc610f20e36d1",
+    "outputs/validation/week4_modeling/integration_review/development_review/integration_manifest.json": "5770030d1d67e0c08263d8681557c1aa7e5fc1c805313521447f750d4152043c",
+    "outputs/validation/week4_modeling/integration_review/synthetic_reproduction.json": "50ace4daa421a031c9fcc9c31e3df88e3b221e2b699bcc2487eaad59743c9b08"
+  },
+  "schema": "week4-consolidated-eight-item-review-v1",
+  "status": "LOCAL_CHECKS_PASSED_WITH_DOCUMENTED_SCOPE_LIMITS",
+  "tests": {
+    "accepted_input_integration_enabled": {
+      "failures": 0,
+      "passed": 95,
+      "run": 95,
+      "skipped": 0
+    },
+    "remote_GitHub_Actions_execution_of_unpublished_changes_claimed": false,
+    "without_accepted_input_environment": {
+      "failures": 0,
+      "passed": 94,
+      "run": 95,
+      "skipped": 1
+    }
+  }
+}

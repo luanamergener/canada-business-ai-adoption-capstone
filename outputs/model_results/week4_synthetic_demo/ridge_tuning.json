@@ -1,0 +1,1693 @@
+{
+  "data_kind": "SYNTHETIC",
+  "folds": [
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "10",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_primary",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.5017630024952408
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.2854138371943362
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.449453541558428
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "24",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_primary",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.7957524536109937
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.654229284201959
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.817452041332354
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "35",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_primary",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.6930384487730082
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.4101784291557482
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.233662792612118
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "60",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_primary",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.5499336995069739
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.2216302435233777
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 3.8104519252203346
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "10",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_sensitivity",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.5889258658164548
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.3155509574690811
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.4058170956142755
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "24",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_sensitivity",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.988024239163504
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.7825942341160754
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.873275910706888
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "35",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:60:11:2024:2025",
+            "core:60:31-33:2024:2025",
+            "core:60:52:2024:2025",
+            "core:60:54:2024:2025"
+          ],
+          "inner_held_out_geography": "60",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_sensitivity",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.8245906852034213
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.498505264848901
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 4.409896808890091
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:60:11:2024:2025",
+        "core:60:31-33:2024:2025",
+        "core:60:52:2024:2025",
+        "core:60:54:2024:2025"
+      ]
+    },
+    {
+      "criterion": "inner_pooled_mae",
+      "held_out_geography": "60",
+      "inner_fits": [
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 0.1,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 1.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025"
+          ],
+          "inner_held_out_geography": "10",
+          "training_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "inner_held_out_geography": "24",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "warnings": []
+        },
+        {
+          "alpha": 10.0,
+          "held_out_transition_ids": [
+            "core:35:11:2024:2025",
+            "core:35:31-33:2024:2025",
+            "core:35:52:2024:2025",
+            "core:35:54:2024:2025"
+          ],
+          "inner_held_out_geography": "35",
+          "training_transition_ids": [
+            "core:10:11:2024:2025",
+            "core:10:31-33:2024:2025",
+            "core:10:52:2024:2025",
+            "core:10:54:2024:2025",
+            "core:24:11:2024:2025",
+            "core:24:31-33:2024:2025",
+            "core:24:52:2024:2025",
+            "core:24:54:2024:2025"
+          ],
+          "warnings": []
+        }
+      ],
+      "sample": "synthetic_sensitivity",
+      "scores": [
+        {
+          "alpha": 0.1,
+          "inner_pooled_mae_pp": 0.653998733137917
+        },
+        {
+          "alpha": 1.0,
+          "inner_pooled_mae_pp": 1.2947767164866022
+        },
+        {
+          "alpha": 10.0,
+          "inner_pooled_mae_pp": 3.9602430102738264
+        }
+      ],
+      "selected_alpha": 0.1,
+      "tie_rule": "smallest_alpha_within_tolerance",
+      "training_transition_ids": [
+        "core:10:11:2024:2025",
+        "core:10:31-33:2024:2025",
+        "core:10:52:2024:2025",
+        "core:10:54:2024:2025",
+        "core:24:11:2024:2025",
+        "core:24:31-33:2024:2025",
+        "core:24:52:2024:2025",
+        "core:24:54:2024:2025",
+        "core:35:11:2024:2025",
+        "core:35:31-33:2024:2025",
+        "core:35:52:2024:2025",
+        "core:35:54:2024:2025"
+      ]
+    }
+  ]
+}
