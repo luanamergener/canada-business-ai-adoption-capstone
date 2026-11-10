@@ -67,4 +67,6 @@
 /docs/fernando_linear_handoff.md text eol=lf
 
 # Preserve generated integration evidence bytes, including Windows log endings.
-/outputs/validation/integration_closure/** -text
+/outputs/validation/integration_closure/** -text whitespace=cr-at-eol
+# Retain original runner log whitespace as evidence rather than editing logs.
+/outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
