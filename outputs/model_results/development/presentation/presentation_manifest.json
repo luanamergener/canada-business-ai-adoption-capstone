@@ -1,0 +1,573 @@
+{
+  "schema": "week4-handoff-presentation-v1",
+  "scope": "2024-2025 development only",
+  "source_model_manifest_sha256": "6c0444012b8ded2bad41db370824225e49f2ef20491249c1eca9d8f4dc1e42f6",
+  "script_sha256": "2f0ac62bbedb4ae65589c4842ed7b59d4985c11fa72079b30cd54a2c210634c9",
+  "matplotlib": "3.10.0",
+  "figures": [
+    {
+      "figure": "linear_coefficients_geography_code",
+      "minimum_font_pt": 11.0,
+      "size_inches": [
+        11.0,
+        9.0
+      ],
+      "dpi": 300,
+      "text_clipping_check": "PASSED",
+      "backing_values": [
+        {
+          "sample": "primary_AD",
+          "code": "10",
+          "estimate": 0.0,
+          "n": 12,
+          "status": "reference_coding",
+          "label": "Newfoundland and Labrador"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "10",
+          "estimate": 0.0,
+          "n": 16,
+          "status": "reference_coding",
+          "label": "Newfoundland and Labrador"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "11",
+          "estimate": 2.477728007887226,
+          "n": 9,
+          "status": "estimated",
+          "label": "Prince Edward Island"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "11",
+          "estimate": 3.163383749578056,
+          "n": 14,
+          "status": "estimated",
+          "label": "Prince Edward Island"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "12",
+          "estimate": 3.1565350316818868,
+          "n": 9,
+          "status": "estimated",
+          "label": "Nova Scotia"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "12",
+          "estimate": 5.301576374311662,
+          "n": 16,
+          "status": "estimated",
+          "label": "Nova Scotia"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "13",
+          "estimate": 2.6986716506341084,
+          "n": 11,
+          "status": "estimated",
+          "label": "New Brunswick"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "13",
+          "estimate": 3.5241241671545422,
+          "n": 16,
+          "status": "estimated",
+          "label": "New Brunswick"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "24",
+          "estimate": 6.905704698457711,
+          "n": 13,
+          "status": "estimated",
+          "label": "Quebec"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "24",
+          "estimate": 8.365689169497259,
+          "n": 16,
+          "status": "estimated",
+          "label": "Quebec"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "35",
+          "estimate": 7.046073886731289,
+          "n": 15,
+          "status": "estimated",
+          "label": "Ontario"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "35",
+          "estimate": 5.537271936570157,
+          "n": 16,
+          "status": "estimated",
+          "label": "Ontario"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "46",
+          "estimate": 5.101611379505849,
+          "n": 13,
+          "status": "estimated",
+          "label": "Manitoba"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "46",
+          "estimate": 5.395014568349566,
+          "n": 16,
+          "status": "estimated",
+          "label": "Manitoba"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "47",
+          "estimate": 2.317182370155478,
+          "n": 14,
+          "status": "estimated",
+          "label": "Saskatchewan"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "47",
+          "estimate": 2.906483513822062,
+          "n": 16,
+          "status": "estimated",
+          "label": "Saskatchewan"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "48",
+          "estimate": 6.147470145588571,
+          "n": 15,
+          "status": "estimated",
+          "label": "Alberta"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "48",
+          "estimate": 4.725730149349841,
+          "n": 16,
+          "status": "estimated",
+          "label": "Alberta"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "59",
+          "estimate": 5.228210002001978,
+          "n": 14,
+          "status": "estimated",
+          "label": "British Columbia"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "59",
+          "estimate": 4.497318366814955,
+          "n": 16,
+          "status": "estimated",
+          "label": "British Columbia"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "60",
+          "estimate": 1.5092647195115148,
+          "n": 11,
+          "status": "estimated",
+          "label": "Yukon"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "60",
+          "estimate": 0.9762150918271545,
+          "n": 12,
+          "status": "estimated",
+          "label": "Yukon"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "61",
+          "estimate": -2.1686064034852763,
+          "n": 10,
+          "status": "estimated",
+          "label": "Northwest Territories"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "61",
+          "estimate": -2.6861202440151333,
+          "n": 11,
+          "status": "estimated",
+          "label": "Northwest Territories"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "62",
+          "estimate": -1.938441634199128,
+          "n": 10,
+          "status": "estimated",
+          "label": "Nunavut"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "62",
+          "estimate": 0.05581911889978419,
+          "n": 12,
+          "status": "estimated",
+          "label": "Nunavut"
+        }
+      ]
+    },
+    {
+      "figure": "linear_coefficients_industry_code",
+      "minimum_font_pt": 11.0,
+      "size_inches": [
+        11.0,
+        9.0
+      ],
+      "dpi": 300,
+      "text_clipping_check": "PASSED",
+      "backing_values": [
+        {
+          "sample": "primary_AD",
+          "code": "11",
+          "estimate": 0.0,
+          "n": 13,
+          "status": "reference_coding",
+          "label": "Agriculture, forestry, fishing and hunting"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "11",
+          "estimate": 0.0,
+          "n": 13,
+          "status": "reference_coding",
+          "label": "Agriculture, forestry, fishing and hunting"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "21",
+          "estimate": 1.0783861257920964,
+          "n": 9,
+          "status": "estimated",
+          "label": "Mining, quarrying, and oil and gas extraction"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "21",
+          "estimate": 1.0870908937471582,
+          "n": 11,
+          "status": "estimated",
+          "label": "Mining, quarrying, and oil and gas extraction"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "23",
+          "estimate": 1.4813789719095616,
+          "n": 13,
+          "status": "estimated",
+          "label": "Construction"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "23",
+          "estimate": 1.3918841365638845,
+          "n": 13,
+          "status": "estimated",
+          "label": "Construction"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "31-33",
+          "estimate": 5.381856813406841,
+          "n": 11,
+          "status": "estimated",
+          "label": "Manufacturing"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "31-33",
+          "estimate": 5.04612782206537,
+          "n": 11,
+          "status": "estimated",
+          "label": "Manufacturing"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "41",
+          "estimate": 1.882747545923548,
+          "n": 9,
+          "status": "estimated",
+          "label": "Wholesale trade"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "41",
+          "estimate": 4.495953254971355,
+          "n": 12,
+          "status": "estimated",
+          "label": "Wholesale trade"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "44-45",
+          "estimate": 1.5660526574553586,
+          "n": 12,
+          "status": "estimated",
+          "label": "Retail trade"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "44-45",
+          "estimate": 2.808167397302142,
+          "n": 13,
+          "status": "estimated",
+          "label": "Retail trade"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "48-49",
+          "estimate": 0.6118743187136836,
+          "n": 12,
+          "status": "estimated",
+          "label": "Transportation and warehousing"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "48-49",
+          "estimate": 0.12746875915687564,
+          "n": 13,
+          "status": "estimated",
+          "label": "Transportation and warehousing"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "51",
+          "estimate": 12.63239259209942,
+          "n": 4,
+          "status": "estimated",
+          "label": "Information and cultural industries"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "51",
+          "estimate": 20.159066495399497,
+          "n": 10,
+          "status": "estimated",
+          "label": "Information and cultural industries"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "52",
+          "estimate": 13.972211734547066,
+          "n": 3,
+          "status": "estimated",
+          "label": "Finance and insurance"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "52",
+          "estimate": 22.65976241978317,
+          "n": 12,
+          "status": "estimated",
+          "label": "Finance and insurance"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "53",
+          "estimate": 4.5453685709382485,
+          "n": 8,
+          "status": "estimated",
+          "label": "Real estate and rental and leasing"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "53",
+          "estimate": 7.725472112309994,
+          "n": 12,
+          "status": "estimated",
+          "label": "Real estate and rental and leasing"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "54",
+          "estimate": 16.96526403507523,
+          "n": 6,
+          "status": "estimated",
+          "label": "Professional, scientific and technical services"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "54",
+          "estimate": 18.0901675650149,
+          "n": 11,
+          "status": "estimated",
+          "label": "Professional, scientific and technical services"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "56",
+          "estimate": 2.5637519012354666,
+          "n": 10,
+          "status": "estimated",
+          "label": "Administrative and support, waste management and remediation services"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "56",
+          "estimate": 3.230918801235988,
+          "n": 13,
+          "status": "estimated",
+          "label": "Administrative and support, waste management and remediation services"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "62",
+          "estimate": 8.600920193717313,
+          "n": 12,
+          "status": "estimated",
+          "label": "Health care and social assistance"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "62",
+          "estimate": 8.063263672780957,
+          "n": 12,
+          "status": "estimated",
+          "label": "Health care and social assistance"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "71",
+          "estimate": 5.557989398973345,
+          "n": 10,
+          "status": "estimated",
+          "label": "Arts, entertainment and recreation"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "71",
+          "estimate": 4.06264374715427,
+          "n": 12,
+          "status": "estimated",
+          "label": "Arts, entertainment and recreation"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "72",
+          "estimate": 0.2919650434568675,
+          "n": 12,
+          "status": "estimated",
+          "label": "Accommodation and food services"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "72",
+          "estimate": 1.9382273477441552,
+          "n": 13,
+          "status": "estimated",
+          "label": "Accommodation and food services"
+        },
+        {
+          "sample": "primary_AD",
+          "code": "81",
+          "estimate": 1.2102418123364649,
+          "n": 12,
+          "status": "estimated",
+          "label": "Other services (except public administration)"
+        },
+        {
+          "sample": "sensitivity_AE",
+          "code": "81",
+          "estimate": 0.73511324872408,
+          "n": 12,
+          "status": "estimated",
+          "label": "Other services (except public administration)"
+        }
+      ]
+    },
+    {
+      "figure": "model_comparison",
+      "minimum_font_pt": 11.0,
+      "size_inches": [
+        11.0,
+        8.0
+      ],
+      "dpi": 300,
+      "text_clipping_check": "PASSED",
+      "backing_values": [
+        {
+          "sample": "primary_AD",
+          "model": "training_mean",
+          "n": 156,
+          "mae_pp": 6.059043926293088,
+          "rmse_pp": 7.951569845012489
+        },
+        {
+          "sample": "primary_AD",
+          "model": "persistence",
+          "n": 156,
+          "mae_pp": 4.469230769230769,
+          "rmse_pp": 7.1692005061538
+        },
+        {
+          "sample": "primary_AD",
+          "model": "linear",
+          "n": 156,
+          "mae_pp": 4.997392736698547,
+          "rmse_pp": 7.060694117667935
+        },
+        {
+          "sample": "primary_AD",
+          "model": "ridge",
+          "n": 156,
+          "mae_pp": 4.506292147487396,
+          "rmse_pp": 6.669221945634958
+        },
+        {
+          "sample": "sensitivity_AE",
+          "model": "training_mean",
+          "n": 193,
+          "mae_pp": 9.197543001856399,
+          "rmse_pp": 11.60709862130445
+        },
+        {
+          "sample": "sensitivity_AE",
+          "model": "persistence",
+          "n": 193,
+          "mae_pp": 6.449222797927462,
+          "rmse_pp": 9.925523178286085
+        },
+        {
+          "sample": "sensitivity_AE",
+          "model": "linear",
+          "n": 193,
+          "mae_pp": 5.799179104291112,
+          "rmse_pp": 8.113393230435042
+        },
+        {
+          "sample": "sensitivity_AE",
+          "model": "ridge",
+          "n": 193,
+          "mae_pp": 5.350444955614448,
+          "rmse_pp": 7.628313447013008
+        }
+      ]
+    }
+  ],
+  "output_sha256": {
+    "linear_coefficients_geography_code.png": "267cd3321fdab8c76fab3f512a6c787b7e6fbf4cb820f61933f5035972f0ff32",
+    "linear_coefficients_geography_code.svg": "2bd9ab7129d36704ecacc6ea5cef2e77ef3ed1b1a0ed2616dd90b80a69379b0e",
+    "linear_coefficients_industry_code.png": "36462cfe1de439c9cfc71ea5283255a9008fd792d47202965cbc067ae31ebb5b",
+    "linear_coefficients_industry_code.svg": "2c644e03ccec19d907d78cd4a16f24d1a56ab77cdf84710ff95fcb7c79e87e06",
+    "model_comparison.png": "b2e131ebfca29a8c8629984d558723278a3a6b40078dd029d8a0adcb713b0a0f",
+    "model_comparison.svg": "01cda701e217203eebe1dc7d20ebb7cc60b333018b337617fdb6aa40d9c56ecc"
+  }
+}

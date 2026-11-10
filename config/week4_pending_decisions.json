@@ -1,0 +1,60 @@
+{
+  "status": "DEVELOPMENT_MODELS_AND_FERNANDO_HANDOFF_COMPLETED_LOCALLY",
+  "real_data_execution_enabled": true,
+  "execution_scope_note": "The legacy src.predictive_modeling entry point implements project-data fitting; this flag is not operational readiness or authorization. The shared src.main entry point only verifies recorded project-data results and fits invented synthetic data.",
+  "development_configuration": "config/week4_model_configuration.json",
+  "proposal_reference": {
+    "original_implementation_found": false,
+    "blocking": false,
+    "resolution": "Use the explicit documented current OLS configuration; do not claim exact reproduction of the preliminary proposal metrics."
+  },
+  "accepted_input_adapter": {
+    "status": "USED_ON_ACCEPTED_FROZEN_INPUTS",
+    "dataset_version": "development-panel-v1",
+    "expected_acceptance_sha256": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0",
+    "transition_exports_selected_for_this_run": true,
+    "upstream_records_changed": false
+  },
+  "fernando_handoff": {
+    "status": "GENERATED_PENDING_PEER_REVIEW",
+    "primary_sample": "A-D at both endpoints; n=156",
+    "sensitivity_sample": "A-E at both endpoints; n=193",
+    "scope": "Full-development OLS, all supported region/industry contrasts controlling for 2024 actual adoption",
+    "outputs": "outputs/model_results/development/"
+  },
+  "completed": [
+    "Seven-input acceptance/hash/eligibility checks",
+    "Four models with matched outer regional holdouts and nested Ridge tuning",
+    "Two full-development OLS fits with original-unit coefficients",
+    "All within-dimension contrasts with estimability and sample support",
+    "Sample membership/exclusion reasons and residual/collinearity/influence diagnostics",
+    "Reproducible configuration and input/output/module hashes"
+  ],
+  "remaining_team_integration": [
+    "Peer review of the current contribution and results",
+    "Update the existing Draft PR when Luana chooses",
+    "Broader team-module integration, report and dashboard integration",
+    "Resolve documented operational evidence for the recorded project-data execution; no automatic readiness approval"
+  ],
+  "shared_entry_point": {
+    "module": "src.main",
+    "modes": ["synthetic-demo", "verify-development"],
+    "scope": "Synthetic end-to-end execution and no-refit verification of the existing accepted development handoff",
+    "project_data_fitting_enabled_by_shared_entry": false,
+    "all_team_modules_integrated": false,
+    "new_full_project_data_reproduction_performed": false,
+    "historical_reproduction_evidence": "outputs/validation/week4_modeling/archive_reproduction.json",
+    "new_integration_evidence": "outputs/validation/week4_modeling/integration_review/"
+  },
+  "current_consolidated_review": "outputs/validation/week4_modeling/integration_review/final_review.json",
+  "temporal_evaluation": {
+    "performed": false,
+    "protected_outcomes_accessed": false,
+    "note": "A later temporal evaluation is separate work; no 2026 file is opened here."
+  },
+  "git_actions": {
+    "commit": false,
+    "push": false,
+    "merge": false
+  }
+}

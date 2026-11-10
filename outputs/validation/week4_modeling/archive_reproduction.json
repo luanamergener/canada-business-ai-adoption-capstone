@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "archive_sha256": "797c2b4f5b4d84a643207cc8c4f47a1873fdd9aefbdffa0071412b3dad099831",
+  "package_file_hashes_verified": 58,
+  "reproduction_cli_exit_code": 0,
+  "all_ten_analytical_csvs_byte_identical": true,
+  "svg_whitespace_normalized": true,
+  "protected_outcomes_accessed": false
+}

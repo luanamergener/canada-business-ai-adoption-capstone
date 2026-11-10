@@ -1,0 +1,63 @@
+{
+  "accepted_repository_commit": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+  "counts": {
+    "candidates": 208,
+    "primary": 156,
+    "sensitivity": 193
+  },
+  "dataset_frozen": true,
+  "dataset_version": "development-panel-v1",
+  "execution_authorized_by_validation": false,
+  "execution_result": "See the separate development result manifest; this validation-stage record does not describe the later model fit.",
+  "input_sha256": {
+    "acceptance": {
+      "filename": "cleaned_analytical_dataset_manifest.json",
+      "sha256": "16ba7fc39cbd475184eb98e5d5010003b8920d3c92972ea2638e94978393e9e0"
+    },
+    "lineage": {
+      "filename": "cleaned_analytical_dataset_lineage.csv",
+      "sha256": "77ed76aa191aee730ffed35aa6f87a878fc3d143b3065fddb1bc4df645fd958b"
+    },
+    "pairs": {
+      "filename": "transition_pairs.csv",
+      "sha256": "9f2be049ba311fe1444988b421fb838ad5055a32b07ddbd9eab3d6e6063cdbb1"
+    },
+    "panel": {
+      "filename": "cleaned_analytical_dataset.csv",
+      "sha256": "4f5201151cbb2277fbc789d36e153b30e8e462823dc4187dc6dd2a33d0daa48a"
+    },
+    "primary": {
+      "filename": "development.csv",
+      "sha256": "ababa3b953bb501770e73debc0f923cddba0f91a1c567f67e32640347cf98b3e"
+    },
+    "sensitivity": {
+      "filename": "sensitivity_development.csv",
+      "sha256": "0611592a4186922d052ae8a56a81055bcd23fa233375fdfa2c06b871d4178ae2"
+    },
+    "transitions": {
+      "filename": "transition_manifest.json",
+      "sha256": "e650ce7bc7350db96f7a25064c6eb62e2043933d7c58d17728330c1191f55238"
+    }
+  },
+  "models_fitted": false,
+  "official_model_input": false,
+  "reconciliations": {
+    "historical_development": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "numeric_comparison": "Exact decimal equality; 0 and 0.0 are equivalent",
+      "pairs_compared": 156
+    },
+    "week2_eligibility": {
+      "differences": 0,
+      "independent_validation": false,
+      "kind": "pipeline consistency check",
+      "pairs_compared": 208
+    }
+  },
+  "reviewed_transition_module_sha256": "afdbc331a9173693a21398f7acc0c1780096928306f787eca7db3eb236302000",
+  "scope_limit": "Pipeline consistency with the accepted panel and historical references; no new raw-source audit or model fitting.",
+  "stage": "INPUT_VALIDATION_BEFORE_MODEL_FITTING",
+  "status": "ACCEPTED_INPUTS_VALIDATED_NOT_MODEL_EXECUTION"
+}

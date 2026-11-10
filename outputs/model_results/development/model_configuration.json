@@ -1,0 +1,30 @@
+{
+  "categorical_encoding": "drop_first_observed_code_sorted",
+  "execution_basis": "Luana explicitly requested implementation and execution of the accepted-development handoff for Fernando on 2026-11-07. This selects the reconciled 2024-to-2025 transition exports for this analysis without altering shared acceptance records.",
+  "interactions": false,
+  "intercept": true,
+  "linear_estimator": "ordinary_least_squares",
+  "numeric_scaling": "training_fit_standardization",
+  "prediction_clipping": false,
+  "predictors": [
+    "geography_code",
+    "industry_code",
+    "prior_q2_adoption_percent"
+  ],
+  "proposal_implementation_reproduced": false,
+  "proposal_note": "The original proposal Linear code was not located in the consulted files and Git history. This documented current specification is used for the requested reproducible analysis; exact reproduction of the preliminary proposal metrics is not claimed.",
+  "sample_weights": null,
+  "schema": "week4-adopted-development-v1",
+  "scope": "ACTUAL_DEVELOPMENT_ONLY_2024_2025",
+  "settings": {
+    "range_tolerance_pp": 1e-10,
+    "ridge_alphas": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "small_group_n": 5,
+    "tie_tolerance": 1e-10
+  },
+  "temporal_outcome_access": false
+}

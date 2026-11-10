@@ -1,0 +1,17 @@
+data_kind,model,comparison,n,mae_pp,rmse_pp,r2,r2_status
+SYNTHETIC,training_mean,primary_fit_common_pairs,12,6.888888888888889,7.796010375684333,-0.06835937500000022,defined
+SYNTHETIC,training_mean,sensitivity_fit_common_pairs,12,7.083333333333333,8.463770830230853,-0.25921630859375,defined
+SYNTHETIC,training_mean,sensitivity_fit_additional_pairs,4,9.625,10.498511799298033,-8.797222222222222,defined
+SYNTHETIC,training_mean,sensitivity_fit_all_pairs,16,7.71875,9.015611460128481,-0.0644567219152854,defined
+SYNTHETIC,persistence,primary_fit_common_pairs,12,2.6666666666666665,3.415650255319866,0.794921875,defined
+SYNTHETIC,persistence,sensitivity_fit_common_pairs,12,2.6666666666666665,3.415650255319866,0.794921875,defined
+SYNTHETIC,persistence,sensitivity_fit_additional_pairs,4,4.5,4.636809247747852,-0.9111111111111112,defined
+SYNTHETIC,persistence,sensitivity_fit_all_pairs,16,3.125,3.758324094593227,0.8150194393288316,defined
+SYNTHETIC,linear,primary_fit_common_pairs,12,5.1810407815840636e-15,6.002053648968232e-15,1.0,defined
+SYNTHETIC,linear,sensitivity_fit_common_pairs,12,6.217248937900877e-15,7.288115962639554e-15,1.0,defined
+SYNTHETIC,linear,sensitivity_fit_additional_pairs,4,7.993605777301127e-15,8.881784197001252e-15,1.0,defined
+SYNTHETIC,linear,sensitivity_fit_all_pairs,16,6.661338147750939e-15,7.717447657366157e-15,1.0,defined
+SYNTHETIC,ridge,primary_fit_common_pairs,12,0.570525636692791,0.7075487410324665,0.9911999472882234,defined
+SYNTHETIC,ridge,sensitivity_fit_common_pairs,12,0.6934757879875691,0.8394962295880363,0.9876117475089204,defined
+SYNTHETIC,ridge,sensitivity_fit_additional_pairs,4,0.8395968446367545,0.9741958066382969,0.9156393360291873,defined
+SYNTHETIC,ridge,sensitivity_fit_all_pairs,16,0.7300060521498655,0.8751170247671491,0.9899707166665873,defined
