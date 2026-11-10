@@ -74,3 +74,14 @@
 /requirements_closure*.txt text eol=lf
 /data/reference/technical_closure/** -text
 /outputs/validation/phase2/** -text
+
+# Keep preserved analysis exports at their recorded LF bytes.
+/outputs/analysis/provisional_descriptive_geography_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_primary_AD.csv text eol=lf
+/outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv text eol=lf
+/outputs/analysis/provisional_statistical_value_accounting.csv text eol=lf
+/outputs/analysis/provisional_validation_summary.csv text eol=lf
+/outputs/analysis/statistical_panel_checks.json text eol=lf
