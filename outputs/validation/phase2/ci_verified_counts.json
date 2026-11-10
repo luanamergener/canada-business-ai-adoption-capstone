@@ -1,0 +1,612 @@
+{
+  "ci": {
+    "conclusion": "success",
+    "job_id": 129900362940,
+    "skipped": 0,
+    "suite_summaries": [],
+    "tests_run": 28,
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836603768/job/129900362940"
+  },
+  "development": {
+    "conclusion": "success",
+    "job_id": 129901350511,
+    "skipped": 2,
+    "suite_summaries": [
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_predictive_modeling.py",
+          "-v"
+        ],
+        "log_sha256": "9962473cac4644a2e3a5a8b640001be2b054ce133ac23d9138d0f7c836f9738a",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 2.871,
+        "skipped": 0,
+        "suite": "test_predictive_modeling.py",
+        "tests_run": 39
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_inputs.py",
+          "-v"
+        ],
+        "log_sha256": "5b1f38cc38838daefffd9db33b658f662427436621d681b2a1be6df38a029bb4",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.648,
+        "skipped": 0,
+        "suite": "test_model_inputs.py",
+        "tests_run": 23
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_handoff.py",
+          "-v"
+        ],
+        "log_sha256": "d693ee14fb7b286b12d3978e0198734b6eda172148b290f450f3428a97cd526a",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 6.419,
+        "skipped": 0,
+        "suite": "test_model_handoff.py",
+        "tests_run": 20
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_integration.py",
+          "-v"
+        ],
+        "log_sha256": "94adacd875612bb6d706744999b09a8869a88d2d92f3d2741e8569271660e666",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 4.783,
+        "skipped": 0,
+        "suite": "test_model_integration.py",
+        "tests_run": 13
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_statistical_findings.py",
+          "-v"
+        ],
+        "log_sha256": "2420e66c48e0e65d8085ba47c5a39dfb02fda0df9d1813b558cbf6b99dbd4128",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.34,
+        "skipped": 0,
+        "suite": "test_statistical_findings.py",
+        "tests_run": 23
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_week3_transitions.py",
+          "-v"
+        ],
+        "log_sha256": "fbf5975453edce30276f4f13e68c812f7de438153cf2b761fbacda843d908d21",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 1.422,
+        "skipped": 2,
+        "suite": "test_week3_transitions.py",
+        "tests_run": 33
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_state_panel.py",
+          "-v"
+        ],
+        "log_sha256": "e030a4752e1701fcdf3694e07841a18e14a321426c1e47ffc0eff1d6e5ee8d33",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.432,
+        "skipped": 0,
+        "suite": "test_state_panel.py",
+        "tests_run": 14
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_panel_handoff.py",
+          "-v"
+        ],
+        "log_sha256": "68e07cc60595090d4fc2946bfe2e40f7b5136fcb8a2ea5940ecc0fcaad1e4a36",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.501,
+        "skipped": 0,
+        "suite": "test_panel_handoff.py",
+        "tests_run": 14
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_development_panel_build.py",
+          "-v"
+        ],
+        "log_sha256": "b932eb609e0f52bc096db450135a17bdf2c6cbef66252e26e9aa8d4c4c9d822b",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.438,
+        "skipped": 0,
+        "suite": "test_development_panel_build.py",
+        "tests_run": 6
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_visualization_export.py",
+          "-v"
+        ],
+        "log_sha256": "504f817fd4aa268fe796f12f749c0634198c84aebeb0051416e1d5f1511fadef",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 1.543,
+        "skipped": 0,
+        "suite": "test_visualization_export.py",
+        "tests_run": 1
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_development_closure.py",
+          "-v"
+        ],
+        "log_sha256": "f778d749b6fd4629b66155babc5f970d6bc982d66cfcb1f68168d6452cb19440",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.625,
+        "skipped": 0,
+        "suite": "test_development_closure.py",
+        "tests_run": 5
+      }
+    ],
+    "tests_run": 191,
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836884318/job/129901350511"
+  },
+  "integrated": {
+    "conclusion": "success",
+    "job_id": 129903009142,
+    "skipped": 2,
+    "suite_summaries": [
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_predictive_modeling.py",
+          "-v"
+        ],
+        "log_sha256": "dd81f6520bcfa64374b376b25d1f62c330f51845f90e07578dadeda1084959c8",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 2.893,
+        "skipped": 0,
+        "suite": "test_predictive_modeling.py",
+        "tests_run": 39
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_inputs.py",
+          "-v"
+        ],
+        "log_sha256": "6643d1f7d8c39be7ab785fb79686841fcdcce172106a7bc46b463de42354d70f",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.651,
+        "skipped": 0,
+        "suite": "test_model_inputs.py",
+        "tests_run": 23
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_handoff.py",
+          "-v"
+        ],
+        "log_sha256": "e7c563d653269ecac2677ca746cbfa22a5e4eb83649e27a3916fcbe94b790b99",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 6.575,
+        "skipped": 0,
+        "suite": "test_model_handoff.py",
+        "tests_run": 20
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_model_integration.py",
+          "-v"
+        ],
+        "log_sha256": "16fb5f54b546a002399ef72fff24b890b2d97d66b04e2804dc2d9b37abfaec55",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 4.86,
+        "skipped": 0,
+        "suite": "test_model_integration.py",
+        "tests_run": 13
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_statistical_findings.py",
+          "-v"
+        ],
+        "log_sha256": "bc8924cd3c97cb4bbd271dd62e23b999d44008946282a52da8d2dfb098e9cbc0",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.343,
+        "skipped": 0,
+        "suite": "test_statistical_findings.py",
+        "tests_run": 23
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_week3_transitions.py",
+          "-v"
+        ],
+        "log_sha256": "39bc0a27e3e507a1e9bb27875d273bde0c72d60667e75ad8549fefd9c5b35e67",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 1.481,
+        "skipped": 2,
+        "suite": "test_week3_transitions.py",
+        "tests_run": 33
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_state_panel.py",
+          "-v"
+        ],
+        "log_sha256": "923be04a393878b099a5db1262b6671efcedf954515e88cd047862fd703c0f6c",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.436,
+        "skipped": 0,
+        "suite": "test_state_panel.py",
+        "tests_run": 14
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_panel_handoff.py",
+          "-v"
+        ],
+        "log_sha256": "41db864345a5333c76a14295a7e69882743a695575a8d982157c8260e258b779",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.518,
+        "skipped": 0,
+        "suite": "test_panel_handoff.py",
+        "tests_run": 14
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_development_panel_build.py",
+          "-v"
+        ],
+        "log_sha256": "b932eb609e0f52bc096db450135a17bdf2c6cbef66252e26e9aa8d4c4c9d822b",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.436,
+        "skipped": 0,
+        "suite": "test_development_panel_build.py",
+        "tests_run": 6
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_visualization_export.py",
+          "-v"
+        ],
+        "log_sha256": "7538403f87010856e5fe5876a617cfc27ed0667889029be7d709e7381b9e37c6",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 3.578,
+        "skipped": 0,
+        "suite": "test_visualization_export.py",
+        "tests_run": 10
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_development_closure.py",
+          "-v"
+        ],
+        "log_sha256": "6c90e08d34564e62222f16daf20e7d9f50d368541075ad93a461a59e552f4ee6",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.642,
+        "skipped": 0,
+        "suite": "test_development_closure.py",
+        "tests_run": 5
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_o1_4_evidence.py",
+          "-v"
+        ],
+        "log_sha256": "b793bd5d0ecacd9026e8329c12cd6f5ab26094e88324ce83afd1c87a214ef3a4",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 1.831,
+        "skipped": 0,
+        "suite": "test_o1_4_evidence.py",
+        "tests_run": 31
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_o1_4_nested_models.py",
+          "-v"
+        ],
+        "log_sha256": "7b562b081babde4ff82c4e307a48a8a7d0570d3eed208eb654bb325065cb583c",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.674,
+        "skipped": 0,
+        "suite": "test_o1_4_nested_models.py",
+        "tests_run": 17
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_temporal_evaluation.py",
+          "-v"
+        ],
+        "log_sha256": "5ed5fd65fc21c84d482e0934be31756232194fa641d557c0b0595d0521fce196",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.117,
+        "skipped": 0,
+        "suite": "test_temporal_evaluation.py",
+        "tests_run": 14
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_temporal_handoff.py",
+          "-v"
+        ],
+        "log_sha256": "dead3f1cdf8f23877faf58e70284faea4f7f9fd13c97c5375854289ac7a59111",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.496,
+        "skipped": 0,
+        "suite": "test_temporal_handoff.py",
+        "tests_run": 19
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_temporal_candidate_validation.py",
+          "-v"
+        ],
+        "log_sha256": "6e462549494329034a559dde5630fb8488ea8644481f34f137819516e9ec5d92",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 0.245,
+        "skipped": 0,
+        "suite": "test_temporal_candidate_validation.py",
+        "tests_run": 4
+      },
+      {
+        "command": [
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-p",
+          "test_provenance_reconciliation.py",
+          "-v"
+        ],
+        "log_sha256": "1e03702a4f62fa3bf53ff28643c0509f8aaeb60fa309613d7850adfc7c91d140",
+        "passed": true,
+        "returncode": 0,
+        "seconds": 1.107,
+        "skipped": 0,
+        "suite": "test_provenance_reconciliation.py",
+        "tests_run": 6
+      }
+    ],
+    "tests_run": 291,
+    "url": "https://api.github.com/repos/luanamergener/canada-business-ai-adoption-capstone/actions/jobs/129903009142"
+  },
+  "provenance": {
+    "conclusion": "success",
+    "job_id": 129901389344,
+    "skipped": 0,
+    "suite_summaries": [],
+    "tests_run": 77,
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836893620/job/129901389344"
+  },
+  "temporal": {
+    "conclusion": "success",
+    "job_id": 129901319634,
+    "skipped": 0,
+    "suite_summaries": [],
+    "tests_run": 33,
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875428/job/129901319634"
+  },
+  "temporalMetadata": {
+    "conclusion": "success",
+    "job_id": 129901320119,
+    "skipped": 0,
+    "suite_summaries": [],
+    "tests_run": 4,
+    "url": "https://github.com/luanamergener/canada-business-ai-adoption-capstone/actions/runs/42836875724/job/129901320119"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_evaluation.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "01-tests.log",
+      "log_sha256": "235bc5be0da8216af71e1f1470a0c6a8087668985f534eaa06cc19868aea5178",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 14
+    },
+    {
+      "command": [
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_temporal_handoff.py",
+        "-v"
+      ],
+      "kind": "tests",
+      "log": "02-tests.log",
+      "log_sha256": "07130db7e52fa4cc962c714b4d13534ba54e708fca0a11bf294acccd8a3dff63",
+      "passed": true,
+      "returncode": 0,
+      "skipped": 0,
+      "tests_run": 14
+    }
+  ],
+  "head_branch": "codex/temporal-synthetic-ci",
+  "head_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+  "independent_human_approval": false,
+  "passed": true,
+  "protected_outcomes_accessed": false,
+  "schema": "phase2-head-verification-v1",
+  "skipped": 0,
+  "temporal_prediction_or_scoring_executed": false,
+  "tests_run": 28
+}

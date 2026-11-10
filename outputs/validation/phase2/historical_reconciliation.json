@@ -1,0 +1,72 @@
+{
+  "annual_eligible_counts": {
+    "primary_AD": {
+      "2024": 194,
+      "2025": 167
+    },
+    "sensitivity_AE": {
+      "2024": 201,
+      "2025": 199
+    }
+  },
+  "candidate_pairs": 208,
+  "comparisons": {
+    "accounting": {
+      "differences": 0,
+      "fields_compared": 56,
+      "rows": 14
+    },
+    "geography_primary_AD": {
+      "differences": 0,
+      "fields_compared": 442,
+      "rows": 26
+    },
+    "geography_sensitivity_AE": {
+      "differences": 0,
+      "fields_compared": 442,
+      "rows": 26
+    },
+    "industry_primary_AD": {
+      "differences": 0,
+      "fields_compared": 544,
+      "rows": 32
+    },
+    "industry_sensitivity_AE": {
+      "differences": 0,
+      "fields_compared": 544,
+      "rows": 32
+    },
+    "matched_accepted_panel": {
+      "differences": 0,
+      "fields_compared": 1140,
+      "rows": 60
+    },
+    "matched_v3": {
+      "differences": 0,
+      "fields_compared": 1140,
+      "rows": 60
+    },
+    "matched_v4": {
+      "differences": 0,
+      "fields_compared": 1140,
+      "rows": 60
+    },
+    "year_primary_AD": {
+      "differences": 0,
+      "fields_compared": 30,
+      "rows": 2
+    },
+    "year_sensitivity_AE": {
+      "differences": 0,
+      "fields_compared": 30,
+      "rows": 2
+    }
+  },
+  "historical_status_and_pins_preserved": true,
+  "independent_acceptance_created": false,
+  "legacy_all_year_metadata_handoff": "Separate archived record remains pending; no source archive opened",
+  "matched_primary": 156,
+  "matched_sensitivity": 193,
+  "numeric_comparison_tolerance": 1e-12,
+  "status": "RECONCILED_SAVED_DEVELOPMENT_ONLY"
+}

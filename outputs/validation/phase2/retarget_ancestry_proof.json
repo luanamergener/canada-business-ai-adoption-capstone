@@ -1,0 +1,47 @@
+{
+  "scope": "local simulation only; remote retargeting not performed",
+  "proof": [
+    {
+      "pr": "PR25",
+      "base_sha": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "simulated_target_before_merge": "9efcff3374b11d88f21929f44495488a99d7c4ca",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR27",
+      "base_sha": "3c503f16c3bc0c41ac2abcf69a689667f7dc8818",
+      "simulated_target_before_merge": "46d82232aa7845cbc9a271a6bcee946ba4d8f0e7",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR32",
+      "base_sha": "5bc89225dee82686b2623a54bd22cf4e77823423",
+      "simulated_target_before_merge": "9e13464e0d4c67138198daf741df279e4a87a893",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR31",
+      "base_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "simulated_target_before_merge": "37eb4706453120819980c8f51d00e8bc2ec9f808",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR28",
+      "base_sha": "d9ea55c0994234b9397c82545ed38ec0260937e8",
+      "simulated_target_before_merge": "05e16878794657592c495c3152d840233b8fded6",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR29",
+      "base_sha": "885221c66fa4d512af0228f54914f53f696ad0fd",
+      "simulated_target_before_merge": "b9404abcbf0fef2afbef9f38ac1d6961438f639f",
+      "is_ancestor": true
+    },
+    {
+      "pr": "PR30",
+      "base_sha": "bc0dbc5cd550fbec6657a932c207dfccbebe3bb0",
+      "simulated_target_before_merge": "05523eae5fef12a0bc886dd10b0633868118cd93",
+      "is_ancestor": true
+    }
+  ]
+}
