@@ -84,7 +84,7 @@ def run(output_dir, suites=SUITES):
         completed = subprocess.run(command, cwd=ROOT, env=environment,
                                    capture_output=True, text=True, encoding="utf-8", errors="replace")
         log = completed.stdout + completed.stderr
-        (output / (name + ".log")).write_text(log, encoding="utf-8")
+        (output / (name + ".log")).write_bytes(log.encode("utf-8"))
         count = re.search(r"Ran (\d+) tests? in", log)
         skips = re.search(r"skipped=(\d+)", log)
         result = {"suite": name, "command": command[1:], "returncode": completed.returncode,
@@ -114,10 +114,12 @@ def run(output_dir, suites=SUITES):
     tested_paths += ["tests/" + name for name in suites]
     report["tested_file_sha256"] = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
                                    for name in tested_paths}
-    (output / "test_results.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    (output / "test_results.json").write_bytes((json.dumps(report, indent=2) + "\n").encode("utf-8"))
     # Fixture files are disposable; the logs and input hashes are the evidence.
-    shutil.rmtree(temporary)
-    shutil.rmtree(accepted)
+    for fixture_root in (temporary, accepted):
+        if fixture_root.is_symlink() or not fixture_root.resolve().is_relative_to(output.resolve()):
+            raise ValueError("Fixture cleanup escaped its dedicated evidence directory")
+        shutil.rmtree(fixture_root)
     return report
 
 
