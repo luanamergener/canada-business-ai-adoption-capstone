@@ -1,0 +1,9 @@
+test_approval_claim_in_test_fixture_fails_before_source_access (test_temporal_candidate_validation.CandidateTests.test_approval_claim_in_test_fixture_fails_before_source_access) ... ok
+test_candidate_is_unapproved_and_never_calls_temporal_computation (test_temporal_candidate_validation.CandidateTests.test_candidate_is_unapproved_and_never_calls_temporal_computation) ... ok
+test_missing_packet_fails_without_any_generation (test_temporal_candidate_validation.CandidateTests.test_missing_packet_fails_without_any_generation) ... ok
+test_stale_runtime_pin_fails (test_temporal_candidate_validation.CandidateTests.test_stale_runtime_pin_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

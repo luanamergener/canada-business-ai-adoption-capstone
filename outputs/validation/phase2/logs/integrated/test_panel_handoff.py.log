@@ -1,0 +1,19 @@
+test_conflicting_fields_rejected_before_publication (test_panel_handoff.LineageConsistencyTests.test_conflicting_fields_rejected_before_publication) ... ok
+test_contract_required_and_existing_bundle_preserved (test_panel_handoff.LineageConsistencyTests.test_contract_required_and_existing_bundle_preserved) ... ok
+test_symbol_state_contradiction_rejected (test_panel_handoff.LineageConsistencyTests.test_symbol_state_contradiction_rejected) ... ok
+test_invalid_fingerprint_and_contract_rejected (test_panel_handoff.ProvenanceBoundaryTests.test_invalid_fingerprint_and_contract_rejected) ... ok
+test_lineage_missing_fields_and_year_identity_rejected (test_panel_handoff.ProvenanceBoundaryTests.test_lineage_missing_fields_and_year_identity_rejected) ... ok
+test_manifest_fingerprints_all_implementation_components (test_panel_handoff.ProvenanceBoundaryTests.test_manifest_fingerprints_all_implementation_components) ... ok
+test_accepted_path_rejected (test_panel_handoff.Tests.test_accepted_path_rejected) ... ok
+test_bad_lineage_no_output (test_panel_handoff.Tests.test_bad_lineage_no_output) ... ok
+test_duplicate_unknown (test_panel_handoff.Tests.test_duplicate_unknown) ... ok
+test_exact_audit_request (test_panel_handoff.Tests.test_exact_audit_request) ... ok
+test_known_answer (test_panel_handoff.Tests.test_known_answer) ... ok
+test_period_units (test_panel_handoff.Tests.test_period_units) ... ok
+test_protected_no_io (test_panel_handoff.Tests.test_protected_no_io) ... ok
+test_repeatable_bundle_no_overwrite (test_panel_handoff.Tests.test_repeatable_bundle_no_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.292s
+
+OK

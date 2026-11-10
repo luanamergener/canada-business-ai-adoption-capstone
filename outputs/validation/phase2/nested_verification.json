@@ -1,0 +1,32 @@
+{
+  "increments_checked": 10,
+  "metrics_checked": 8,
+  "models_fitted": false,
+  "reference": {
+    "dataset_version": "development-panel-v1",
+    "execution_enabled": false,
+    "formulas": {
+      "M0": "AI_2025 ~ 1 + AI_2024",
+      "M1": "AI_2025 ~ 1 + AI_2024 + geography",
+      "M2": "AI_2025 ~ 1 + AI_2024 + industry",
+      "M3": "AI_2025 ~ 1 + AI_2024 + geography + industry"
+    },
+    "models_fitted": false,
+    "nested_result_files_available": true,
+    "operational_readiness_verified": false,
+    "planned_comparisons": [
+      "joint_geography_industry",
+      "geography_given_industry",
+      "industry_given_geography",
+      "geography_after_prior",
+      "industry_after_prior"
+    ],
+    "sample_counts": {
+      "primary_AD": 156,
+      "sensitivity_AE": 193
+    },
+    "source_commit": "c31b5be1dce53448431a602132520f420c551b38",
+    "status": "REFERENCE_VERIFIED_READ_ONLY",
+    "user_authorized_execution_record_available": true
+  }
+}
