@@ -6,6 +6,7 @@ on:
       - "src/**"
       - "tests/**"
       - "scripts/run_closure_tests.py"
+      - "scripts/reconcile_temporal_metadata.py"
       - "scripts/verify_development_handoff.py"
       - "config/**"
       - "requirements*.txt"
@@ -89,6 +90,7 @@ jobs:
             /src/
             /tests/
             /scripts/run_closure_tests.py
+            /scripts/reconcile_temporal_metadata.py
             /scripts/verify_development_handoff.py
             /config/
             /dependency_manifest.json
