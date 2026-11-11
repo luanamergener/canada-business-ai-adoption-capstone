@@ -1,0 +1,10 @@
+{
+  "schema": "offline-pipeline-v1",
+  "mode": "full",
+  "data_mode": "accepted",
+  "output_parent": "../capstone-runs",
+  "private_labels": null,
+  "source_root": null,
+  "context_mode": "cached",
+  "render_figures": true
+}

@@ -35,6 +35,11 @@ COMPLETE_SUITES=INTEGRATED_SUITES+(
     'test_coverage_matrix.py','test_coverage_visualization.py',
     'test_core_transitions.py','test_core_isolation.py','test_core_output_layout.py',
     'test_transition_dataset.py','test_panel_contract.py')
+# This verifier's scope is saved-development review plus the existing safe suites.
+# The separate offline workflow tests deliberately REFIT accepted development data
+# and reproduce predictions with invented target labels; do not mislabel those as
+# saved-only/no-refit verification. They run in their own workflow.
+SEPARATE_EXECUTION_SUITES = {'test_offline_pipeline.py'}
 SUITES=COMPLETE_SUITES
 
 
@@ -142,7 +147,7 @@ if __name__ == "__main__":
     profiles={"development":DEVELOPMENT_SUITES,"integrated":INTEGRATED_SUITES,"complete":COMPLETE_SUITES}
     if args.profile=="complete" and not args.suite:
         actual={p.name for p in (ROOT/'tests').glob('test_*.py')}
-        if actual != set(COMPLETE_SUITES):
+        if actual - SEPARATE_EXECUTION_SUITES != set(COMPLETE_SUITES):
             parser.error("Review the complete safe-suite allowlist before adding or removing tests")
     report = run(args.output_dir, args.suite or profiles[args.profile])
     raise SystemExit(0 if report["passed"] else 1)

@@ -235,3 +235,13 @@ unchanged; this layout change performs no fitting or scoring.
 The intact core handoff package is now under `outputs/model_results/core_handoff`.
 See [core layout details](docs/core_output_layout.md) for the preserved package
 structure, original-source snapshot and current default paths.
+
+
+## One-click offline analytical model
+
+Open `run_pipeline.py` in VS Code and click Run Python File, or select the
+Capstone FULL offline model task and press F5. The workflow prepares and checks
+data, trains development models, calculates associations and nested R2, freezes
+2026 predictions, scores selected private labels, and produces charts/Tableau
+exports in a fresh run folder. It blocks network access and keeps existing
+results unchanged. See [setup, scope and input modes](docs/offline_full_pipeline.md).

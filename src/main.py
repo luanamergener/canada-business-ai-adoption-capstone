@@ -1,8 +1,7 @@
-"""Shared entry point for synthetic execution and recorded development review.
+"""Shared project entry point: offline analytical pipeline and saved-run review.
 
-Project-data mode validates the accepted inputs and existing results; it never
-fits models. Historical model execution and its operational limits are retained.
-This is not an all-project raw-source rebuild or the 2026 temporal evaluation.
+The run command orchestrates local reproduction in a fresh external run folder.
+Existing synthetic and saved-development verification commands remain available.
 """
 
 import argparse
@@ -198,9 +197,19 @@ def main(argv=None):
     closure=commands.add_parser("verify-closure",help="Explicit saved-development or integrated verification; no refitting")
     closure.add_argument("--output-dir",type=Path,required=True)
     closure.add_argument("--profile",choices=("development","integrated"),default="development")
+    pipeline = commands.add_parser("run", help="Run the complete offline analytical model in a fresh directory")
+    pipeline.add_argument("--config", type=Path, default=ROOT / "config/offline_pipeline.json")
+    pipeline.add_argument("--choose-labels", action="store_true", help="Choose private labels using a file dialog")
+    pipeline.add_argument("--check", action="store_true", help="Check local inputs without fitting or opening outcomes")
     args = parser.parse_args(argv)
     try:
-        if args.command == "synthetic-demo":
+        if args.command == "run":
+            from . import pipeline as workflow
+            cfg = workflow.configuration(args.config)
+            if args.choose_labels and cfg["mode"] == "full":
+                cfg["private_labels"] = workflow.choose_labels()
+            report = workflow.run(cfg, root=ROOT, check_only=args.check)
+        elif args.command == "synthetic-demo":
             report = synthetic_demo(args.output_dir)
         elif args.command == "verify-closure":
             from .closure_verification import verify_closure
@@ -209,10 +218,10 @@ def main(argv=None):
             report = verify_development(inputs={role: getattr(args, role) for role in INPUTS},
                                         config_path=args.config, result_dir=args.result_dir, output_dir=args.output_dir,
                                         expected_acceptance_sha256=args.expected_acceptance_sha256)
-    except (ValueError, AssertionError, OSError, KeyError, TypeError) as error:
+    except (ValueError, AssertionError, OSError, KeyError, TypeError, RuntimeError, ImportError) as error:
         print(json.dumps({"status": "FAILED", "error": str(error)}))
         return 1
-    print(json.dumps({"status": report["status"], "mode": report["mode"], "output_dir": str(args.output_dir)}))
+    print(json.dumps({"status": report["status"], "mode": report["mode"], "output_dir": report.get("output_dir", str(getattr(args, "output_dir", "")))}))
     return 0
 
 

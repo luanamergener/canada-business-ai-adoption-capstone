@@ -136,3 +136,10 @@
 /data/reference/output_layout/core_migration.json text eol=lf
 /tests/test_core_output_layout.py text eol=lf
 /scripts/reconcile_temporal_metadata.py text eol=lf
+
+# Offline pipeline source/configuration uses stable LF bytes.
+/src/pipeline.py text eol=lf
+/run_pipeline.py text eol=lf
+/config/offline_pipeline.json text eol=lf
+/tests/test_offline_pipeline.py text eol=lf
+/.vscode/launch.json text eol=lf
