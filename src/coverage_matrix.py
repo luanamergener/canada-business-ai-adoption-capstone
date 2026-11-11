@@ -7,6 +7,7 @@ import hashlib
 import html
 import io
 import json
+import os
 import platform
 from collections import Counter
 from decimal import Decimal, InvalidOperation
@@ -285,10 +286,21 @@ def heatmap_svg(matrix):
     return "\n".join(parts)
 
 
-def write_outputs(matrix, report, manifest, output_dir):
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
-    csv_path = output_dir / "coverage_matrix.csv"
+def write_outputs(matrix, report, manifest, output_dir=None):
+    if output_dir is None:
+        root = Path(__file__).resolve().parents[1] / "outputs"
+        csv_path = root / "tables/coverage_matrix.csv"
+        svg_path = root / "figures/coverage_heatmap.svg"
+        report_path = root / "validation/q2_coverage_reconciliation.json"
+        manifest_path = root / "validation/q2_coverage_manifest.json"
+    else:
+        output_dir = Path(output_dir)
+        csv_path = output_dir / "coverage_matrix.csv"
+        svg_path = output_dir / "coverage_heatmap.svg"
+        report_path = output_dir / "coverage_reconciliation.json"
+        manifest_path = output_dir / "coverage_manifest.json"
+    for path in (csv_path, svg_path, report_path, manifest_path):
+        path.parent.mkdir(parents=True, exist_ok=True)
     with csv_path.open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=FIELDS, lineterminator="\n")
         writer.writeheader()
@@ -299,17 +311,24 @@ def write_outputs(matrix, report, manifest, output_dir):
     require(len(exported) == 624, "CSV export lost rows")
     require(all(all(out[field] == str(original[field]) for field in FIELDS)
                 for out, original in zip(exported, matrix)), "CSV round-trip changed evidence")
-    (output_dir / "coverage_heatmap.svg").write_text(heatmap_svg(matrix), encoding="utf-8")
+    svg_path.write_text(heatmap_svg(matrix), encoding="utf-8")
     report["csv_round_trip_passed"] = True
-    manifest["outputs_sha256"] = {name: sha256(output_dir / name)
-                                  for name in ("coverage_matrix.csv", "coverage_heatmap.svg")}
-    for name, content in (("coverage_reconciliation.json", report), ("coverage_manifest.json", manifest)):
-        (output_dir / name).write_text(json.dumps(content, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    manifest["outputs_sha256"] = {
+        os.path.relpath(path, manifest_path.parent).replace(os.sep, "/"): sha256(path)
+        for path in (csv_path, svg_path)
+    }
+    for path, content in ((report_path, report), (manifest_path, manifest)):
+        path.write_text(json.dumps(content, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def build(source_root, output_dir):
-    source_path, output_path = Path(source_root).resolve(), Path(output_dir).resolve()
-    require(not output_path.is_relative_to(source_path), "Output directory must be outside raw source root")
+def build(source_root, output_dir=None):
+    source_path = Path(source_root).resolve()
+    destinations = ([Path(output_dir).resolve()] if output_dir is not None else
+                    [Path(__file__).resolve().parents[1] / "outputs" / name
+                     for name in ("tables", "figures", "validation")])
+    for destination in destinations:
+        require(not destination.resolve().is_relative_to(source_path),
+                "Output directory must be outside raw source root")
     observations, manifest = load_sources(source_root)
     matrix = construct_matrix(observations)
     report = reconcile(matrix, observations)
@@ -322,7 +341,7 @@ def build(source_root, output_dir):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-root", type=Path, required=True, help="Directory containing Inventario.csv and original source folders")
-    parser.add_argument("--output-dir", type=Path, default=Path("outputs/coverage"))
+    parser.add_argument("--output-dir", type=Path, default=None, help="Default: tables, figures and validation under outputs; an explicit directory keeps a self-contained bundle")
     args = parser.parse_args()
     report = build(args.source_root, args.output_dir)
     print(json.dumps({k: report[k] for k in ("validation_passed", "candidate_keys", "primary_retained", "numeric_available", "published_zeros", "csv_round_trip_passed")}, indent=2))

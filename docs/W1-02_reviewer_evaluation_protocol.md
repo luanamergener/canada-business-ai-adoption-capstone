@@ -45,7 +45,7 @@ Human prior exposure cannot be undone. Public labels can be retrieved outside th
 From the trusted preparation checkout, after generating and validating W1-02 outputs:
 
 ```text
-python -B -m src.core_runtime --package-root outputs/core/model_package --output-dir outputs/core/runtime_bundle
+python -B -m src.core_runtime --package-root outputs/model_results/core_handoff/model_package --output-dir outputs/model_results/core_handoff/runtime_bundle
 ```
 
 The seven-file bundle contains only:

@@ -247,7 +247,7 @@ class EvidenceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             o.main(["--output-root", temp])
             o.main(["--output-root", temp, "--check"])
-            p = Path(temp) / "outputs/analysis/o1_4_sensitivity.csv"
+            p = Path(temp) / "outputs/tables/o1_4_sensitivity.csv"
             p.write_bytes(b"stale")
             with self.assertRaisesRegex(ValueError, "stale"):
                 o.main(["--output-root", temp, "--check"])

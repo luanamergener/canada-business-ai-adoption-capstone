@@ -55,7 +55,7 @@ be rounded. `zero_to_zero` identifies published 0%→0% pairs separately.
 
 Reconcile every legacy eligibility field for all 208 IDs with
 `outputs/tables/transition_eligibility_preliminary.csv`. Reconcile all 156 primary
-IDs and endpoint values with `outputs/core/model_package/development.csv`.
+IDs and endpoint values with `outputs/model_results/core_handoff/model_package/development.csv`.
 Compare percentages numerically: `0` equals `0.0`. Row order is irrelevant.
 Reference mismatches stop publication and are never fixed by forcing counts.
 These are **pipeline consistency checks**, not independent validation: both
@@ -108,7 +108,7 @@ python -B -m src.transition_dataset \
   --lineage data/interim/development_panel_provisional_v1/source_lineage.csv \
   --panel-manifest data/interim/development_panel_provisional_v1/manifest.json \
   --eligibility-reference outputs/tables/transition_eligibility_preliminary.csv \
-  --model-reference outputs/core/model_package/development.csv \
+  --model-reference outputs/model_results/core_handoff/model_package/development.csv \
   --output-root data/interim/week3_transitions_provisional_v4
 ```
 

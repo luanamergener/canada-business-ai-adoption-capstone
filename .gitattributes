@@ -1,13 +1,16 @@
 # Preserve exact bytes for files referenced by SHA-256 execution provenance.
 /src/coverage_matrix.py -text
 /config/W1-01_approved_inputs.json -text
-/outputs/coverage/* -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/tables/coverage_matrix.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/figures/coverage_heatmap.svg -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/validation/q2_coverage_reconciliation.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/outputs/validation/q2_coverage_manifest.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /src/core_transitions.py -text
 /src/core_model_data.py -text
 /src/core_runtime.py -text
 /src/core_isolation_check.py -text
 /config/W1-02_dependency.json -text
-/outputs/core/** -text
+/outputs/model_results/core_handoff/** -text
 
 # Keep pinned coverage dependencies and references consistent across platforms.
 /src/__init__.py text eol=lf
@@ -24,7 +27,7 @@
 /tests/test_statistical_findings.py text eol=lf
 /docs/statistical_findings.md text eol=lf
 /reports/statistical_findings.md text eol=lf
-/outputs/analysis/statistical_findings.csv -text
+/outputs/tables/statistical_findings.csv -text
 
 # O1.4: preserve pinned handoff bytes and deterministic evidence exports.
 /data/reference/o1_4/** -text
@@ -32,14 +35,14 @@
 /src/o1_4_evidence.py text eol=lf
 /tests/test_o1_4_evidence.py text eol=lf
 /docs/o1_4_evidence_package.md text eol=lf
-/outputs/analysis/o1_4_*.csv -text
-/outputs/analysis/o1_4_provenance.json text eol=lf
+/outputs/tables/o1_4_*.csv -text
+/outputs/validation/o1_4_provenance.json text eol=lf
 /src/o1_4_nested_models.py text eol=lf
 /tests/test_o1_4_nested_models.py text eol=lf
 /docs/o1_4_nested_model_comparison.md text eol=lf
 /config/o1_4_development_execution.json text eol=lf
 /docs/o1_4_development_execution_record.md text eol=lf
-/outputs/analysis/o1_4_nested_provenance.json text eol=lf
+/outputs/validation/o1_4_nested_provenance.json text eol=lf
 
 # Phase 2 provenance evidence; original snapshots and statuses stay unchanged.
 /src/provenance_reconciliation.py text eol=lf
@@ -96,15 +99,15 @@
 /outputs/validation/phase2/** -text
 
 # Keep preserved analysis exports at their recorded LF bytes.
-/outputs/analysis/provisional_descriptive_geography_primary_AD.csv text eol=lf
-/outputs/analysis/provisional_descriptive_geography_sensitivity_AE.csv text eol=lf
-/outputs/analysis/provisional_descriptive_industry_primary_AD.csv text eol=lf
-/outputs/analysis/provisional_descriptive_industry_sensitivity_AE.csv text eol=lf
-/outputs/analysis/provisional_descriptive_year_primary_AD.csv text eol=lf
-/outputs/analysis/provisional_descriptive_year_sensitivity_AE.csv text eol=lf
-/outputs/analysis/provisional_statistical_value_accounting.csv text eol=lf
-/outputs/analysis/provisional_validation_summary.csv text eol=lf
-/outputs/analysis/statistical_panel_checks.json text eol=lf
+/outputs/tables/provisional_descriptive_geography_primary_AD.csv text eol=lf
+/outputs/tables/provisional_descriptive_geography_sensitivity_AE.csv text eol=lf
+/outputs/tables/provisional_descriptive_industry_primary_AD.csv text eol=lf
+/outputs/tables/provisional_descriptive_industry_sensitivity_AE.csv text eol=lf
+/outputs/tables/provisional_descriptive_year_primary_AD.csv text eol=lf
+/outputs/tables/provisional_descriptive_year_sensitivity_AE.csv text eol=lf
+/outputs/tables/provisional_statistical_value_accounting.csv text eol=lf
+/outputs/tables/provisional_validation_summary.csv text eol=lf
+/outputs/validation/statistical_panel_checks.json text eol=lf
 /outputs/validation/temporal_bound_freeze_draft/temporal_bound_freeze.json -text
 /docs/temporal_review/evidence/** -text
 /scripts/reconcile_temporal_metadata.py text eol=lf
@@ -120,3 +123,26 @@
 
 /outputs/model_results/temporal_2026/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /outputs/model_results/temporal_2026/README.md text eol=lf
+
+# Historical processor snapshots must preserve their original bytes.
+/data/reference/output_layout/legacy_sources/o1_4_evidence.py -text
+/data/reference/output_layout/legacy_sources/o1_4_nested_models.py -text
+
+# Active layout routing and its receipt use stable LF bytes on every host.
+/src/output_layout.py text eol=lf
+/src/statistical_analysis.py text eol=lf
+/tests/test_output_layout.py text eol=lf
+/data/reference/output_layout/analysis_migration.json text eol=lf
+
+# Keep the original core preparation source and the layout receipt stable.
+/data/reference/output_layout/legacy_sources/core_transitions.py -text
+/data/reference/output_layout/core_migration.json text eol=lf
+/tests/test_core_output_layout.py text eol=lf
+/scripts/reconcile_temporal_metadata.py text eol=lf
+
+# Offline pipeline source/configuration uses stable LF bytes.
+/src/pipeline.py text eol=lf
+/run_pipeline.py text eol=lf
+/config/offline_pipeline.json text eol=lf
+/tests/test_offline_pipeline.py text eol=lf
+/.vscode/launch.json text eol=lf

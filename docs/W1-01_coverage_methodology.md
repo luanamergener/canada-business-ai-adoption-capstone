@@ -22,7 +22,7 @@ Each folder must contain its eight-digit table ID CSV and `_MetaData.csv`. The s
 
 Before parsing any external CSV or metadata, the pipeline checks all six source/metadata files against these pinned hashes and sizes, then checks `Inventario.csv` against its pinned hash. A changed estimate fails explicitly even if the adjacent inventory has been changed to match it. An inventory-only change also fails. The original inventory's entries are subsequently cross-checked as additional provenance, not used as the approval authority.
 
-`outputs/coverage/coverage_manifest.json` is generated run provenance. It records the approved snapshot ID, approved-manifest path/hash, observed input hashes, relative filenames, official URLs, inventory hash, output hashes, implementation hash and Python version. The pipeline never replaces approved inputs with observed hashes. A new snapshot requires an explicit reviewed update to the approved-input configuration and reconciliation controls.
+`outputs/validation/q2_coverage_manifest.json` is generated run provenance. It records the approved snapshot ID, approved-manifest path/hash, observed input hashes, relative filenames, official URLs, inventory hash, output hashes, implementation hash and Python version. The pipeline never replaces approved inputs with observed hashes. A new snapshot requires an explicit reviewed update to the approved-input configuration and reconciliation controls.
 
 Repository `.gitattributes` preserves the exact bytes of the implementation, approved-input manifest and coverage outputs referenced by provenance. Git must not normalize those files' line endings during staging or checkout, since that would invalidate recorded SHA256 hashes. Other documentation and notebook JSON may use normal Git text handling.
 
@@ -80,7 +80,7 @@ Observed counts are independently reconstructed from selected source rows and re
 The pipeline and automated tests require Python 3.11+ and its standard library only. No pandas, plotting package, or pytest is required. The SVG is a vector image viewable in a browser and contains cell text as well as color. Run from the repository root:
 
 ```text
-python -B -m src.coverage_matrix --source-root "<original-source-root>" --output-dir outputs/coverage
+python -B -m src.coverage_matrix --source-root "<original-source-root>"
 python -B -m unittest discover -s tests -v
 ```
 
@@ -97,13 +97,13 @@ The changed-estimate regression copies the approved inputs into a disposable dir
 
 Mixed-class heatmap fixtures cover A-D, E, F, unavailable and structurally absent cells across different geographies, industries and years. Independent test expectations check all 624 cell positions, source-derived categories, colors, text labels, full tooltips, panel/axis labels and accessible SVG title/description references. Mutation checks prove that wrong positions, colors, labels and tooltip years are detected. Source integration checks compare the delivered CSV with reconstructed original-source rows and compare every delivered SVG cell with that CSV; the same semantic checks run on freshly generated temporary outputs.
 
-`notebooks/W1-01_coverage_matrix.ipynb` calls the same implementation. Its input root comes from `CAPSTONE_SOURCE_ROOT`; its default output directory is `outputs/coverage`. Notebook execution additionally needs nbformat, nbclient and ipykernel; an existing Anaconda environment with these packages was found during implementation, so no dependencies were installed. Runtime versions used for verification are recorded in `docs/W1-01_validation.md`.
+`notebooks/W1-01_coverage_matrix.ipynb` calls the same implementation. Its input root comes from `CAPSTONE_SOURCE_ROOT`; its default destinations are `outputs/tables`, `outputs/figures` and `outputs/validation`. Notebook execution additionally needs nbformat, nbclient and ipykernel; an existing Anaconda environment with these packages was found during implementation, so no dependencies were installed. Runtime versions used for verification are recorded in `docs/W1-01_validation.md`.
 
 ## Outputs and acceptance
 
-- `outputs/coverage/coverage_matrix.csv`: 624 source-traceable candidate rows.
-- `outputs/coverage/coverage_heatmap.svg`: three categorical 13-by-16 panels, explicit annual/pooled denominators, quality legend, source identifiers, survey-year and transition caveats. Industry codes map to the labels above; per-cell SVG tooltips contain full names. F is labeled unreliability, and X means structural absence.
-- `outputs/coverage/coverage_reconciliation.json`: source/matrix reconciliation and margins.
-- `outputs/coverage/coverage_manifest.json`: source and output provenance.
+- `outputs/tables/coverage_matrix.csv`: 624 source-traceable candidate rows.
+- `outputs/figures/coverage_heatmap.svg`: three categorical 13-by-16 panels, explicit annual/pooled denominators, quality legend, source identifiers, survey-year and transition caveats. Industry codes map to the labels above; per-cell SVG tooltips contain full names. F is labeled unreliability, and X means structural absence.
+- `outputs/validation/q2_coverage_reconciliation.json`: source/matrix reconciliation and margins.
+- `outputs/validation/q2_coverage_manifest.json`: source and output provenance.
 
 Rows reconcile to original tables through exact key/flag/value checks. Missing values remain blank and 113 numeric zeros remain numeric. Denominator definitions appear here, in the reconciliation report, in the notebook, and on the figure. No model fitting, temporal scoring, or predictive eligibility is performed.

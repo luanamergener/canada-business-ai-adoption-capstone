@@ -207,11 +207,11 @@ class SourceIntegrationTests(unittest.TestCase):
         self.assertEqual(sum(not r["retained_primary_single_year"] for r in self.matrix), 97)
 
     def test_delivered_csv_and_svg_semantically_match_original_sources(self):
-        output = Path(c.__file__).resolve().parent.parent / "outputs" / "coverage"
+        output = Path(c.__file__).resolve().parent.parent / "outputs" / "tables"
         with (output / "coverage_matrix.csv").open(encoding="utf-8", newline="") as stream:
             rows = list(csv.DictReader(stream))
         self.assertEqual(rows, [{k: str(v) for k, v in r.items()} for r in self.matrix])
-        assert_svg_matches_rows(self, (output / "coverage_heatmap.svg").read_text(encoding="utf-8"), rows)
+        assert_svg_matches_rows(self, (output.parent / "figures" / "coverage_heatmap.svg").read_text(encoding="utf-8"), rows)
 
     def test_export_round_trip_and_deterministic_outputs(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -295,6 +295,34 @@ class SourceIntegrationTests(unittest.TestCase):
                 stream.write(b"\n")
             with self.assertRaisesRegex(ValueError, "Approved input SHA-256 mismatch: Inventario.csv"):
                 c.load_sources(destination)
+
+
+class OrganizedOutputTests(unittest.TestCase):
+    def test_default_layout_and_manifest_resolve_to_written_files(self):
+        rows = c.construct_matrix({("10", "11", 2024): fixture()})
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with patch.object(c, "__file__", str(root / "src/coverage_matrix.py")):
+                c.write_outputs(rows, {}, {})
+            manifest_path = root / "outputs/validation/q2_coverage_manifest.json"
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(manifest["outputs_sha256"]), 2)
+            for name, digest in manifest["outputs_sha256"].items():
+                self.assertEqual(c.sha256(manifest_path.parent / name), digest)
+            self.assertTrue((root / "outputs/tables/coverage_matrix.csv").is_file())
+            self.assertTrue((root / "outputs/figures/coverage_heatmap.svg").is_file())
+            self.assertTrue((root / "outputs/validation/q2_coverage_reconciliation.json").is_file())
+            self.assertFalse((root / "outputs/coverage").exists())
+
+    def test_explicit_output_dir_keeps_a_resolvable_bundle(self):
+        rows = c.construct_matrix({("10", "11", 2024): fixture()})
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            c.write_outputs(rows, {}, {}, root)
+            manifest = json.loads((root / "coverage_manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(set(manifest["outputs_sha256"]), {"coverage_matrix.csv", "coverage_heatmap.svg"})
+            for name, digest in manifest["outputs_sha256"].items():
+                self.assertEqual(c.sha256(root / name), digest)
 
 
 if __name__ == "__main__":

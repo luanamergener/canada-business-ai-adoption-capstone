@@ -18,7 +18,26 @@ on:
       - "data/reference/statistical_findings/**"
       - "data/interim/development_panel_provisional_v1/**"
       - "data/interim/week3_transitions_provisional_v*/**"
-      - "outputs/analysis/**"
+      - "outputs/tables/o1_4_adjusted_associations.csv"
+      - "outputs/tables/o1_4_diagnostic_summary.csv"
+      - "outputs/tables/o1_4_incremental_r2.csv"
+      - "outputs/tables/o1_4_nested_model_metrics.csv"
+      - "outputs/validation/o1_4_nested_provenance.json"
+      - "outputs/validation/o1_4_provenance.json"
+      - "outputs/tables/o1_4_sensitivity.csv"
+      - "outputs/tables/provisional_descriptive_geography_primary_AD.csv"
+      - "outputs/tables/provisional_descriptive_geography_sensitivity_AE.csv"
+      - "outputs/tables/provisional_descriptive_industry_primary_AD.csv"
+      - "outputs/tables/provisional_descriptive_industry_sensitivity_AE.csv"
+      - "outputs/tables/provisional_descriptive_year_primary_AD.csv"
+      - "outputs/tables/provisional_descriptive_year_sensitivity_AE.csv"
+      - "outputs/tables/provisional_statistical_value_accounting.csv"
+      - "outputs/tables/provisional_validation_summary.csv"
+      - "outputs/tables/statistical_findings.csv"
+      - "outputs/validation/statistical_panel_checks.json"
+      - "src/output_layout.py"
+      - "tests/test_output_layout.py"
+      - "data/reference/output_layout/**"
       - "requirements_provenance.txt"
       - ".github/workflows/provenance-reconciliation.yml"
   push:
@@ -49,7 +68,24 @@ jobs:
             /data/interim/development_panel_provisional_v1/
             /data/interim/week3_transitions_provisional_v3/
             /data/interim/week3_transitions_provisional_v4/
-            /outputs/analysis/
+            /outputs/tables/o1_4_adjusted_associations.csv
+            /outputs/tables/o1_4_diagnostic_summary.csv
+            /outputs/tables/o1_4_incremental_r2.csv
+            /outputs/tables/o1_4_nested_model_metrics.csv
+            /outputs/validation/o1_4_nested_provenance.json
+            /outputs/validation/o1_4_provenance.json
+            /outputs/tables/o1_4_sensitivity.csv
+            /outputs/tables/provisional_descriptive_geography_primary_AD.csv
+            /outputs/tables/provisional_descriptive_geography_sensitivity_AE.csv
+            /outputs/tables/provisional_descriptive_industry_primary_AD.csv
+            /outputs/tables/provisional_descriptive_industry_sensitivity_AE.csv
+            /outputs/tables/provisional_descriptive_year_primary_AD.csv
+            /outputs/tables/provisional_descriptive_year_sensitivity_AE.csv
+            /outputs/tables/provisional_statistical_value_accounting.csv
+            /outputs/tables/provisional_validation_summary.csv
+            /outputs/tables/statistical_findings.csv
+            /outputs/validation/statistical_panel_checks.json
+            /data/reference/output_layout/
             /docs/o1_4_evidence_package.md
             /reports/statistical_findings.md
       - uses: actions/setup-python@v5
@@ -57,6 +93,8 @@ jobs:
           python-version: "3.13"
       - name: Install provenance dependencies
         run: python -m pip install -r requirements_provenance.txt
+      - name: Test relocated output paths
+        run: python -B -m unittest discover -s tests -p test_output_layout.py -v
       - name: Test original O1.4 evidence
         # Keep the original evidence checks in this lightweight environment.
         # The SciPy inference suite runs in the pinned complete closure profile.

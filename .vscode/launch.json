@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Capstone: FULL offline model (choose 2026 labels)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/run_pipeline.py"
+    }
+  ]
+}

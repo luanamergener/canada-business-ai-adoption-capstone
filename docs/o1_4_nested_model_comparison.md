@@ -93,7 +93,7 @@ From the repository root, recreate only the exact seven allowlisted paths from t
 python -B -X utf8 -m src.o1_4_nested_models --execute --user-authorized-development-run --approval-file config/o1_4_development_execution.json --model-source-root ../../o1_4_verified_execution_inputs --input-root ../../o1_4_verified_execution_inputs --output-dir ../../o1_4_execution_verified_1
 ```
 
-Destinations must be fresh. Repeat to a second fresh directory, compare the two numerical hashes, then copy only the validated new analytical files to outputs/analysis. The repository provenance records the actual final command, source/dependency hashes, exact memberships, operational departure and repeatability. Enrichment adds output units, acquisition commits and repeatability without changing numerical CSVs. Output hashes:
+Destinations must be fresh. Repeat to a second fresh directory, compare the two numerical hashes, then copy validated numerical CSVs to outputs/tables and provenance JSON to outputs/validation. The repository provenance records the actual final command, source/dependency hashes, exact memberships, operational departure and repeatability. Enrichment adds output units, acquisition commits and repeatability without changing numerical CSVs. Output hashes:
 
 - `o1_4_incremental_r2.csv`: `1139897d5519f708db82d69b3d686ca31136838ce1ee19248c892c9782808724`.
 - `o1_4_nested_model_metrics.csv`: `86d02ba620086b160a79cdc0938eb0938381ca7d043b3ac1ce1dbec18887bd6c`.
@@ -109,7 +109,7 @@ git diff --check
 
 ## Tableau and peer-review handoff
 
-Use outputs/analysis/o1_4_nested_model_metrics.csv (8 rows, grain sample × model) and o1_4_incremental_r2.csv (10 rows, grain sample × comparison). Join metadata only at compatible grain; do not multiply rows or average precomputed R2 as a filtered fit. Keep sample, n, formula/predictor blocks, comparison type and provenance visible. Recommended displays: grouped R2/adjusted-R2 bars M0–M3 by population; separate joint and conditional incremental bars; paired A–D/A–E comparisons. Display labels: “Prior adoption only”, “Prior + geography”, “Prior + industry”, “Full Core”; incremental units: “percentage points of in-sample variance explained”. No Tableau workbook was changed.
+Use outputs/tables/o1_4_nested_model_metrics.csv (8 rows, grain sample × model) and o1_4_incremental_r2.csv (10 rows, grain sample × comparison). Join metadata only at compatible grain; do not multiply rows or average precomputed R2 as a filtered fit. Keep sample, n, formula/predictor blocks, comparison type and provenance visible. Recommended displays: grouped R2/adjusted-R2 bars M0–M3 by population; separate joint and conditional incremental bars; paired A–D/A–E comparisons. Display labels: “Prior adoption only”, “Prior + geography”, “Prior + industry”, “Full Core”; incremental units: “percentage points of in-sample variance explained”. No Tableau workbook was changed.
 
 The numerical evidence is ready for independent review of PR27. Operational departure and PR25's unresolved team disposition must remain visible; technical reconciliation is not team acceptance. Subsequent contextual research and APA 7 writing remain separate. No final Results or Discussion is drafted here.
 
