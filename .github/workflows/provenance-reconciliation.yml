@@ -22,6 +22,7 @@ on:
       - "outputs/tables/o1_4_diagnostic_summary.csv"
       - "outputs/tables/o1_4_incremental_r2.csv"
       - "outputs/tables/o1_4_nested_model_metrics.csv"
+      - "outputs/analysis/o1_4_inference/**"
       - "outputs/validation/o1_4_nested_provenance.json"
       - "outputs/validation/o1_4_provenance.json"
       - "outputs/tables/o1_4_sensitivity.csv"
@@ -72,6 +73,7 @@ jobs:
             /outputs/tables/o1_4_diagnostic_summary.csv
             /outputs/tables/o1_4_incremental_r2.csv
             /outputs/tables/o1_4_nested_model_metrics.csv
+            /outputs/analysis/o1_4_inference/
             /outputs/validation/o1_4_nested_provenance.json
             /outputs/validation/o1_4_provenance.json
             /outputs/tables/o1_4_sensitivity.csv
@@ -96,7 +98,11 @@ jobs:
       - name: Test relocated output paths
         run: python -B -m unittest discover -s tests -p test_output_layout.py -v
       - name: Test original O1.4 evidence
-        run: python -B -m unittest discover -s tests -p 'test_o1_4*.py' -v
+        # Keep the original evidence checks in this lightweight environment.
+        # The SciPy inference suite runs in the pinned complete closure profile.
+        run: |
+          python -B -m unittest discover -s tests -p 'test_o1_4_evidence.py' -v
+          python -B -m unittest discover -s tests -p 'test_o1_4_nested_models.py' -v
       - name: Test statistical findings
         run: python -B -m unittest discover -s tests -p 'test_statistical_findings.py' -v
       - name: Test reconciliation boundaries and arithmetic

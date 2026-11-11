@@ -26,6 +26,7 @@ on:
       - "outputs/tables/o1_4_diagnostic_summary.csv"
       - "outputs/tables/o1_4_incremental_r2.csv"
       - "outputs/tables/o1_4_nested_model_metrics.csv"
+      - "outputs/analysis/o1_4_inference/**"
       - "outputs/validation/o1_4_nested_provenance.json"
       - "outputs/validation/o1_4_provenance.json"
       - "outputs/tables/o1_4_sensitivity.csv"
@@ -86,6 +87,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.gitattributes
+            /.github/workflows/closure-verification.yml
+            /.github/workflows/provenance-reconciliation.yml
             /requirements*.txt
             /src/
             /tests/
@@ -110,6 +113,7 @@ jobs:
             /outputs/tables/o1_4_diagnostic_summary.csv
             /outputs/tables/o1_4_incremental_r2.csv
             /outputs/tables/o1_4_nested_model_metrics.csv
+            /outputs/analysis/o1_4_inference/
             /outputs/validation/o1_4_nested_provenance.json
             /outputs/validation/o1_4_provenance.json
             /outputs/tables/o1_4_sensitivity.csv

@@ -29,6 +29,7 @@ DEVELOPMENT_SUITES=(
 INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_models.py',
     'test_temporal_evaluation.py','test_temporal_handoff.py','test_temporal_candidate_validation.py',
     'test_temporal_preparation.py',
+    'test_o1_4_inference.py',
     'test_provenance_reconciliation.py')
 COMPLETE_SUITES=INTEGRATED_SUITES+(
     'test_data_audit.py','test_audit_diagnostics.py','test_data_quality.py',

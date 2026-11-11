@@ -75,6 +75,9 @@
 /outputs/validation/integration_closure/**/*.log -text whitespace=-trailing-space,cr-at-eol
 
 # Official public metadata and new preparation evidence retain exact bytes.
+/outputs/analysis/o1_4_inference/** -text
+/src/o1_4_inference.py text eol=lf
+/tests/test_o1_4_inference.py text eol=lf
 /data/reference/temporal_preparation/** -text
 /outputs/validation/official_temporal_preparation/** -text whitespace=cr-at-eol
 /outputs/validation/official_temporal_preparation/**/*.log -text whitespace=-trailing-space,cr-at-eol
@@ -120,6 +123,11 @@
 
 /outputs/model_results/temporal_2026/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /outputs/model_results/temporal_2026/README.md text eol=lf
+
+# Preserve the original LF Git bytes of the accepted source-audit receipts.
+# These are integrity-pinned artifacts; checkout must not convert them to CRLF.
+/outputs/validation/temporal_2026/source_metric_audit.json -text
+/outputs/validation/temporal_2026/source_metric_audit_windows.json -text
 
 # Historical processor snapshots must preserve their original bytes.
 /data/reference/output_layout/legacy_sources/o1_4_evidence.py -text
