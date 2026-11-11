@@ -124,6 +124,11 @@
 /outputs/model_results/temporal_2026/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /outputs/model_results/temporal_2026/README.md text eol=lf
 
+# Preserve the original LF Git bytes of the accepted source-audit receipts.
+# These are integrity-pinned artifacts; checkout must not convert them to CRLF.
+/outputs/validation/temporal_2026/source_metric_audit.json -text
+/outputs/validation/temporal_2026/source_metric_audit_windows.json -text
+
 # Historical processor snapshots must preserve their original bytes.
 /data/reference/output_layout/legacy_sources/o1_4_evidence.py -text
 /data/reference/output_layout/legacy_sources/o1_4_nested_models.py -text

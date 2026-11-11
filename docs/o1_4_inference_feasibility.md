@@ -236,6 +236,18 @@ performance remains the separate development/temporal evaluation, not these fits
 
 ## Reproduction and verification
 
+The original temporal source-audit JSON artifacts are separate from this
+assessment. Their committed Git blobs use LF bytes, matching the hashes in the
+original validation evidence. A Windows export with automatic CRLF conversion
+has different exact hashes even when LF-normalized content matches. Integration
+now marks `outputs/validation/temporal_2026/source_metric_audit.json` and
+`source_metric_audit_windows.json` as `-text` in Git attributes, preserving their
+accepted blob bytes on checkout. The artifacts and historical hashes are not
+rewritten. Previously converted exports establish normalized equivalence only;
+a fresh checkout with this policy is required for an exact-byte claim. This
+integrity correction neither recalculates temporal metrics nor establishes
+prospective protocol compliance.
+
 Use the existing pinned `requirements_closure.lock.txt` environment. The temporary
 diagnostic module imports the existing accepted loader/reference validators; no
 new dependency or parallel predictive pipeline is introduced. Output directories
