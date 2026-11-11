@@ -60,7 +60,7 @@ After technical review, the audit validator also reconstructs IDs from geography
 
 `src/core_transitions.py` reads all original sources, including 2026, and constructs restricted labels in memory. Only a trusted preparer/reviewer should run it. This is not model selection and does not compute target relationships, prediction errors or performance. `notebooks/core_build.ipynb` calls that same implementation and displays only reconciliation and access-status summaries. Do not add label previews, data-frame displays, target distributions, changes or residuals to its outputs.
 
-Public outputs under `outputs/core/`:
+Public outputs under `outputs/model_results/core_handoff/`:
 
 - `transition_eligibility.csv`: 416 candidate transitions, original quality flags, presence/availability, primary/sensitivity decisions, reasons and source locators; **no adoption values**.
 - `core_reconciliation.json`: counts, validation results and explicit unverified-isolation status.
@@ -68,7 +68,7 @@ Public outputs under `outputs/core/`:
 
 ### B. Model-facing audit package
 
-`outputs/core/model_package/` contains exactly:
+`outputs/model_results/core_handoff/model_package/` contains exactly:
 
 - `development.csv`: 156 rows, with `transition_id`, `geography_code`, `industry_code`, `predictor_year`, `target_year`, `prior_q2_adoption_percent` (2024), and `next_q2_adoption_percent` (2025).
 - `temporal_test_features.csv`: 146 rows, same fields **without** `next_q2_adoption_percent`; its prior rate is from 2025. There is no 2026 outcome, target-derived change, target-quality predictor or future-source feature.
@@ -99,7 +99,7 @@ Before actual model selection, the team must:
 
 Acceptance status: unique joins and code-level leakage checks are verified by tests; the criterion that 2026 targets remain technically inaccessible to actual model selection remains **blocked pending verified isolation and custody**.
 
-For the practical implementation and exact checks, see [reviewer-controlled isolation and evaluation protocol](W1-02_reviewer_evaluation_protocol.md). `src/core_runtime.py` exports a seven-file transfer bundle under `outputs/core/runtime_bundle/`; `src/core_isolation_check.py` is the standalone actual-identity/hash/file/network evidence probe. The template requires Carlos's independent approval, a pinned runtime manifest, confirmed forbidden locations and positive network baselines. The exporter and probe do not provision isolation or authorize model selection. No live deployment denial/network probe has been established by synthetic tests.
+For the practical implementation and exact checks, see [reviewer-controlled isolation and evaluation protocol](W1-02_reviewer_evaluation_protocol.md). `src/core_runtime.py` exports a seven-file transfer bundle under `outputs/model_results/core_handoff/runtime_bundle/`; `src/core_isolation_check.py` is the standalone actual-identity/hash/file/network evidence probe. The template requires Carlos's independent approval, a pinned runtime manifest, confirmed forbidden locations and positive network baselines. The exporter and probe do not provision isolation or authorize model selection. No live deployment denial/network probe has been established by synthetic tests.
 
 ## Reproduction
 
@@ -108,7 +108,7 @@ Python 3.11+ and the standard library suffice for construction, audit loading an
 ```powershell
 $env:CAPSTONE_SOURCE_ROOT = '<original-source-root>'
 $env:CAPSTONE_RESTRICTED_ROOT = '<external-non-Git-restricted-directory>'
-python -B -m src.core_transitions --source-root "$env:CAPSTONE_SOURCE_ROOT" --output-dir outputs/core --restricted-dir "$env:CAPSTONE_RESTRICTED_ROOT"
+python -B -m src.core_transitions --source-root "$env:CAPSTONE_SOURCE_ROOT" --output-dir outputs/model_results/core_handoff --restricted-dir "$env:CAPSTONE_RESTRICTED_ROOT"
 python -B -m unittest discover -s tests -v
 ```
 

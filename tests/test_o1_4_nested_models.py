@@ -102,11 +102,11 @@ class PreparationTests(unittest.TestCase):
 class RealOutputTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.root = nested.ROOT / "outputs/analysis"
+        cls.root = nested.ROOT / "outputs/tables"
         import csv
         cls.metrics = list(csv.DictReader(io.StringIO((cls.root / "o1_4_nested_model_metrics.csv").read_text(encoding="utf-8"))))
         cls.increments = list(csv.DictReader(io.StringIO((cls.root / "o1_4_incremental_r2.csv").read_text(encoding="utf-8"))))
-        cls.provenance = json.loads((cls.root / "o1_4_nested_provenance.json").read_text(encoding="utf-8"))
+        cls.provenance = json.loads((nested.ROOT / "outputs/validation/o1_4_nested_provenance.json").read_text(encoding="utf-8"))
 
     def test_actual_metric_arithmetic_rank_and_membership(self):
         self.assertEqual(len(self.metrics), 8)

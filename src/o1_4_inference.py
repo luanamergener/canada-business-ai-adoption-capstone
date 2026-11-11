@@ -18,6 +18,7 @@ from . import o1_4_evidence as evidence
 from . import o1_4_nested_models as nested
 from . import predictive_modeling as core
 from . import temporal_preparation as preparation
+from .output_layout import output_path
 
 ROOT=Path(__file__).resolve().parents[1]
 TOL=1e-8
@@ -137,11 +138,17 @@ def load(root):
     return loaded,contract,tables,diag
 
 
+def load_saved_nested_metrics(root):
+    """Read preserved metrics through the explicit layout contract; never fit."""
+    path=output_path(root,'outputs/analysis/o1_4_nested_model_metrics.csv')
+    return {(r['sample'],r['model']):r for r in preparation.csv_rows(path.read_bytes())}
+
+
 def run(output_dir,root=ROOT):
     root=Path(root);loaded,contract,tables,historical=load(root)
     preserved=json.loads((root/'config/technical_closure_sources.json').read_bytes())['preserved_sha256']
     require(all(hashlib.sha256((root/p).read_bytes()).hexdigest()==v for p,v in preserved.items()),'Protected artifact changed')
-    old_metrics={(r['sample'],r['model']):r for r in preparation.csv_rows((root/'outputs/analysis/o1_4_nested_model_metrics.csv').read_bytes())}
+    old_metrics=load_saved_nested_metrics(root)
     coefficients=[];tests=[];pearson=[];summary={};reconciled=[]
     for sample,key in zip(evidence.SAMPLES,('primary_rows','sensitivity_rows')):
         rows=loaded[key];old={r['transition_id']:r for r in tables['linear_residuals.csv'] if r['sample']==sample}

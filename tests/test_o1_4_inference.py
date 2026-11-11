@@ -84,4 +84,50 @@ class AcceptedArtifactTests(unittest.TestCase):
         with self.assertRaises(ValueError):a.design([r,r])
 
 
+
+
+class OutputLayoutCompatibilityTests(unittest.TestCase):
+    def test_relocated_metrics_are_read_without_fit_or_publish(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            target=root/'outputs/tables/o1_4_nested_model_metrics.csv'
+            target.parent.mkdir(parents=True)
+            raw=b'sample,model,r2\nprimary_AD,M0,0.277\n'
+            target.write_bytes(raw)
+            self.assertFalse((root/'outputs/analysis').exists())
+            with patch.object(a,'fit',side_effect=AssertionError('No fit permitted')) as fitting, \
+                 patch.object(a.preparation,'publish',side_effect=AssertionError('No publish permitted')) as publish:
+                result=a.load_saved_nested_metrics(root)
+            self.assertEqual(result[('primary_AD','M0')]['r2'],'0.277')
+            self.assertEqual(target.read_bytes(),raw)
+            fitting.assert_not_called();publish.assert_not_called()
+
+    def test_run_uses_saved_reader_before_any_fit_or_output(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        class ReaderReached(Exception):pass
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);(root/'config').mkdir()
+            (root/'config/technical_closure_sources.json').write_text('{"preserved_sha256":{}}')
+            destination=root/'must-not-be-created'
+            with patch.object(a,'load',return_value=({}, {}, {}, {})), \
+                 patch.object(a,'load_saved_nested_metrics',side_effect=ReaderReached) as reader, \
+                 patch.object(a,'fit',side_effect=AssertionError('No fit permitted')) as fitting, \
+                 patch.object(a.preparation,'publish',side_effect=AssertionError('No publish permitted')) as publish:
+                with self.assertRaises(ReaderReached):a.run(destination,root=root)
+            reader.assert_called_once_with(root)
+            fitting.assert_not_called();publish.assert_not_called()
+            self.assertFalse(destination.exists())
+
+    def test_workflows_keep_scoped_inference_package_coverage(self):
+        for name in ('closure-verification.yml','provenance-reconciliation.yml'):
+            text=(a.ROOT/'.github/workflows'/name).read_text()
+            self.assertIn('"outputs/analysis/o1_4_inference/**"',text)
+            self.assertIn('/outputs/analysis/o1_4_inference/',text)
+
+
 if __name__=='__main__':unittest.main()

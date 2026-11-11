@@ -371,7 +371,7 @@ def main():
     args = parser.parse_args()
     try:
         table, report, excluded = generate(args.manifest, args.root)
-        for relative, content in (("outputs/analysis/statistical_findings.csv", table), ("reports/statistical_findings.md", report)):
+        for relative, content in (("outputs/tables/statistical_findings.csv", table), ("reports/statistical_findings.md", report)):
             path = args.output_root / relative
             if args.check:
                 require(path.is_file() and path.read_bytes() == content, f"{relative}: missing or stale; regenerate the two owned outputs")

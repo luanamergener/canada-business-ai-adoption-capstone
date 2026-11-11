@@ -66,7 +66,7 @@ def preparation_status():
     return {"status": "REFERENCE_VERIFIED_READ_ONLY",
             "execution_enabled": REVIEWED_EXECUTION_RECORD_SHA256 is not None,
             "user_authorized_execution_record_available": (ROOT / "config/o1_4_development_execution.json").is_file(),
-            "nested_result_files_available": (ROOT / "outputs/analysis/o1_4_nested_model_metrics.csv").is_file(),
+            "nested_result_files_available": (ROOT / "outputs/tables/o1_4_nested_model_metrics.csv").is_file(),
             "source_commit": contract["source_commit"], "dataset_version": manifest["dataset_version"],
             "sample_counts": contract["expected_counts"], "formulas": FORMULAS,
             "planned_comparisons": [c[0] for c in COMPARISONS], "models_fitted": False,

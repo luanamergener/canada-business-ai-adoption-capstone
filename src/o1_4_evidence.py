@@ -14,6 +14,7 @@ import itertools
 import json
 import math
 from pathlib import Path
+from .output_layout import output_path, historical_processor_sha256
 import statistics
 
 from src.statistical_findings import GEOS, INDUSTRIES, csv_rows, number, require, unique
@@ -313,7 +314,7 @@ def products(contract_path=CONTRACT, source_root=None):
         "protected_outcomes_accessed": False, "models_fitted_or_scored": False,
         "pending": ["PR25 operational execution decision/evidence", "Independent peer review of O1.4 nested comparison and documented execution departure", "Report integration"],
         "source_contract_sha256": hashlib.sha256(Path(contract_path).read_bytes()).hexdigest(),
-        "processor_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+        "processor_sha256": historical_processor_sha256(__file__)}
     priorities = [r for r in associations if r["priority"]]
     doc = """# O1.4 technical evidence package
 
@@ -379,14 +380,15 @@ def main(argv=None):
     output = products(source_root=args.source_root)
     # Validate every input before any output write. No source files are rewritten.
     for relative, data in output.items():
-        path = args.output_root / relative
+        path = output_path(args.output_root, relative)
         if args.check:
             require(path.is_file() and path.read_bytes() == data, f"Missing/stale evidence output: {relative}")
         else:
             require(not any(p.is_symlink() for p in (path, *path.parents)), "Symlink output prohibited")
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
-    print(f"{'Checked' if args.check else 'Wrote'} {len(output)} O1.4 evidence artifacts; no models fitted")
+    print(f"{'Checked' if args.check else 'Wrote'} {len(output)} historical O1.4 evidence artifacts; no models fitted")
+    print("Current routing source SHA-256:", hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
 
 
 if __name__ == "__main__":

@@ -199,7 +199,7 @@ The project proposal provides the methodological baseline. This README should be
 
 The Q2 2024-2026 coverage implementation, classification rules, source snapshot requirements, CSV data dictionary, and execution/test commands are documented in [W1-01 coverage methodology](docs/W1-01_coverage_methodology.md). Supply the original external data directory through `--source-root`; no personal paths or raw files are embedded in the repository.
 
-The script in `src/coverage_matrix.py` generates `outputs/coverage/coverage_matrix.csv`, a categorical SVG heatmap, reconciliation checks, and a provenance manifest. The companion notebook is `notebooks/W1-01_coverage_matrix.ipynb`. Retention describes single-year coverage, not predictive temporal-transition eligibility. See [validation evidence](docs/W1-01_validation.md) for the executed checks and limitations.
+The script in `src/coverage_matrix.py` generates `outputs/tables/coverage_matrix.csv`, a categorical SVG heatmap, reconciliation checks, and a provenance manifest. The companion notebook is `notebooks/W1-01_coverage_matrix.ipynb`. Retention describes single-year coverage, not predictive temporal-transition eligibility. See [validation evidence](docs/W1-01_validation.md) for the executed checks and limitations.
 
 Approved source bytes are independently pinned in [the approved input manifest](config/W1-01_approved_inputs.json), separate from generated run provenance. The pipeline checks the three Q2 CSVs, their metadata, and the local inventory before processing; updating an external inventory cannot approve a changed estimate.
 
@@ -207,6 +207,41 @@ Approved source bytes are independently pinned in [the approved input manifest](
 
 The dependent W1-02 implementation reconstructs the 156 primary 2024->2025 development pairs and 146 primary 2025->2026 temporal-test pairs. See [methodology and access restrictions](docs/W1-02_core_methodology.md), [validation evidence](docs/W1-02_validation.md), and `notebooks/core_build.ipynb`. Trusted construction is in `src/core_transitions.py`; the standalone model-facing audit loader is `src/core_model_data.py`.
 
-Public outputs are under `outputs/core/`, with development data and target-free temporal features in the dedicated `model_package/`. Restricted 2026 labels must be written outside all Git working trees, never committed or displayed in notebook outputs. **Actual model selection remains blocked pending a verified isolated runtime and separate label custody.** W1-01's existing all-year coverage data and Git history already contain published 2026 rates; this workspace cannot establish target inaccessibility. No W1-02 modeling or temporal scoring is performed.
+Public outputs are under `outputs/model_results/core_handoff/`, with development data and target-free temporal features in the dedicated `model_package/`. Restricted 2026 labels must be written outside all Git working trees, never committed or displayed in notebook outputs. **Actual model selection remains blocked pending a verified isolated runtime and separate label custody.** W1-01's existing all-year coverage data and Git history already contain published 2026 rates; this workspace cannot establish target inaccessibility. No W1-02 modeling or temporal scoring is performed.
 
 The [reviewer-controlled evaluation protocol](docs/W1-02_reviewer_evaluation_protocol.md) describes proposed custody arrangements, a minimal offline runtime and reproducible denied-file/network checks under the model-running identity. Carlos has not accepted label custody; the custodian and environment operator require explicit agreement. The protocol clarifies baseline compatibility and recorded later-task responsibilities without reassigning evaluation to Carlos. `python -B -m src.core_runtime` prepares the allowlisted transfer bundle; it does not establish isolation. Unapproved policy templates fail closed, and no selection authorization is generated automatically.
+
+
+### Output organization: Q2 coverage
+
+The Q2 coverage CSV is now in `outputs/tables`, the SVG in `outputs/figures`,
+and its reconciliation and historical provenance in `outputs/validation` with
+`q2_` prefixes. The separate `outputs/tables/coverage_manifest.json` belongs to
+the broader coverage visualization workflow and is unchanged. Saved evidence
+bytes and historical hashes are preserved; basename-only entries in the old
+Q2 manifest refer to the relocated CSV and SVG. New default coverage runs write
+paths relative to the new manifest directory. Passing `--output-dir` explicitly
+still produces a self-contained bundle. This cleanup does not rerun source data.
+
+
+### Analysis output paths
+
+Saved analysis CSVs now live in `outputs/tables`; analysis JSON records live in
+`outputs/validation`. See [the migration guide](docs/analysis_output_layout.md)
+for the exact mapping and historical-path interpretation. Saved results are
+unchanged; this layout change performs no fitting or scoring.
+
+
+The intact core handoff package is now under `outputs/model_results/core_handoff`.
+See [core layout details](docs/core_output_layout.md) for the preserved package
+structure, original-source snapshot and current default paths.
+
+
+## One-click offline analytical model
+
+Open `run_pipeline.py` in VS Code and click Run Python File, or select the
+Capstone FULL offline model task and press F5. The workflow prepares and checks
+data, trains development models, calculates associations and nested R2, freezes
+2026 predictions, scores selected private labels, and produces charts/Tableau
+exports in a fresh run folder. It blocks network access and keeps existing
+results unchanged. See [setup, scope and input modes](docs/offline_full_pipeline.md).

@@ -251,17 +251,20 @@ python -B -m src.main verify-closure --profile integrated --output-dir <fresh-ex
 
 Set OPENBLAS_NUM_THREADS=1 and OMP_NUM_THREADS=1 before deterministic executions.
 Two complete real-development diagnostic executions were compared byte for byte.
-Their source-module hash, seven accepted input bindings and dependency versions
-were checked against the final branch. The verified outputs were reused without
-repeating diagnostic fits during publication. The saved executions are diagnostic
-reconciliations, not training or performance improvement of the frozen model.
+The saved `provenance.json` records the diagnostic implementation in PR #37
+(`src/o1_4_inference.py` at `20344ac`), the seven accepted input bindings and
+the dependency versions used for those executions. The preserved artifact keys
+record their paths at execution time. The reader introduced in PR #39 resolves
+the relocated nested-model metrics through the [output layout](analysis_output_layout.md).
+The [migration record](../data/reference/output_layout/analysis_migration.json)
+maps the historical paths to the current files and archived processor snapshots.
 Focused tests independently check SciPy simple-regression standard errors,
 F=t² for one restriction, HC3 against exact leave-one-observation perturbations,
 affine scaling, singularity/non-nesting failures, Holm arithmetic, deterministic
 serialization and read-only accepted-membership/design/M3 replay. Real diagnostic
 executions are recorded separately; CI tests fit invented data only. Actual test
 counts, hashes and preservation evidence are in `validation_evidence.json`.
-Final-state verification includes the11 focused tests, the complete safe suite,
+Verification recorded for PR #37 includes the 11 original focused tests, the complete safe suite,
 and integrated saved-artifact verification. Explicit skips remain limitations,
 not passed source-access or operational-isolation checks. There is no automatic
 link from this assessment to predictive model selection, temporal execution or

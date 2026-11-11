@@ -9,6 +9,7 @@ import io
 import json
 import math
 from pathlib import Path
+from .output_layout import output_path
 import platform
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -33,7 +34,7 @@ def preserved_files(root=ROOT, contract_path=CONTRACT):
         allowed = ("data/processed/", "data/reference/statistical_findings/", "data/reference/o1_4/",
                    "data/reference/week4_modeling/", "data/interim/development_panel_provisional_v1/",
                    "data/interim/week3_transitions_provisional_v3/", "data/interim/week3_transitions_provisional_v4/",
-                   "outputs/analysis/", "outputs/model_results/development/", "reports/statistical_findings.md",
+                   'outputs/tables/o1_4_adjusted_associations.csv', 'outputs/tables/o1_4_diagnostic_summary.csv', 'outputs/tables/o1_4_incremental_r2.csv', 'outputs/tables/o1_4_nested_model_metrics.csv', 'outputs/validation/o1_4_nested_provenance.json', 'outputs/validation/o1_4_provenance.json', 'outputs/tables/o1_4_sensitivity.csv', 'outputs/tables/provisional_descriptive_geography_primary_AD.csv', 'outputs/tables/provisional_descriptive_geography_sensitivity_AE.csv', 'outputs/tables/provisional_descriptive_industry_primary_AD.csv', 'outputs/tables/provisional_descriptive_industry_sensitivity_AE.csv', 'outputs/tables/provisional_descriptive_year_primary_AD.csv', 'outputs/tables/provisional_descriptive_year_sensitivity_AE.csv', 'outputs/tables/provisional_statistical_value_accounting.csv', 'outputs/tables/provisional_validation_summary.csv', 'outputs/tables/statistical_findings.csv', 'outputs/validation/statistical_panel_checks.json', 'data/reference/output_layout/legacy_sources/o1_4_evidence.py', 'data/reference/output_layout/legacy_sources/o1_4_nested_models.py', "outputs/model_results/development/", "reports/statistical_findings.md",
                    "config/statistical_findings_sources.json", "config/o1_4_sources.json",
                    "config/o1_4_development_execution.json", "config/week4_model_configuration.json",
                    "src/predictive_modeling.py", "src/o1_4_evidence.py", "src/o1_4_nested_models.py")
@@ -69,7 +70,7 @@ def verify_development_profile(output_dir):
             result_dir=ROOT/'outputs/model_results/development',output_dir=stage/'development_review',
             expected_acceptance_sha256=shared.ACCEPTANCE_SHA256)
         table,report,excluded=findings.generate(findings.DEFAULT_MANIFEST,ROOT)
-        require((ROOT/'outputs/analysis/statistical_findings.csv').read_bytes()==table,'Stale findings table')
+        require((ROOT/'outputs/tables/statistical_findings.csv').read_bytes()==table,'Stale findings table')
         require((ROOT/'reports/statistical_findings.md').read_bytes()==report,'Stale findings report')
         require(preserved_files()==before,'Saved inputs changed')
         return {'schema':'phase2-development-verification-v1','status':'VERIFIED_PENDING_INDEPENDENT_REVIEW',
@@ -103,11 +104,11 @@ def verify_closure(output_dir, profile="development"):
             result_dir=ROOT / "outputs/model_results/development", output_dir=stage / "development_review",
             expected_acceptance_sha256=shared.ACCEPTANCE_SHA256)
         table, report, excluded = findings.generate(findings.DEFAULT_MANIFEST, ROOT)
-        for path, raw in (("outputs/analysis/statistical_findings.csv", table), ("reports/statistical_findings.md", report)):
-            require((ROOT / path).read_bytes() == raw, "Statistical findings require regeneration")
+        for path, raw in (("outputs/tables/statistical_findings.csv", table), ("reports/statistical_findings.md", report)):
+            require(output_path(ROOT, path).read_bytes() == raw, "Statistical findings require regeneration")
         products = evidence.products()
         for path, raw in products.items():
-            require((ROOT / path).read_bytes() == raw, "O1.4 evidence requires regeneration")
+            require(output_path(ROOT, path).read_bytes() == raw, "O1.4 evidence requires regeneration")
         history = reconcile_history()
         nested = verify_nested()
         temporal_candidate = verify_temporal_candidate()
@@ -123,11 +124,11 @@ def verify_closure(output_dir, profile="development"):
             ("outputs/model_results/development/model_comparison.csv", ["sample", "model"], "MAE/RMSE in adoption percentage points; R2 dimensionless"),
             ("outputs/model_results/development/oof_predictions.csv", ["sample", "model", "transition_id"], "adoption percent and signed errors in percentage points"),
             ("outputs/model_results/development/group_metrics.csv", ["sample", "model", "group_type", "group_code"], "metrics by geography/industry group; preserve n and undefined R2"),
-            ("outputs/analysis/o1_4_adjusted_associations.csv", ["sample", "evidence_id"], "coefficient/contrast units and reference identities declared in rows"),
-            ("outputs/analysis/o1_4_sensitivity.csv", ["evidence_id"], "primary/sensitivity comparison; overlapping populations"),
-            ("outputs/analysis/o1_4_nested_model_metrics.csv", ["sample", "model"], "in-sample R2 and adjusted R2; dimensionless"),
-            ("outputs/analysis/o1_4_incremental_r2.csv", ["sample", "comparison"], "delta R2 and percentage points of variance explained"),
-            ("outputs/analysis/statistical_findings.csv", ["finding_id", "evidence_id"], "claim/provenance evidence; do not join one-to-many to segment facts")):
+            ("outputs/tables/o1_4_adjusted_associations.csv", ["sample", "evidence_id"], "coefficient/contrast units and reference identities declared in rows"),
+            ("outputs/tables/o1_4_sensitivity.csv", ["evidence_id"], "primary/sensitivity comparison; overlapping populations"),
+            ("outputs/tables/o1_4_nested_model_metrics.csv", ["sample", "model"], "in-sample R2 and adjusted R2; dimensionless"),
+            ("outputs/tables/o1_4_incremental_r2.csv", ["sample", "comparison"], "delta R2 and percentage points of variance explained"),
+            ("outputs/tables/statistical_findings.csv", ["finding_id", "evidence_id"], "claim/provenance evidence; do not join one-to-many to segment facts")):
             raw = (ROOT / relative).read_bytes()
             rows = csv_rows(ROOT / relative)
             if keys:
