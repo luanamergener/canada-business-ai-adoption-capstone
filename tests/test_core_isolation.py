@@ -108,7 +108,7 @@ class RuntimeBundleTests(unittest.TestCase):
     def test_minimal_bundle_hashes_schema_and_forbidden_artifact_rejection(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            package = runtime.REPO_ROOT / "outputs/core/model_package"
+            package = runtime.REPO_ROOT / "outputs/model_results/core_handoff/model_package"
             a, b = root / "a", root / "b"
             runtime.export_runtime(package, a)
             runtime.export_runtime(package, b)

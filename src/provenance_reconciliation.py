@@ -121,12 +121,12 @@ def reconcile_history():
 
 def verify_nested():
     from . import o1_4_nested_models as nested
-    provenance = json.loads((ROOT / "outputs/analysis/o1_4_nested_provenance.json").read_bytes())
+    provenance = json.loads((ROOT / "outputs/validation/o1_4_nested_provenance.json").read_bytes())
     for name, digest in provenance["output_sha256"].items():
         require(Path(name).name == name, "Unsafe nested output name")
-        require(sha((ROOT / "outputs/analysis" / name).read_bytes()) == digest, "Nested output changed")
-    metrics = csv_rows(ROOT / "outputs/analysis/o1_4_nested_model_metrics.csv")
-    increments = csv_rows(ROOT / "outputs/analysis/o1_4_incremental_r2.csv")
+        require(sha((ROOT / "outputs/tables" / name).read_bytes()) == digest, "Nested output changed")
+    metrics = csv_rows(ROOT / "outputs/tables/o1_4_nested_model_metrics.csv")
+    increments = csv_rows(ROOT / "outputs/tables/o1_4_incremental_r2.csv")
     require(len(metrics) == 8 and len(increments) == 10, "Nested result inventory differs")
     index = {(r["sample"], r["model"]): r for r in metrics}
     require(set(index) == {(s, m) for s in nested.evidence.SAMPLES for m in nested.MODELS}, "Nested model keys differ")

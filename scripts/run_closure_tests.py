@@ -25,7 +25,7 @@ DEVELOPMENT_SUITES=(
     'test_predictive_modeling.py','test_model_inputs.py','test_model_handoff.py','test_model_integration.py',
     'test_statistical_findings.py','test_week3_transitions.py','test_state_panel.py',
     'test_panel_handoff.py','test_development_panel_build.py','test_visualization_export.py',
-    'test_development_closure.py')
+    'test_development_closure.py','test_output_layout.py')
 INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_models.py',
     'test_temporal_evaluation.py','test_temporal_handoff.py','test_temporal_candidate_validation.py',
     'test_temporal_preparation.py',
@@ -33,8 +33,13 @@ INTEGRATED_SUITES=DEVELOPMENT_SUITES+('test_o1_4_evidence.py','test_o1_4_nested_
 COMPLETE_SUITES=INTEGRATED_SUITES+(
     'test_data_audit.py','test_audit_diagnostics.py','test_data_quality.py',
     'test_coverage_matrix.py','test_coverage_visualization.py',
-    'test_core_transitions.py','test_core_isolation.py',
+    'test_core_transitions.py','test_core_isolation.py','test_core_output_layout.py',
     'test_transition_dataset.py','test_panel_contract.py')
+# This verifier's scope is saved-development review plus the existing safe suites.
+# The separate offline workflow tests deliberately REFIT accepted development data
+# and reproduce predictions with invented target labels; do not mislabel those as
+# saved-only/no-refit verification. They run in their own workflow.
+SEPARATE_EXECUTION_SUITES = {'test_offline_pipeline.py'}
 SUITES=COMPLETE_SUITES
 
 
@@ -114,11 +119,13 @@ def run(output_dir, suites=DEVELOPMENT_SUITES):
     tested_paths = ["scripts/run_closure_tests.py", "src/main.py", "src/closure_verification.py",
                     "src/predictive_modeling.py",
                     "src/core_model_data.py", "src/transition_dataset.py", "src/statistical_analysis.py",
-                    "src/statistical_findings.py",
+                    "src/statistical_findings.py", "src/output_layout.py",
                     "src/panel_handoff.py", "src/build_development_panel.py", "src/visualization.py"]
     if "test_o1_4_evidence.py" in suites:
         tested_paths += ["src/o1_4_evidence.py","src/o1_4_nested_models.py","src/provenance_reconciliation.py",
                          "src/temporal_evaluation.py","src/temporal_handoff.py","src/temporal_candidate_validation.py"]
+    if "test_core_output_layout.py" in suites:
+        tested_paths += ["src/core_transitions.py", "src/core_runtime.py"]
     tested_paths += ["tests/" + name for name in suites]
     report["tested_file_sha256"] = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest()
                                    for name in tested_paths}
@@ -140,7 +147,7 @@ if __name__ == "__main__":
     profiles={"development":DEVELOPMENT_SUITES,"integrated":INTEGRATED_SUITES,"complete":COMPLETE_SUITES}
     if args.profile=="complete" and not args.suite:
         actual={p.name for p in (ROOT/'tests').glob('test_*.py')}
-        if actual != set(COMPLETE_SUITES):
+        if actual - SEPARATE_EXECUTION_SUITES != set(COMPLETE_SUITES):
             parser.error("Review the complete safe-suite allowlist before adding or removing tests")
     report = run(args.output_dir, args.suite or profiles[args.profile])
     raise SystemExit(0 if report["passed"] else 1)

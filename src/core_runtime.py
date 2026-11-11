@@ -121,8 +121,8 @@ def export_temporal_runtime(package_root, result_dir, freeze_path, output_dir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--package-root", type=Path, default=Path("outputs/core/model_package"))
-    parser.add_argument("--output-dir", type=Path, default=Path("outputs/core/runtime_bundle"))
+    parser.add_argument("--package-root", type=Path, default=Path("outputs/model_results/core_handoff/model_package"))
+    parser.add_argument("--output-dir", type=Path, default=Path("outputs/model_results/core_handoff/runtime_bundle"))
     parser.add_argument('--temporal-freeze',type=Path,help='Opt in to the schema-2 frozen prediction transfer bundle')
     parser.add_argument('--result-dir',type=Path,default=REPO_ROOT/'outputs/model_results/development')
     args = parser.parse_args()

@@ -224,3 +224,6 @@ __marimo__/
 **/core_restricted_manifest.json
 /data/restricted/
 /restricted/
+
+# Private local offline pipeline input locations (never share label files).
+/config/offline_pipeline.local.json

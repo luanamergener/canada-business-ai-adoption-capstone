@@ -263,7 +263,7 @@ class ReviewedSnapshotIntegrationTests(unittest.TestCase):
             command = [sys.executable, "-B", "-m", "src.statistical_findings", "--output-root", directory]
             run = subprocess.run(command, cwd=s.ROOT, capture_output=True, text=True)
             self.assertEqual(run.returncode, 0, run.stderr)
-            self.assertEqual((Path(directory) / "outputs/analysis/statistical_findings.csv").read_bytes(), s.generate()[0])
+            self.assertEqual((Path(directory) / "outputs/tables/statistical_findings.csv").read_bytes(), s.generate()[0])
             run = subprocess.run(command + ["--check"], cwd=s.ROOT, capture_output=True, text=True)
             self.assertEqual(run.returncode, 0, run.stderr)
             (Path(directory) / "reports/statistical_findings.md").write_text("stale")

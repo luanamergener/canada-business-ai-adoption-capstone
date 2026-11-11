@@ -252,7 +252,7 @@ def build(source_root, output_dir, restricted_dir):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-root", required=True, type=Path)
-    parser.add_argument("--output-dir", type=Path, default=Path("outputs/core"))
+    parser.add_argument("--output-dir", type=Path, default=Path("outputs/model_results/core_handoff"))
     parser.add_argument("--restricted-dir", required=True, type=Path)
     args = parser.parse_args()
     print(json.dumps(build(args.source_root, args.output_dir, args.restricted_dir), indent=2))

@@ -354,12 +354,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "--tables",
         type=Path,
-        default=Path("outputs/analysis"),
+        default=Path("outputs/tables"),
     )
     parser.add_argument(
         "--validation",
         type=Path,
-        default=Path("outputs/analysis"),
+        default=Path("outputs/validation"),
     )
     args = parser.parse_args()
     run_statistical_analysis(args.bundle, args.tables, args.validation)

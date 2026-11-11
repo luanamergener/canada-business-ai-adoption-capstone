@@ -30,7 +30,7 @@ from pathlib import Path
 
 # Pinned input: W1-01 reconciliation at PR 5 head commit. A changed file must be
 # reviewed explicitly; the script fails rather than silently accepting new counts.
-INPUT_PATH = Path("outputs/coverage/coverage_reconciliation.json")
+INPUT_PATH = Path("outputs/validation/q2_coverage_reconciliation.json")
 INPUT_SHA256 = "fcb9df2e51ac9e651efb5aa40031794a5e82941f4861aeb2c96547becf6f1f99"
 INPUT_COMMIT = "ec9965da1a4e4f9e3093fc09363beaf31c78915f"
 
@@ -214,7 +214,7 @@ W1_03_COMMIT = "00d33243084edf01fd1fd41cb48b34aa76120813"    # PR 1, Villarreal
 
 # Pinned figure and backing-table inputs (hashes match the owners' manifests).
 PDF_INPUTS = {
-    "heatmap": ("outputs/coverage/coverage_heatmap.svg",
+    "heatmap": ("outputs/figures/coverage_heatmap.svg",
                 "74e117891118b150313886bf32521401c00b6688cba8b759a2bb27ef911a0238", W1_01_COMMIT),
     "geo_png": ("outputs/figures/geographic_selection.png",
                 "855d4c34c8c80a65f73d5f34d7b33ffc165202a68fa23908bb9a34f21d4cf399", W1_03_COMMIT),
