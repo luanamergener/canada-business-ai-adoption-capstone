@@ -15,6 +15,12 @@ processors. Numerical/evidence algorithms and the original contracts are not
 replaced. Current routing hashes and exact moves are recorded in
 `data/reference/output_layout/analysis_migration.json`.
 
+The supplementary O1.4 inference package keeps its CSV results, diagnostic
+summary, provenance and validation evidence together in
+[`outputs/analysis/o1_4_inference/`](../outputs/analysis/o1_4_inference/).
+The 17 relocations below apply to the earlier analysis exports. The inference
+reader uses the relocated nested-model metrics under `outputs/tables/`.
+
 The nested fitting CLI still requires an explicit fresh external destination.
 No model execution gate, fitting logic, model selection or outcome access changes.
 Explicit custom descriptive --tables/--validation destinations remain supported.

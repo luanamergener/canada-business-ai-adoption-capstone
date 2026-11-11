@@ -6,6 +6,7 @@ on:
       - "src/**"
       - "tests/**"
       - "scripts/run_closure_tests.py"
+      - "scripts/reconcile_temporal_metadata.py"
       - "scripts/verify_development_handoff.py"
       - "config/**"
       - "requirements*.txt"
@@ -86,10 +87,13 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /.gitattributes
+            /.github/workflows/closure-verification.yml
+            /.github/workflows/provenance-reconciliation.yml
             /requirements*.txt
             /src/
             /tests/
             /scripts/run_closure_tests.py
+            /scripts/reconcile_temporal_metadata.py
             /scripts/verify_development_handoff.py
             /config/
             /dependency_manifest.json
