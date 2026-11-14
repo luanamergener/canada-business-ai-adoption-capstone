@@ -1,0 +1,4 @@
+model,dimension,group,n,mae_pp,rmse_pp,r2,r2_status,below_zero_count,above_100_count
+linear,pooled,all,146,6.836195078722486,9.54353128390482,0.3070941618509462,defined,19,0
+persistence,pooled,all,146,7.0842465753424655,10.226821437393378,0.2043219750531522,defined,0,0
+training_mean,pooled,all,146,8.676106427818757,12.78277486128628,-0.2431006610782966,defined,0,0
