@@ -1,0 +1,30 @@
+dimension,member,eligible_profiles,higher_barrier_profiles
+GEO,Alberta,10,2
+GEO,British Columbia,11,4
+GEO,Manitoba,14,2
+GEO,New Brunswick,12,1
+GEO,Newfoundland and Labrador,7,0
+GEO,Northwest Territories,11,1
+GEO,Nova Scotia,12,1
+GEO,Nunavut,13,1
+GEO,Ontario,13,8
+GEO,Prince Edward Island,12,1
+GEO,Quebec,11,2
+GEO,Saskatchewan,12,2
+GEO,Yukon,12,0
+industry,11,9,0
+industry,21,10,1
+industry,23,11,1
+industry,31-33,9,4
+industry,41,8,4
+industry,44-45,9,4
+industry,48-49,9,1
+industry,51,3,1
+industry,52,9,0
+industry,53,11,1
+industry,54,9,2
+industry,56,13,1
+industry,62,11,3
+industry,71,6,0
+industry,72,11,1
+industry,81,12,1

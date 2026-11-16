@@ -1,0 +1,11 @@
+geography,industry,observed_percent,fitted_percent,residual_pp
+Prince Edward Island,Health care and social assistance,1.5,11.412294633172998,-9.912294633172998
+Manitoba,Health care and social assistance,7.0,15.972635096456834,-8.972635096456834
+Nunavut,Information and cultural industries,0.0,8.88366275226798,-8.88366275226798
+Alberta,"Professional, scientific and technical services",16.7,25.348258112974875,-8.648258112974876
+Northwest Territories,"Professional, scientific and technical services",4.5,12.98636942595764,-8.48636942595764
+Alberta,Health care and social assistance,31.2,14.736240861648412,16.463759138351588
+Quebec,"Arts, entertainment and recreation",29.5,13.903887438522492,15.596112561477508
+Ontario,"Professional, scientific and technical services",39.2,26.004804717659447,13.195195282340556
+Saskatchewan,Health care and social assistance,22.1,11.25174899544125,10.848251004558753
+British Columbia,Wholesale trade,17.1,6.338057069971007,10.761942930028994

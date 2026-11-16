@@ -1,0 +1,19 @@
+{
+  "A-D profiles": 150,
+  "A-E profiles": 188,
+  "k2_silhouette": 0.5611358717186921,
+  "ARI_sensitivity_on_shared_150": 0.9665748771832623,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_init": 10
+}
