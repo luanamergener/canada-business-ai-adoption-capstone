@@ -1481,7 +1481,7 @@ def plot_week4_comparison(
         bottom_margin = 0.27
 
     ax.set_title(
-        f"{title}\nQ3 2024 and Q3 2025 | PROVISIONAL",
+        f"{title}\nQ3 2024 and Q3 2025",
         loc="left",
         fontsize=15,
         pad=20,
@@ -1504,7 +1504,7 @@ def plot_week4_comparison(
         "Expectations cover the next 12 months from response. "
         f"Source: Statistics Canada CSBC, tables {source_ids}. "
         f"Eligible cells: {eligible_count}/{len(data)}; "
-        "these are not respondent counts. Input not accepted or frozen."
+        "these are not respondent counts. Separate Q3 context; outside the frozen Q2 development panel."
     )
 
     fig.text(
@@ -1855,6 +1855,110 @@ def export_combined_dashboard(
 
     return combined
 
+
+
+def create_findings_visualizations(output=Path('outputs/figures'), table_directory=Path('outputs/tables')):
+    """Plot existing analytical outputs; never load temporal outcomes or predictions."""
+    output, table_directory = Path(output), Path(table_directory)
+    output.mkdir(parents=True, exist_ok=True)
+    table_directory.mkdir(parents=True, exist_ok=True)
+    colors = ['#315b8a', '#80aeca', '#b36225', '#71836f']
+
+    def read(path, columns):
+        frame = pd.read_csv(path)
+        missing = set(columns) - set(frame)
+        if missing:
+            raise ValueError(f'{path}: missing columns {sorted(missing)}')
+        return frame
+
+    def save(fig, stem, frame, note):
+        for chart_ax in fig.axes:
+            chart_ax.margins(y=.15)
+        fig.text(.04, .025, textwrap.fill(note, 130), fontsize=9, va='bottom')
+        fig.tight_layout(rect=(0, .17, 1, 1))
+        fig.savefig(output / f'{stem}.png', dpi=300)
+        fig.savefig(output / f'{stem}.svg', metadata={'Date': None, 'Description': note})
+        frame.to_csv(table_directory / f'{stem}.csv', index=False)
+        plt.close(fig)
+        print(f'Created {stem} (PNG/SVG and backing CSV).')
+
+    panel = read('data/processed/cleaned_analytical_dataset.csv', KEY + ['actual_use_pct', 'actual_quality', 'actual_value_state'])
+    if panel.duplicated(KEY).any():
+        raise ValueError('Duplicate segment-year keys.')
+    eligible = panel.loc[panel.actual_value_state.eq('numeric') & panel.actual_quality.isin(list('ABCD'))]
+    matched = eligible.pivot(index=['GEO', 'NAICS'], columns='Year', values='actual_use_pct').dropna(subset=[2024, 2025])
+    delta = matched[2025] - matched[2024]
+    counts = pd.DataFrame({'direction': ['Increased', 'Unchanged', 'Decreased'], 'n': [(delta > 1e-10).sum(), (delta.abs() <= 1e-10).sum(), (delta < -1e-10).sum()]})
+    counts['percentage'] = counts.n / len(matched) * 100
+    fig, ax = plt.subplots(figsize=(10, 6))
+    bars = ax.bar(counts.direction, counts.n, color=colors[:3])
+    ax.bar_label(bars, labels=[f'{n} ({p:.1f}%)' for n, p in zip(counts.n, counts.percentage)], padding=5)
+    ax.set_ylim(0, max(counts.n) * 1.2)
+    ax.set_ylabel('Matched segments')
+    ax.set_title('Direction of Actual AI Adoption Change, 2024–2025')
+    save(fig, 'matched_adoption_change_direction', counts, f'A–D estimates at both endpoints; n={len(matched)} matched province/territory × industry segments. Direction uses published estimates with numerical tolerance 1e-10 pp; no statistical significance or causal claim. Source: cleaned analytical dataset. This descriptive sample may differ from model eligibility.')
+
+    metrics = read('outputs/tables/o1_4_nested_model_metrics.csv', ['sample', 'model', 'n', 'r2', 'adjusted_r2'])
+    metrics = metrics.loc[metrics['sample'].eq('primary_AD')].sort_values('model')
+    if metrics.empty or metrics['model'].duplicated().any() or metrics.n.nunique() != 1:
+        raise ValueError('Regression comparison requires unique models and one common sample size.')
+    labels = {'M0': 'Prior use', 'M1': 'Prior use + region', 'M2': 'Prior use + industry', 'M3': 'Prior use + region + industry'}
+    fig, ax = plt.subplots(figsize=(11, 6))
+    x = np.arange(len(metrics))
+    for offset, column, label, color in [(-.18, 'r2', 'R²', colors[0]), (.18, 'adjusted_r2', 'Adjusted R²', colors[1])]:
+        bars = ax.bar(x + offset, metrics[column], .36, label=label, color=color)
+        ax.bar_label(bars, fmt='%.3f', padding=3)
+    ax.set_xticks(x, [labels.get(m, m) for m in metrics.model], rotation=12)
+    ax.set_ylabel('Explained variation')
+    ax.set_title('Explained Variation Across Regression Specifications')
+    ax.legend()
+    save(fig, 'regression_explained_variation', metrics, f'Primary A–D sample; n={int(metrics.n.iloc[0])}. In-sample descriptive OLS fit; R² does not measure held-out prediction accuracy. Aggregate associations only. Source: o1_4_nested_model_metrics.csv.')
+
+    regional = read('outputs/model_results/development/group_metrics.csv', ['data_kind', 'sample', 'model', 'group_type', 'group_code', 'n', 'mae_pp', 'rmse_pp'])
+    regional = regional.loc[regional.data_kind.eq('ACCEPTED_DEVELOPMENT_2024_2025') & regional['sample'].eq('primary_AD') & regional.group_type.eq('geography')].copy()
+    geo_names = {10:'NL',11:'PE',12:'NS',13:'NB',24:'QC',35:'ON',46:'MB',47:'SK',48:'AB',59:'BC',60:'YT',61:'NT',62:'NU'}
+    fig, axes = plt.subplots(2, 1, figsize=(13, 9), sharex=True)
+    for ax, metric in zip(axes, ['mae_pp', 'rmse_pp']):
+        wide = regional.pivot(index='group_code', columns='model', values=metric).sort_index()
+        if wide.empty or wide.isna().any().any():
+            raise ValueError('Incomplete regional model comparison.')
+        wide.plot.bar(ax=ax, color=colors, width=.8)
+        ax.set_ylabel(metric.upper().replace('_PP', '') + ' (pp)')
+        ax.set_xlabel('Province/territory')
+        ax.set_xticklabels([geo_names.get(int(code), str(code)) for code in wide.index], rotation=0)
+        ax.grid(axis='y', alpha=.2)
+    axes[0].set_title('Regional Holdout Prediction Errors, 2024–2025')
+    axes[1].get_legend().remove()
+    save(fig, 'regional_holdout_prediction_errors', regional, 'Primary A–D development sample. MAE and RMSE summarize held-out segment predictions by region; lower is better. Regional sample sizes vary (see backing CSV). Model names follow the existing evaluation outputs. Source: development/group_metrics.csv.')
+
+    sensitivity = read('outputs/model_results/development/sample_sensitivity.csv', ['data_kind', 'model', 'comparison', 'n', 'mae_pp', 'rmse_pp'])
+    sensitivity = sensitivity.loc[sensitivity.data_kind.eq('ACCEPTED_DEVELOPMENT_2024_2025') & sensitivity.comparison.isin(['primary_fit_common_pairs', 'sensitivity_fit_common_pairs'])].copy()
+    fig, axes = plt.subplots(1, 2, figsize=(12, 6))
+    for ax, metric in zip(axes, ['mae_pp', 'rmse_pp']):
+        wide = sensitivity.pivot(index='model', columns='comparison', values=metric)
+        if wide.empty or wide.isna().any().any():
+            raise ValueError('Incomplete common-pair sensitivity comparison.')
+        wide = wide.rename(columns={'primary_fit_common_pairs': 'A–D fit', 'sensitivity_fit_common_pairs': 'A–E fit'})
+        wide.plot.bar(ax=ax, color=colors[:2], rot=15)
+        ax.set_ylabel(metric.upper().replace('_PP', '') + ' (pp)')
+        ax.set_xlabel('Model')
+    fig.suptitle('Model Performance Under Alternative Quality Rules')
+    save(fig, 'model_performance_quality_sensitivity', sensitivity, 'Both fits evaluated on the same common pairs, isolating the effect of admitting E-rated training estimates from changes in the evaluation sample. E estimates require caution. Lower error is better. Source: development/sample_sensitivity.csv.')
+
+    temporal = read('outputs/model_results/temporal_2026/temporal_metrics.csv', ['model', 'dimension', 'group', 'n', 'mae_pp', 'rmse_pp'])
+    temporal = temporal.loc[temporal.dimension.eq('pooled') & temporal['group'].eq('all')].copy()
+    if temporal.empty or temporal.model.duplicated().any() or temporal.n.nunique() != 1:
+        raise ValueError('Temporal chart requires unique pooled models and a common sample size.')
+    fig, ax = plt.subplots(figsize=(10, 6))
+    temporal.set_index('model')[['mae_pp', 'rmse_pp']].rename(columns={'mae_pp': 'MAE', 'rmse_pp': 'RMSE'}).plot.bar(ax=ax, color=colors[:2], rot=0)
+    for container in ax.containers:
+        ax.bar_label(container, fmt='%.3f', padding=3)
+    ax.set_ylabel('Prediction error (pp)')
+    ax.set_xlabel('Model')
+    ax.set_title('Temporal Prediction Errors, 2025–2026')
+    save(fig, 'temporal_prediction_errors_2026', temporal, f'Pooled evaluation; n={int(temporal.n.iloc[0])} matched segments. Lower error is better. Only aggregate error metrics are displayed; no 2026 outcomes or individual predictions are loaded. Source: temporal_2026/temporal_metrics.csv.')
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Generate release-aware Q2 and separate provisional Q3 visualizations."
@@ -1868,6 +1972,7 @@ if __name__ == "__main__":
     )
     parser.add_argument("--output", type=Path, default=None)
     parser.add_argument("--week4", action="store_true")
+    parser.add_argument("--findings", action="store_true", help="Create five report figures from existing analytical outputs.")
     parser.add_argument("--raw", type=Path, default=Path("data/raw"))
     parser.add_argument(
         "--tables",
@@ -1886,10 +1991,12 @@ if __name__ == "__main__":
     panel_options = dict(panel_path=args.panel_path, lineage_path=args.lineage_path,
                          manifest_path=args.manifest_path)
 
-    if args.week4 and args.combined_dashboard:
-        parser.error("Choose either --week4 or --combined-dashboard.")
+    if sum([args.week4, args.combined_dashboard, args.findings]) > 1:
+        parser.error("Choose only one of --week4, --combined-dashboard, or --findings.")
 
-    if args.combined_dashboard:
+    if args.findings:
+        create_findings_visualizations(args.output or Path("outputs/figures"), args.tables or Path("outputs/tables"))
+    elif args.combined_dashboard:
         export_combined_dashboard(
             bundle=args.bundle,
             **panel_options,
